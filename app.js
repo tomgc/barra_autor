@@ -28,10 +28,10 @@ const TAG_NAMES = {
   stirred: "Stirred",
   shaken: "Shaken"
 };
-const BASE_LABELS = { gin: "Gin", vodka: "Vodka", whiskey: "Whiskey", pisco: "Pisco", rum: "Ron", vermouth: "Vermut", wine: "Vino" };
+const BASE_LABELS = { gin: "Gin", vodka: "Vodka", whiskey: "Whiskey", pisco: "Pisco", rum: "Ron", vermouth: "Vermut", wine: "Vino", tequila: "Tequila", bitter: "Bitter", brandy: "Brandy" };
 const baseLabel = (b) => BASE_LABELS[b] ?? b ?? "";
 const SOURCE_LABELS = { classic: "Clásico", riff: "Riff", author: "Autor", personal: "Personal" };
-const METHOD_LABELS = { stir: "Revolver (stir)", shake: "Agitar (shake)", build: "Construir en vaso (build)" };
+const METHOD_LABELS = { stir: "Revolver (stir)", shake: "Agitar (shake)", build: "Construir en vaso (build)", blend: "Licuar (blend)" };
 const ICE_LABELS = { none: "Sin hielo", rocks: "Rocas", cubes: "Cubos", "large-cube": "Cubo grande", crushed: "Picado" };
 const DILUTION_LABELS = { low: "Baja", medium: "Media", high: "Alta" };
 const STATUS_LABELS = { pending: "Por probar", tested: "Probado" };
@@ -546,7 +546,7 @@ function viewInventory() {
       const status = inv[i.id]?.status ?? "out";
       const it = inv[i.id] ?? {};
       return `<div class="inv-row">
-        <span class="name">${esc(i.name)}${i.inInitialInventory ? "" : ` <span class="badge">catálogo</span>`}</span>
+        <span class="name">${esc(i.name)}${i.inInitialInventory ? "" : ` <span class="badge">catálogo</span>`}${i.brands?.length ? ` <span class="muted small">Ej.: ${esc(i.brands.join(", "))}</span>` : ""}</span>
         <div class="segmented" role="group" aria-label="Estado de ${esc(i.name)}">
           ${INV_STATUSES.map((s) => `<button data-action="inv" data-id="${esc(i.id)}" data-status="${s.id}" aria-pressed="${status === s.id}">${s.label}</button>`).join("")}
         </div>
@@ -627,7 +627,7 @@ function viewSettings() {
 
 // ───────── VARIANTES Y LABORATORIO ─────────
 
-const METHOD_SHORT = { stir: "Stir", shake: "Shake", build: "Build" };
+const METHOD_SHORT = { stir: "Stir", shake: "Shake", build: "Build", blend: "Blend" };
 const UNIT_SHORT = { ml: "ml", oz: "oz", dash: "dash", barspoon: "cdta bar", cube: "terrón", unit: "unidad" };
 
 function fmtDate(iso) {

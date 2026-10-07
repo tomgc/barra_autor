@@ -3,11 +3,11 @@ import { roundTo } from "./util.js";
 
 export const ML_PER_OZ = 29.5735;
 
-/** Unidades de volumen convertibles entre sí. El resto (dash, barspoon, cube, unit) se muestra tal cual. */
+/** Unidades de volumen convertibles entre sí. El resto (dash, barspoon, cube, unit, leaf, sprig) se muestra tal cual. */
 export const VOLUME_UNITS = new Set(["ml", "oz"]);
 
 /** Volumen aproximado en ml de unidades no volumétricas, solo para ABV y dilución. */
-export const NOMINAL_ML = { dash: 0.8, barspoon: 5, cube: 0, unit: 30 };
+export const NOMINAL_ML = { dash: 0.8, barspoon: 5, cube: 0, unit: 30, leaf: 0, sprig: 0 };
 
 export const UNIT_LABELS = {
   ml: "ml",
@@ -15,7 +15,9 @@ export const UNIT_LABELS = {
   dash: { one: "dash", many: "dashes" },
   barspoon: { one: "cuchara de bar", many: "cucharas de bar" },
   cube: { one: "terrón", many: "terrones" },
-  unit: { one: "unidad", many: "unidades" }
+  unit: { one: "unidad", many: "unidades" },
+  leaf: { one: "hoja", many: "hojas" },
+  sprig: { one: "ramita", many: "ramitas" }
 };
 
 /** Convierte una cantidad a ml. Devuelve null si la unidad no es volumétrica. */

@@ -9,7 +9,8 @@ export const COLLECTIONS = [
   { id: "highballs", name: "Highballs & Mules" },
   { id: "whiskey", name: "Whiskey" },
   { id: "gin", name: "Gin" },
-  { id: "pisco", name: "Pisco" }
+  { id: "pisco", name: "Pisco" },
+  { id: "verano", name: "Verano & Bubbles" }
 ];
 
 // Vocabulario controlado de perfiles (§9). Los tags "stirred" y "shaken" no se guardan:

@@ -74,6 +74,18 @@ export function runTests() {
     const bad = RECIPES.flatMap((r) => r.ingredients.filter((l) => !(l.amount > 0)).map((l) => `${r.id}:${l.ingredientId}`));
     eq(bad, [], "cantidades");
   });
+  test("Ningún ingrediente se nombra por su marca (la marca va en brands)", () => {
+    const bad = INGREDIENTS.filter((i) => (i.brands ?? []).some((b) => normalizeText(i.name).includes(normalizeText(b)))).map((i) => i.id);
+    eq(bad, [], "nombres con marca");
+  });
+  test("Hojas y ramitas de menta no suman volumen", () => {
+    eq([toMl(6, "leaf"), formatAmount({ amount: 6, unit: "leaf" }), formatAmount({ amount: 1, unit: "sprig" })], [null, "6 hojas", "1 ramita"], "menta");
+  });
+  test("Toda línea usa una unidad conocida", () => {
+    const ok = new Set(["ml", "oz", "dash", "barspoon", "cube", "unit", "leaf", "sprig"]);
+    const bad = RECIPES.flatMap((r) => r.ingredients.flatMap((l) => [l, ...(l.alternatives ?? [])]).filter((l) => !ok.has(l.unit)).map((l) => `${r.id}:${l.ingredientId}`));
+    eq(bad, [], "unidades");
+  });
 
   // ── Unidades y escala
   test("1 oz = 29,5735 ml", () => eq(toMl(1, "oz"), 29.5735, "oz→ml"));
@@ -323,12 +335,13 @@ export function runTests() {
     const c = compareSpecs([recById["negroni"], recById["perfect-negroni"], recById["negroni-pajarillo"]], ingById);
     eq(c.rows.map((r) => r.ingredientId), ["gin-london-dry", "gin-pajarillo", "campari", "sweet-vermouth", "dry-vermouth"], "orden");
     const row = (id) => c.rows.find((r) => r.ingredientId === id).cells.map((x) => x.diff);
-    eq(row("sweet-vermouth"), ["same", "less", "same"], "rosso");
+    eq(row("sweet-vermouth"), ["same", "less", "less"], "rosso");
     eq(row("dry-vermouth"), ["absent", "added", "absent"], "dry");
     eq(row("gin-london-dry"), ["same", "same", "removed"], "gin");
     // Negroni IBA: build, cubos, media rodaja. Perfect Negroni: stir, cubo grande, piel de naranja.
     eq(c.summary[1], ["Menos Vermut Rosso (-50 %)", "Agrega Vermut Dry", "Cambia método", "Cambia hielo", "Cambia garnish"], "resumen");
-    eq(c.summary[2], ["Cambia Gin London Dry por Gin botánico (Pajarillo)"], "Pajarillo solo cambia el gin");
+    // Pajarillo (spec de la casa, sesión 2): gin botánico 1,5 oz, menos rosso, stir, cubo grande, piel de mandarina.
+    eq(c.summary[2], ["Cambia Gin London Dry por Gin botánico", "Menos Vermut Rosso (-26 %)", "Cambia método", "Cambia hielo", "Cambia garnish"], "Pajarillo");
   });
   test("Compara oz contra ml normalizando (Cardinale 1,5 oz gin > Negroni 30 ml)", () => {
     eq(cellDiff({ amount: 30, unit: "ml" }, { amount: 1.5, unit: "oz" }), "more", "gin");
@@ -336,7 +349,7 @@ export function runTests() {
   });
   test("Gin intercambiable se resume como cambio", () => {
     const c = compareSpecs([recById["negroni"], recById["negroni-pajarillo"]], ingById);
-    eq(c.summary[1][0], "Cambia Gin London Dry por Gin botánico (Pajarillo)", "resumen");
+    eq(c.summary[1][0], "Cambia Gin London Dry por Gin botánico", "resumen");
   });
   test("Unidades no convertibles distintas se marcan como otra unidad", () => eq(cellDiff({ amount: 1, unit: "cube" }, { amount: 10, unit: "ml" }), "unit", "diff"));
   test("Selección inicial: desde una variante incluye el original", () => {
@@ -372,8 +385,8 @@ export function runTests() {
   test("¿Qué tomo hoy? penaliza lo preparado ayer", () => {
     const now = new Date("2026-10-07T20:00:00");
     const us = { "el-cardinale": { favorite: true, rating: 5, status: "tested" } };
-    const base = whatToDrink({ recipes: RECIPES, inventory: inv0, ingredientsById: ingById, userState: us, history: [], seed: 3, now, n: 36 });
-    const after = whatToDrink({ recipes: RECIPES, inventory: inv0, ingredientsById: ingById, userState: us, history: [{ recipeId: "el-cardinale", date: "2026-10-06T21:00:00", rating: 5 }], seed: 3, now, n: 36 });
+    const base = whatToDrink({ recipes: RECIPES, inventory: inv0, ingredientsById: ingById, userState: us, history: [], seed: 3, now, n: RECIPES.length });
+    const after = whatToDrink({ recipes: RECIPES, inventory: inv0, ingredientsById: ingById, userState: us, history: [{ recipeId: "el-cardinale", date: "2026-10-06T21:00:00", rating: 5 }], seed: 3, now, n: RECIPES.length });
     const pos = (l) => l.findIndex((x) => x.recipe.id === "el-cardinale");
     assert(pos(after) > pos(base), `posición ${pos(base)} → ${pos(after)}`);
   });

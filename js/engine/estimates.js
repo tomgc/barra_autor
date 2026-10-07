@@ -12,6 +12,8 @@ export function dilutionFor(recipe) {
   const hasTop = recipe.ingredients.some((l) => l.top || l.role === "mixer");
   if (recipe.method === "stir") return { rate: 0.425, assumed: false, label: "stir" };
   if (recipe.method === "shake") return { rate: 0.3, assumed: false, label: "shake" };
+  // Licuado (blend): sin fuente en Cocktails & Bars; se usa el mismo 20 % supuesto del build, marcado como supuesto.
+  if (recipe.method === "blend") return { rate: 0.2, assumed: true, label: "blend" };
   if (hasTop) return { rate: 0.2, assumed: false, label: "highball" };
   return { rate: 0.2, assumed: true, label: "build" };
 }

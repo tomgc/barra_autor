@@ -5,7 +5,7 @@
 import { clone, normalizeText } from "./util.js";
 import { newId } from "./history.js";
 
-export const UNITS = ["ml", "oz", "dash", "barspoon", "cube", "unit"];
+export const UNITS = ["ml", "oz", "dash", "barspoon", "cube", "unit", "leaf", "sprig"];
 export const ROLES = [
   { id: "base", label: "Base" },
   { id: "modifier", label: "Modificador" },
@@ -15,7 +15,7 @@ export const ROLES = [
   { id: "mixer", label: "Mixer" },
   { id: "texture", label: "Textura" }
 ];
-export const METHODS = ["stir", "shake", "build"];
+export const METHODS = ["stir", "shake", "build", "blend"];
 export const ICE_SERVES = ["none", "cubes", "large-cube", "crushed"];
 
 export function slugify(text) {
