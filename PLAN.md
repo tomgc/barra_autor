@@ -108,14 +108,22 @@ Clasificación hipotética, verificar con la investigación de F1. Desde D20, la
 
 ## 7. Próximo paso
 
-F1, F2 y F3 cerradas; validación §49 completa (ver §10). Publicada en https://tomgc.github.io/barra_autor/ (repo `tomgc/barra_autor`, rama `main`; verificado 2026-10-07: 79/79 pruebas, sin errores de consola, offline OK). Siguiente: ejecutar el encargo de iconografía en Claude Code; luego la sesión de búsqueda de recetas (§8).
+Ruta acordada el 2026-10-14 (después de D20):
+
+1. Push de `main` (Tomás).
+2. P2: encargo a Claude Code con las ilustraciones de las recetas sin SVG propio (expediente canónico, auditado), por lotes.
+3. P6: íconos PWA definitivos, en el mismo encargo de P2 o justo después (mismo estilo).
+4. P5: proporción del jarabe y graduaciones supuestas.
+5. P3: márgenes en el iPhone real, cuando Tomás traiga la captura.
+6. P4: encaje en la gobernanza (decide Tomás).
+7. Custom cocktails: reactivar `data/recetas-propias.js` en una etapa propia (D20).
 
 ## 8. Pendientes fuera de fase
 
-- [~] Sesión 2 (2026-10-07): almanaque ampliado de 36 a 90 recetas (specs de la casa de Tomás, 23 investigadas, 17 de su lista mínima). Quedan 6 nombres sin spec publicada: Gin Giuseppe, Honey Daniel's, Shogun Dry, Cognac Amaro Sour, Amaro Stinger y Cynar Old Fashioned. La ampliación sistemática va por encargo de búsqueda bibliográfica.
+- [x] Sesión 2 (2026-10-07): almanaque ampliado de 36 a 90 recetas (specs de la casa de Tomás, 23 investigadas, 17 de su lista mínima). Quedan 6 nombres sin spec publicada: Gin Giuseppe, Honey Daniel's, Shogun Dry, Cognac Amaro Sour, Amaro Stinger y Cynar Old Fashioned. La ampliación sistemática va por encargo de búsqueda bibliográfica.
 - [x] 2026-10-14: encargo de búsqueda ejecutado (122 candidatas) y cargado tras la validación de Tomás, más Grasshopper, Carajillo, Kir, Kentucky Mule, Port Cobbler y Cynar Spritz: 218 recetas. Los 6 nombres sin spec se descartan por decisión de Tomás. perfect-negroni gana su referencia (Ruhlman), que coincide con la spec cargada; por indicación de Tomás no se crean recetas de la casa por ahora.
 - [x] 2026-10-14 (D20): catálogo solo con recetas del almanaque con fuente, 196 recetas; 22 propias archivadas en `data/recetas-propias.js`; El Cardinale (IBA), Campari & Soda (Punch), Gin Tonic y Scotch Highball (Difford's) con spec y referencia; caché `mba-v7`; 87 pruebas.
-- [ ] Sesión dedicada a búsqueda intensa en internet de recetas para ampliar la biblioteca de cócteles (pedido de Tomás, 2026-10-07). Mantener criterios §3 de la spec: verificar specs con fuentes reconocidas, distinguir clásico / riff / autor / personal, no copiar texto.
+- [x] Sesión dedicada a búsqueda intensa en internet de recetas para ampliar la biblioteca de cócteles (pedido de Tomás, 2026-10-07). Mantener criterios §3 de la spec: verificar specs con fuentes reconocidas, distinguir clásico / riff / autor / personal, no copiar texto.
 - [ ] Después de la búsqueda de recetas: crear las ilustraciones de cada receta nueva con el mismo estilo y flujo del encargo de iconografía (SVG en `assets/cocktails/src/` → WebP vía `R/10_ilustraciones_a_webp.R`, campo `image`, precache). Pedido de Tomás, 2026-10-07.
 
 - [x] Encargo a Claude Code: generación de la iconografía del proyecto (pedido de Tomás, 2026-10-07). **Ejecutado el 2026-10-07 (pendiente de push y de revisión visual de Tomás):** 36 SVG + genérica en `assets/cocktails/src/`, 11 vasos en `assets/glassware/`, WebP 512/256 px vía `R/10_ilustraciones_a_webp.R` (hoja de contacto en `assets/cocktails/_hoja_contacto.png`), campo `image` en las 36 recetas, miniaturas en tarjetas, ilustración en la ficha, precache `mba-v2`. Lo de abajo es el diseño original; el encargo prevalece donde difieran. **Estado previo:** estilo aprobado por Tomás sobre un piloto de 3 ilustraciones hecho en Claude Design (SVG con textura de lápiz simulada); plantillas en `assets/cocktails/src/`; encargo redactado en `encargos/2026-10-07_iconografia_claude_code.md` (SVG fuente → WebP vía R). Lo que sigue en este punto queda como diseño original, reemplazado por el encargo donde difieran. Referencia de estilo: `assets/reference/estilo-iconos-referencia.png`.
