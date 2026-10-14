@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Ilustración de Irish Coffee: copa Irish Coffee con café negro y una capa de crema flotando">
+<defs>
+<filter id="paper" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="412" result="n"></feTurbulence>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.36  0 0 0 0 0.25  0 0 0 0.22 -0.06" result="speck"></feColorMatrix>
+<feComposite in="speck" in2="SourceGraphic" operator="over"></feComposite>
+</filter>
+<filter id="pencil" x="-10%" y="-10%" width="120%" height="120%">
+<feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="413" result="grain"></feTurbulence>
+<feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.6 1.25" result="mask"></feColorMatrix>
+<feComposite in="SourceGraphic" in2="mask" operator="in" result="tex"></feComposite>
+<feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="414" result="warp"></feTurbulence>
+<feDisplacementMap in="tex" in2="warp" scale="3.5" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+</filter>
+<filter id="line" x="-10%" y="-10%" width="120%" height="120%">
+<feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="415" result="w"></feTurbulence>
+<feDisplacementMap in="SourceGraphic" in2="w" scale="2.2" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+</filter>
+<pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+<line x1="0" y1="0" x2="0" y2="7" stroke="#A8784E" stroke-width="3.2" stroke-opacity="0.75"></line>
+</pattern>
+<pattern id="hatch2" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(52)">
+<line x1="0" y1="0" x2="0" y2="11" stroke="#D2B08A" stroke-width="2" stroke-opacity="0.6"></line>
+</pattern>
+<linearGradient id="liq" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#FFFBF1"></stop>
+<stop offset="0.16" stop-color="#F7EBCF"></stop>
+<stop offset="0.2" stop-color="#EBD5A6"></stop>
+<stop offset="0.215" stop-color="#7A4A28"></stop>
+<stop offset="0.28" stop-color="#5A341E"></stop>
+<stop offset="1" stop-color="#3A2014"></stop>
+</linearGradient>
+<pattern id="shadow" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-20)">
+<line x1="0" y1="0" x2="0" y2="6" stroke="#9C8F7E" stroke-width="2" stroke-opacity="0.5"></line>
+</pattern>
+</defs>
+
+<rect width="512" height="512" fill="#F3EBDD" filter="url(#paper)"></rect>
+
+<g filter="url(#pencil)">
+<g transform="translate(0 0)"><path d="M146 256 C138 158 228 100 304 116 C384 134 404 236 374 306 C344 372 258 400 192 366 C148 342 150 300 146 256 Z" fill="url(#hatch)"></path>
+<path d="M168 244 C174 172 250 134 314 154 C364 170 376 254 346 310 C318 358 240 366 202 338 C176 316 166 280 168 244 Z" fill="url(#hatch2)"></path></g>
+<ellipse cx="256" cy="417" rx="64" ry="12" fill="url(#shadow)"></ellipse>
+</g>
+
+<g filter="url(#pencil)">
+<path d="M305 210 C352 206 356 292 300 298 L302 284 C338 282 336 224 305 224 Z" fill="#E7EEEA" fill-opacity="0.45"></path>
+<path d="M210 184 C210 186.7 209.8 192 210 200 C210.2 208 210.5 220.7 211 232 C211.5 243.3 212 256.7 213 268 C214 279.3 215.3 290.7 217 300 C218.7 309.3 220.3 317.3 223 324 C225.7 330.7 229.3 335.8 233 340 C236.7 344.2 241.7 347 245 349 C248.3 351 251.7 351.5 253 352 L259 352 C260.3 351.5 263.7 351 267 349 C270.3 347 275.3 344.2 279 340 C282.7 335.8 286.3 330.7 289 324 C291.7 317.3 293.3 309.3 295 300 C296.7 290.7 298 279.3 299 268 C300 256.7 300.5 243.3 301 232 C301.5 220.7 301.8 208 302 200 C302.2 192 302 186.7 302 184 Z" fill="url(#liq)"></path>
+<ellipse cx="256" cy="184" rx="46" ry="6" fill="#FFFCF4"></ellipse>
+<path d="M219 200 C219.2 206.7 219.6 226.7 220.3 240 C221 253.3 221.7 267.3 223.2 280 C224.7 292.7 228.4 310 229.4 316" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-opacity="0.3"></path>
+</g>
+
+<g filter="url(#line)" fill="none" stroke="#3B332C" stroke-linecap="round" stroke-linejoin="round">
+<path d="M305 210 C352 206 356 292 300 298 L302 284 C338 282 336 224 305 224 Z" stroke-width="2.2"></path>
+<path d="M206 178 C206 181.7 205.8 191 206 200 C206.2 209 206.5 220.7 207 232 C207.5 243.3 208 256.7 209 268 C210 279.3 211.3 290.7 213 300 C214.7 309.3 216.3 317.3 219 324 C221.7 330.7 225.3 335.8 229 340 C232.7 344.2 237.7 347 241 349 C244.3 351 247.7 351.5 249 352 L263 352 C264.3 351.5 267.7 351 271 349 C274.3 347 279.3 344.2 283 340 C286.7 335.8 290.3 330.7 293 324 C295.7 317.3 297.3 309.3 299 300 C300.7 290.7 302 279.3 303 268 C304 256.7 304.5 243.3 305 232 C305.5 220.7 305.8 209 306 200 C306.2 191 306 181.7 306 178" stroke-width="2.4"></path>
+<ellipse cx="256" cy="178" rx="50" ry="7" stroke-width="2.2"></ellipse>
+<path d="M249 351 Q251 358 247 364 Q244 370 249 377 Q251 388 248 398 M263 351 Q261 358 265 364 Q268 370 263 377 Q261 388 264 398" stroke-width="2.2"></path>
+<path d="M210 404 Q256 392 302 404 Q256 418 210 404 Z" stroke-width="2.2"></path>
+<path d="M210.5 219 Q216.2 223 221.9 219 Q227.6 215 233.2 219 Q238.9 223 244.6 219 Q250.3 215 256 219 Q261.7 223 267.4 219 Q273.1 215 278.8 219 Q284.4 223 290.1 219 Q295.8 215 301.5 219" stroke="#A88458" stroke-width="1.4" stroke-opacity="0.75"></path>
+<ellipse cx="256" cy="184" rx="46" ry="6" stroke="#C9AE84" stroke-width="1.3" stroke-opacity="0.8"></ellipse>
+<path d="M214.9 192 C215.1 198.3 215.4 217 215.9 230 C216.5 243 216.8 256.7 218.2 270 C219.5 283.3 223 303.3 223.9 310" stroke="#FFFFFF" stroke-width="3" stroke-opacity="0.9"></path>
+<path d="M297.1 190 C297 192.7 297 200 296.9 206 C296.7 212 296.4 222.7 296.2 226" stroke="#FFFFFF" stroke-width="2.4" stroke-opacity="0.8"></path>
+<path d="M312 226 C336 230 338 274 316 282" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.8"></path>
+</g>
+
+</svg>
