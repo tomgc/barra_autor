@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Ilustración de Brandy Crusta: copa cóctel delgada con líquido ámbar, borde de azúcar blanca y piel de naranja enroscada dentro de la copa">
+<defs>
+<filter id="paper" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="233" result="n"></feTurbulence>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.36  0 0 0 0 0.25  0 0 0 0.22 -0.06" result="speck"></feColorMatrix>
+<feComposite in="speck" in2="SourceGraphic" operator="over"></feComposite>
+</filter>
+<filter id="pencil" x="-10%" y="-10%" width="120%" height="120%">
+<feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="239" result="grain"></feTurbulence>
+<feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.6 1.25" result="mask"></feColorMatrix>
+<feComposite in="SourceGraphic" in2="mask" operator="in" result="tex"></feComposite>
+<feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="241" result="warp"></feTurbulence>
+<feDisplacementMap in="tex" in2="warp" scale="3.5" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+</filter>
+<filter id="line" x="-10%" y="-10%" width="120%" height="120%">
+<feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="251" result="w"></feTurbulence>
+<feDisplacementMap in="SourceGraphic" in2="w" scale="2.2" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+</filter>
+<pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+<line x1="0" y1="0" x2="0" y2="7" stroke="#EDB27A" stroke-width="3.2" stroke-opacity="0.75"></line>
+</pattern>
+<pattern id="hatch2" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(52)">
+<line x1="0" y1="0" x2="0" y2="11" stroke="#F4D3B0" stroke-width="2" stroke-opacity="0.6"></line>
+</pattern>
+<linearGradient id="liq" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#DB9C4C"></stop>
+<stop offset="1" stop-color="#B6722C"></stop>
+</linearGradient>
+<pattern id="shadow" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-20)">
+<line x1="0" y1="0" x2="0" y2="6" stroke="#9C8F7E" stroke-width="2" stroke-opacity="0.5"></line>
+</pattern>
+</defs>
+
+<rect width="512" height="512" fill="#F3EBDD" filter="url(#paper)"></rect>
+
+<g filter="url(#pencil)">
+<g transform="translate(0 8)"><path d="M146 256 C138 158 228 100 304 116 C384 134 404 236 374 306 C344 372 258 400 192 366 C148 342 150 300 146 256 Z" fill="url(#hatch)"></path>
+<path d="M168 244 C174 172 250 134 314 154 C364 170 376 254 346 310 C318 358 240 366 202 338 C176 316 166 280 168 244 Z" fill="url(#hatch2)"></path></g>
+<ellipse cx="256" cy="414" rx="78" ry="12" fill="url(#shadow)"></ellipse>
+</g>
+
+<g filter="url(#pencil)">
+<path d="M174.1 192 Q256 192 337.9 192 L335.3 196 L332 201 L328.6 206.1 L325.2 211.1 L321.7 216.1 L318.2 221.1 L314.7 226 L311.1 230.9 L307.6 235.8 L304 240.5 L300.5 245.3 L297 249.9 L293.5 254.4 L290 258.8 L286.6 263.1 L283.2 267.3 L279.8 271.4 L276.6 275.3 L273.4 279 L270.2 282.7 L267.2 286.1 L264.2 289.4 L261.4 292.4 L258.6 295.3 L256 298 Q256 298 256 298 L253.4 295.3 L250.6 292.4 L247.8 289.4 L244.8 286.1 L241.8 282.7 L238.6 279 L235.4 275.3 L232.2 271.4 L228.8 267.3 L225.4 263.1 L222 258.8 L218.5 254.4 L215 249.9 L211.5 245.3 L208 240.5 L204.4 235.8 L200.9 230.9 L197.3 226 L193.8 221.1 L190.3 216.1 L186.8 211.1 L183.4 206.1 L180 201 L176.7 196 L174.1 192 Z" fill="url(#liq)"></path>
+<path d="M199.3 200L206.8 211.1L217.3 226L228 240.5L238.5 254.4L248.8 267.3" fill="none" stroke="#F8F6E5" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"></path>
+<ellipse cx="256" cy="192" rx="81.9" ry="10.4" fill="#E8B370"></ellipse>
+
+</g>
+
+<g filter="url(#line)" fill="none" stroke="#3B332C" stroke-linecap="round" stroke-linejoin="round">
+<path d="M164 176L167 180.9L170.2 185.9L173.4 191L176.7 196L180 201L183.4 206.1L186.8 211.1L190.3 216.1L193.8 221.1L197.3 226L200.9 230.9L204.4 235.8L208 240.5L211.5 245.3L215 249.9L218.5 254.4L222 258.8L225.4 263.1L228.8 267.3L232.2 271.4L235.4 275.3L238.6 279L241.8 282.7L244.8 286.1L247.8 289.4L250.6 292.4L253.4 295.3L256 298L258.6 295.3L261.4 292.4L264.2 289.4L267.2 286.1L270.2 282.7L273.4 279L276.6 275.3L279.8 271.4L283.2 267.3L286.6 263.1L290 258.8L293.5 254.4L297 249.9L300.5 245.3L304 240.5L307.6 235.8L311.1 230.9L314.7 226L318.2 221.1L321.7 216.1L325.2 211.1L328.6 206.1L332 201L335.3 196L338.6 191L341.8 185.9L345 180.9L348 176" stroke-width="2.4"></path>
+<ellipse cx="256" cy="176" rx="92" ry="13.3" stroke-width="2.2"></ellipse>
+<path d="M251 298 L252 398 M261 298 L260 398" stroke-width="2.2"></path>
+<path d="M206 404 Q256 392 306 404 Q256 418 206 404 Z" stroke-width="2.2"></path>
+<path d="M178 184L185.7 196L195.8 211.1L206.3 226L217 240.5L227.5 254.4L237.8 267.3L241 271.2" stroke="#FFFFFF" stroke-width="3" stroke-opacity="0.9"></path>
+<path d="M329.8 186L320 201L309.7 216.1L299.8 230" stroke="#FFFFFF" stroke-width="2.4" stroke-opacity="0.8"></path>
+</g>
+
+<g filter="url(#pencil)">
+<path d="M326 200 C340 192 344 182 330 176 C304 168 280 166 256 166 C222 166 190 170 176 178 C168 184 172 190 180 192" fill="none" stroke="#9A4E10" stroke-width="12" stroke-linecap="round"></path><path d="M326 200 C340 192 344 182 330 176 C304 168 280 166 256 166 C222 166 190 170 176 178 C168 184 172 190 180 192" fill="none" stroke="#F29A2E" stroke-width="9" stroke-linecap="round"></path><path d="M330 184 C318 172 290 170 256 170 C226 170 200 172 186 178" fill="none" stroke="#FFD08A" stroke-width="2.4" stroke-linecap="round"></path>
+</g>
+
+<g filter="url(#pencil)">
+<path d="M164 176 A92 13.3 0 0 0 348 176 L341 188 A85 12.4 0 0 1 171 188 Z" fill="#FFFFFF" fill-opacity="0.95"></path>
+<circle cx="343.7" cy="183.7" r="1.4" fill="#FFFFFF"></circle>
+<circle cx="342.9" cy="185.7" r="1.6" fill="#FFFFFF"></circle>
+<circle cx="341.6" cy="186.4" r="1.5" fill="#FFFFFF"></circle>
+<circle cx="339.7" cy="183.1" r="1.2" fill="#FFFFFF"></circle>
+<circle cx="337.3" cy="189.5" r="1.3" fill="#FFFFFF"></circle>
+<circle cx="334.4" cy="190.1" r="0.9" fill="#FFFFFF"></circle>
+<circle cx="331.0" cy="188.4" r="1.0" fill="#FFFFFF"></circle>
+<circle cx="327.2" cy="189.7" r="1.3" fill="#FFFFFF"></circle>
+<circle cx="322.9" cy="187.3" r="1.0" fill="#FFFFFF"></circle>
+<circle cx="318.2" cy="189.6" r="1.5" fill="#FFFFFF"></circle>
+<circle cx="313.2" cy="193.2" r="0.9" fill="#FFFFFF"></circle>
+<circle cx="307.7" cy="194.0" r="0.9" fill="#FFFFFF"></circle>
+<circle cx="302.0" cy="193.4" r="0.9" fill="#FFFFFF"></circle>
+<circle cx="296.0" cy="190.2" r="1.5" fill="#FFFFFF"></circle>
+<circle cx="289.7" cy="191.9" r="1.0" fill="#FFFFFF"></circle>
+<circle cx="283.2" cy="196.9" r="1.5" fill="#FFFFFF"></circle>
+<circle cx="276.5" cy="193.0" r="1.6" fill="#FFFFFF"></circle>
+<circle cx="269.8" cy="194.7" r="1.3" fill="#FFFFFF"></circle>
+<circle cx="262.9" cy="192.8" r="1.6" fill="#FFFFFF"></circle>
+<circle cx="256.0" cy="195.7" r="1.6" fill="#FFFFFF"></circle>
+<circle cx="249.1" cy="196.9" r="1.0" fill="#FFFFFF"></circle>
+<circle cx="242.2" cy="193.6" r="0.9" fill="#FFFFFF"></circle>
+<circle cx="235.5" cy="192.1" r="0.9" fill="#FFFFFF"></circle>
+<circle cx="228.8" cy="192.8" r="1.3" fill="#FFFFFF"></circle>
+<circle cx="222.3" cy="190.7" r="1.3" fill="#FFFFFF"></circle>
+<circle cx="216.0" cy="192.3" r="1.0" fill="#FFFFFF"></circle>
+<circle cx="210.0" cy="194.7" r="1.2" fill="#FFFFFF"></circle>
+<circle cx="204.3" cy="191.1" r="1.2" fill="#FFFFFF"></circle>
+<circle cx="198.8" cy="192.8" r="0.8" fill="#FFFFFF"></circle>
+<circle cx="193.8" cy="193.8" r="0.8" fill="#FFFFFF"></circle>
+<circle cx="189.1" cy="191.7" r="1.5" fill="#FFFFFF"></circle>
+<circle cx="184.8" cy="186.5" r="1.4" fill="#FFFFFF"></circle>
+<circle cx="181.0" cy="187.8" r="1.3" fill="#FFFFFF"></circle>
+<circle cx="177.6" cy="184.8" r="0.8" fill="#FFFFFF"></circle>
+<circle cx="174.7" cy="184.9" r="1.6" fill="#FFFFFF"></circle>
+<circle cx="172.3" cy="184.1" r="1.4" fill="#FFFFFF"></circle>
+<circle cx="170.4" cy="187.5" r="1.6" fill="#FFFFFF"></circle>
+<circle cx="169.1" cy="183.0" r="1.1" fill="#FFFFFF"></circle>
+<circle cx="168.3" cy="183.1" r="1.4" fill="#FFFFFF"></circle>
+<circle cx="342.5" cy="182.0" r="1.1" fill="#A89E8E"></circle>
+<circle cx="339.4" cy="187.5" r="1.1" fill="#A89E8E"></circle>
+<circle cx="334.9" cy="189.4" r="1.1" fill="#A89E8E"></circle>
+<circle cx="328.8" cy="191.2" r="1.1" fill="#A89E8E"></circle>
+<circle cx="321.4" cy="187.7" r="1.1" fill="#A89E8E"></circle>
+<circle cx="312.8" cy="194.3" r="1.1" fill="#A89E8E"></circle>
+<circle cx="303.1" cy="190.2" r="1.1" fill="#A89E8E"></circle>
+<circle cx="292.5" cy="192.5" r="1.1" fill="#A89E8E"></circle>
+<circle cx="281.3" cy="194.7" r="1.1" fill="#A89E8E"></circle>
+<circle cx="269.6" cy="197.0" r="1.1" fill="#A89E8E"></circle>
+<circle cx="257.6" cy="193.6" r="1.1" fill="#A89E8E"></circle>
+<circle cx="245.6" cy="197.1" r="1.1" fill="#A89E8E"></circle>
+<circle cx="233.8" cy="194.5" r="1.1" fill="#A89E8E"></circle>
+<circle cx="222.4" cy="192.5" r="1.1" fill="#A89E8E"></circle>
+<circle cx="211.7" cy="191.8" r="1.1" fill="#A89E8E"></circle>
+<circle cx="201.7" cy="190.0" r="1.1" fill="#A89E8E"></circle>
+<circle cx="192.8" cy="188.2" r="1.1" fill="#A89E8E"></circle>
+<circle cx="185.0" cy="187.3" r="1.1" fill="#A89E8E"></circle>
+<circle cx="178.6" cy="189.1" r="1.1" fill="#A89E8E"></circle>
+<circle cx="173.6" cy="189.4" r="1.1" fill="#A89E8E"></circle>
+<circle cx="170.2" cy="182.8" r="1.1" fill="#A89E8E"></circle>
+<circle cx="168.3" cy="180.4" r="1.1" fill="#A89E8E"></circle>
+</g>
+<g filter="url(#line)">
+<path d="M171 188 A85 12.4 0 0 0 341 188" fill="none" stroke="#9C8F7E" stroke-width="1.6" stroke-opacity="0.9"></path>
+</g>
+</svg>
