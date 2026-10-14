@@ -112,7 +112,7 @@ F1, F2 y F3 cerradas; validación §49 completa (ver §10). Publicada en https:/
 ## 8. Pendientes fuera de fase
 
 - [~] Sesión 2 (2026-10-07): almanaque ampliado de 36 a 90 recetas (specs de la casa de Tomás, 23 investigadas, 17 de su lista mínima). Quedan 6 nombres sin spec publicada: Gin Giuseppe, Honey Daniel's, Shogun Dry, Cognac Amaro Sour, Amaro Stinger y Cynar Old Fashioned. La ampliación sistemática va por encargo de búsqueda bibliográfica.
-- [x] 2026-10-14: encargo de búsqueda ejecutado (122 candidatas) y cargado tras la validación de Tomás, más Grasshopper, Carajillo, Kir, Kentucky Mule, Port Cobbler y Cynar Spritz: 218 recetas. Los 6 nombres sin spec se descartan por decisión de Tomás. Pendiente: perfect-negroni marcada verified sin referencia (revisar con Tomás).
+- [x] 2026-10-14: encargo de búsqueda ejecutado (122 candidatas) y cargado tras la validación de Tomás, más Grasshopper, Carajillo, Kir, Kentucky Mule, Port Cobbler y Cynar Spritz: 218 recetas. Los 6 nombres sin spec se descartan por decisión de Tomás. perfect-negroni gana su referencia (Ruhlman), que coincide con la spec cargada; por indicación de Tomás no se crean recetas de la casa por ahora.
 - [ ] Sesión dedicada a búsqueda intensa en internet de recetas para ampliar la biblioteca de cócteles (pedido de Tomás, 2026-10-07). Mantener criterios §3 de la spec: verificar specs con fuentes reconocidas, distinguir clásico / riff / autor / personal, no copiar texto.
 - [ ] Después de la búsqueda de recetas: crear las ilustraciones de cada receta nueva con el mismo estilo y flujo del encargo de iconografía (SVG en `assets/cocktails/src/` → WebP vía `R/10_ilustraciones_a_webp.R`, campo `image`, precache). Pedido de Tomás, 2026-10-07.
 

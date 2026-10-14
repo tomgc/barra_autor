@@ -87,8 +87,7 @@ export function runTests() {
   test("Toda base tiene etiqueta y toda receta no personal cita una referencia", () => {
     const bases = new Set(["gin", "vodka", "whiskey", "pisco", "rum", "tequila", "brandy", "vermouth", "bitter", "wine", "liqueur", "mezcal", "cachaca"]);
     eq(RECIPES.filter((r) => !bases.has(r.baseSpirit)).map((r) => r.id), [], "bases sin etiqueta");
-    // perfect-negroni (sesión 1) está marcada verified sin referencia: pendiente de revisión con Tomás, no se corrige en silencio.
-    eq(RECIPES.filter((r) => r.validation === "verified" && !(r.references?.length)).map((r) => r.id), ["perfect-negroni"], "sin referencia");
+    eq(RECIPES.filter((r) => r.validation === "verified" && !(r.references?.length)).map((r) => r.id), [], "sin referencia");
   });
   test("Toda línea usa una unidad conocida", () => {
     const ok = new Set(["ml", "oz", "dash", "barspoon", "cube", "unit", "leaf", "sprig", "drop", "pinch"]);

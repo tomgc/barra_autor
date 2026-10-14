@@ -98,7 +98,8 @@ export const RECIPES = [
     ],
     method: "stir", ice: { serve: "large-cube" }, glass: "Old Fashioned", garnish: "Piel de naranja",
     profile: ["spirit-forward", "bitter"], difficulty: 1,
-    specNote: "\"Perfect\" = vermut dividido en partes iguales (convención de barra)."
+    specNote: "\"Perfect\" = vermut dividido en partes iguales (convención de barra). Ruhlman lo sirve sobre un cubo grande y piel de naranja; también admite revolverlo y servirlo en coupe.",
+    references: [{ label: "Ruhlman", url: "https://ruhlman.com/perfect-negroni/" }]
   },
   {
     id: "negroni-pajarillo", name: "Negroni Pajarillo", family: "Negroni", source: "personal", validation: "owner",
