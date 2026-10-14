@@ -2,7 +2,7 @@
 // Estrategia stale-while-revalidate: responde con la copia guardada y la actualiza en segundo plano.
 // Al publicar cambios, subir CACHE_VERSION para que los clientes descarten la caché anterior.
 
-const CACHE_VERSION = "mba-v5";
+const CACHE_VERSION = "mba-v6";
 const PRECACHE = [
   "./",
   "./app.js",

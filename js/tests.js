@@ -81,8 +81,17 @@ export function runTests() {
   test("Hojas y ramitas de menta no suman volumen", () => {
     eq([toMl(6, "leaf"), formatAmount({ amount: 6, unit: "leaf" }), formatAmount({ amount: 1, unit: "sprig" })], [null, "6 hojas", "1 ramita"], "menta");
   });
+  test("Gotas y pizcas no suman volumen apreciable", () => {
+    eq([formatAmount({ amount: 2, unit: "drop" }), formatAmount({ amount: 1, unit: "pinch" }), toMl(1, "pinch")], ["2 gotas", "1 pizca", null], "unidades");
+  });
+  test("Toda base tiene etiqueta y toda receta no personal cita una referencia", () => {
+    const bases = new Set(["gin", "vodka", "whiskey", "pisco", "rum", "tequila", "brandy", "vermouth", "bitter", "wine", "liqueur", "mezcal", "cachaca"]);
+    eq(RECIPES.filter((r) => !bases.has(r.baseSpirit)).map((r) => r.id), [], "bases sin etiqueta");
+    // perfect-negroni (sesión 1) está marcada verified sin referencia: pendiente de revisión con Tomás, no se corrige en silencio.
+    eq(RECIPES.filter((r) => r.validation === "verified" && !(r.references?.length)).map((r) => r.id), ["perfect-negroni"], "sin referencia");
+  });
   test("Toda línea usa una unidad conocida", () => {
-    const ok = new Set(["ml", "oz", "dash", "barspoon", "cube", "unit", "leaf", "sprig"]);
+    const ok = new Set(["ml", "oz", "dash", "barspoon", "cube", "unit", "leaf", "sprig", "drop", "pinch"]);
     const bad = RECIPES.flatMap((r) => r.ingredients.flatMap((l) => [l, ...(l.alternatives ?? [])]).filter((l) => !ok.has(l.unit)).map((l) => `${r.id}:${l.ingredientId}`));
     eq(bad, [], "unidades");
   });

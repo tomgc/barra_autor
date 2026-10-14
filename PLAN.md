@@ -1,6 +1,6 @@
 # barra de autor: plan de proyecto
 
-Versión 15 (2026-10-07). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
+Versión 16 (2026-10-14). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
 
 ## 1. Decisiones tomadas
 
@@ -23,6 +23,7 @@ Versión 15 (2026-10-07). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ]
 | D16 | Almanaque único: toda receta (clásico, riff, autor, de la casa) es una ficha de `data/recipes.js`; las versiones de Tomás de un clásico son fichas propias con `parentId`. Criterio mixto: en las recetas de la casa manda su spec; en los clásicos se conserva la spec verificada y su versión entra aparte; si los nombres chocan, el clásico lleva la referencia entre paréntesis | Decisión de Tomás (2026-10-07, sesión 2) |
 | D17 | Ingredientes nombrados por su tipo, nunca por marca; la marca va en `brands` como recomendación y en `aliases` para la búsqueda | Indicación de Tomás (2026-10-07, sesión 2) |
 | D18 | Unidades `leaf` (hoja) y `sprig` (ramita) sin volumen; método `blend` (licuar) con dilución supuesta de 20 % | La unidad `unit` sumaba 30 ml por hoja de menta; Cocktails & Bars no da dilución para licuados |
+| D19 | Criterios de carga de candidatas (2026-10-14): jarabe 2:1 convertido ×1,5 y redondeado hacia abajo a múltiplos de 2,5 ml; fuente por nombre exacto cuando la primera fuente titula distinto; recetas con creador desde 1990 son `author` aunque estén en la IBA; unidades `drop` y `pinch`; bases `liqueur`, `mezcal` y `cachaca` | Decisiones de Tomás sobre las dudas del log del encargo |
 | D8 | `validation` en cada receta: owner / verified / approved | Trazabilidad de cada spec: entregada por Tomás, contrastada con la referencia, o propuesta y aprobada. |
 
 ## 2. Modelo de datos (corrección clave de la spec)
@@ -111,6 +112,7 @@ F1, F2 y F3 cerradas; validación §49 completa (ver §10). Publicada en https:/
 ## 8. Pendientes fuera de fase
 
 - [~] Sesión 2 (2026-10-07): almanaque ampliado de 36 a 90 recetas (specs de la casa de Tomás, 23 investigadas, 17 de su lista mínima). Quedan 6 nombres sin spec publicada: Gin Giuseppe, Honey Daniel's, Shogun Dry, Cognac Amaro Sour, Amaro Stinger y Cynar Old Fashioned. La ampliación sistemática va por encargo de búsqueda bibliográfica.
+- [x] 2026-10-14: encargo de búsqueda ejecutado (122 candidatas) y cargado tras la validación de Tomás, más Grasshopper, Carajillo, Kir, Kentucky Mule, Port Cobbler y Cynar Spritz: 218 recetas. Los 6 nombres sin spec se descartan por decisión de Tomás. Pendiente: perfect-negroni marcada verified sin referencia (revisar con Tomás).
 - [ ] Sesión dedicada a búsqueda intensa en internet de recetas para ampliar la biblioteca de cócteles (pedido de Tomás, 2026-10-07). Mantener criterios §3 de la spec: verificar specs con fuentes reconocidas, distinguir clásico / riff / autor / personal, no copiar texto.
 - [ ] Después de la búsqueda de recetas: crear las ilustraciones de cada receta nueva con el mismo estilo y flujo del encargo de iconografía (SVG en `assets/cocktails/src/` → WebP vía `R/10_ilustraciones_a_webp.R`, campo `image`, precache). Pedido de Tomás, 2026-10-07.
 

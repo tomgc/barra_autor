@@ -28,7 +28,7 @@ const TAG_NAMES = {
   stirred: "Stirred",
   shaken: "Shaken"
 };
-const BASE_LABELS = { gin: "Gin", vodka: "Vodka", whiskey: "Whiskey", pisco: "Pisco", rum: "Ron", vermouth: "Vermut", wine: "Vino", tequila: "Tequila", bitter: "Bitter", brandy: "Brandy" };
+const BASE_LABELS = { gin: "Gin", vodka: "Vodka", whiskey: "Whiskey", pisco: "Pisco", rum: "Ron", vermouth: "Vermut", wine: "Vino", tequila: "Tequila", bitter: "Bitter", brandy: "Brandy", liqueur: "Licor", mezcal: "Mezcal", cachaca: "Cachaça" };
 const baseLabel = (b) => BASE_LABELS[b] ?? b ?? "";
 const SOURCE_LABELS = { classic: "Clásico", riff: "Riff", author: "Autor", personal: "Personal" };
 const METHOD_LABELS = { stir: "Revolver (stir)", shake: "Agitar (shake)", build: "Construir en vaso (build)", blend: "Licuar (blend)" };

@@ -5,7 +5,7 @@
 import { clone, normalizeText } from "./util.js";
 import { newId } from "./history.js";
 
-export const UNITS = ["ml", "oz", "dash", "barspoon", "cube", "unit", "leaf", "sprig"];
+export const UNITS = ["ml", "oz", "dash", "barspoon", "cube", "unit", "leaf", "sprig", "drop", "pinch"];
 export const ROLES = [
   { id: "base", label: "Base" },
   { id: "modifier", label: "Modificador" },
