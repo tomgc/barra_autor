@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Ilustración de Scotch Highball: vaso highball con líquido ámbar muy pálido con burbujas, con hielo y piel de limón">
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Ilustración de Scotch Highball: vaso highball con líquido ámbar muy pálido con burbujas, con hielo y rueda de limón">
 <defs>
 <filter id="paper" x="0" y="0" width="100%" height="100%">
 <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="49" result="n"></feTurbulence>
@@ -35,30 +35,29 @@
 <rect width="512" height="512" fill="#F3EBDD" filter="url(#paper)"></rect>
 
 <g filter="url(#pencil)">
-<g transform="translate(0 0)"><path d="M146 256 C138 158 228 100 304 116 C384 134 404 236 374 306 C344 372 258 400 192 366 C148 342 150 300 146 256 Z" fill="url(#hatch)"></path>
-<path d="M168 244 C174 172 250 134 314 154 C364 170 376 254 346 310 C318 358 240 366 202 338 C176 316 166 280 168 244 Z" fill="url(#hatch2)"></path></g>
+<path d="M146 256 C138 158 228 100 304 116 C384 134 404 236 374 306 C344 372 258 400 192 366 C148 342 150 300 146 256 Z" fill="url(#hatch)"></path>
+<path d="M168 244 C174 172 250 134 314 154 C364 170 376 254 346 310 C318 358 240 366 202 338 C176 316 166 280 168 244 Z" fill="url(#hatch2)"></path>
 <ellipse cx="256" cy="418" rx="70" ry="12" fill="url(#shadow)"></ellipse>
 </g>
 
 <g filter="url(#pencil)">
 <path d="M204.4 178 Q256 178 307.6 178 L302 404 Q256 404 210 404 L204.4 178 Z" fill="url(#liq)"></path>
 <circle cx="294.6" cy="308.4" r="1.8" fill="#FFFFFF" stroke="#9C8F7E" stroke-width="0.7" stroke-opacity="0.5"></circle>
-<circle cx="240.3" cy="274.3" r="1.8" fill="#FFFFFF" stroke="#9C8F7E" stroke-width="0.7" stroke-opacity="0.5"></circle>
-<circle cx="279" cy="235.4" r="1.9" fill="#FFFFFF" stroke="#9C8F7E" stroke-width="0.7" stroke-opacity="0.5"></circle>
+<circle cx="240.3" cy="304.3" r="1.8" fill="#FFFFFF" stroke="#9C8F7E" stroke-width="0.7" stroke-opacity="0.5"></circle>
+<circle cx="279" cy="335.4" r="1.9" fill="#FFFFFF" stroke="#9C8F7E" stroke-width="0.7" stroke-opacity="0.5"></circle>
 <circle cx="234.6" cy="356.4" r="2.5" fill="#FFFFFF" stroke="#9C8F7E" stroke-width="0.7" stroke-opacity="0.5"></circle>
-<circle cx="270.7" cy="221.4" r="2.1" fill="#FFFFFF" stroke="#9C8F7E" stroke-width="0.7" stroke-opacity="0.5"></circle>
-<circle cx="283.8" cy="268.9" r="1.9" fill="#FFFFFF" stroke="#9C8F7E" stroke-width="0.7" stroke-opacity="0.5"></circle>
-<circle cx="232.9" cy="343.9" r="1.5" fill="#FFFFFF" stroke="#9C8F7E" stroke-width="0.7" stroke-opacity="0.5"></circle>
-<circle cx="232.9" cy="357.2" r="2.6" fill="#FFFFFF" stroke="#9C8F7E" stroke-width="0.7" stroke-opacity="0.5"></circle>
-<circle cx="260.6" cy="271.2" r="2.1" fill="#FFFFFF" stroke="#9C8F7E" stroke-width="0.7" stroke-opacity="0.5"></circle>
+<circle cx="270.7" cy="321.4" r="2.1" fill="#FFFFFF" stroke="#9C8F7E" stroke-width="0.7" stroke-opacity="0.5"></circle>
+<circle cx="283.8" cy="368.9" r="1.9" fill="#FFFFFF" stroke="#9C8F7E" stroke-width="0.7" stroke-opacity="0.5"></circle>
+<circle cx="226.9" cy="333.9" r="1.5" fill="#FFFFFF" stroke="#9C8F7E" stroke-width="0.7" stroke-opacity="0.5"></circle>
+<circle cx="232.9" cy="387.2" r="2.6" fill="#FFFFFF" stroke="#9C8F7E" stroke-width="0.7" stroke-opacity="0.5"></circle>
+<circle cx="260.6" cy="341.2" r="2.1" fill="#FFFFFF" stroke="#9C8F7E" stroke-width="0.7" stroke-opacity="0.5"></circle>
 <circle cx="273.2" cy="381.8" r="2" fill="#FFFFFF" stroke="#9C8F7E" stroke-width="0.7" stroke-opacity="0.5"></circle>
-<circle cx="260.7" cy="354.4" r="1.8" fill="#FFFFFF" stroke="#9C8F7E" stroke-width="0.7" stroke-opacity="0.5"></circle>
-<circle cx="289.8" cy="315.3" r="1.5" fill="#FFFFFF" stroke="#9C8F7E" stroke-width="0.7" stroke-opacity="0.5"></circle>
+<circle cx="256.7" cy="368.4" r="1.8" fill="#FFFFFF" stroke="#9C8F7E" stroke-width="0.7" stroke-opacity="0.5"></circle>
+<circle cx="289.8" cy="285.3" r="1.5" fill="#FFFFFF" stroke="#9C8F7E" stroke-width="0.7" stroke-opacity="0.5"></circle>
 
 <rect x="218" y="188" width="40" height="38" rx="7" transform="rotate(-8 238 207)" fill="#F4FBFB" fill-opacity="0.78"></rect>
 <rect x="252" y="214" width="42" height="40" rx="7" transform="rotate(10 273 234)" fill="#F4FBFB" fill-opacity="0.78"></rect>
 <rect x="220" y="244" width="38" height="36" rx="7" transform="rotate(4 239 262)" fill="#F4FBFB" fill-opacity="0.78"></rect>
-<path d="M232 306 C258 294 282 316 266 340 C254 358 228 350 234 330" fill="none" stroke="#F2CF3A" stroke-width="7" stroke-linecap="round"></path>
 </g>
 
 <g filter="url(#line)" fill="none" stroke="#3B332C" stroke-linecap="round" stroke-linejoin="round">
@@ -73,9 +72,9 @@
 </g>
 
 <g filter="url(#pencil)">
-<g transform="translate(0 0)"><path d="M296 176 C304 150 324 138 344 140 C336 154 322 170 300 184 Z" fill="#F2CF3A"></path><path d="M302 176 C312 160 326 150 338 146" fill="none" stroke="#FFF1A6" stroke-width="3" stroke-linecap="round"></path></g>
+<circle cx="306" cy="156" r="27" fill="#E8C21E"></circle><circle cx="306" cy="156" r="23" fill="#FBF3C2"></circle><circle cx="306" cy="156" r="19" fill="#F4D84A"></circle><path d="M308.9 156.6 L323.6 159.6 M307.9 158.3 L317.2 170.1 M305.9 159 L305.5 174 M304 158.2 L294.1 169.5 M303 156.4 L288.2 158.7 M303.4 154.4 L290.6 146.6 M305 153.2 L300.3 138.9 M307.1 153.2 L312.6 139.2 M308.6 154.6 L321.8 147.4" fill="none" stroke="#FBF3C2" stroke-width="2.2" stroke-linecap="round"></path>
 </g>
 <g filter="url(#line)">
-<g transform="translate(0 0)"><path d="M296 176 C304 150 324 138 344 140 C336 154 322 170 300 184 Z" fill="none" stroke="#A88A12" stroke-width="1.8" stroke-linejoin="round"></path></g>
+<circle cx="306" cy="156" r="27" fill="none" stroke="#A88A12" stroke-width="1.8"></circle><circle cx="306" cy="156" r="19" fill="none" stroke="#A88A12" stroke-width="0.9" stroke-opacity="0.55"></circle>
 </g>
 </svg>
