@@ -14,10 +14,10 @@ Cocktail manager personal (PWA sin servidor): inventario de barra, recetas dispo
 ## Estructura de archivos relevantes
 
 - `index.html`, `app.js`, `styles.css`: interfaz y rutas.
-- `data/recipes.js`: catálogo, el almanaque único de la app (218 recetas); `data/ingredients.js`, `data/collections.js`.
+- `data/recipes.js`: catálogo, el almanaque único de la app (196 recetas, todas con fuente); `data/ingredients.js`, `data/collections.js`.
 - `js/engine/`: motores puros (disponibilidad, escalado, ajuste, búsqueda, comparación, descubrimiento).
 - `js/tests.js`: pruebas (se ven en `tests.html`).
-- `assets/cocktails/src/`: SVG fuente de cada ilustración (plantillas aprobadas: `el-cardinale`, `pisco-sour`, `gin-tonic`).
+- `assets/cocktails/src/`: SVG fuente de cada ilustración (plantilla de estilo aprobada: `pisco-sour`; El Cardinale y Gin Tonic se redibujaron el 2026-10-14 y esperan la revisión de Tomás).
 - `assets/cocktails/`: WebP generados (`<id>.webp` 512 px, `<id>-256.webp`).
 - `assets/glassware/`: cristalería vacía en SVG.
 - `assets/reference/`: referencia de estilo (solo estilo, su contenido tiene errores).
@@ -36,6 +36,7 @@ Cocktail manager personal (PWA sin servidor): inventario de barra, recetas dispo
 
 ## Últimos cambios
 
+- 2026-10-14: las 196 recetas con ilustración propia (SVG y WebP), íconos de la PWA derivados de El Cardinale con `R/20_iconos_pwa.R` y caché `mba-v8` (encargo `20261014_ilustraciones_almanaque`). Pendiente: redibujar Saturn como copa sling.
 - 2026-10-14: catálogo solo con recetas del almanaque con fuente (D20): 196 recetas `verified` con referencia; recetas propias archivadas en `data/recetas-propias.js` (la app no lo importa); sin colección "house"; caché `mba-v7`. 169 recetas sin ilustración propia (P2).
 - 2026-10-14: almanaque ampliado a 218 recetas y 141 ingredientes con las candidatas del encargo de búsqueda bibliográfica (`50_documentacion/encargos/202610/20261007_almanaque_busqueda_bibliografica/`), validadas por Tomás; unidades gota y pizca; bases licor, mezcal y cachaça; caché `mba-v6`. 182 recetas sin ilustración propia (P2).
 - 2026-10-07: almanaque ampliado a 90 recetas y 58 ingredientes (sesión 2): specs de la casa de Tomás, 23 recetas investigadas, lista mínima de Tomás; ingredientes nombrados por tipo (marca en `brands`); unidades hoja y ramita; método licuado; caché `mba-v5`. 54 recetas sin ilustración propia (P2).

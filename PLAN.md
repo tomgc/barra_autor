@@ -111,8 +111,8 @@ Clasificación hipotética, verificar con la investigación de F1. Desde D20, la
 Ruta acordada el 2026-10-14 (después de D20):
 
 1. Push de `main` (Tomás).
-2. P2: encargo a Claude Code con las ilustraciones de las recetas sin SVG propio (expediente canónico, auditado), por lotes.
-3. P6: íconos PWA definitivos, en el mismo encargo de P2 o justo después (mismo estilo).
+2. [x] P2 y P6 ejecutados por encargo (`50_documentacion/encargos/202610/20261014_ilustraciones_almanaque/`, FASE R `APROBADO CON ADVERTENCIAS`): 196 recetas con SVG y WebP, íconos desde El Cardinale (`R/20_iconos_pwa.R`), caché `mba-v8`.
+3. Ajuste corto: redibujar Saturn como copa sling (su ficha sigue a Difford's; se dibujó como Collins) y regenerar sus WebP. Revisión visual de Tomás de los redibujos de El Cardinale, Gin Tonic y Scotch Highball y del ícono.
 4. P5: proporción del jarabe y graduaciones supuestas.
 5. P3: márgenes en el iPhone real, cuando Tomás traiga la captura.
 6. P4: encaje en la gobernanza (decide Tomás).
