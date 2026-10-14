@@ -36,6 +36,7 @@ Cocktail manager personal (PWA sin servidor): inventario de barra, recetas dispo
 
 ## Últimos cambios
 
+- 2026-10-14: catálogo solo con recetas del almanaque con fuente (D20): 196 recetas `verified` con referencia; recetas propias archivadas en `data/recetas-propias.js` (la app no lo importa); sin colección "house"; caché `mba-v7`. 169 recetas sin ilustración propia (P2).
 - 2026-10-14: almanaque ampliado a 218 recetas y 141 ingredientes con las candidatas del encargo de búsqueda bibliográfica (`50_documentacion/encargos/202610/20261007_almanaque_busqueda_bibliografica/`), validadas por Tomás; unidades gota y pizca; bases licor, mezcal y cachaça; caché `mba-v6`. 182 recetas sin ilustración propia (P2).
 - 2026-10-07: almanaque ampliado a 90 recetas y 58 ingredientes (sesión 2): specs de la casa de Tomás, 23 recetas investigadas, lista mínima de Tomás; ingredientes nombrados por tipo (marca en `brands`); unidades hoja y ramita; método licuado; caché `mba-v5`. 54 recetas sin ilustración propia (P2).
 - 2026-10-07: iconografía integrada (campo `image` en las 36 recetas, miniaturas, ilustración en la ficha, genérica de respaldo, precache `mba-v2`, README §9).

@@ -205,12 +205,11 @@ function thumbHtml(recipe) {
 
 function recipeCard(recipe, ev) {
   const u = userEntry(recipe.id);
-  const house = recipe.collections.includes("house");
   return `
     <a class="card recipe-card has-thumb" href="#/receta/${esc(recipe.id)}">
       ${thumbHtml(recipe)}
       <span class="title">${esc(recipe.name)}${u.favorite ? ` <span class="st-low" aria-label="Favorito">★</span>` : ""}</span>
-      <span class="badge${house ? " house" : ""}">${esc(SOURCE_LABELS[recipe.source] ?? recipe.source)}</span>
+      <span class="badge">${esc(SOURCE_LABELS[recipe.source] ?? recipe.source)}</span>
       <span class="meta">${esc(recipe.family ?? "")} · ${esc(baseLabel(recipe.baseSpirit))}${u.status === "tested" ? " · Probado" : ""}${u.rating ? ` · ${"★".repeat(u.rating)}` : ""}</span>
       <span class="avail">${availabilityText(ev)}</span>
     </a>`;

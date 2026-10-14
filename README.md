@@ -127,7 +127,7 @@ Un archivo con una sola receta también se puede importar:
     "id": "mi-receta",
     "name": "Mi Receta",
     "family": "Sour",
-    "collections": ["house"],
+    "collections": ["sours"],
     "baseSpirit": "gin",
     "ingredients": [
       { "ingredientId": "gin-london-dry", "amount": 2, "unit": "oz", "role": "base" },

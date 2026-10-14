@@ -1,6 +1,7 @@
 // Pruebas de catálogo y motores. Se ejecutan en el navegador abriendo tests.html.
 import { INGREDIENTS } from "../data/ingredients.js";
 import { RECIPES } from "../data/recipes.js";
+import { RECETAS_PROPIAS } from "../data/recetas-propias.js";
 import { COLLECTIONS, PROFILE_TAGS } from "../data/collections.js";
 import { DEMO_USER_STATE } from "../data/demo-user-state.js";
 import { indexById, normalizeText } from "./util.js";
@@ -18,9 +19,12 @@ import { compareSpecs, cellDiff, defaultComparison } from "./engine/compare.js";
 import { estimateAbv, estimateCost, dilutionFor } from "./engine/estimates.js";
 import { similarRecipes, whatToDrink, shoppingSuggestions } from "./engine/discovery.js";
 
-const MANDATORY = ["el-cardinale", "satans-tarde", "dry-martini", "vodka-martini", "lucien-gaudin", "perfect-negroni",
-  "negroni-pajarillo", "vesper", "elderflower-martini", "boulevardier-seco", "paper-plane-casa", "calafate-sour",
-  "pisco-sour", "mandarina-mule", "highland-sauco", "el-claridge", "el-alfonso", "vermut-cooler"];
+// Spec v1 §4. Desde D20 (2026-10-14) el catálogo solo muestra recetas del almanaque con fuente:
+// las 9 obligatorias de la casa quedan archivadas en data/recetas-propias.js (ARCHIVED).
+const MANDATORY = ["el-cardinale", "dry-martini", "vodka-martini", "lucien-gaudin", "perfect-negroni",
+  "vesper", "pisco-sour", "el-claridge", "el-alfonso"];
+const ARCHIVED = ["satans-tarde", "negroni-pajarillo", "elderflower-martini", "boulevardier-seco", "paper-plane-casa",
+  "calafate-sour", "mandarina-mule", "highland-sauco", "vermut-cooler"];
 
 export function runTests() {
   const results = [];
@@ -42,9 +46,18 @@ export function runTests() {
 
   // ── Datos
   test("≥30 recetas", () => assert(RECIPES.length >= 30, `hay ${RECIPES.length}`));
-  test("18 recetas obligatorias presentes", () => {
+  test("Recetas obligatorias del almanaque presentes", () => {
     const missing = MANDATORY.filter((id) => !recById[id]);
     eq(missing, [], "faltan");
+  });
+  test("Catálogo solo con recetas verificadas y con fuente (D20)", () => {
+    const mal = RECIPES.filter((r) => r.source === "personal" || r.validation !== "verified" || !r.references?.length).map((r) => r.id);
+    eq(mal, [], "sin fuente");
+  });
+  test("Recetas de la casa archivadas, fuera del catálogo (D20)", () => {
+    const propias = new Set(RECETAS_PROPIAS.map((r) => r.id));
+    eq(ARCHIVED.filter((id) => !propias.has(id)), [], "no archivadas");
+    eq(ARCHIVED.filter((id) => recById[id]), [], "aún en catálogo");
   });
   test("IDs únicos (recetas e ingredientes)", () => {
     eq(new Set(RECIPES.map((r) => r.id)).size, RECIPES.length, "recetas");
@@ -104,8 +117,8 @@ export function runTests() {
   });
   test("Cantidad práctica: 1,5 oz → 45 ml", () => eq(practicalAmount(1.5, "oz", "ml").amount, 45, "ml"));
   test("Escala x4 del Cardinale parte de la base", () => {
-    const s = scaleRecipe(recById["el-cardinale"], 4, "oz");
-    eq(s.lines.map((l) => l.scaled.amount), [6, 4, 4], "cantidades");
+    const s = scaleRecipe(recById["el-cardinale"], 4, "ml");
+    eq(s.lines.map((l) => l.scaled.amount), [160, 80, 40], "cantidades");
   });
   test("Claras se redondean hacia arriba", () => {
     const s = scaleRecipe(recById["pisco-sour"], 3, "ml");
@@ -164,7 +177,7 @@ export function runTests() {
 
   // ── Búsqueda
   const ctx = { ingredientsById: ingById, collectionsById: indexById(COLLECTIONS), tagNames: Object.fromEntries([...PROFILE_TAGS.structure, ...PROFILE_TAGS.flavor].map((t) => [t.id, t.name])) };
-  test("Búsqueda sin acentos: \"sauco\" encuentra Highland Saúco", () => assert(searchRecipes(RECIPES, "sauco", ctx).some((r) => r.id === "highland-sauco"), "no encontró"));
+  test("Búsqueda sin acentos: \"vieux carre\" encuentra Vieux Carré", () => assert(searchRecipes(RECIPES, "vieux carre", ctx).some((r) => r.id === "vieux-carre"), "no encontró"));
   test("Búsqueda por ingrediente (alias): \"triple sec\"", () => assert(searchRecipes(RECIPES, "TRIPLE SEC", ctx).some((r) => r.id === "white-lady"), "no encontró"));
   test("Búsqueda por colección: \"martini specs\"", () => assert(searchRecipes(RECIPES, "martini specs", ctx).length >= 5, "pocas"));
   test("Filtro de perfil combinado (amargo + seco)", () => {
@@ -253,11 +266,11 @@ export function runTests() {
   });
   test("Cardinale seco: sin efecto (vermut dry y Campari no se tocan)", () => {
     const r = adjustRecipe(recById["el-cardinale"], ingById, { balance: "dry" });
-    eq(amounts(r), [1.5, 1, 1], "cantidades");
+    eq(amounts(r), [40, 20, 10], "cantidades");
     eq(noEffectNotes(r), ["Dulce/seco sin efecto en esta receta."], "aviso");
   });
   test("Cardinale dulce: sin efecto (no tiene vermut rosso)", () => {
-    eq(amounts(adjustRecipe(recById["el-cardinale"], ingById, { balance: "sweet" })), [1.5, 1, 1], "cantidades");
+    eq(amounts(adjustRecipe(recById["el-cardinale"], ingById, { balance: "sweet" })), [40, 20, 10], "cantidades");
   });
   test("Negroni dulce: solo vermut rosso +33 %", () => {
     eq(amounts(adjustRecipe(recById["negroni"], ingById, { balance: "sweet" })), [30, 30, 39.9], "cantidades");
@@ -265,11 +278,11 @@ export function runTests() {
   test("Perfect Negroni seco: rosso −33 %, dry igual", () => {
     eq(amounts(adjustRecipe(recById["perfect-negroni"], ingById, { balance: "dry" })), [30, 30, 10.05, 15], "cantidades");
   });
-  test("Satan's Tarde suave: vermut rosso base −25 %, tónica (top) igual", () => {
-    eq(amounts(adjustRecipe(recById["satans-tarde"], ingById, { intensity: "soft" })), [1.125, 0.5, 0.5, 3], "cantidades");
+  test("Tom Collins suave: gin −25 %, soda (top) igual", () => {
+    eq(amounts(adjustRecipe(recById["tom-collins"], ingById, { intensity: "soft" })), [45, 25, 20, 50], "cantidades");
   });
-  test("Satan's Tarde dulce: rosso como base no cambia; Cointreau +25 %", () => {
-    eq(amounts(adjustRecipe(recById["satans-tarde"], ingById, { balance: "sweet" })), [1.5, 0.625, 0.5, 3], "cantidades");
+  test("Sidecar dulce: triple sec +25 %", () => {
+    eq(amounts(adjustRecipe(recById["sidecar"], ingById, { balance: "sweet" })), [50, 25, 20], "cantidades");
   });
   test("Americano: intensidad sin efecto (Campari es base protegida)", () => {
     const r = adjustRecipe(recById["americano"], ingById, { intensity: "soft" });
@@ -313,7 +326,7 @@ export function runTests() {
     const d = newDraft(recById["el-cardinale"], { name: suggestVariantName(recById["el-cardinale"], []) });
     eq([d.name, d.parentId, d.ingredients.length], ["El Cardinale v2", "el-cardinale", 3], "borrador");
     d.ingredients[0].amount = 2;
-    eq(recById["el-cardinale"].ingredients[0].amount, 1.5, "original intacto");
+    eq(recById["el-cardinale"].ingredients[0].amount, 40, "original intacto");
   });
   test("Nombre sugerido cuenta solo tus variantes personales", () => {
     eq(suggestVariantName(recById["negroni"], []), "Negroni v2", "sin variantes");
@@ -339,29 +352,32 @@ export function runTests() {
   test("slugify sin acentos", () => eq(slugify("Satán's Tarde v2"), "satan-s-tarde-v2", "slug"));
 
   // ── Comparador de specs
-  test("Negroni vs Perfect vs Pajarillo: filas y diferencias", () => {
-    const c = compareSpecs([recById["negroni"], recById["perfect-negroni"], recById["negroni-pajarillo"]], ingById);
-    eq(c.rows.map((r) => r.ingredientId), ["gin-london-dry", "gin-pajarillo", "campari", "sweet-vermouth", "dry-vermouth"], "orden");
+  test("Negroni vs Perfect vs Sbagliato: filas y diferencias", () => {
+    const c = compareSpecs([recById["negroni"], recById["perfect-negroni"], recById["negroni-sbagliato"]], ingById);
+    eq(c.rows.map((r) => r.ingredientId), ["gin-london-dry", "campari", "sweet-vermouth", "dry-vermouth", "sparkling-wine"], "orden");
     const row = (id) => c.rows.find((r) => r.ingredientId === id).cells.map((x) => x.diff);
-    eq(row("sweet-vermouth"), ["same", "less", "less"], "rosso");
+    eq(row("sweet-vermouth"), ["same", "less", "same"], "rosso");
     eq(row("dry-vermouth"), ["absent", "added", "absent"], "dry");
     eq(row("gin-london-dry"), ["same", "same", "removed"], "gin");
     // Negroni IBA: build, cubos, media rodaja. Perfect Negroni: stir, cubo grande, piel de naranja.
     eq(c.summary[1], ["Menos Vermut Rosso (-50 %)", "Agrega Vermut Dry", "Cambia método", "Cambia hielo", "Cambia garnish"], "resumen");
-    // Pajarillo (spec de la casa, sesión 2): gin botánico 1,5 oz, menos rosso, stir, cubo grande, piel de mandarina.
-    eq(c.summary[2], ["Cambia Gin London Dry por Gin botánico", "Menos Vermut Rosso (-26 %)", "Cambia método", "Cambia hielo", "Cambia garnish"], "Pajarillo");
+    // Sbagliato (IBA): espumante en lugar de gin; mismo método y hielo que el Negroni.
+    eq(c.summary[2], ["Sin Gin London Dry", "Agrega Espumante brut", "Cambia garnish"], "Sbagliato");
   });
-  test("Compara oz contra ml normalizando (Cardinale 1,5 oz gin > Negroni 30 ml)", () => {
+  test("Compara oz contra ml normalizando (1,5 oz > 30 ml)", () => {
     eq(cellDiff({ amount: 30, unit: "ml" }, { amount: 1.5, unit: "oz" }), "more", "gin");
     eq(cellDiff({ amount: 30, unit: "ml" }, { amount: 1, unit: "oz" }), "same", "1 oz ≈ 30 ml");
   });
   test("Gin intercambiable se resume como cambio", () => {
-    const c = compareSpecs([recById["negroni"], recById["negroni-pajarillo"]], ingById);
+    // Variante sintética: mismo Negroni con gin botánico (el catálogo ya no trae una).
+    const n = recById["negroni"];
+    const botanico = { ...n, id: "negroni-botanico", ingredients: n.ingredients.map((l) => l.ingredientId === "gin-london-dry" ? { ...l, ingredientId: "gin-pajarillo" } : l) };
+    const c = compareSpecs([n, botanico], ingById);
     eq(c.summary[1][0], "Cambia Gin London Dry por Gin botánico", "resumen");
   });
   test("Unidades no convertibles distintas se marcan como otra unidad", () => eq(cellDiff({ amount: 1, unit: "cube" }, { amount: 10, unit: "ml" }), "unit", "diff"));
   test("Selección inicial: desde una variante incluye el original", () => {
-    eq(defaultComparison(recById["perfect-negroni"], RECIPES), ["negroni", "perfect-negroni", "negroni-pajarillo"], "ids");
+    eq(defaultComparison(recById["perfect-negroni"], RECIPES), ["negroni", "perfect-negroni", "negroni-sbagliato"], "ids");
     eq(defaultComparison(recById["dry-martini"], RECIPES)[0], "dry-martini", "raíz");
   });
 
@@ -381,9 +397,9 @@ export function runTests() {
   });
 
   // ── Similitud, ¿Qué tomo hoy? y compras
-  test("Similares al Negroni incluyen Perfect Negroni y Negroni Pajarillo primero", () => {
+  test("Similares al Negroni incluyen Perfect Negroni y El Cardinale primero", () => {
     const top = similarRecipes(recById["negroni"], RECIPES, ingById, {}, 2).map((x) => x.recipe.id).sort();
-    eq(top, ["negroni-pajarillo", "perfect-negroni"], "top 2");
+    eq(top, ["el-cardinale", "perfect-negroni"], "top 2");
   });
   test("¿Qué tomo hoy? solo sugiere lo que se puede preparar", () => {
     const s = whatToDrink({ recipes: RECIPES, inventory: inv0, ingredientsById: ingById, userState: {}, history: [], seed: 1 });

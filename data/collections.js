@@ -4,7 +4,6 @@ export const COLLECTIONS = [
   { id: "martini-specs", name: "Martini Specs" },
   { id: "negroni-variations", name: "Variaciones de Negroni" },
   { id: "sours", name: "Sours & Emulsionados" },
-  { id: "house", name: "Firma / Favoritos de la Casa" },
   { id: "low-abv", name: "Low ABV & Spritz" },
   { id: "highballs", name: "Highballs & Mules" },
   { id: "whiskey", name: "Whiskey" },

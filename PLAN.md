@@ -1,6 +1,6 @@
 # barra de autor: plan de proyecto
 
-Versión 16 (2026-10-14). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
+Versión 17 (2026-10-14). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
 
 ## 1. Decisiones tomadas
 
@@ -24,7 +24,8 @@ Versión 16 (2026-10-14). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ]
 | D17 | Ingredientes nombrados por su tipo, nunca por marca; la marca va en `brands` como recomendación y en `aliases` para la búsqueda | Indicación de Tomás (2026-10-07, sesión 2) |
 | D18 | Unidades `leaf` (hoja) y `sprig` (ramita) sin volumen; método `blend` (licuar) con dilución supuesta de 20 % | La unidad `unit` sumaba 30 ml por hoja de menta; Cocktails & Bars no da dilución para licuados |
 | D19 | Criterios de carga de candidatas (2026-10-14): jarabe 2:1 convertido ×1,5 y redondeado hacia abajo a múltiplos de 2,5 ml; fuente por nombre exacto cuando la primera fuente titula distinto; recetas con creador desde 1990 son `author` aunque estén en la IBA; unidades `drop` y `pinch`; bases `liqueur`, `mezcal` y `cachaca` | Decisiones de Tomás sobre las dudas del log del encargo |
-| D8 | `validation` en cada receta: owner / verified / approved | Trazabilidad de cada spec: entregada por Tomás, contrastada con la referencia, o propuesta y aprobada. |
+| D20 | La versión actual solo muestra recetas del almanaque con fuente: todo el catálogo es `verified` y con `references`. Las 22 recetas propias de Tomás y sus specs previas de El Cardinale, Campari & Soda, Gin Tonic y Scotch Highball se archivan en `data/recetas-propias.js`, que la app no importa. El Laboratorio sigue visible. Se elimina la colección "house" y los clásicos vuelven a su nombre sin sufijo. Reemplaza el criterio mixto de D16 | Decisión de Tomás (2026-10-14): los custom cocktails quedan para otro momento |
+| D8 | `validation` en cada receta: owner / verified / approved (desde D20 el catálogo solo admite verified) | Trazabilidad de cada spec: entregada por Tomás, contrastada con la referencia, o propuesta y aprobada. |
 
 ## 2. Modelo de datos (corrección clave de la spec)
 
@@ -79,7 +80,7 @@ Reglas: `role` es obligatorio (base, modifier, acid, sweetener, bitter, mixer, e
 
 ## 4. Recetas obligatorias: clasificación preliminar
 
-Clasificación hipotética, verificar con la investigación de F1.
+Clasificación hipotética, verificar con la investigación de F1. Desde D20, las recetas personales y Elderflower Martini están archivadas en `data/recetas-propias.js`; El Cardinale usa la spec IBA.
 
 | Receta | Tipo probable | Observación |
 |--------|---------------|-------------|
@@ -113,6 +114,7 @@ F1, F2 y F3 cerradas; validación §49 completa (ver §10). Publicada en https:/
 
 - [~] Sesión 2 (2026-10-07): almanaque ampliado de 36 a 90 recetas (specs de la casa de Tomás, 23 investigadas, 17 de su lista mínima). Quedan 6 nombres sin spec publicada: Gin Giuseppe, Honey Daniel's, Shogun Dry, Cognac Amaro Sour, Amaro Stinger y Cynar Old Fashioned. La ampliación sistemática va por encargo de búsqueda bibliográfica.
 - [x] 2026-10-14: encargo de búsqueda ejecutado (122 candidatas) y cargado tras la validación de Tomás, más Grasshopper, Carajillo, Kir, Kentucky Mule, Port Cobbler y Cynar Spritz: 218 recetas. Los 6 nombres sin spec se descartan por decisión de Tomás. perfect-negroni gana su referencia (Ruhlman), que coincide con la spec cargada; por indicación de Tomás no se crean recetas de la casa por ahora.
+- [x] 2026-10-14 (D20): catálogo solo con recetas del almanaque con fuente, 196 recetas; 22 propias archivadas en `data/recetas-propias.js`; El Cardinale (IBA), Campari & Soda (Punch), Gin Tonic y Scotch Highball (Difford's) con spec y referencia; caché `mba-v7`; 87 pruebas.
 - [ ] Sesión dedicada a búsqueda intensa en internet de recetas para ampliar la biblioteca de cócteles (pedido de Tomás, 2026-10-07). Mantener criterios §3 de la spec: verificar specs con fuentes reconocidas, distinguir clásico / riff / autor / personal, no copiar texto.
 - [ ] Después de la búsqueda de recetas: crear las ilustraciones de cada receta nueva con el mismo estilo y flujo del encargo de iconografía (SVG en `assets/cocktails/src/` → WebP vía `R/10_ilustraciones_a_webp.R`, campo `image`, precache). Pedido de Tomás, 2026-10-07.
 
