@@ -1,0 +1,1580 @@
+[
+  {
+    "id": "agave-syrup",
+    "name": "Jarabe de agave",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": [
+      "agave",
+      "néctar de agave",
+      "agave nectar"
+    ],
+    "substitutes": [
+      {
+        "id": "simple-syrup",
+        "note": "Usar algo más; el agave sin diluir es más dulce."
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "allspice-dram",
+    "name": "Licor de pimienta de Jamaica",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 22.5,
+    "aliases": [
+      "pimento dram",
+      "allspice dram",
+      "st. elizabeth"
+    ],
+    "brands": [
+      "St. Elizabeth Allspice Dram"
+    ],
+    "substitutes": [
+      {
+        "id": "falernum",
+        "note": "Menos especiado"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "amaretto",
+    "name": "Licor de almendra",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 28,
+    "balanceClass": "sweet-liqueur",
+    "aliases": [
+      "amaretto",
+      "disaronno",
+      "lazzaroni",
+      "adriatico"
+    ],
+    "brands": [
+      "Disaronno",
+      "Lazzaroni",
+      "Adriatico"
+    ],
+    "substitutes": [
+      {
+        "id": "orgeat",
+        "note": "Sin alcohol"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "amontillado-sherry",
+    "name": "Jerez amontillado",
+    "category": "modifier",
+    "spiritFamily": "sherry",
+    "abv": 18,
+    "aliases": [
+      "amontillado",
+      "lustau los arcos"
+    ],
+    "brands": [
+      "Lustau Los Arcos"
+    ],
+    "substitutes": [
+      {
+        "id": "palo-cortado-sherry",
+        "note": "Perfil cercano"
+      },
+      {
+        "id": "fino-sherry",
+        "note": "Más ligero y salino"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "apple-brandy",
+    "name": "Brandy de manzana",
+    "category": "spirit",
+    "spiritFamily": "brandy",
+    "abv": 40,
+    "aliases": [
+      "calvados",
+      "applejack",
+      "brandy de manzana"
+    ],
+    "brands": [
+      "Calvados Pays d'Auge",
+      "Laird's"
+    ],
+    "substitutes": [
+      {
+        "id": "cognac",
+        "note": "Pierde el carácter de manzana"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "basil",
+    "name": "Albahaca",
+    "category": "fresh",
+    "aliases": [
+      "albahaca",
+      "albahaca italiana",
+      "basil"
+    ],
+    "substitutes": [
+      {
+        "id": "mint",
+        "note": "otra hierba fresca; cambia el perfil"
+      }
+    ],
+    "inInitialInventory": false,
+    "abv": 0
+  },
+  {
+    "id": "benedictine",
+    "name": "Licor de hierbas con miel",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 40,
+    "balanceClass": "sweet-liqueur",
+    "aliases": [
+      "bénédictine",
+      "benedictine",
+      "dom"
+    ],
+    "brands": [
+      "Bénédictine D.O.M."
+    ],
+    "substitutes": [
+      {
+        "id": "yellow-chartreuse",
+        "note": "Más herbal."
+      },
+      {
+        "id": "drambuie",
+        "note": "Con fondo de whisky."
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "black-pepper",
+    "name": "Pimienta negra",
+    "category": "other",
+    "aliases": [
+      "pimienta",
+      "black pepper"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false,
+    "abv": 0
+  },
+  {
+    "id": "blackberry-liqueur",
+    "name": "Licor de mora",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 16,
+    "balanceClass": "sweet-liqueur",
+    "aliases": [
+      "crème de mûre",
+      "creme de mure",
+      "giffard mûre"
+    ],
+    "brands": [
+      "Giffard"
+    ],
+    "substitutes": [
+      {
+        "id": "cassis",
+        "note": "Más ácido y oscuro"
+      },
+      {
+        "id": "raspberry-liqueur",
+        "note": "Otra fruta roja"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "cachaca",
+    "name": "Cachaça",
+    "category": "spirit",
+    "spiritFamily": "cachaca",
+    "abv": 40,
+    "aliases": [
+      "cachaça",
+      "cachaca"
+    ],
+    "substitutes": [
+      {
+        "id": "rum",
+        "note": "Ron blanco agrícola o ligero; pierde el carácter vegetal"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "canadian-whisky",
+    "name": "Whisky canadiense",
+    "category": "spirit",
+    "spiritFamily": "whiskey",
+    "abv": 40,
+    "aliases": [
+      "canadian whisky",
+      "canadian club"
+    ],
+    "brands": [
+      "Canadian Club"
+    ],
+    "substitutes": [
+      {
+        "id": "rye",
+        "note": "Más especiado; es la base de Punch."
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "celery-salt",
+    "name": "Sal de apio",
+    "category": "other",
+    "aliases": [
+      "celery salt"
+    ],
+    "substitutes": [
+      {
+        "id": "salt",
+        "note": "Pierde el aroma de apio."
+      }
+    ],
+    "inInitialInventory": false,
+    "abv": 0
+  },
+  {
+    "id": "chamomile-cordial",
+    "name": "Cordial de manzanilla",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": [
+      "chamomile cordial",
+      "cordial de camomila"
+    ],
+    "substitutes": [
+      {
+        "id": "honey-syrup",
+        "note": "Pierde el aroma floral"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "cherry-liqueur",
+    "name": "Licor de cereza",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 30,
+    "abvNote": "Varía entre 24 y 30 % según la marca.",
+    "aliases": [
+      "luxardo cherry",
+      "sangue morlacco",
+      "cherry heering",
+      "cherry brandy"
+    ],
+    "brands": [
+      "Luxardo Sangue Morlacco",
+      "Cherry Heering"
+    ],
+    "substitutes": [
+      {
+        "id": "maraschino",
+        "note": "Más seco y floral; cambia el perfil."
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "cinnamon-syrup",
+    "name": "Jarabe de canela",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": [
+      "cinnamon syrup",
+      "jarabe de canela"
+    ],
+    "substitutes": [
+      {
+        "id": "simple-syrup",
+        "note": "Sin la canela"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "citrus-vodka",
+    "name": "Vodka cítrico",
+    "category": "spirit",
+    "spiritFamily": "vodka",
+    "abv": 40,
+    "aliases": [
+      "vodka citron",
+      "absolut citron",
+      "ketel one citroen"
+    ],
+    "brands": [
+      "Absolut Citron",
+      "Ketel One Citroen"
+    ],
+    "substitutes": [
+      {
+        "id": "vodka",
+        "note": "Pierde el aroma de limón"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "clove",
+    "name": "Clavo de olor",
+    "category": "other",
+    "abv": 0,
+    "aliases": [
+      "clavo de olor",
+      "cloves"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "cocoa-bitters",
+    "name": "Amargo de cacao",
+    "category": "bitters",
+    "spiritFamily": "bitters",
+    "abv": 48,
+    "aliases": [
+      "angostura cocoa",
+      "chocolate bitters"
+    ],
+    "brands": [
+      "Angostura Cocoa"
+    ],
+    "substitutes": [
+      {
+        "id": "angostura",
+        "note": "Como en el original del Oaxaca Old Fashioned."
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "coffee",
+    "name": "Café espresso",
+    "category": "other",
+    "abv": 0,
+    "aliases": [
+      "espresso",
+      "café",
+      "coffee"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "cranberry-juice",
+    "name": "Jugo de arándano rojo",
+    "category": "mixer",
+    "abv": 0,
+    "aliases": [
+      "cranberry juice",
+      "ocean spray"
+    ],
+    "brands": [
+      "Ocean Spray"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "cream",
+    "name": "Crema de leche",
+    "category": "other",
+    "aliases": [
+      "cream",
+      "heavy cream",
+      "nata"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false,
+    "abv": 0
+  },
+  {
+    "id": "creme-de-cacao-dark",
+    "name": "Crema de cacao oscura",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 25,
+    "abvNote": "varía entre 20 y 25 % según la marca",
+    "balanceClass": "sweet-liqueur",
+    "aliases": [
+      "crème de cacao brown",
+      "crema de cacao oscura",
+      "giffard",
+      "tempus fugit",
+      "de kuyper"
+    ],
+    "brands": [
+      "Giffard",
+      "Tempus Fugit",
+      "De Kuyper"
+    ],
+    "substitutes": [
+      {
+        "id": "creme-de-cacao-white",
+        "note": "mismo sabor, sin color"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "creme-de-cacao-white",
+    "name": "Crema de cacao blanca",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 25,
+    "abvNote": "varía entre 20 y 25 % según la marca",
+    "balanceClass": "sweet-liqueur",
+    "aliases": [
+      "crème de cacao white",
+      "crema de cacao blanca",
+      "giffard"
+    ],
+    "brands": [
+      "Giffard",
+      "De Kuyper"
+    ],
+    "substitutes": [
+      {
+        "id": "creme-de-cacao-dark",
+        "note": "cambia el color"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "creme-de-menthe-green",
+    "name": "Crema de menta verde",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 21,
+    "abvNote": "varía entre 20 y 25 % según la marca",
+    "balanceClass": "sweet-liqueur",
+    "aliases": [
+      "crème de menthe green",
+      "crema de menta verde",
+      "giffard menthe verte"
+    ],
+    "brands": [
+      "Giffard",
+      "De Kuyper"
+    ],
+    "substitutes": [
+      {
+        "id": "creme-de-menthe-white",
+        "note": "mismo sabor, sin color"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "creme-de-menthe-white",
+    "name": "Crema de menta blanca",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 24,
+    "abvNote": "varía entre 20 y 25 % según la marca",
+    "balanceClass": "sweet-liqueur",
+    "aliases": [
+      "crème de menthe white",
+      "crema de menta blanca",
+      "giffard menthe pastille"
+    ],
+    "brands": [
+      "Giffard",
+      "De Kuyper"
+    ],
+    "substitutes": [
+      {
+        "id": "creme-de-menthe-green",
+        "note": "cambia el color"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "creme-de-violette",
+    "name": "Licor de violeta",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 16,
+    "balanceClass": "sweet-liqueur",
+    "aliases": [
+      "crème de violette",
+      "creme de violette",
+      "giffard violette",
+      "rothman & winter"
+    ],
+    "brands": [
+      "Giffard",
+      "Rothman & Winter"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "drambuie",
+    "name": "Licor de whisky escocés con miel",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 40,
+    "balanceClass": "sweet-liqueur",
+    "aliases": [
+      "drambuie"
+    ],
+    "brands": [
+      "Drambuie"
+    ],
+    "substitutes": [
+      {
+        "id": "honey-syrup",
+        "note": "Con scotch extra; pierde las especias."
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "dry-white-wine",
+    "name": "Vino blanco seco",
+    "category": "modifier",
+    "spiritFamily": "wine",
+    "abv": 12,
+    "aliases": [
+      "pinot grigio",
+      "vino blanco"
+    ],
+    "substitutes": [
+      {
+        "id": "sparkling-wine",
+        "note": "Agrega burbuja"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "egg-yolk",
+    "name": "Huevo (yema)",
+    "category": "other",
+    "abv": 0,
+    "aliases": [
+      "yema",
+      "egg yolk"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "elderflower-cordial",
+    "name": "Cordial de flor de saúco",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": [
+      "elderflower cordial",
+      "bottlegreen elderflower",
+      "belvoir elderflower"
+    ],
+    "brands": [
+      "Bottlegreen",
+      "Belvoir"
+    ],
+    "substitutes": [
+      {
+        "id": "st-germain",
+        "note": "Con alcohol; reducir la dosis"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "fernet",
+    "name": "Fernet",
+    "category": "modifier",
+    "spiritFamily": "amaro",
+    "abv": 39,
+    "aliases": [
+      "fernet-branca",
+      "fernet branca",
+      "fernet"
+    ],
+    "brands": [
+      "Fernet-Branca"
+    ],
+    "substitutes": [
+      {
+        "id": "averna",
+        "note": "Más dulce y menos mentolado"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "fino-sherry",
+    "name": "Jerez fino",
+    "category": "modifier",
+    "spiritFamily": "sherry",
+    "abv": 15,
+    "aliases": [
+      "fino",
+      "lustau jarana",
+      "tio pepe"
+    ],
+    "brands": [
+      "Lustau Jarana",
+      "Tío Pepe"
+    ],
+    "substitutes": [
+      {
+        "id": "amontillado-sherry",
+        "note": "Más oxidativo y con nuez"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "french-amer",
+    "name": "Amer francés de naranja",
+    "category": "modifier",
+    "spiritFamily": "amaro",
+    "abv": 18,
+    "abvNote": "Amer Picon actual ronda 18 %; la versión antigua era más alta.",
+    "aliases": [
+      "amer picon",
+      "picon"
+    ],
+    "brands": [
+      "Amer Picon"
+    ],
+    "substitutes": [
+      {
+        "id": "amaro-nonino",
+        "note": "Amaro ligero de naranja; Punch sugiere CioCiaro."
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "genepy",
+    "name": "Génépy",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 40,
+    "aliases": [
+      "genepi",
+      "génépi"
+    ],
+    "brands": [
+      "Dolin Génépy"
+    ],
+    "substitutes": [
+      {
+        "id": "yellow-chartreuse",
+        "note": "Más dulce y especiado"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "gentian-liqueur",
+    "name": "Licor de genciana",
+    "category": "modifier",
+    "spiritFamily": "bitter-liqueur",
+    "abv": 15,
+    "abvNote": "Suze 15 %, Salers 16 %",
+    "aliases": [
+      "suze",
+      "salers",
+      "avèze",
+      "aveze",
+      "gentiane"
+    ],
+    "brands": [
+      "Suze",
+      "Salers",
+      "Avèze"
+    ],
+    "substitutes": [
+      {
+        "id": "aperol",
+        "note": "Cambia el color y suma dulzor"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "ginger",
+    "name": "Jengibre fresco",
+    "category": "fresh",
+    "abv": 0,
+    "aliases": [
+      "fresh ginger",
+      "ginger root",
+      "kion"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "grapefruit",
+    "name": "Pomelo (jugo)",
+    "category": "fresh",
+    "abv": 0,
+    "balanceClass": "citrus",
+    "aliases": [
+      "grapefruit juice",
+      "jugo de pomelo",
+      "toronja"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "grapefruit-bitters",
+    "name": "Amargo de pomelo",
+    "category": "bitters",
+    "spiritFamily": "bitters",
+    "abv": 40,
+    "abvNote": "Varía según la marca.",
+    "aliases": [
+      "grapefruit bitters",
+      "bob's grapefruit bitters",
+      "scrappy's grapefruit"
+    ],
+    "brands": [
+      "Bob's Bitters",
+      "Scrappy's"
+    ],
+    "substitutes": [
+      {
+        "id": "orange-bitters",
+        "note": "Cítrico más dulce."
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "grappa",
+    "name": "Grappa",
+    "category": "spirit",
+    "spiritFamily": "grappa",
+    "abv": 40,
+    "aliases": [
+      "grappa blanca",
+      "nonino il moscato"
+    ],
+    "brands": [
+      "Nonino"
+    ],
+    "substitutes": [
+      {
+        "id": "pisco",
+        "note": "Otro aguardiente de uva sin envejecer"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "green-chartreuse",
+    "name": "Licor de hierbas verde",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 55,
+    "aliases": [
+      "chartreuse verde",
+      "chartreuse verte",
+      "green chartreuse"
+    ],
+    "brands": [
+      "Chartreuse"
+    ],
+    "substitutes": [
+      {
+        "id": "yellow-chartreuse",
+        "note": "Más dulce y menos intenso"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "grenadine",
+    "name": "Granadina",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": [
+      "grenadine",
+      "jarabe de granada",
+      "monin grenadine"
+    ],
+    "brands": [
+      "Monin"
+    ],
+    "substitutes": [
+      {
+        "id": "raspberry-syrup",
+        "note": "Similar en color y dulzor"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "hazelnut-liqueur",
+    "name": "Licor de avellana",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 20,
+    "balanceClass": "sweet-liqueur",
+    "aliases": [
+      "licor de avellana",
+      "frangelico"
+    ],
+    "brands": [
+      "Frangelico"
+    ],
+    "substitutes": [
+      {
+        "id": "amaretto",
+        "note": "Almendra en lugar de avellana"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "horseradish",
+    "name": "Salsa de rábano picante",
+    "category": "other",
+    "aliases": [
+      "horseradish",
+      "rábano picante"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false,
+    "abv": 0
+  },
+  {
+    "id": "hot-sauce",
+    "name": "Salsa picante de ají",
+    "category": "other",
+    "aliases": [
+      "tabasco",
+      "salsa picante"
+    ],
+    "brands": [
+      "Tabasco"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false,
+    "abv": 0
+  },
+  {
+    "id": "irish-whiskey",
+    "name": "Whiskey irlandés",
+    "category": "spirit",
+    "spiritFamily": "whiskey",
+    "abv": 40,
+    "aliases": [
+      "irish whiskey",
+      "jameson"
+    ],
+    "brands": [
+      "Jameson",
+      "Powers"
+    ],
+    "substitutes": [
+      {
+        "id": "scotch",
+        "note": "Scotch blended suave."
+      },
+      {
+        "id": "bourbon",
+        "note": "Más dulce."
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "islay-scotch",
+    "name": "Whisky escocés de Islay ahumado",
+    "category": "spirit",
+    "spiritFamily": "whiskey",
+    "abv": 43,
+    "aliases": [
+      "islay single malt",
+      "lagavulin 16",
+      "laphroaig"
+    ],
+    "brands": [
+      "Lagavulin 16",
+      "Laphroaig 10"
+    ],
+    "substitutes": [
+      {
+        "id": "scotch",
+        "note": "Pierde el ahumado"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "lime-cordial",
+    "name": "Cordial de lima",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": [
+      "lime cordial",
+      "cordial de lima",
+      "jugo de lima endulzado",
+      "rose's lime",
+      "bickfords"
+    ],
+    "brands": [
+      "Rose's",
+      "Bickfords"
+    ],
+    "substitutes": [
+      {
+        "id": "lime",
+        "note": "Jugo de lima con jarabe 1:1 en partes iguales, aproximado"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "maple-syrup",
+    "name": "Jarabe de arce",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": [
+      "maple",
+      "maple syrup",
+      "miel de maple"
+    ],
+    "substitutes": [
+      {
+        "id": "simple-syrup",
+        "note": "Sin el matiz tostado."
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "maraschino",
+    "name": "Licor marrasquino",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 32,
+    "balanceClass": "sweet-liqueur",
+    "aliases": [
+      "luxardo maraschino",
+      "maraschino",
+      "marrasquino"
+    ],
+    "brands": [
+      "Luxardo"
+    ],
+    "substitutes": [
+      {
+        "id": "cherry-liqueur",
+        "note": "Más frutal y menos seco"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "mezcal",
+    "name": "Mezcal",
+    "category": "spirit",
+    "spiritFamily": "mezcal",
+    "abv": 42,
+    "abvNote": "Varía entre 40 y 48 % según la marca",
+    "aliases": [
+      "mezcal",
+      "del maguey vida"
+    ],
+    "brands": [
+      "Del Maguey Vida"
+    ],
+    "substitutes": [
+      {
+        "id": "tequila",
+        "note": "Sin el ahumado"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "navy-rum",
+    "name": "Ron navy",
+    "category": "spirit",
+    "spiritFamily": "rum",
+    "abv": 54.5,
+    "abvNote": "Difford's recomienda alrededor de 55 %; existen versiones de 40 a 57 %",
+    "aliases": [
+      "navy rum",
+      "pusser's"
+    ],
+    "brands": [
+      "Pusser's"
+    ],
+    "substitutes": [
+      {
+        "id": "rum-demerara",
+        "note": "Componente principal del estilo navy"
+      },
+      {
+        "id": "rum-jamaican",
+        "note": "Más afrutado"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "old-tom-gin",
+    "name": "Gin Old Tom",
+    "category": "spirit",
+    "spiritFamily": "gin",
+    "abv": 40,
+    "aliases": [
+      "hayman's old tom",
+      "old tom"
+    ],
+    "brands": [
+      "Hayman's"
+    ],
+    "substitutes": [
+      {
+        "id": "gin-london-dry",
+        "note": "Más seco; se puede compensar con unas gotas de jarabe"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "olive-brine",
+    "name": "Salmuera de aceituna",
+    "category": "other",
+    "abv": 0,
+    "aliases": [
+      "olive brine",
+      "jugo de aceitunas"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "oloroso-sherry",
+    "name": "Jerez oloroso",
+    "category": "modifier",
+    "spiritFamily": "sherry",
+    "abv": 19,
+    "aliases": [
+      "oloroso",
+      "jerez oloroso",
+      "lustau"
+    ],
+    "brands": [
+      "Lustau"
+    ],
+    "substitutes": [
+      {
+        "id": "amontillado-sherry",
+        "note": "Más ligero"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "orange-flower-water",
+    "name": "Agua de azahar",
+    "category": "other",
+    "aliases": [
+      "orange flower water",
+      "agua de flor de naranjo"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false,
+    "abv": 0
+  },
+  {
+    "id": "orgeat",
+    "name": "Jarabe de almendra (orgeat)",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": [
+      "orgeat",
+      "orgeat syrup",
+      "monin orgeat"
+    ],
+    "brands": [
+      "Monin"
+    ],
+    "substitutes": [
+      {
+        "id": "amaretto",
+        "note": "Con alcohol y más dulce"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "palo-cortado-sherry",
+    "name": "Jerez palo cortado",
+    "category": "modifier",
+    "spiritFamily": "sherry",
+    "abv": 19,
+    "aliases": [
+      "palo cortado",
+      "lustau peninsula"
+    ],
+    "brands": [
+      "Lustau Península"
+    ],
+    "substitutes": [
+      {
+        "id": "amontillado-sherry",
+        "note": "Perfil cercano, algo más ligero"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "passion-fruit-liqueur",
+    "name": "Licor de maracuyá",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 17,
+    "balanceClass": "sweet-liqueur",
+    "aliases": [
+      "passion fruit liqueur",
+      "passoã",
+      "passoa"
+    ],
+    "brands": [
+      "Passoã"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "passion-fruit-puree",
+    "name": "Puré de maracuyá",
+    "category": "fresh",
+    "abv": 0,
+    "aliases": [
+      "passion fruit puree",
+      "pulpa de maracuyá",
+      "boiron maracuyá"
+    ],
+    "brands": [
+      "Boiron"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "passion-fruit-syrup",
+    "name": "Jarabe de maracuyá",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": [
+      "jarabe de maracuyá",
+      "passion fruit syrup",
+      "monin"
+    ],
+    "brands": [
+      "Monin"
+    ],
+    "substitutes": [
+      {
+        "id": "passion-fruit-puree",
+        "note": "Más ácido; ajustar el dulzor"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "peach-liqueur",
+    "name": "Licor de durazno",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 20,
+    "abvNote": "Schnapps de durazno entre 18 y 23 %.",
+    "balanceClass": "sweet-liqueur",
+    "aliases": [
+      "peach schnapps",
+      "licor de melocotón",
+      "archers",
+      "de kuyper peachtree"
+    ],
+    "brands": [
+      "Archers",
+      "De Kuyper Peachtree"
+    ],
+    "substitutes": [
+      {
+        "id": "apricot-liqueur",
+        "note": "Más denso y menos perfumado."
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "peychauds",
+    "name": "Amargo criollo",
+    "category": "bitters",
+    "spiritFamily": "bitters",
+    "abv": 35,
+    "aliases": [
+      "peychaud's",
+      "peychauds"
+    ],
+    "brands": [
+      "Peychaud's"
+    ],
+    "substitutes": [
+      {
+        "id": "angostura",
+        "note": "Más especiado y menos anisado."
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "pineapple-chunks",
+    "name": "Piña (trozos)",
+    "category": "fresh",
+    "abv": 0,
+    "aliases": [
+      "piña fresca",
+      "trozos de piña",
+      "ananá"
+    ],
+    "substitutes": [
+      {
+        "id": "pineapple",
+        "note": "30 ml de jugo aproximadamente"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "pineapple-liqueur",
+    "name": "Licor de piña",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 30,
+    "abvNote": "aproximado; varía según la marca",
+    "balanceClass": "sweet-liqueur",
+    "aliases": [
+      "licor de piña",
+      "pineapple liqueur",
+      "giffard caribbean pineapple"
+    ],
+    "brands": [
+      "Giffard Caribbean Pineapple"
+    ],
+    "substitutes": [
+      {
+        "id": "pineapple",
+        "note": "jugo con un toque de jarabe; sin alcohol"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "raspberry-liqueur",
+    "name": "Licor de frambuesa",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 16.5,
+    "balanceClass": "sweet-liqueur",
+    "aliases": [
+      "chambord",
+      "licor de frambuesa negra",
+      "black raspberry liqueur"
+    ],
+    "brands": [
+      "Chambord"
+    ],
+    "substitutes": [
+      {
+        "id": "cassis",
+        "note": "Más ácido y oscuro"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "raspberry-syrup",
+    "name": "Jarabe de frambuesa",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": [
+      "framboise syrup",
+      "raspberry syrup",
+      "monin frambuesa"
+    ],
+    "brands": [
+      "Monin"
+    ],
+    "substitutes": [
+      {
+        "id": "grenadine",
+        "note": "Cambia la fruta"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "red-chili",
+    "name": "Ají rojo fresco",
+    "category": "fresh",
+    "abv": 0,
+    "aliases": [
+      "red chili pepper",
+      "chile rojo",
+      "fresno"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "red-wine",
+    "name": "Vino tinto",
+    "category": "modifier",
+    "spiritFamily": "wine",
+    "abv": 13.5,
+    "aliases": [
+      "red wine",
+      "shiraz",
+      "malbec",
+      "claret"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "rhum-agricole",
+    "name": "Ron agrícola",
+    "category": "spirit",
+    "spiritFamily": "rum",
+    "abv": 50,
+    "abvNote": "Los blancos de Martinica suelen tener entre 50 y 55 %",
+    "aliases": [
+      "rhum agricole",
+      "neisson",
+      "rhum j.m",
+      "clément"
+    ],
+    "brands": [
+      "Neisson",
+      "Rhum J.M",
+      "Clément"
+    ],
+    "substitutes": [
+      {
+        "id": "cachaca",
+        "note": "También de jugo de caña"
+      },
+      {
+        "id": "rum",
+        "note": "Pierde el carácter herbal"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "salt",
+    "name": "Sal",
+    "category": "other",
+    "aliases": [
+      "sal de mar",
+      "sea salt",
+      "solución salina"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false,
+    "abv": 0
+  },
+  {
+    "id": "sugarcane-juice",
+    "name": "Caña de azúcar (jugo)",
+    "category": "fresh",
+    "abv": 0,
+    "aliases": [
+      "jugo de caña",
+      "guarapo",
+      "garapa",
+      "sugar cane juice"
+    ],
+    "substitutes": [
+      {
+        "id": "simple-syrup",
+        "note": "Pierde el sabor vegetal; ajustar cantidad y agua"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "tawny-port",
+    "name": "Oporto tawny",
+    "category": "modifier",
+    "spiritFamily": "wine",
+    "abv": 20,
+    "aliases": [
+      "tawny port",
+      "oporto",
+      "cockburn's"
+    ],
+    "brands": [
+      "Cockburn's"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "tomato-juice",
+    "name": "Tomate (jugo)",
+    "category": "mixer",
+    "aliases": [
+      "jugo de tomate",
+      "tomato juice"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false,
+    "abv": 0
+  },
+  {
+    "id": "vanilla-extract",
+    "name": "Extracto de vainilla",
+    "category": "other",
+    "aliases": [
+      "vanilla extract",
+      "esencia de vainilla"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false,
+    "abv": 0
+  },
+  {
+    "id": "vanilla-vodka",
+    "name": "Vodka de vainilla",
+    "category": "spirit",
+    "spiritFamily": "vodka",
+    "abv": 37.5,
+    "aliases": [
+      "vanilla vodka",
+      "stolichnaya vanil",
+      "absolut vanilia"
+    ],
+    "brands": [
+      "Stolichnaya Vanil",
+      "Absolut Vanilia"
+    ],
+    "substitutes": [
+      {
+        "id": "vodka",
+        "note": "Agregar unas gotas de extracto de vainilla"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "vermouth-amaro",
+    "name": "Vermut rojo amargo",
+    "category": "modifier",
+    "spiritFamily": "vermouth",
+    "abv": 16,
+    "balanceClass": "sweet-vermouth",
+    "aliases": [
+      "punt e mes"
+    ],
+    "brands": [
+      "Punt e Mes"
+    ],
+    "substitutes": [
+      {
+        "id": "sweet-vermouth",
+        "note": "Con unas gotas de amaro."
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "water",
+    "name": "Agua fría",
+    "category": "other",
+    "abv": 0,
+    "aliases": [
+      "agua mineral"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "worcestershire",
+    "name": "Salsa inglesa",
+    "category": "other",
+    "aliases": [
+      "worcestershire",
+      "lea & perrins",
+      "lea and perrins"
+    ],
+    "brands": [
+      "Lea & Perrins"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false,
+    "abv": 0
+  },
+  {
+    "id": "yellow-chartreuse",
+    "name": "Licor de hierbas amarillo",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 40,
+    "balanceClass": "sweet-liqueur",
+    "aliases": [
+      "chartreuse amarilla",
+      "chartreuse jaune",
+      "yellow chartreuse"
+    ],
+    "brands": [
+      "Chartreuse"
+    ],
+    "substitutes": [
+      {
+        "id": "genepy",
+        "note": "Más suave, sugerido por Difford's"
+      }
+    ],
+    "inInitialInventory": false
+  }
+]

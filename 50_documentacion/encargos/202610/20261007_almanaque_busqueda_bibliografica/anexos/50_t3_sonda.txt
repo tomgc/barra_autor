@@ -1,0 +1,1 @@
+candidatas=122 ingredientes_nuevos=79 errores=0 hoy=10 falta1=49 falta2=39 falta3mas=24
