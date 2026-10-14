@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Ilustración de Jungle Bird: vaso Old Fashioned con líquido rojo granada turbio, cubos de hielo y cuña de piña">
+<defs>
+<filter id="paper" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="44" result="n"></feTurbulence>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.36  0 0 0 0 0.25  0 0 0 0.22 -0.06" result="speck"></feColorMatrix>
+<feComposite in="speck" in2="SourceGraphic" operator="over"></feComposite>
+</filter>
+<filter id="pencil" x="-10%" y="-10%" width="120%" height="120%">
+<feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="37" result="grain"></feTurbulence>
+<feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.6 1.25" result="mask"></feColorMatrix>
+<feComposite in="SourceGraphic" in2="mask" operator="in" result="tex"></feComposite>
+<feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="42" result="warp"></feTurbulence>
+<feDisplacementMap in="tex" in2="warp" scale="3.5" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+</filter>
+<filter id="line" x="-10%" y="-10%" width="120%" height="120%">
+<feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="35" result="w"></feTurbulence>
+<feDisplacementMap in="SourceGraphic" in2="w" scale="2.2" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+</filter>
+<pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+<line x1="0" y1="0" x2="0" y2="7" stroke="#EBA08C" stroke-width="3.2" stroke-opacity="0.75"></line>
+</pattern>
+<pattern id="hatch2" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(52)">
+<line x1="0" y1="0" x2="0" y2="11" stroke="#F4CBB8" stroke-width="2" stroke-opacity="0.6"></line>
+</pattern>
+<linearGradient id="liq" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#C2473A"></stop>
+<stop offset="1" stop-color="#86281F"></stop>
+</linearGradient>
+<pattern id="shadow" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-20)">
+<line x1="0" y1="0" x2="0" y2="6" stroke="#9C8F7E" stroke-width="2" stroke-opacity="0.5"></line>
+</pattern>
+</defs>
+
+<rect width="512" height="512" fill="#F3EBDD" filter="url(#paper)"></rect>
+
+<g filter="url(#pencil)">
+<g transform="translate(0 46)"><path d="M150 250 C140 150 230 104 300 120 C380 138 400 230 372 300 C346 366 262 392 196 360 C150 338 156 300 150 250 Z" fill="url(#hatch)"></path>
+<path d="M170 240 C176 170 250 136 312 156 C360 172 372 250 344 304 C318 352 244 362 206 334 C178 312 168 276 170 240 Z" fill="url(#hatch2)"></path></g>
+<ellipse cx="256" cy="418" rx="86" ry="12" fill="url(#shadow)"></ellipse>
+</g>
+
+<g filter="url(#pencil)">
+<path d="M190.1 376 Q256 376 321.9 376 L320.1 404 Q256 404 191.9 404 L190.1 376 Z" fill="#FFFFFF" fill-opacity="0.34"></path>
+<path d="M183.2 270 Q256 270 328.8 270 L321.9 376 Q256 376 190.1 376 L183.2 270 Z" fill="url(#liq)"></path>
+<path d="M183.2 270 Q256 270 328.8 270 L328.3 278 Q256 284 183.7 278 Z" fill="#F2C6A6" fill-opacity="0.8"></path>
+<rect x="212" y="284" width="46" height="44" rx="7" transform="rotate(-8 235 306)" fill="#F4FBFB" fill-opacity="0.5"></rect>
+<rect x="262" y="292" width="48" height="46" rx="7" transform="rotate(10 286 315)" fill="#F4FBFB" fill-opacity="0.5"></rect>
+<rect x="226" y="332" width="46" height="44" rx="7" transform="rotate(5 249 354)" fill="#F4FBFB" fill-opacity="0.5"></rect>
+<rect x="272" y="344" width="42" height="40" rx="7" transform="rotate(-6 293 364)" fill="#F4FBFB" fill-opacity="0.5"></rect>
+</g>
+
+<g filter="url(#line)" fill="none" stroke="#3B332C" stroke-linecap="round" stroke-linejoin="round">
+<path d="M182 252 L192 406 Q256 414 320 406 L330 252" stroke-width="2.4"></path>
+<ellipse cx="256" cy="252" rx="74" ry="10.7" stroke-width="2.2"></ellipse>
+<path d="M190.1 376 Q256 385 321.9 376" stroke-width="1.6" stroke-opacity="0.7"></path>
+<path d="M183.2 270 Q256 278 328.8 270" stroke="#7E2418" stroke-width="1.6" stroke-opacity="0.8"></path>
+<path d="M196.8 264L203.1 362" stroke="#FFFFFF" stroke-width="3" stroke-opacity="0.9"></path>
+<path d="M315.4 262L310.5 336" stroke="#FFFFFF" stroke-width="2.4" stroke-opacity="0.8"></path>
+<rect x="212" y="284" width="46" height="44" rx="7" transform="rotate(-8 235 306)" stroke="#7FB3B6" stroke-width="1.6"></rect>
+<rect x="262" y="292" width="48" height="46" rx="7" transform="rotate(10 286 315)" stroke="#7FB3B6" stroke-width="1.6"></rect>
+<rect x="226" y="332" width="46" height="44" rx="7" transform="rotate(5 249 354)" stroke="#7FB3B6" stroke-width="1.6"></rect>
+<rect x="272" y="344" width="42" height="40" rx="7" transform="rotate(-6 293 364)" stroke="#7FB3B6" stroke-width="1.6"></rect>
+</g>
+
+<g filter="url(#pencil)">
+<path d="M352 192 C346 174 348 160 356 150 C360 166 360 180 358 192 Z" fill="#5E8E3A"></path><path d="M360 194 C368 180 378 172 392 170 C386 184 376 194 364 198 Z" fill="#6E9E44"></path><path d="M294 262 L326 196 Q364 200 382 236 Z" fill="#F6D34E"></path><path d="M300 256 L330 204 M306 258 L346 206 M314 258 L362 214 M322 256 L374 228" fill="none" stroke="#FBEA9A" stroke-width="2" stroke-linecap="round"></path><path d="M300 258 Q330 214 372 226" fill="none" stroke="#FFF3BE" stroke-width="3" stroke-opacity="0.7"></path><path d="M326 196 Q364 200 382 236 L390 232 Q372 190 328 186 Z" fill="#B9822E"></path><path d="M334 188 L336 198 M344 189 L344 199 M354 191 L352 201 M364 196 L360 205 M372 203 L367 211 M380 212 L374 219 M386 222 L379 228" fill="none" stroke="#6E4A16" stroke-width="1.6" stroke-linecap="round"></path>
+</g>
+<g filter="url(#line)">
+<path d="M294 262 L328 186 Q372 190 390 232 Z" fill="none" stroke="#7A5418" stroke-width="1.8" stroke-linejoin="round"></path><path d="M352 192 C346 174 348 160 356 150 C360 166 360 180 358 192 M360 194 C368 180 378 172 392 170 C386 184 376 194 364 198" fill="none" stroke="#3E6420" stroke-width="1.6" stroke-linejoin="round"></path>
+</g>
+</svg>
