@@ -1,0 +1,3 @@
+assets/cocktails/src/el-cardinale.svg
+assets/cocktails/src/gin-tonic.svg
+assets/cocktails/src/scotch-highball.svg

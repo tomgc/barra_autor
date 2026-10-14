@@ -1,0 +1,17 @@
+assets/cocktails/src/pisco-punch.svg
+assets/cocktails/src/spritz.svg
+assets/cocktails/src/three-dots-and-a-dash.svg
+assets/cocktails/src/kentucky-mule.svg
+assets/cocktails/src/london-mule.svg
+assets/cocktails/src/mexican-mule.svg
+assets/cocktails/src/mint-julep.svg
+assets/cocktails/src/port-cobbler.svg
+assets/cocktails/src/prescription-julep.svg
+assets/cocktails/src/sherry-cobbler.svg
+assets/cocktails/src/hurricane.svg
+assets/cocktails/src/pina-colada.svg
+assets/cocktails/src/singapore-sling.svg
+assets/cocktails/src/iba-tiki.svg
+assets/cocktails/src/painkiller.svg
+assets/cocktails/src/polynesian-pearl-diver.svg
+assets/cocktails/src/irish-coffee.svg

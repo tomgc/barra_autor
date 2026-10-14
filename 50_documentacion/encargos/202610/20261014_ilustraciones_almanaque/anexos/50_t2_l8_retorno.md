@@ -1,0 +1,7 @@
+# Retorno del subagente del lote 8 (resumen fiel)
+- Rutas: los 19 `assets/cocktails/src/<id>.svg` del lote 8 (saturn … missionarys-downfall).
+- Base: tom-collins, gimlet, el-alfonso y pisco-sour según la familia; sin metadata, xmlns:c2pa ni text. Generador R (`gen.R`) en su temporal (scratchpad/lote8.tmYt/). Correcciones propias: halos tenues, rodaja de piña, menta del Suffering Bastard, Black Velvet gris, naranja de las pieles.
+- Colores (líquido / halo): saturn #F6E2A6→#EAC468 / #E8B444; suffering-bastard #EDCB8E→#CF9548 / #DCA04A; alaska #F2E6A4→#DEC66C / #DDBF48; bijou #C27A36→#8C4A1E / #CDA24C; fanciulli #8E4626→#5E2A16 / #B8704A; jack-rose #F0A49C→#DA736E / #EC9C98; marguerite #F2EDCB→#DCD49C / #CFC46A; red-hook #A0402A→#6E2216 / #C2604A; bellini #F9D7B0→#F0B482 / #EFA670; black-velvet #5E3620→#321A0E / #9C7458; french-75 #F6EDBE→#E7D58E / #E2C65A; kir-royale #E3829C→#B4446A / #D97A9A; mimosa #FAC25A→#F09C30 / #F4B04E; seelbach #F0B986→#D88A52 / #E6A26E; bicicletta #EA5A4E→#C42E30 / #E87A6A; cynar-spritz #CC8A4C→#9A5A28 / #C8944E; dons-special-daiquiri #F2C870→#D99E42 / #E8A848; kir #EDA6B2→#D4788C / #DC90A4; missionarys-downfall #D4E5A6→#AECB74 / #A8C676.
+- Garnish no dibujado: piel descartada (Bijou, Fanciulli), opcionales (rodaja del Suffering Bastard, piel de la Mimosa). Marguerite: A (piel de naranja).
+- Sonda propia: `svg=19 errores=0`.
+- Dudas: (1) Saturn en vaso Collins (familia de la sonda) y no copa sling con pie: Sí/No. (2) Black Velvet: A mezclado / B en capas. (3) Copa de vino, copo y copa grande con la escala de pisco-sour: Sí/No.

@@ -1,0 +1,27 @@
+== sonda de SVG, caso malo
+svg=2 errores=18
+ERROR malo: viewBox distinto de 0 0 512 512
+ERROR malo: contiene <text
+ERROR malo: sin id paper
+ERROR malo: sin id pencil
+ERROR malo: sin id line
+ERROR malo: sin id hatch
+ERROR malo: sin id hatch2
+ERROR malo: sin id shadow
+ERROR roto: librsvg no lo pinta
+ERROR roto: viewBox distinto de 0 0 512 512
+ERROR roto: sin role=img
+ERROR roto: aria-label vacío o ausente
+ERROR roto: sin id paper
+ERROR roto: sin id pencil
+ERROR roto: sin id line
+ERROR roto: sin id hatch
+ERROR roto: sin id hatch2
+ERROR roto: sin id shadow
+codigo=1
+== sonda de lotes, caso malo
+recetas=2 con_svg=0 sin_svg=2 lotes=2 huerfanos=36 errores=1
+ERROR cal-b: vaso sin familia: Vaso imposible
+1	cal-b	SIN_FAMILIA	Vaso imposible	cubes	Sin garnish
+2	cal-a	martini	Copa Martini	none	Piel de limón
+codigo=1
