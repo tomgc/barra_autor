@@ -1,68 +1,48 @@
 # POLITICA_PROYECTO.md
 
-> **Versión 5.9 — vigente.** Documento maestro único de arquitectura y
+> **Versión 6.1 — vigente.** Documento maestro único de arquitectura y
 > gobernanza. Se copia a `50_documentacion/activa/` de cada proyecto y
 > vive en la knowledge base del Project. Aplica a Claude, Claude Code y
 > cualquier agente que trabaje sobre el proyecto.
 >
-> **Cambios respecto a v5.8:** §1 incorpora el **expediente de encargo**.
-> Origen: el plan aprobado por el titular el 2026-09-30
-> (`herramientas_dev/gobernanza/20260930_analisis_protocolo_encargos_v1.md`,
-> §3 y decisiones D1 a D3), del que esta versión es parte del paso 1. Según
-> el Anexo A de ese análisis, los encargos y sus logs estaban repartidos en
-> 22 rutas distintas de la cartera, con 523 archivos sueltos en la raíz de
-> `andamios/` y 117 en `activa/encargos/`, contra la regla 7 de §1.3 (la
-> carpeta de lo congelado absorbía todo, y `activa/` guardaba registros que
-> no se actualizan). (a) §1.1: el árbol gana `50_documentacion/encargos/`,
-> hermana de `andamios/`. (b) §1.3 regla 7: `activa/` no contiene encargos
-> ni logs de encargo; `andamios/` vuelve a su definición y declara los dos
-> logs acumulativos que sí se anexan. (c) Nueva regla 1.3.2: ruta fija desde
-> el nacimiento, nombres, sin `_vN`, estado derivado en un índice,
-> invariantes verificables y la **excepción única** de migración del legado
-> a `encargos/historico/`, que es la única vez que una ruta de `andamios/`
-> cambia. (d) §1.6, §9 regla 5, §10 y §11 remiten a 1.3.2. Dos
-> correcciones al análisis: la carpeta mensual es `AAAAMM` (escribía
-> `AAAA-MM`, que viola §2), y el invariante IE1 ancla su exclusión a
-> `50_documentacion/encargos/` (con `*/encargos/*` daba por buenos los
-> encargos del legado en `activa/encargos/` y `andamios/encargos/`). Tres
-> precisiones más, del redactor: el índice y la tabla de migración son `.md`
-> y no `.csv` (§6.3 ignora `*.csv` y el gancho `pre-push` lo rechaza); IE1
-> e IE4 se informan sin severidad hasta que el repositorio migra su legado;
-> y la regla 7 nombra el paso del paquete de cierre por la raíz de
-> `andamios/`, que ya ocurría. **Dos cambios a la opción A de la decisión
-> D3 del análisis** (migración plana), para que el titular los vea: el
-> destino espeja la ruta de origen bajo `historico/<AAAAMM>/` (en plano,
-> dos archivos homónimos de carpetas distintas chocan en `git mv`), y el
-> predicado incluye los archivos de cualquier carpeta `encargos/` aunque su
-> nombre no diga `encargo` (el legado de `activa/encargos/` y
-> `andamios/encargos/` no siempre lo dice); el predicado es uno solo para
-> la migración y para los invariantes. Nada más cambia; el protocolo que usa esta ruta es
-> `encargo_autonomo_claude_code_v1.md` (v1.7) y quien verifica los
-> invariantes en cada cierre es `cierre_sesion_autonomo_cc_v16.md`.
+> **Cambios respecto a v6.0:** dos reglas, emitidas el 2026-10-08 con SETTINGS
+> v41, `CLAUDE.md` versión 6 y `encargo_autonomo_claude_code_v1.md` v1.9
+> (sesión BIBLIOTECA del 2026-10-08). (a) **§6.4, Agencia de Calidad:** la
+> regla «no identificar establecimientos por nombre en ningún output» era más
+> amplia que su fuente. Las Condiciones de Uso de Bases de Datos de la Agencia
+> rigen las bases no públicas, con información desagregada a nivel de
+> alumno, que la Agencia entrega por solicitud, mientras que los resultados por
+> establecimiento la Agencia los publica con su RBD (bases públicas) y con su
+> nombre (buscador de resultados). La regla pasa a tres regímenes según cómo
+> llegó el dato, y todo lo no público queda en el más estricto. Fuente: el
+> texto de las Condiciones publicado por la Agencia (enlace en §6.4),
+> consultado el 2026-10-08 en la sesión redactora. (b) **§5.5,
+> publicadores:** la compuerta de sesión de una herramienta de despliegue se
+> mide con su salida estructurada y se calibra con el caso sin sesión
+> (`wrangler whoami` sin `--json` sale con código 0 sin sesión; traspaso v02
+> de `slep_area_monitoreo`, §6). Nada más cambia.
 >
-> **Cambios respecto a v5.7:** (a) §2 incorpora `documentacion_tecnica_vN.md`
-> como sexta excepción declarada al prefijo `50_`. La excepción ya se cumplía
-> de hecho (esta misma política lo fija por nombre en §2, viñeta "Documentos",
-> y en §10; SETTINGS lo fija en §2.2, puntos 9 y 13), pero no estaba listada,
-> de modo que el criterio general de la sección ordenaba conservar el nombre
-> mientras la tabla de excepciones lo dejaba fuera. Origen: la fila se escribió
-> el 2026-08-05 sobre la copia local de `slep_gestion_solicitudes_compras`
-> (commit `92f9343`) y nunca volvió al canónico; se recupera aquí con la cita
-> numerada, porque la redacción local invocaba "los §§ del acuse de apertura"
-> de SETTINGS sin número, que es la clase de cita colgada que SETTINGS v30 y
-> v31 vinieron a cerrar. (b) Se ejecuta la poda que v5.7 declaró en su punto
-> (b) y aplicó solo a medias: el encabezado conserva completos los dos
-> registros más recientes (v5.8 y v5.7) y colapsa a una línea los de v5.6,
-> v5.5 y v5.4, que hasta ahora convivían completos con su propio resumen en el
-> historial. Ninguna regla cambia en (b) y ningún texto se pierde: el
-> documento se versiona sobre sí mismo y los registros completos siguen en el
-> historial del repositorio del kit.
+> **Registro de v6.0 (una línea):** §1.3.2 punto 0, el expediente vive en el
+> repositorio dueño del ALCANCE (los del kit y los de varios repositorios, en
+> `herramientas_dev/50_documentacion/encargos/`); §1.5 y §6.3, `_archivo/`
+> versionado; salto a 6.0 y no a 5.10 porque `/apertura` compara la línea de
+> encabezado como decimal.
+>
+> **Registro de v5.9 (una línea):** §1 incorpora
+> el expediente de encargo (regla 1.3.2: ruta fija, nombres, estado derivado,
+> invariantes IE1 a IE4 y la excepción única de migración del legado a
+> `encargos/historico/`), con §1.1, §1.3 regla 7, §1.6, §9 regla 5, §10 y
+> §11 alineados (plan del 2026-09-30,
+> `herramientas_dev/_archivo/20261008/gobernanza/20260930_analisis_protocolo_encargos_v1.md`).
 >
 > **Historial anterior.** Texto literal de los registros de cambios de las
-> versiones 4 a 5.7:
+> versiones 4 a 5.8:
 > `git -C <kit> log -p --follow gobernanza/POLITICA_PROYECTO.md`. Una línea por
 > versión, para citar sin abrir el historial:
 >
+> - **v5.8:** §2 incorpora `documentacion_tecnica_vN.md` como sexta
+>   excepción declarada al prefijo `50_`, y se completa la poda del
+>   encabezado que v5.7 había dejado a medias.
 > - **v5.7:** (a) §5.6 gana la pregunta 9 (la guarda
 >   `asegurar_locale_utf8()` sigue instalada y verificada, en apertura y en
 >   cierre); (b) primera poda del encabezado (dos registros completos, los
@@ -229,7 +209,7 @@ proyecto/                               ← repo Git
 │   │   └── logs/                       ← cierres_log.md y auditorias_log.md (solo se anexan)
 │   └── estructura/                     ← snapshots del escáner (sección 7)
 ├── tests/                              ← sin numerar (R: tests/testthat/)
-└── _archivo/                           ← obsoletos y snapshots locales (fuera de Git)
+└── _archivo/                           ← obsoletos, con su ruta de origen (versionado; §1.5)
     └── YYYYMMDD/
 ```
 
@@ -315,6 +295,14 @@ Todo encargo autónomo a Claude Code y su log viven, desde que nacen, en un
     └── AAAAMM/
 ```
 
+0. **Repositorio dueño (v6.0).** El expediente vive en el repositorio
+   cuyo ALCANCE modifica el encargo. Un encargo que toca un solo proyecto
+   vive en ese proyecto, aunque se redacte en una sesión del kit; uno que
+   toca el kit, o varios repositorios a la vez (encargo de cartera), vive
+   en `herramientas_dev/50_documentacion/encargos/`. En el kit, ningún
+   encargo ni log de encargo vive en `gobernanza/`, `prompts/`,
+   `plantillas/`, `suitedoc/` ni en la raíz: lo que ya está ahí es legado y
+   va a `encargos/historico/` como en cualquier repositorio (punto 8).
 1. **Una ruta desde el nacimiento.** El redactor declara la ruta en el
    encargo (`EXPEDIENTE:`, `encargo_autonomo_claude_code_v1.md` §2.1) y el
    expediente no se mueve nunca: el estado vive en el índice, no en la
@@ -384,9 +372,23 @@ Todo encargo autónomo a Claude Code y su log viven, desde que nacen, en un
    IE1 e IE4 se miden desde que el repositorio migró su legado (existe
    `historico/50_migracion_rutas.md`); antes, el cierre informa cuántos
    archivos quedan fuera, sin severidad.
+   **Fuera de `50_documentacion/` (v6.0).** El predicado de IE1 mira solo
+   `50_documentacion/`, y así el cierre no cambia. El resto del repositorio
+   lo mira el censo, `plantillas/95_censar_estructura.R` (regla
+   `encargo_fuera`), con el mismo criterio de nombre, en cada `/apertura` y
+   en el cierre liviano de una sesión BIBLIOTECA (SETTINGS v40 §1.2.2 4bis
+   y §1.5); en el kit excluye los instrumentos de `prompts/` y `plantillas/`
+   que hablan de encargos sin serlo, y en todo repositorio excluye los
+   scripts `.R`.
 8. **Excepción única: migración del legado.** La regla 7 de §1.3, §1.6 y
    §9 regla 5 prohíben reescribir rutas en `andamios/`. La migración del
    legado es la única excepción, y ocurre una vez por repositorio:
+   - **Fuera de `50_documentacion/` (v6.0).** El legado que el punto 0 saca
+     de otras carpetas (en el kit, `gobernanza/`) se migra dentro de la
+     ordenación (SETTINGS §4.7), con `git mv` al mismo destino espejo
+     (`historico/<AAAAMM>/<ruta original desde la raíz>`) y una fila por
+     archivo en la misma tabla puente; la herramienta no lo ve, porque su
+     predicado mira solo `50_documentacion/`.
    - La ejecuta `plantillas/98_migrar_encargos.R` del kit, con `git mv`
      (nunca `cp` + `rm`, para que `git log --follow` siga cada archivo),
      sobre los archivos que define el predicado del punto 7.
@@ -426,7 +428,17 @@ Todo encargo autónomo a Claude Code y su log viven, desde que nacen, en un
 
 Snapshots de hitos (`_archivo/YYYYMMDD/` conservando ruta relativa) y
 obsoletos no asociados a refactors documentados. Criterio: si borrarlo
-hoy no rompe nada, va a `_archivo/`, no a la papelera. Excluido de Git.
+hoy no rompe nada, va a `_archivo/`, no a la papelera. **Versionado (v6.0):**
+se archiva con `git mv`, para que `git log --follow` siga cada archivo y la
+otra estación vea lo mismo. Los archivos de datos no entran nunca: las
+extensiones de §6.3 los ignoran también dentro de `_archivo/`, y el gancho
+`pre-push` los rechaza. Un snapshot local con datos (una copia de un
+`.parquet` antes de un refactor) se queda sin versionar por esas mismas
+reglas, sin excepción que declarar. Un formato que §6.3 no ignora (un `.html`,
+un `.pdf`, un `.sav`) y que hoy vive en `_archivo/` sin versionar se resuelve
+en la ordenación, antes de retirar la línea `_archivo/` del `.gitignore`
+(SETTINGS §4.7.2, bloque 5): se versiona, sale a la raíz de datos o recibe un
+ignore puntual.
 
 ### 1.6 Anti-patrones
 
@@ -685,6 +697,16 @@ en español. Web (GitHub Pages): HTML5 semántico de archivo único, CSS/JS
 inline o locales, SVGs inline, JSON como formato de datos, sin
 dependencias externas salvo necesidad estricta.
 
+**Publicadores (v6.1).** Un script que publica con una herramienta de
+despliegue (por ejemplo, `wrangler` para Cloudflare Pages) verifica la sesión
+antes de subir nada, y esa compuerta se mide con la salida estructurada de la
+herramienta, nunca con su código de salida supuesto: con `wrangler`,
+`wrangler whoami --json` y el campo `"loggedIn": true`, porque
+`wrangler whoami` sin `--json` sale con código 0 aunque no haya sesión
+(`wrangler` 4.126.0; con `--json` y sin sesión da `"loggedIn": false` y código
+1). La prueba del publicador incluye el caso negativo real (sin sesión, la
+compuerta detiene), no solo el positivo.
+
 ### 5.6 Auditoría del proyecto (apertura y cierre)
 
 Checklist corto a correr al abrir un proyecto (deuda heredada) y al
@@ -782,8 +804,8 @@ Thumbs.db
 # Nota: *.Rproj SÍ se versiona (es el ancla del proyecto; sin él,
 # here::here() no resuelve en otra máquina). Solo .Rproj.user/ se ignora.
 
-# Snapshots y backups locales
-_archivo/
+# Backups locales (_archivo/ se versiona desde v6.0, §1.5: no va aquí;
+# los datos que caigan en él siguen ignorados por las extensiones de arriba)
 *.bak
 
 # Outputs accidentales en raíz y scripts de diagnóstico
@@ -809,12 +831,44 @@ Para proyectos públicos, omitir el bloque de datos y conservar el resto.
   Ley 21.658 (Secretaría de Gobierno Digital); D.S. 83/2005 MINSEGPRES
   (seguridad y confidencialidad de documentos electrónicos); Estrategia
   de Datos del Estado.
-- **Agencia de Calidad (contractual):** Condiciones de Uso de Bases de
-  Datos (SIMCE, IDPS): no identificar establecimientos por nombre en
-  ningún output; no transferir bases a terceros; acceso restringido al
-  equipo declarado; quien abandona el equipo no se lleva los datos.
-  Principios CIA según NCh-ISO 27001:2013 y 27002:2009 (Política
-  General de Seguridad, REX 1440/2014 y REX 1459/2016).
+- **Agencia de Calidad (v6.1).** El régimen depende de cómo llegó el dato:
+  - **Publicado por la Agencia tal cual** (resultados por establecimiento de
+    sus bases de acceso público, con el RBD como identificador, y de su
+    buscador de resultados, que los muestra por nombre y RBD): se usa con
+    nombre y RBD del establecimiento educacional, citando la fuente. Solo es
+    de este régimen lo que la Agencia publicó así, no un resultado por
+    establecimiento que el equipo calcula desde una base de los otros dos.
+  - **Bases recibidas bajo las Condiciones de Uso de Bases de Datos** (bases
+    con información desagregada a nivel de alumno, entregadas mediante el
+    Formulario de Solicitud que firman el representante institucional y el
+    investigador): rige el texto vigente de las Condiciones
+    (`https://www.agenciaeducacion.cl/wp-content/uploads/2021/07/Condiciones-de-Uso-BD-Agencia.pdf`,
+    consultado el 2026-10-08). En lo esencial: uso solo para los fines de la
+    Propuesta de Investigación y sin fines de lucro; en publicaciones y
+    documentos de trabajo no se identifica a alumnos, padres, profesores ni
+    directores, ni a establecimientos, tampoco con ejemplos; las bases no se entregan, en todo ni
+    en parte, a personas ajenas al equipo declarado ni a otras instituciones,
+    departamentos, unidades o equipos, aunque sean del mismo servicio; acceso
+    solo del equipo declarado, con el listado actualizado entregado a la
+    Agencia si el equipo cambia, y quien sale del equipo no se lleva los
+    datos; nota de reconocimiento, cita y envío de un ejemplar a la Agencia
+    en toda publicación o documento de trabajo que use las bases. Ante un uso
+    no permitido, la Agencia puede pedir la devolución de las bases y negar
+    el acceso futuro. Regla de la casa, más estricta que la fuente: tampoco
+    se identifica a apoderados ni a docentes, y la prohibición rige también
+    en logs y salidas intermedias. Ante una duda de
+    interpretación, manda el texto de las Condiciones, no este resumen.
+  - **Cualquier otro dato de la Agencia que no sea de acceso público**
+    (plataforma de resultados para sostenedores, bases o cuestionarios
+    pedidos por Transparencia u otro canal): se trata como el segundo régimen mientras
+    una decisión documentada en `50_documentacion/activa/decisiones/` no diga
+    otra cosa.
+  - Un output que combina regímenes sigue el más estricto, y un resultado
+    calculado desde una base del segundo o del tercer régimen sigue en ese
+    régimen aunque esté agregado por establecimiento. Cada proyecto declara en
+    su `gobernanza_datos.md` cuál le aplica.
+  - Principios CIA según NCh-ISO 27001:2013 y 27002:2009 (Política General
+    de Seguridad, REX 1440/2014 y REX 1459/2016).
 - **Internacional:** GDPR y principios OCDE como referencia.
 
 Decisiones técnicas con implicancia normativa se documentan en

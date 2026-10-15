@@ -1,48 +1,41 @@
 # SETTINGS_Y_PROMPTS_OPERACIONALES.md
 
-> **Versión 39.** Emitida el 2026-09-30 junto con
-> `encargo_autonomo_claude_code_v1.md` (v1.7), `POLITICA_PROYECTO.md` v5.9
-> y `cierre_sesion_autonomo_cc_v16.md`, como paso 1 de la Etapa 1 del plan
-> que el titular aprobó ese día
-> (`herramientas_dev/gobernanza/20260930_analisis_protocolo_encargos_v1.md`,
-> §4). Cuatro cambios:
+> **Versión 41.** Emitida el 2026-10-08 junto con
+> `encargo_autonomo_claude_code_v1.md` (v1.9), `POLITICA_PROYECTO.md` v6.1 y
+> `plantillas/98_indexar_encargos.R` (v1.2), en la sesión BIBLIOTECA de esa
+> fecha (envíos al kit A-9 y A-10 de `slep_area_monitoreo`; el retiro de la
+> copia del protocolo de la knowledge base, propuesta de la sesión redactora
+> aprobada por el titular). Cuatro cambios:
 >
-> 1. **§1.2.6 gana la regla permanente «Encargos a Claude Code».** El
->    redactor escribe el encargo en su expediente y lo audita en el mismo
->    turno, antes de entregarlo (§2.13 del protocolo); al volver, evalúa
->    leyendo el log completo, con marcador. Este documento remite al
->    protocolo y no copia las capas: duplicarlas es el drift que la v36
->    eliminó para el cierre.
-> 2. **§2.1 gana «Invariantes del expediente de encargo»:** el cierre
->    verifica IE1 a IE4 de POLITICA §1.3.2 con las severidades del
->    instrumento vigente. No entran a la compuerta de repositorio (I1-I9 de
->    `95_verificar_cierre.R`), que no cambia.
-> 3. **§4.5 cita la v1.7** del protocolo de encargos, con `EXPEDIENTE:`
->    (la v38 citaba la v1.4, con `LOG:`).
-> 4. **§4.7.3 y §4.7.4:** el encargo de ordenación nace en su expediente,
->    no en `andamios/`, y la prohibición de reescribir rutas en `andamios/`
->    remite a la excepción única de POLITICA §1.3.2.
+> 1. **§1.2.6, encargos: el protocolo se lee desde el kit**
+>    (`herramientas_dev/prompts/`), no desde una copia en la knowledge base
+>    del Project; la cita pasa a la v1.9 (también en §4.5), y §4.7.1 declara
+>    el push de la ordenación como intervención prevista del titular.
+> 2. **Entrada en vigor sin copia del protocolo de encargos:** la knowledge
+>    base de cada Project lleva solo `POLITICA_PROYECTO.md` y este
+>    documento.
+> 3. **§2.1 (y una línea en §1.3): el primer cierre de un proyecto nuevo
+>    corre como encargo**, no por `/cierre`, mientras el instrumento de cierre
+>    no lo cubra.
+> 4. **Registro de cambios podado:** v41 completo; v40 pasa a una línea.
 >
-> Registro de cambios podado: v39 completo; v38, que ya era de una línea,
-> sigue igual; v37 y v36 pasan a una línea cada una (texto íntegro en git).
-> Nada más cambia: el esquema del paquete de cierre (§2.1) sigue siendo el
-> de v36.
->
-> **Repropagación y momento de entrada en vigor.** Esta versión rige en
-> cuanto está en `gobernanza/` del kit, aunque no se haya commiteado ni
-> publicado: desde ahí, `/apertura`, `/cierre` (F0.0) y
-> `plantillas/97_sincronizar_normativos.R` la copian solos a
-> `50_documentacion/activa/` de cada repositorio, y `/cierre` resuelve el
-> instrumento v16 por versión máxima sobre `prompts/` del kit local. Por
-> eso los cuatro archivos **no se copian al kit** hasta que existan
-> `plantillas/98_indexar_encargos.R` y `plantillas/98_migrar_encargos.R`
-> (paso 2 de la Etapa 1); entran juntos, se commitean en el encargo del
-> paso 3, y la subida a la knowledge base de cada Project va en el mismo
-> acto que su push: un paquete de cierre redactado contra la v38 de la
-> knowledge base, con el kit ya en v39, detiene el cierre en F0
-> (`settings_version`).
+> **Entrada en vigor.** Rige desde que está en `gobernanza/` del kit. La
+> knowledge base de cada Project se actualiza en el mismo acto que el push
+> del kit (`POLITICA_PROYECTO.md` v6.1 y este documento; la copia de
+> `encargo_autonomo_claude_code_v1.md` que pedía la v40 se retira de ella:
+> con el kit conectado se lee de `prompts/`, y una copia se desfasa).
+> `/apertura` y `/cierre` no cambian con esta versión (sigue pendiente la
+> reinstalación que pidió la v40 donde no se haya hecho).
 >
 > **Versiones anteriores (una línea cada una; texto íntegro en git).**
+> **v40:** gatillo de ordenación re-encendido por la línea `Censo:` de
+> `/apertura` (§1.2.2 punto 4bis); expediente en el repositorio dueño del
+> ALCANCE (§1.2.6); el cierre liviano corre el censo del kit (§1.5); §4.7
+> reescrita para la ordenación v3; protocolo de encargos v1.8.
+> **v39:** regla permanente «Encargos a Claude Code» en §1.2.6 (expediente,
+> auditoría de redacción en el mismo turno, lectura completa del log);
+> invariantes del expediente IE1 a IE4 en el cierre (§2.1); §4.5 cita la
+> v1.7; el encargo de ordenación nace en su expediente (§4.7.3).
 > **v38:** en §2.2.15, el valor del campo `patron` empieza por su etiqueta
 > (`PAT-01` a `PAT-13`, o `PAT-NUEVO-<slug>`), coma y matiz libre (INT-047,
 > 2026-09-19). **v37:** la auditoría de cifras pasa a protocolo
@@ -241,16 +234,28 @@ Code.
    política. Toda desviación (carpetas con nombres antiguos, archivos
    fuera de lugar, huecos de numeración) se marca como **deuda heredada**,
    no se "ajusta" en silencio. Sin cambio.
-4bis. **Gatillo de ordenación del repositorio.** Comprobar si existe
-   `50_documentacion/activa/50_ordenacion_repositorio.md`. Si **no** existe,
-   el proyecto no ha pasado la ordenación de la política v5.5 y el pendiente
-   está vigente: declararlo en el acuse (Fase B, "Vigentes que condicionan
-   esta sesión") en una línea, con el resultado de
-   `ls 50_documentacion/traspasos/*.md | wc -l` como evidencia, y ofrecerlo
-   en la ruta de desarrollo (Fase C) como prioridad propuesta. **No se
-   ejecuta dentro de la sesión sin aprobación explícita** ni desplaza el foco
-   que el traspaso fijó: es una propuesta, no una interrupción. El protocolo
-   está en §4.7. Si el archivo existe, no se menciona.
+4bis. **Gatillo de ordenación del repositorio (v40).** Lo deciden dos
+   líneas del eco de `/apertura`: `Censo:` (la imprime
+   `plantillas/95_censar_estructura.R`, solo lectura, en cada apertura) y
+   `Ordenación:` (si existe `50_documentacion/activa/50_ordenacion_repositorio.md`).
+   El gatillo se enciende si el marcador está **ausente**, o si el censo
+   informa **`estructurales` mayor que 0** (desvíos de raíz, decenas,
+   `50_documentacion/`, traspaso vigente, encargo fuera de expediente o
+   profundidad, sin excepción declarada en
+   `50_documentacion/activa/50_excepciones_estructura.md`). Los desvíos
+   menores (nomenclatura, prefijo `50_`, versión duplicada) se declaran y no
+   lo encienden. Encendido: declararlo en el acuse (Fase B, "Vigentes que
+   condicionan esta sesión") en una línea, con la línea `Censo:` literal
+   como evidencia, y ofrecerlo en la ruta de desarrollo (Fase C) como
+   prioridad propuesta. **No se ejecuta dentro de la sesión sin aprobación
+   explícita** ni desplaza el foco que el traspaso fijó: es una propuesta,
+   no una interrupción. El protocolo está en §4.7. Con `Censo: no medido`,
+   se declara la causa y el gatillo se decide solo por el marcador. Apagado:
+   no se menciona.
+   *Por qué se re-enciende (v40):* hasta la v39 el marcador apagaba el
+   gatillo para siempre y el único mantenimiento era `vigentes=1`; el kit,
+   ordenado el 2026-09-01, había vuelto a juntar 24 archivos en
+   `gobernanza/` cinco semanas después sin que nada lo viera.
 4ter. **Gatillo del invariante de entorno.** Comprobar si existe
    `50_documentacion/activa/50_locale_utf8.md`. Si **no** existe, el proyecto
    no tiene garantizada la locale UTF-8 de la POLITICA v5.6 §5.2bis y el
@@ -467,14 +472,21 @@ indica [X]; lo que propones [riesgo]. ¿Procedemos o ajustamos?"
   incrusta completo; "te lo paso aparte" no es una fuente accesible.
   (Para encargos formales a Claude Code rige además el encabezado de
   contrato de `encargo_autonomo_claude_code_v1.md`, sección 2.1.)
-- **Encargos a Claude Code (v39).** El protocolo es
-  `encargo_autonomo_claude_code_v1.md` (v1.7, knowledge base del Project);
-  este documento no lo copia. Tres deberes del redactor, cada uno con su
+- **Encargos a Claude Code (v39; v40; v41).** El protocolo es
+  `encargo_autonomo_claude_code_v1.md` (v1.9), y se lee desde
+  `herramientas_dev/prompts/` en la carpeta conectada del kit, sin pedirlo
+  (v41: no vive en la knowledge base del Project). Sin el kit conectado
+  (claude.ai, chat suelto), se pide una vez: `Adjunta
+  prompts/encargo_autonomo_claude_code_v1.md (del kit).` Este documento no
+  lo copia. Tres deberes del redactor, cada uno con su
   sección allí:
   1. *Expediente.* El encargo se escribe en
      `50_documentacion/encargos/AAAAMM/AAAAMMDD_<tema>/50_encargo.md`
      (POLITICA §1.3.2; protocolo §2.1), nunca en `andamios/` ni en
-     `activa/`.
+     `activa/`, **del repositorio dueño del ALCANCE** (v40; POLITICA
+     §1.3.2 punto 0): un proyecto, en su repositorio aunque la sesión sea
+     del kit; el kit o varios repositorios, en `herramientas_dev`, nunca
+     en `gobernanza/`, `prompts/` ni `plantillas/`.
   2. *Auditar antes de entregar, en el mismo turno.* La auditoría de
      redacción (protocolo §2.13) es parte de redactar: capas, niveles,
      severidades, anexo y forma de la entrega se leen allí. Entregar sin
@@ -621,7 +633,7 @@ Decisiones que necesito de ti antes de empezar
 Desde la aprobación de la ruta aplican las fases D y siguientes de
 1.2, y el primer cierre genera el traspaso v01 con el backlog inicial
 (objetivo del proyecto, nota metodológica y taxonomía inicial; ver
-2.2.5).
+2.2.5). Ese primer cierre corre como encargo, no por `/cierre` (§2.1, v41).
 
 ### 1.4 ONE-OFF
 
@@ -646,8 +658,19 @@ Próximos artefactos posibles
 Guardar como `herramientas_dev/_archivo/YYYYMMDD/logs/YYYYMMDD_sesion_<tema>.md`
 previa confirmación del usuario (v36; `logs/` ya no existe en el árbol vivo
 del kit: README, reglas de ciclo de vida 4 y 5). Antes de cerrar, correr
-`Rscript plantillas/verificar_citas_kit.R` y, si la sesión tocó un
-verificador, su arnés en `plantillas/tests/`.
+`Rscript plantillas/verificar_citas_kit.R`, el censo del kit
+(`Rscript --no-init-file plantillas/95_censar_estructura.R --repo="$HERRAMIENTAS_DEV_PATH"`,
+v40) y, si la sesión tocó un verificador, su arnés en `plantillas/tests/`.
+Los corre Claude Code en la estación, junto con el commit del cierre liviano;
+una sesión sin `Rscript` (Cowork) declara en el cierre liviano `Censo: no
+medido (sin Rscript)` y lo deja como primer paso de ese commit. Un censo con
+desvíos estructurales no cierra la sesión en silencio: o se
+resuelven (los encargos de la sesión van a su expediente, los informes a
+`_archivo/`), o se declaran con su motivo en
+`50_documentacion/activa/50_excepciones_estructura.md`. Los encargos que la
+sesión redactó para un proyecto viven en ese proyecto, no en el kit (POLITICA
+§1.3.2 punto 0). El log del cierre liviano no es un log de encargo: sigue en
+`_archivo/YYYYMMDD/logs/`.
 
 ### 1.6 Prohibido en cualquier tipo
 
@@ -1113,7 +1136,26 @@ la reapertura. El flujo manual del resto de esta sección queda como
 **fallback** (Claude Code no disponible, repo fuera de la cartera,
 emergencia) y toda la normativa de contenido sigue vigente para ambos canales.
 
-*Prohibición (disciplina).* Sin tercera forma: ni payload pegado en el chat
+**Primer cierre de un proyecto nuevo (v41).** El instrumento de cierre
+vigente presupone un backlog con detalle cronológico y encabezado de sesión,
+un directorio de traspasos y un escáner en la raíz; en el primer cierre de un
+proyecto nuevo nada de eso existe todavía, y sus fases F0 y F2 se detienen
+(registrado en el traspaso v01 de `slep_area_monitoreo`, aprendizaje 4). Por
+eso ese cierre **no corre por `/cierre`: corre como encargo autónomo**, con
+expediente propio en el repositorio nuevo (protocolo de encargos, nivel de
+auditoría según su puntaje), que produce lo que el instrumento produciría.
+Según la meta del encargo modelo: versiona el trabajo de la sesión, instala
+la guarda de locale, el escáner y los normativos del kit, escribe el traspaso
+v01 con su backlog inicial, el log de cierres y `ESTADO.md`, y corre el
+escáner antes de los commits de documentación, en el orden de fases del
+instrumento vigente. El push queda al titular (protocolo de encargos §2.1,
+v1.9). Modelo: `slep_area_monitoreo`,
+`50_documentacion/encargos/202610/20261007_primer_cierre/`. Desde el segundo
+cierre rige `/cierre`. La regla se retira cuando el instrumento cubra el
+primer cierre.
+
+*Prohibición (disciplina).* Sin tercera forma (la única excepción es el
+primer cierre de un proyecto nuevo, párrafo anterior): ni payload pegado en el chat
 (v1 derogada), ni más de un archivo de cierre, ni pedir al titular colocar
 contenido destino por destino. Racionalizaciones que NO habilitan excepción:
 "es más directo pegarlo", "son pocos cambios", "el paquete es muy corto para
@@ -1775,7 +1817,7 @@ no); y cada corrida deja una sección en
 (`plantillas/auditoria_helpers.R`) se copian idénticos al proyecto y el
 orquestador se rellena desde `plantillas/auditoria_orquestador_PLANTILLA.R`;
 ambos llegan con arnés en `plantillas/tests/`. Se ejecuta como encargo
-autónomo (`encargo_autonomo_claude_code_v1.md`, v1.7, con `EXPEDIENTE:` y
+autónomo (`encargo_autonomo_claude_code_v1.md`, v1.9, con `EXPEDIENTE:` y
 FASE L; su log es `<EXPEDIENTE>/50_log.md`, distinto del acumulativo
 `auditorias_log.md`);
 su bloque A6 se copia tal cual a la subsección "Auditoría de cifras" del
@@ -1982,24 +2024,29 @@ suitedoc::generar_suite(
 
 ### 4.7 Ordenación del repositorio
 
-Pone el árbol de un proyecto al día con la política v5.5. **No toca el
-pipeline:** mueve, renombra y archiva documentación. Nada se borra: todo lo
-que sale del árbol vivo va a `_archivo/YYYYMMDD/` conservando su ruta
-relativa (política 1.5). El protocolo se ejecuta una vez por proyecto; el
-mantenimiento posterior lo hace el cierre de sesión (§2.1, `vigentes=1`).
+Pone el árbol de un repositorio al día con la estructura canónica (POLITICA
+§1.1 a §1.3.2 y §2 para un proyecto; reglas de ciclo de vida del `README.md`
+para el kit). **No toca el pipeline:** mueve, renombra y archiva
+documentación. Nada se borra: todo lo que sale del árbol vivo va a
+`_archivo/YYYYMMDD/` conservando su ruta relativa (POLITICA §1.5, versionado
+desde la v6.0), y los encargos del legado a
+`50_documentacion/encargos/historico/` (POLITICA §1.3.2 punto 8). El
+instrumento es `prompts/prompt_ordenacion_repositorio_v3.md` (v40).
 
-**Cuándo aplica.** Cuando el gatillo de §1.2.2 punto 4bis se enciende (no
-existe `50_documentacion/activa/50_ordenacion_repositorio.md`) y el usuario
-aprueba abordarlo. También bajo demanda, invocando "ordenación del
-repositorio".
+**Cuándo aplica.** Cuando el gatillo de §1.2.2 punto 4bis se enciende
+(marcador ausente o censo con desvíos estructurales) y el titular aprueba
+abordarlo. También bajo demanda, invocando "ordenación del repositorio". No
+es de una sola vez (v40): cada apertura vuelve a medir con el censo, y un
+repositorio que recrece vuelve a encender el gatillo.
 
-**Tipo de sesión.** Se ejecuta como tarea dentro de una CONTINUATION del
-propio proyecto, no como sesión aparte: necesita el traspaso leído para saber
-qué documento está superado y cuál no.
+**Tipo de sesión.** Tarea dentro de una CONTINUATION del propio proyecto (el
+traspaso dice qué documento está superado y cuál no); en el kit, sesión
+BIBLIOTECA.
 
 **Reparto de instancias.** El asistente conversacional redacta el encargo y
-decide los grados de certeza; Claude Code ejecuta los movimientos, los greps
-y los commits. El asistente no propone que el usuario mueva archivos a mano.
+decide los grados de certeza a partir del censo; Claude Code ejecuta los
+movimientos, los greps y los commits. El asistente no propone que el titular
+mueva archivos a mano.
 
 #### 4.7.1 Precondiciones bloqueantes
 
@@ -2007,99 +2054,134 @@ Se verifican **antes de tocar nada**. Si alguna falla, detenerse y reportar;
 no se "resuelve de paso".
 
 ```bash
-cd <raiz_proyecto>
-git status --porcelain            # debe salir vacío (índice y árbol limpios)
-git stash list                    # debe salir vacío
-git rev-list --left-right --count @{u}...HEAD   # debe ser "0	0"
-git rev-parse --abbrev-ref HEAD   # NO debe ser main/master
+git -C <raiz_proyecto> status --porcelain            # vacío
+git -C <raiz_proyecto> stash list                    # vacío
+git -C <raiz_proyecto> rev-list --left-right --count @{u}...HEAD   # "0	0"
+git -C <raiz_proyecto> rev-parse --abbrev-ref HEAD   # la rama publicable (main, o la que declare ESTADO.md)
 ```
 
-Rama de trabajo propia: `ordenacion/<AAAAMMDD>`. El merge lo decide el
-titular; el protocolo termina en PR, nunca en merge.
+**Rama (v40).** La ordenación trabaja sobre la rama publicable, con un commit
+por bloque, y la compuerta es la aprobación del encargo, antes de ejecutar.
+Hasta la v39 terminaba en un PR sin merge: el orden quedaba en una rama que
+`/apertura` no mira (0bis mide `origin/HEAD`) y la sesión siguiente volvía a
+trabajar sobre el árbol desordenado. El push lo autoriza el encargo, como
+intervención prevista del titular (protocolo de encargos §2.1, v1.9); sin esa
+autorización o sin su OK, los commits quedan locales y el reporte lo declara.
 
-#### 4.7.2 Alcance (cuatro bloques, un commit por bloque)
+#### 4.7.2 Alcance (seis bloques, un commit por bloque)
+
+**Bloque 0: censo.** `plantillas/95_censar_estructura.R --repo=<raíz>
+--salida=<raíz>/<EXPEDIENTE>/anexos/50_censo_inicial.md`. Su tabla de desvíos es la
+**fuente de la lista de movimientos** del encargo: cada desvío estructural
+termina en una fila (se mueve, se renombra, se exceptúa con motivo, o queda
+como duda del titular). La cobertura se mide: ningún desvío sin destino.
 
 **Bloque 1 — Traspasos.** `50_documentacion/traspasos/` queda con un solo
 archivo, el de la última sesión cerrada; el resto va a `traspasos/archivo/`
-con `git mv` (nunca `cp` + `rm`, que rompe `git log --follow`). Es la regla
-1.3.1 de la política v5.5 y el paso de cierre de §2.1 de este documento. Si
-la línea de encabezado de la copia local de `POLITICA_PROYECTO.md` o de
-`SETTINGS_Y_PROMPTS_OPERACIONALES.md` en `50_documentacion/activa/` difiere de
-la del kit (`$HERRAMIENTAS_DEV_PATH/gobernanza/`), actualizarla **desde el
-kit** es parte de este bloque (v36; `/apertura` ya lo hizo al abrir la sesión,
-así que aquí es una comprobación, no un paso); si la copia del proyecto es
-más nueva que el kit, detenerse: un normativo se editó fuera del kit.
-Aserción de cierre: `ls 50_documentacion/traspasos/*.md` devuelve una línea.
+con `git mv` (nunca `cp` + `rm`). Si la línea de encabezado de la copia local
+de `POLITICA_PROYECTO.md` o de `SETTINGS_Y_PROMPTS_OPERACIONALES.md` en
+`50_documentacion/activa/` difiere de la del kit, actualizarla **desde el
+kit** es parte de este bloque; si la copia del proyecto es más nueva que el
+kit, detenerse. Aserción: `ls 50_documentacion/traspasos/*.md` devuelve una
+línea.
 
-**Bloque 2 — Obsoletos y duplicados.** Proponer candidatos a
-`_archivo/YYYYMMDD/`: documentos superados por una versión posterior, specs
-de arquitecturas abandonadas, salidas regenerables, residuos de sesión. Cada
-candidato lleva **grado de certeza** declarado:
+**Bloque 2 — Obsoletos y duplicados.** Candidatos a `_archivo/YYYYMMDD/` (o a
+`encargos/historico/` si son encargos del legado), cada uno con **grado de
+certeza**:
 
 | Grado | Criterio | Tratamiento |
 |---|---|---|
-| Alto | Existe la versión posterior en el árbol, o el traspaso declara la arquitectura abandonada | Se mueve |
+| Alto | Existe la versión posterior en el árbol, o el traspaso declara la arquitectura abandonada, o el censo lo marca `fechado`/`encargo_fuera` y un traspaso, el `CHANGELOG.md` o un cierre liviano declaran cerrada su ola | Se mueve |
 | Medio | Parece superado pero nada lo declara | Grep obligatorio antes de mover |
-| Bajo | Solo el nombre o la fecha lo sugieren | No se mueve; se lista como duda en el encargo |
+| Bajo | Solo el nombre o la fecha lo sugieren, sin declaración de cierre | No se mueve; se lista como duda en el encargo (o se exceptúa con motivo hasta que el titular decida) |
 
-El grep de referencias vivas es `grep -rn --exclude-dir=_archivo
---exclude-dir=.git "<nombre_archivo>" .`. **Si devuelve una referencia viva,
-la fila se cancela y se reporta**; no se mueve y no se "arregla la
-referencia" en el mismo paso. `andamios/` está congelado (política 1.2): sus
-archivos nunca son candidatos, y una referencia dentro de `andamios/` es
-registro histórico, no referencia viva (se anota, no cancela la fila).
+**El grep clasifica a quien cita, no solo cuenta coincidencias (v40).** Se
+busca por **nombre de archivo**, nunca por ruta entera (una ruta armada por
+piezas, `here::here(...)` o `file.path(...)`, no contiene la ruta escrita de
+corrido). Cada coincidencia cae en una de cuatro clases:
+
+| Clase | Dónde está la cita | Efecto |
+|---|---|---|
+| viva | código que **abre** el archivo, arnés, normativo o instrumento vigente que lo usa como insumo | cancela la fila, o la fila incluye reescribir la cita en el mismo commit |
+| histórica | `traspasos/archivo/`, `backlog_acumulativo.md`, `CHANGELOG.md`, `encargos/` (expedientes e `historico/`), `andamios/`, `_archivo/`, `estructura/`, y comentarios de procedencia (`# Contrato:`, `> Origen:`) | se anota; no cancela |
+| índice | `README.md` o el índice del proyecto | se actualiza en el mismo commit |
+| hermana | otro candidato del mismo lote | no cancela si ambos se mueven |
+
+*Por qué (v40):* hasta la v39 cualquier coincidencia fuera de `andamios/` y
+`encargos/` cancelaba la fila, y `--exclude-dir=_archivo` no excluye
+`traspasos/archivo/`: todo documento mencionado alguna vez en un traspaso, el
+backlog o el `README` quedaba blindado. En el kit, 14 de 27 candidatos sin
+ninguna referencia viva se habrían cancelado.
 
 **Bloque 3 — Nomenclatura.** Los archivos de las subcarpetas de `50_*` llevan
-el prefijo de su decena, en minúsculas y snake_case (política §2). **Antes de
+el prefijo de su decena, en minúsculas y snake_case (POLITICA §2). **Antes de
 renombrar cualquier archivo, grep de su nombre en `POLITICA_PROYECTO.md` y en
 `SETTINGS_Y_PROMPTS_OPERACIONALES.md`.** Si aparece fijado por nombre, no se
-renombra, por muy fuera de patrón que se vea: su nombre es un contrato que
-excede al proyecto. Las excepciones ya declaradas por la política (`ESTADO.md`,
-`gobernanza_datos.md`, `backlog_acumulativo.md`, `POLITICA_PROYECTO.md`,
-`SETTINGS_Y_PROMPTS_OPERACIONALES.md`) se dan por verificadas; el grep cubre
-las no anticipadas. Origen de la regla: sesión v103 de
-`slep_aprendizajes_ep`, donde el renombre de `ESTADO.md` se ejecutó y hubo que
-revertirlo. Todo renombre que sí proceda **actualiza sus referencias en el
-mismo commit**.
+renombra: su nombre es un contrato que excede al proyecto. Las excepciones
+declaradas por la política (`ESTADO.md`, `gobernanza_datos.md`,
+`backlog_acumulativo.md`, `POLITICA_PROYECTO.md`,
+`SETTINGS_Y_PROMPTS_OPERACIONALES.md`) se dan por verificadas. Todo renombre
+que proceda **actualiza sus referencias vivas en el mismo commit**.
 
 **Bloque 4 — Escáner.** Verificar que `00_escanear_proyecto.R` excluya del
-barrido `node_modules/`, `packrat/` y `venv/` (política §7.2). Si no lo hace,
-los totales que declaran los traspasos están midiendo una dependencia y no el
-proyecto: corregir el script y declarar en el manifiesto el total antes y
-después.
+barrido `node_modules/`, `packrat/` y `venv/` (POLITICA §7.2). Si no lo hace,
+corregir el script y declarar en el manifiesto el total antes y después.
+
+**Bloque 5: conformidad (v40).** Lo que el censo marca y ningún bloque
+anterior resuelve: carpetas o archivos de raíz no canónicos, subcarpetas de
+`50_documentacion/` fuera de §1.1, encargos o logs fuera de un expediente
+(a su expediente o a `historico/`), y la línea `_archivo/` del `.gitignore`
+del proyecto, que se retira (POLITICA §1.5 y §6.3, v6.0: `_archivo/` se
+versiona; las extensiones de datos siguen ignoradas). **Antes de retirarla,
+inventario:** `git status --porcelain --ignored --untracked-files=all -- _archivo/` lista lo que hoy
+esconde; cada archivo se versiona (si es documentación o código, con el grep de
+privacidad del punto 5 de §4.7.3), sale a la raíz de datos o recibe un ignore
+puntual con su motivo. Aserción después del retiro: `git status --porcelain`
+vacío (si no, 0bis-1 fallaría en la próxima apertura). Lo que deba quedarse
+fuera de la estructura canónica (un `app.R`, un sitio en `docs/`) se declara
+en `50_documentacion/activa/50_excepciones_estructura.md`, tabla
+`| ruta | regla | motivo |`, con motivo obligatorio: una excepción sin
+motivo no es excepción.
 
 #### 4.7.3 Entrega
 
 1. **Encargo previo** en su expediente
    (`50_documentacion/encargos/AAAAMM/AAAAMMDD_ordenacion_repositorio/`,
-   POLITICA §1.3.2; v39), con la lista concreta de movimientos y el grado de
-   certeza de cada uno. Se entrega y se aprueba **antes** de ejecutar.
+   POLITICA §1.3.2), con el censo inicial como anexo, la lista concreta de
+   movimientos y el grado de certeza de cada uno. Se entrega y se aprueba
+   **antes** de ejecutar.
 2. **Manifiesto** con hashes (`git hash-object`) de cada archivo movido,
    origen y destino.
-3. **Log de greps** con el resultado de cada uno, **incluidas las filas
-   canceladas**. Una ejecución sin filas canceladas no es una ejecución
-   limpia por definición: si no hubo ninguna, se declara.
-4. **Commits selectivos**, uno por bloque, con rutas explícitas. Nunca
-   `git add -A` ni `git add .`.
+3. **Log de greps** con la clase de cada coincidencia, **incluidas las filas
+   canceladas**. Si no hubo ninguna, se declara.
+4. **Commits selectivos**, uno por bloque, con rutas explícitas, sobre la rama
+   publicable. Nunca `git add -A` ni `git add .`.
 5. **Grep de privacidad y de coautoría** antes de cada commit de
-   documentación (política §6): sin RUT, sin nombres de personas, sin
+   documentación (POLITICA §6): sin RUT, sin nombres de personas, sin
    atribución de coautoría a la herramienta.
-6. **Escáner al final** y **PR**. El merge lo decide el titular.
-7. **Marcador:** el último commit crea
-   `50_documentacion/activa/50_ordenacion_repositorio.md` con la fecha, la
-   rama, el hash del PR y el conteo de archivos movidos por bloque. Ese
-   archivo apaga el gatillo de §1.2.2 punto 4bis. Sin él, la ordenación se
-   volvería a proponer en cada apertura.
+6. **Aserción final:** el censo re-corrido devuelve `estructurales: 0` (o
+   cada desvío restante declarado como duda del titular en el log) y el
+   escáner corre al final.
+7. **Marcador:** el último commit crea o reescribe
+   `50_documentacion/activa/50_ordenacion_repositorio.md` con la fecha, el
+   hash del último commit de la ordenación, la línea `Censo:` antes y
+   después, y el conteo de archivos movidos por bloque. Con el marcador
+   presente, el gatillo de §1.2.2 punto 4bis queda en manos del censo.
 
 #### 4.7.4 Prohibido
 
-- Borrar cualquier archivo (todo va a `_archivo/`).
+- Borrar cualquier archivo (todo va a `_archivo/` o a `historico/`).
 - `cp` + `rm` donde corresponde `git mv`.
 - Mover un candidato de grado medio o bajo sin grep previo.
+- Cancelar una fila por una coincidencia histórica, de índice o hermana
+  (v40): la clase la fija la tabla del bloque 2, no la mera coincidencia.
 - Renombrar un archivo citado por nombre en la política o en este documento.
 - Tocar `30_procesamiento/` o cualquier script del pipeline.
-- Reescribir rutas dentro de `andamios/` (política 1.2). La única excepción,
-  la migración del legado de encargos (POLITICA §1.3.2 punto 8), corre como
-  encargo propio y nunca dentro de una ordenación (v39).
+- Reescribir rutas dentro de `andamios/` o de `historico/` (política 1.2). La
+  migración del legado de encargos dentro de `50_documentacion/` corre con su
+  herramienta (`98_migrar_encargos.R`, POLITICA §1.3.2 punto 8); el legado
+  fuera de `50_documentacion/` (en el kit, `gobernanza/`) se migra dentro de la
+  ordenación con `git mv`, al mismo destino espejo y con su fila en la tabla
+  puente. Ninguna de las dos reescribe contenido.
 - Mezclar la ordenación con cambios de contenido: un cambio conceptual por
   intervención.
