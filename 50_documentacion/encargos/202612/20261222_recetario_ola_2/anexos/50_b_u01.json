@@ -1,0 +1,150 @@
+[
+  { "id": "fish-house-punch", "method": "shake", "lines": [
+    { "text": "V.S.O.P Cognac (brandy)", "amount": 30, "unit": "ml" },
+    { "text": "Light gold rum (1-3 year old, from molasses & column)", "amount": 30, "unit": "ml" },
+    { "text": "Giffard Crème de Pêche de Vigne liqueur", "amount": 20, "unit": "ml" },
+    { "text": "Cold black breakfast tea", "amount": 30, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 10, "unit": "ml" }
+  ] },
+  { "id": "rum-punch", "method": "shake", "lines": [
+    { "text": "Overproof white rum (unaged Jamaican/funky)", "amount": 45, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 30, "unit": "ml" },
+    { "text": "Angostura Aromatic Bitters", "amount": 2, "unit": "dash" },
+    { "text": "Chilled water/mineral water", "amount": 60, "unit": "ml" }
+  ] },
+  { "id": "good-hope-plantation-rum-punch", "method": "shake", "lines": [
+    { "text": "Overproof aged pot still rum (high-ester 4-6 years old)", "amount": 20, "unit": "ml" },
+    { "text": "Triple sec liqueur (40% alc./vol.)", "amount": 20, "unit": "ml" },
+    { "text": "Ferrand Dry Curaçao liqueur", "amount": 20, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 20, "unit": "ml" },
+    { "text": "Thomas Henry Soda Water", "amount": 45, "unit": "ml" }
+  ] },
+  { "id": "patrick-gavin-duffys-punch", "method": "shake", "lines": [
+    { "text": "V.S.O.P Cognac (brandy)", "amount": 60, "unit": "ml" },
+    { "text": "Bénédictine D.O.M. liqueur", "amount": 30, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 5, "unit": "ml" },
+    { "text": "Orange juice (freshly squeezed)", "amount": 50, "unit": "ml" }
+  ] },
+  { "id": "brandy-milk-punch", "method": "shake", "lines": [
+    { "text": "V.S.O.P Cognac (brandy)", "amount": 45, "unit": "ml" },
+    { "text": "Milk (whole milk/full 3-4% fat)", "amount": 55, "unit": "ml" },
+    { "text": "Vanilla sugar syrup", "amount": 10, "unit": "ml" }
+  ] },
+  { "id": "milk-punch", "method": "shake", "lines": [
+    { "text": "V.S.O.P Cognac (brandy)", "amount": 30, "unit": "ml" },
+    { "text": "Dark/black/blackstrap rum", "amount": 15, "unit": "ml" },
+    { "text": "Vanilla sugar syrup", "amount": 15, "unit": "ml" },
+    { "text": "Milk (whole milk/full 3-4% fat)", "amount": 75, "unit": "ml" }
+  ] },
+  { "id": "reggae-rum-punch", "method": "shake", "lines": [
+    { "text": "Overproof white rum (unaged Jamaican/funky)", "amount": 45, "unit": "ml" },
+    { "text": "Pineapple juice", "amount": 45, "unit": "ml" },
+    { "text": "Orange juice (freshly squeezed)", "amount": 45, "unit": "ml" },
+    { "text": "Strawberry sugar syrup", "amount": 12.5, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 10, "unit": "ml" }
+  ] },
+  { "id": "gun-club-punch-no-1", "method": "shake", "lines": [
+    { "text": "Light white rum (charcoal-filtered 1-4 years old)", "amount": 25, "unit": "ml" },
+    { "text": "Crossfire Hurricane Jamaican Rum", "amount": 25, "unit": "ml" },
+    { "text": "Ferrand Dry Curaçao liqueur", "amount": 10, "unit": "ml" },
+    { "text": "Grenadine/pomegranate syrup", "amount": 5, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 5, "unit": "ml" },
+    { "text": "Pineapple juice", "amount": 45, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 20, "unit": "ml" }
+  ] },
+  { "id": "myrtle-bank-special-rum-punch", "method": "shake", "lines": [
+    { "text": "Overproof aged pot still rum (high-ester 4-6 years old)", "amount": 45, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 30, "unit": "ml" },
+    { "text": "Cherry (brandy) liqueur", "amount": 7.5, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "marama-rum-punch", "method": "shake", "lines": [
+    { "text": "Mint leaves (fresh)", "amount": 12, "unit": "leaf" },
+    { "text": "Overproof white rum (unaged Jamaican/funky)", "amount": 45, "unit": "ml" },
+    { "text": "Triple sec liqueur (40% alc./vol.)", "amount": 15, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Orgeat (almond) sugar syrup (2:1)", "amount": 15, "unit": "ml" },
+    { "text": "Angostura Aromatic Bitters", "amount": 3, "unit": "dash" },
+    { "text": "Lemon-lime soda (Sprite/7-Up)", "amount": null, "unit": null }
+  ] },
+  { "id": "ti-punch", "method": "build", "lines": [
+    { "text": "Agricole blanc/cane juice rhum (unaged)", "amount": 45, "unit": "ml" },
+    { "text": "Sugar cane syrup (from juice)", "amount": 7.5, "unit": "ml" },
+    { "text": "Lime (fresh)", "amount": 1, "unit": "slice" }
+  ] },
+  { "id": "gin-punch-no-1", "method": "shake", "lines": [
+    { "text": "Hayman's London Dry Gin", "amount": 60, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 20, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 20, "unit": "ml" },
+    { "text": "Chilled water/mineral water", "amount": 50, "unit": "ml" },
+    { "text": "Angostura Aromatic Bitters", "amount": 1, "unit": "dash" }
+  ] },
+  { "id": "cold-whisky-punch", "method": "shake", "lines": [
+    { "text": "Lemon peel", "amount": 2, "unit": "unit" },
+    { "text": "Blended Scotch whisky", "amount": 60, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 10, "unit": "ml" },
+    { "text": "Chilled water/mineral water", "amount": 45, "unit": "ml" }
+  ] },
+  { "id": "st-charles-punch", "method": "shake", "lines": [
+    { "text": "Cockburn's Tawny Eyes Tawny Port", "amount": 45, "unit": "ml" },
+    { "text": "V.S.O.P Cognac (brandy)", "amount": 22.5, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 10, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 7.5, "unit": "ml" }
+  ] },
+  { "id": "prince-of-wales-punch", "method": "shake", "lines": [
+    { "text": "Pineapple (fresh) (cored, skinned and chopped), ring", "amount": 0.25, "unit": "slice" },
+    { "text": "V.S.O.P Cognac (brandy)", "amount": 45, "unit": "ml" },
+    { "text": "Caribbean blended rum aged 6-10 years", "amount": 22.5, "unit": "ml" },
+    { "text": "Grand Marnier or other cognac orange liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Luxardo Maraschino liqueur", "amount": 7.5, "unit": "ml" },
+    { "text": "Orange juice (freshly squeezed)", "amount": 45, "unit": "ml" },
+    { "text": "Cockburn's Tawny Eyes Tawny Port", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "roman-punch", "method": "shake", "lines": [
+    { "text": "Crossfire Hurricane Jamaican Rum", "amount": 30, "unit": "ml" },
+    { "text": "V.S.O.P Cognac (brandy)", "amount": 20, "unit": "ml" },
+    { "text": "Ferrand Dry Curaçao liqueur", "amount": 10, "unit": "ml" },
+    { "text": "Luxardo Maraschino liqueur", "amount": 10, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Orange juice (freshly squeezed)", "amount": 40, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 10, "unit": "ml" },
+    { "text": "Cockburn's Ruby Soho Port", "amount": 5, "unit": "ml" }
+  ] },
+  { "id": "mississippi-punch", "method": "shake", "lines": [
+    { "text": "Bourbon whiskey", "amount": 45, "unit": "ml" },
+    { "text": "V.S.O.P Cognac (brandy)", "amount": 22.5, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 22.5, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 15, "unit": "ml" },
+    { "text": "Chilled water/mineral water", "amount": 45, "unit": "ml" }
+  ] },
+  { "id": "sauvignon-blanc-punch", "method": "shake", "lines": [
+    { "text": "Sauvignon Blanc wine", "amount": 90, "unit": "ml" },
+    { "text": "Aperitivo Luxardo (Aperol-style liqueur)", "amount": 15, "unit": "ml" },
+    { "text": "Pink grapefruit juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 10, "unit": "ml" },
+    { "text": "Thomas Henry Soda Water", "amount": 20, "unit": "ml" }
+  ] },
+  { "id": "franco-russian-punch", "method": "shake", "lines": [
+    { "text": "Ketel One Vodka", "amount": 30, "unit": "ml" },
+    { "text": "Black raspberry liqueur (e.g. Chambord)", "amount": 20, "unit": "ml" },
+    { "text": "Raspberries (fresh)", "amount": 2, "unit": "unit" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Brut champagne/sparkling wine", "amount": 120, "unit": "ml" }
+  ] },
+  { "id": "knickerbocker", "method": "shake", "lines": [
+    { "text": "Light gold rum (1-3 year old, from molasses & column)", "amount": 75, "unit": "ml" },
+    { "text": "Ferrand Dry Curaçao liqueur", "amount": 5, "unit": "ml" },
+    { "text": "Raspberry (framboise) sugar syrup", "amount": 15, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "scotch-milk-punch", "method": "shake", "lines": [
+    { "text": "Blended Scotch whisky", "amount": 60, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 15, "unit": "ml" },
+    { "text": "Whipping cream", "amount": 22.5, "unit": "ml" },
+    { "text": "Milk (whole milk/full 3-4% fat)", "amount": 22.5, "unit": "ml" }
+  ] }
+]

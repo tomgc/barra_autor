@@ -1,0 +1,35 @@
+[
+  { "id": "rum-barrel", "campo": "specs.0.ice.chilledGlass", "valor": true, "decision": "aplicar", "motivo": "Orquestador: regla de 50_prompt_a.md, sin hielo y frío lleva vaso frío; faltó en la lista 2" },
+  { "id": "seapea-fizz", "campo": "specs.0.ice.chilledGlass", "valor": true, "decision": "aplicar", "motivo": "Orquestador: la misma regla; la lista 2 lo quitó por error" },
+  { "id": "red-grape-caipirinha", "campo": "specs.0.specNote", "valor": "La fuente machaca en un vaso corto y firme, pasa todo al vaso alto y enjuaga el primero con la cachaça para no perder nada. Se revuelve antes de poner el hielo y otra vez con el vaso lleno; al final se agrega más hielo.", "decision": "aplicar", "pagina": "briefly STIR before topping with more ice", "motivo": "Panel 3, leve: la nota no decía que se agrega más hielo" },
+  { "id": "strawberry-basil-caipirinha", "campo": "specs.0.specNote", "valor": "La fuente machaca en un vaso corto y firme, pasa todo al vaso alto y enjuaga el primero con la cachaça. Se revuelve antes de poner el hielo y otra vez con el vaso lleno; al final se agrega más hielo. Se sirve sin pajita.", "decision": "aplicar", "pagina": "STIR before topping with more ice", "motivo": "Panel 1, leve: igual que red-grape-caipirinha; el lector releyó la página" },
+  { "id": "keoke-coffee", "campo": "specs.0.specNote", "valor": "Se sirve caliente, en vaso precalentado.", "decision": "aplicar", "motivo": "Panel 3, leve: la nota nombraba un vaso distinto del que muestra la ficha" },
+  { "id": "hot-toddy", "campo": "specs.0.specNote", "valor": "Se sirve caliente, en vaso precalentado. El agua va hirviendo, no fría.", "decision": "aplicar", "motivo": "Orquestador: mismo caso que keoke-coffee" },
+  { "id": "negus", "campo": "specs.0.specNote", "valor": "Se sirve caliente, en vaso precalentado. El agua va hirviendo, no fría.", "decision": "aplicar", "motivo": "Orquestador: mismo caso que keoke-coffee" },
+
+  { "id": "ginger-beer-daiquiri", "campo": "profile", "valor": ["sour", "citrus", "spiced", "sparkling", "low-abv"], "decision": "aplicar", "motivo": "Panel 2, leve: lleva gas; 64 de las 72 del catálogo con gas llevan sparkling" },
+  { "id": "mock-margarita", "campo": "profile", "valor": ["sour", "citrus", "spiced", "sparkling", "low-abv"], "decision": "aplicar", "motivo": "Orquestador: mismo caso que ginger-beer-daiquiri" },
+  { "id": "good-hope-plantation-rum-punch", "campo": "profile", "valor": ["citrus", "fruity", "sparkling"], "decision": "aplicar", "motivo": "Orquestador: mismo caso que ginger-beer-daiquiri" },
+  { "id": "marama-rum-punch", "campo": "profile", "valor": ["citrus", "herbal", "sweet", "sparkling"], "decision": "aplicar", "motivo": "Orquestador: mismo caso que ginger-beer-daiquiri" },
+  { "id": "sauvignon-blanc-punch", "campo": "profile", "valor": ["low-abv", "citrus", "bitter", "sparkling"], "decision": "aplicar", "motivo": "Orquestador: mismo caso que ginger-beer-daiquiri" },
+  { "id": "maple-bourbon-smash", "campo": "profile", "valor": ["citrus", "sweet", "spiced", "sparkling"], "decision": "aplicar", "motivo": "Orquestador: mismo caso que ginger-beer-daiquiri" },
+  { "id": "arnold-palmer", "campo": "profile", "valor": ["highball", "citrus", "sparkling", "low-abv"], "decision": "aplicar", "motivo": "Orquestador: mismo caso que ginger-beer-daiquiri" },
+  { "id": "anejo-highball", "campo": "profile", "valor": ["highball", "spiced", "citrus", "sparkling"], "decision": "aplicar", "motivo": "Orquestador: mismo caso que ginger-beer-daiquiri" },
+  { "id": "mona-lisa", "campo": "profile", "valor": ["highball", "herbal", "fruity", "sparkling"], "decision": "aplicar", "motivo": "Orquestador: mismo caso que ginger-beer-daiquiri" },
+  { "id": "spumoni", "campo": "profile", "valor": ["low-abv", "highball", "bitter", "citrus", "sparkling"], "decision": "aplicar", "motivo": "Orquestador: mismo caso que ginger-beer-daiquiri" },
+  { "id": "midori-sour", "campo": "profile", "valor": ["low-abv", "highball", "sweet", "citrus", "sparkling"], "decision": "aplicar", "motivo": "Orquestador: mismo caso que ginger-beer-daiquiri" },
+
+  { "id": "prohibition-daisy", "campo": "profile", "valor": ["sour", "fruity", "citrus", "low-abv"], "decision": "aplicar", "motivo": "Panel 1, leve: va en sours; 121 de las 125 de esa colección llevan el perfil sour" },
+  { "id": "pussyfoot", "campo": "profile", "valor": ["sour", "fruity", "citrus", "low-abv"], "decision": "aplicar", "motivo": "Orquestador: mismo caso que prohibition-daisy" },
+  { "id": "bourbon-berry-smash", "campo": "profile", "valor": ["sour", "fruity", "citrus", "herbal"], "decision": "aplicar", "motivo": "Orquestador: mismo caso que prohibition-daisy" },
+  { "id": "whiskey-peach-smash", "campo": "profile", "valor": ["sour", "fruity", "citrus", "herbal"], "decision": "aplicar", "motivo": "Orquestador: mismo caso que prohibition-daisy" },
+
+  { "id": "berry-blast", "campo": "specs.0.ice.chilledGlass", "valor": true, "decision": "no", "motivo": "Panel 2, leve: por regla, el vaso frío se marca solo en tragos sin hielo, y este va con cubos" },
+  { "id": "strawberry-basil-caipirinha", "campo": "specs.0.ice.chilledGlass", "valor": true, "decision": "no", "motivo": "Panel 1, leve: misma regla" },
+  { "id": "rum-barrel", "campo": "specs.0.ingredients.4.role", "valor": "mixer", "decision": "no", "motivo": "Panel 1, leve: el pomelo es acid en 13 de las 17 líneas del catálogo" },
+  { "id": "maple-bourbon-smash", "campo": "collections", "valor": ["whiskey", "sours"], "decision": "no", "motivo": "Panel 1, leve: lleva 7,5 ml de limón; su estructura es la de un old fashioned" },
+
+  { "id": "negus", "campo": "", "decision": "duda", "motivo": "Panel 1, leve: la app nombra el agua como «Agua fría»; la nota de la spec, que sale en cada paso, lo aclara" },
+  { "id": "hot-toddy", "campo": "", "decision": "duda", "motivo": "Panel 2, leve: mismo caso que negus" },
+  { "id": "negus", "campo": "", "decision": "duda", "motivo": "Panel 1, leve: la app no tiene un paso para precalentar el vaso" }
+]

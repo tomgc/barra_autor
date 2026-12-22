@@ -1,0 +1,55 @@
+[
+  {
+    "id": "milk",
+    "name": "Leche entera",
+    "category": "other",
+    "abv": 0,
+    "aliases": ["leche", "whole milk"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "black-tea",
+    "name": "Té negro",
+    "category": "mixer",
+    "abv": 0,
+    "aliases": ["black tea", "té negro frío"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "vanilla-syrup",
+    "name": "Jarabe de vainilla",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": ["vanilla syrup", "almíbar de vainilla"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "strawberry-syrup",
+    "name": "Jarabe de frutilla",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": ["strawberry syrup", "jarabe de fresa"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "cane-syrup",
+    "name": "Jarabe de caña",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": ["cane syrup", "sirop de canne", "jarabe de jugo de caña"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  }
+]

@@ -1,0 +1,77 @@
+[
+  {
+    "id": "strawberry",
+    "name": "Frutilla",
+    "category": "fresh",
+    "abv": 0,
+    "aliases": ["fresa", "strawberry"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "strawberry-liqueur",
+    "name": "Licor de frutilla",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 18,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "balanceClass": "sweet-liqueur",
+    "aliases": ["licor de fresa", "crème de fraise", "fraise des bois", "strawberry liqueur"],
+    "brands": ["Giffard Fraise des Bois"],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "anisette",
+    "name": "Licor de anís dulce (anisette)",
+    "category": "modifier",
+    "spiritFamily": "anise",
+    "abv": 25,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "balanceClass": "sweet-liqueur",
+    "aliases": ["anisette", "anís dulce"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "fruit-cup-liqueur",
+    "name": "Licor de frutas y hierbas (fruit cup)",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 25,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "balanceClass": "sweet-liqueur",
+    "aliases": ["fruit cup", "summer cup"],
+    "brands": ["Pimm's No. 1 Cup"],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "southern-whiskey-liqueur",
+    "name": "Licor de whiskey del sur de Estados Unidos",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 35,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "balanceClass": "sweet-liqueur",
+    "aliases": ["licor de whiskey con frutas y especias", "southern whiskey liqueur"],
+    "brands": ["Southern Comfort"],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "melon-liqueur",
+    "name": "Licor de melón",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 20,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "balanceClass": "sweet-liqueur",
+    "aliases": ["melon liqueur"],
+    "brands": ["Midori"],
+    "substitutes": [],
+    "inInitialInventory": false
+  }
+]

@@ -1,0 +1,181 @@
+[
+  { "id": "jet-pilot", "method": "blend", "lines": [
+    { "text": "Overproof aged pot still rum (high-ester 4-6 years old)", "amount": 30, "unit": "ml" },
+    { "text": "Overproof aged light-bodied rum (low-ester, 2-5 years old)", "amount": 22.5, "unit": "ml" },
+    { "text": "Light gold rum (1-3 year old, from molasses & column)", "amount": 22.5, "unit": "ml" },
+    { "text": "Difford's Falernum liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Cinnamon syrup", "amount": 7.5, "unit": "ml" },
+    { "text": "Pink grapefruit juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "La Fée Parisienne absinthe", "amount": 2, "unit": "dash" },
+    { "text": "Angostura Aromatic Bitters", "amount": 1, "unit": "dash" },
+    { "text": "Xanthan gum (E415) (optional)", "amount": 0.25, "unit": "barspoon" }
+  ] },
+  { "id": "test-pilot", "method": "shake", "lines": [
+    { "text": "Crossfire Hurricane Jamaican Rum", "amount": 45, "unit": "ml" },
+    { "text": "Light white rum (charcoal-filtered 1-4 years old)", "amount": 22.5, "unit": "ml" },
+    { "text": "Triple sec liqueur (40% alc./vol.)", "amount": 7.5, "unit": "ml" },
+    { "text": "Difford's Falernum liqueur", "amount": 7.5, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 7.5, "unit": "ml" }
+  ] },
+  { "id": "nui-nui", "method": "blend", "lines": [
+    { "text": "Light gold rum (1-3 year old, from molasses & column)", "amount": 60, "unit": "ml" },
+    { "text": "Pimento dram/Allspice liqueur", "amount": 5, "unit": "ml" },
+    { "text": "Orange juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Cinnamon syrup", "amount": 10, "unit": "ml" },
+    { "text": "Vanilla sugar syrup", "amount": 5, "unit": "ml" },
+    { "text": "Angostura Aromatic Bitters", "amount": 1, "unit": "dash" }
+  ] },
+  { "id": "ancient-mariner", "method": "shake", "lines": [
+    { "text": "Caribbean blended rum aged 6-10 years", "amount": 30, "unit": "ml" },
+    { "text": "Dark/black/blackstrap rum", "amount": 30, "unit": "ml" },
+    { "text": "Pimento dram/Allspice liqueur", "amount": 7.5, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 22.5, "unit": "ml" },
+    { "text": "Pink grapefruit juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "rum-runner", "method": "shake", "lines": [
+    { "text": "Crossfire Hurricane Jamaican Rum", "amount": 30, "unit": "ml" },
+    { "text": "Light gold rum (1-3 year old, from molasses & column)", "amount": 30, "unit": "ml" },
+    { "text": "Giffard Banane du Brésil liqueur", "amount": 30, "unit": "ml" },
+    { "text": "Giffard Crème de Mûre liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Pineapple juice", "amount": 60, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 30, "unit": "ml" },
+    { "text": "Grenadine/pomegranate syrup", "amount": 10, "unit": "ml" }
+  ] },
+  { "id": "blue-hawaii", "method": "shake", "lines": [
+    { "text": "Light white rum (charcoal-filtered 1-4 years old)", "amount": 22.5, "unit": "ml" },
+    { "text": "Ketel One Vodka", "amount": 22.5, "unit": "ml" },
+    { "text": "Bols Blue Curaçao", "amount": 15, "unit": "ml" },
+    { "text": "Pineapple juice", "amount": 90, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 10, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 10, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 10, "unit": "ml" }
+  ] },
+  { "id": "doctor-funk", "method": "shake", "lines": [
+    { "text": "Dark/black/blackstrap rum", "amount": 70, "unit": "ml" },
+    { "text": "La Fée Parisienne absinthe", "amount": 5, "unit": "ml" },
+    { "text": "Grenadine/pomegranate syrup", "amount": 10, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 7.5, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 7.5, "unit": "ml" }
+  ] },
+  { "id": "scorpion", "method": "blend", "lines": [
+    { "text": "Light gold rum (1-3 year old, from molasses & column)", "amount": 45, "unit": "ml" },
+    { "text": "V.S.O.P Cognac (brandy)", "amount": 22.5, "unit": "ml" },
+    { "text": "Orange juice (freshly squeezed)", "amount": 50, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 30, "unit": "ml" },
+    { "text": "Orgeat (almond) sugar syrup (2:1)", "amount": 15, "unit": "ml" },
+    { "text": "Xanthan gum (E415) (optional)", "amount": 0.25, "unit": "barspoon" }
+  ] },
+  { "id": "royal-hawaiian", "method": "shake", "lines": [
+    { "text": "Hayman's London Dry Gin", "amount": 45, "unit": "ml" },
+    { "text": "Pineapple juice", "amount": 30, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Orgeat (almond) sugar syrup (2:1)", "amount": 12.5, "unit": "ml" }
+  ] },
+  { "id": "aku-aku", "method": "blend", "lines": [
+    { "text": "Light white rum (charcoal-filtered 1-4 years old)", "amount": 30, "unit": "ml" },
+    { "text": "Peach schnapps liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Pineapple juice", "amount": 45, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 15, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 22.5, "unit": "ml" },
+    { "text": "Mint leaves", "amount": 10, "unit": "leaf" }
+  ] },
+  { "id": "halekulani", "method": "shake", "lines": [
+    { "text": "Straight rye whiskey (100 proof /50% alc./vol.)", "amount": 45, "unit": "ml" },
+    { "text": "Demerara/Muscovado/brown sugar syrup (2 sugar to 1 water)", "amount": 15, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Orange juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Pineapple juice", "amount": 15, "unit": "ml" },
+    { "text": "Grenadine/pomegranate syrup", "amount": 5, "unit": "ml" },
+    { "text": "Angostura Aromatic Bitters", "amount": 1, "unit": "dash" }
+  ] },
+  { "id": "pago-pago", "method": "shake", "lines": [
+    { "text": "Pineapple (fresh)", "amount": 3, "unit": "wedge" },
+    { "text": "Caribbean blended rum aged 6-10 years", "amount": 45, "unit": "ml" },
+    { "text": "Green Chartreuse (or alternative herbal liqueur)", "amount": 10, "unit": "ml" },
+    { "text": "Giffard White Crème de Cacao Liqueur", "amount": 10, "unit": "ml" },
+    { "text": "Pineapple juice (chilled)", "amount": 10, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "honi-honi", "method": "shake", "lines": [
+    { "text": "Bourbon whiskey", "amount": 50, "unit": "ml" },
+    { "text": "Triple sec liqueur (40% alc./vol.)", "amount": 10, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Orgeat (almond) sugar syrup (2:1)", "amount": 10, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 5, "unit": "ml" }
+  ] },
+  { "id": "mr-bali-hai", "method": "shake", "lines": [
+    { "text": "Crossfire Hurricane Jamaican Rum", "amount": 45, "unit": "ml" },
+    { "text": "Light white rum (charcoal-filtered 1-4 years old)", "amount": 30, "unit": "ml" },
+    { "text": "Galliano Espresso Coffee liqueur", "amount": 22.5, "unit": "ml" },
+    { "text": "Pineapple juice", "amount": 45, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 30, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 10, "unit": "ml" }
+  ] },
+  { "id": "rum-barrel", "method": "blend", "lines": [
+    { "text": "Light white rum (charcoal-filtered 1-4 years old)", "amount": 60, "unit": "ml" },
+    { "text": "Overproof aged pot still rum (high-ester 4-6 years old)", "amount": 60, "unit": "ml" },
+    { "text": "Orange juice (freshly squeezed)", "amount": 30, "unit": "ml" },
+    { "text": "Pineapple juice", "amount": 30, "unit": "ml" },
+    { "text": "Pink grapefruit juice (freshly squeezed)", "amount": 30, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 22.5, "unit": "ml" },
+    { "text": "Honey sugar syrup", "amount": 15, "unit": "ml" },
+    { "text": "Grenadine/pomegranate syrup", "amount": 7.5, "unit": "ml" },
+    { "text": "Pimento dram/Allspice liqueur", "amount": 7.5, "unit": "ml" },
+    { "text": "Difford's Falernum liqueur", "amount": 7.5, "unit": "ml" },
+    { "text": "La Fée Parisienne absinthe", "amount": 5, "unit": "ml" },
+    { "text": "Angostura Aromatic Bitters", "amount": 1, "unit": "dash" }
+  ] },
+  { "id": "kamaniwanalaya", "method": "shake", "lines": [
+    { "text": "Light white rum (charcoal-filtered 1-4 years old)", "amount": 45, "unit": "ml" },
+    { "text": "Adriatico Amaretto Liqueur", "amount": 30, "unit": "ml" },
+    { "text": "Navy rum (ideally circa 55% alc./vol.)", "amount": 15, "unit": "ml" },
+    { "text": "Overproof white rum (unaged Jamaican/funky)", "amount": 7.5, "unit": "ml" },
+    { "text": "Pineapple juice", "amount": 90, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 7.5, "unit": "ml" },
+    { "text": "Fiol Extra Dry Prosecco", "amount": 30, "unit": "ml" }
+  ] },
+  { "id": "yellow-bird", "method": "shake", "lines": [
+    { "text": "Light gold rum (1-3 year old, from molasses & column)", "amount": 20, "unit": "ml" },
+    { "text": "Light white rum (charcoal-filtered 1-4 years old)", "amount": 20, "unit": "ml" },
+    { "text": "Giffard Banane du Brésil liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Galliano L'Autentico liqueur", "amount": 10, "unit": "ml" },
+    { "text": "Orange juice (freshly squeezed)", "amount": 45, "unit": "ml" },
+    { "text": "Pineapple juice", "amount": 25, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 5, "unit": "ml" }
+  ] },
+  { "id": "menehune-juice", "method": "shake", "lines": [
+    { "text": "Light white rum (charcoal-filtered 1-4 years old)", "amount": 60, "unit": "ml" },
+    { "text": "Triple sec liqueur (40% alc./vol.)", "amount": 15, "unit": "ml" },
+    { "text": "Orgeat (almond) sugar syrup (2:1)", "amount": 7.5, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 22.5, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 7.5, "unit": "ml" }
+  ] },
+  { "id": "undead-gentleman", "method": "shake", "lines": [
+    { "text": "La Fée Absinthe Blanche", "amount": 1.25, "unit": "ml" },
+    { "text": "Caribbean blended rum aged 6-10 years", "amount": 45, "unit": "ml" },
+    { "text": "Overproof aged pot still rum (high-ester 4-6 years old)", "amount": 30, "unit": "ml" },
+    { "text": "Difford's Falernum liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Cinnamon syrup", "amount": 10, "unit": "ml" },
+    { "text": "Pink grapefruit juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Angostura Aromatic Bitters", "amount": 1, "unit": "dash" }
+  ] },
+  { "id": "western-sour", "method": "shake", "lines": [
+    { "text": "Straight rye whiskey (100 proof /50% alc./vol.)", "amount": 50, "unit": "ml" },
+    { "text": "Pink grapefruit juice (freshly squeezed)", "amount": 20, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Difford's Falernum liqueur", "amount": 10, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 7.5, "unit": "ml" }
+  ] },
+  { "id": "bitter-mai-tai", "method": "shake", "lines": [
+    { "text": "Strucchi Red Bitter (Campari-style liqueur)", "amount": 40, "unit": "ml" },
+    { "text": "Crossfire Hurricane Jamaican Rum", "amount": 20, "unit": "ml" },
+    { "text": "Ferrand Dry Curaçao liqueur", "amount": 10, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 25, "unit": "ml" },
+    { "text": "Orgeat (almond) sugar syrup (2:1)", "amount": 22.5, "unit": "ml" }
+  ] }
+]

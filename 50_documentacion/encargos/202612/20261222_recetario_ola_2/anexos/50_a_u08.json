@@ -1,0 +1,2217 @@
+[
+  {
+    "id": "el-presidente",
+    "name": "El Presidente",
+    "family": "Manhattan",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "rum",
+    "profile": [
+      "spirit-forward",
+      "dry"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "La Habana, probablemente a mediados de la década de 1910. Se atribuye a Constantino Ribalaigua; la primera receta conocida está en un manual cubano de 1915.",
+      "year": 1915
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/701/el-presidente"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 50,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            },
+            "note": "Ron dorado ligero, de 1 a 3 años"
+          },
+          {
+            "ingredientId": "dry-vermouth",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "blanc-vermouth",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cointreau",
+            "amount": 10,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            },
+            "note": "La fuente pide curaçao seco"
+          },
+          {
+            "ingredientId": "grenadine",
+            "amount": 2.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 2.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "salt",
+            "amount": 1,
+            "unit": "pinch",
+            "role": "modifier",
+            "optional": true,
+            "published": {
+              "amount": 2,
+              "unit": "drop"
+            },
+            "note": "La fuente pide solución salina (20 g de sal en 80 g de agua) o una pizca de sal"
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bacardi-cocktail",
+    "name": "Bacardi Cocktail",
+    "parentId": "daiquiri",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "sours"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "sour",
+      "fruity"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Cuba, 1917. En 1936 un tribunal de Nueva York resolvió que solo puede llevar este nombre si se prepara con el ron de la marca.",
+      "year": 1917
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/143/bacardi-cocktail"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Ron blanco ligero"
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "grenadine",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Cereza marrasquino",
+        "garnishItems": [
+          {
+            "item": "cherry"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hotel-nacional-special",
+    "name": "Hotel Nacional Special",
+    "parentId": "daiquiri",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "sours"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "sour",
+      "fruity"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Hotel Nacional de Cuba, La Habana, probablemente cerca de su apertura en 1930. La autoría se reparte entre Will P. Taylor, Eddie Woelke y Fred Kaufman."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1383/hotel-nacional-special"
+      }
+    ],
+    "omitted": [
+      {
+        "text": "amargo para daiquiri de la propia fuente (opcional)",
+        "amount": 6,
+        "unit": "drop"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 50,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            },
+            "note": "Ron dorado ligero, de 1 a 3 años"
+          },
+          {
+            "ingredientId": "apricot-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "pineapple",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "rhum-agricole",
+            "amount": 5,
+            "unit": "ml",
+            "role": "modifier",
+            "optional": true,
+            "published": {
+              "amount": 5,
+              "unit": "ml"
+            },
+            "note": "Blanco, sin añejar"
+          },
+          {
+            "ingredientId": "salt",
+            "amount": 1,
+            "unit": "pinch",
+            "role": "modifier",
+            "optional": true,
+            "published": {
+              "amount": 2,
+              "unit": "drop"
+            },
+            "note": "La fuente pide solución salina (20 g de sal en 80 g de agua) o una pizca de sal"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Cuña de piña o gajo de lima en el borde",
+        "garnishItems": [
+          {
+            "item": "pineapple",
+            "form": "wedge"
+          }
+        ],
+        "specNote": "La fuente suma, como opción, gotas de un amargo para daiquiri de su propia marca; aquí se deja fuera."
+      }
+    ]
+  },
+  {
+    "id": "periodista-daiquiri",
+    "name": "Periodista Daiquiri",
+    "parentId": "daiquiri",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "sours"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "sour",
+      "fruity",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Se cree que nació en La Habana. La receta más antigua que se conoce está en un manual del Club de Cantineros de Cuba de 1948.",
+      "year": 1948
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1510/periodista-daiquiri"
+      }
+    ],
+    "omitted": [
+      {
+        "text": "agua fría",
+        "amount": 7.5,
+        "unit": "ml"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 50,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            },
+            "note": "Ron blanco ligero"
+          },
+          {
+            "ingredientId": "cointreau",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            },
+            "note": "La fuente pide curaçao seco"
+          },
+          {
+            "ingredientId": "apricot-liqueur",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "salt",
+            "amount": 1,
+            "unit": "pinch",
+            "role": "modifier",
+            "optional": true,
+            "published": {
+              "amount": 2,
+              "unit": "drop"
+            },
+            "note": "La fuente pide solución salina (20 g de sal en 80 g de agua) o una pizca de sal"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de lima exprimida sobre el trago y descartada; gajo de lima y cereza marrasquino en brocheta",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "wedge"
+          },
+          {
+            "item": "cherry",
+            "form": "skewer"
+          }
+        ],
+        "specNote": "Con hielo muy frío y seco, suma 7.5 ml de agua fría."
+      }
+    ]
+  },
+  {
+    "id": "palmetto-cocktail",
+    "name": "Palmetto Cocktail",
+    "parentId": "manhattan",
+    "family": "Manhattan",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "rum",
+    "profile": [
+      "spirit-forward",
+      "sweet"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de The Savoy Cocktail Book, de Harry Craddock, 1930. El original se agitaba; esta versión se revuelve.",
+      "year": 1930
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3298/palmetto-cocktail"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Mezcla caribeña añejada, de 6 a 10 años"
+          },
+          {
+            "ingredientId": "sweet-vermouth",
+            "amount": 45,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange-bitters",
+            "amount": 2,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 2,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "treacle-no-1",
+    "name": "Treacle No.1",
+    "parentId": "old-fashioned",
+    "family": "Old Fashioned",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "rum",
+    "profile": [
+      "spirit-forward",
+      "fruity"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Dick Bradsell, Londres, década de 1990. Variación del Old Fashioned con ron jamaicano y jugo de manzana."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1983/treacle-no1"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum-jamaican",
+            "amount": 25,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 25,
+              "unit": "ml"
+            },
+            "note": "Primera mitad del ron"
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 2,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 2,
+              "unit": "dash"
+            }
+          },
+          {
+            "ingredientId": "rum-jamaican",
+            "amount": 25,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 25,
+              "unit": "ml"
+            },
+            "note": "Segunda mitad, después de revolver la primera con hielo"
+          },
+          {
+            "ingredientId": "apple-juice",
+            "amount": 20,
+            "unit": "ml",
+            "role": "mixer",
+            "stage": "float",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            },
+            "note": "Transparente, no turbio"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          }
+        ],
+        "specNote": "El ron y el hielo se agregan por partes: revuelve la primera mitad con el jarabe, el amargo y dos cubos, suma el resto del ron con más hielo, revuelve, llena de hielo y revuelve otra vez."
+      }
+    ]
+  },
+  {
+    "id": "mulata-daiquiri",
+    "name": "Mulata Daiquiri",
+    "parentId": "daiquiri",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "sours"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "sour",
+      "sweet"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "La Habana. Se atribuye a Constantino Ribalaigua, del Floridita; un libro cubano la acredita a José María Vázquez en los años cuarenta. El licor de cacao reemplazó desde los setenta al elixir de ron original."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1375/mulata-daiquiri"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Mezcla caribeña añejada, de 6 a 10 años"
+          },
+          {
+            "ingredientId": "creme-de-cacao-dark",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "creme-de-cacao-white",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "salt",
+            "amount": 1,
+            "unit": "pinch",
+            "role": "modifier",
+            "optional": true,
+            "published": {
+              "amount": 3,
+              "unit": "drop"
+            },
+            "note": "La fuente pide solución salina o una pizca de sal"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Gajo de lima",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "wedge"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "daiquiri-no-2",
+    "name": "Daiquiri No. 2",
+    "parentId": "daiquiri",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "sours"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "sour",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Constantino Ribalaigua Vert, El Floridita, La Habana, hacia 1915. Es el segundo de los cuatro daiquiris numerados del recetario del bar de 1934.",
+      "year": 1915
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2154/daiquiri-no-2"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Ron blanco ligero"
+          },
+          {
+            "ingredientId": "cointreau",
+            "amount": 5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 5,
+              "unit": "ml"
+            },
+            "note": "La fuente pide curaçao seco"
+          },
+          {
+            "ingredientId": "orange",
+            "amount": 5,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 10,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "salt",
+            "amount": 1,
+            "unit": "pinch",
+            "role": "modifier",
+            "optional": true,
+            "published": {
+              "amount": 2,
+              "unit": "drop"
+            },
+            "note": "La fuente pide solución salina (20 g de sal en 80 g de agua) o una pizca de sal"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Gajo de lima",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "wedge"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "queens-park-hotel-super-cocktail",
+    "name": "Queen's Park Hotel Super Cocktail",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "sours"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "sour",
+      "spiced"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Hotel Queen's Park, Puerto España, Trinidad. Adaptado del libro de viajes de Owen Rutter de 1932, If Crab No Walk.",
+      "year": 1932
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3625/queens-park-hotel-super-cocktail"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Ron dorado ligero, de 1 a 3 años"
+          },
+          {
+            "ingredientId": "sweet-vermouth",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "grenadine",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 3,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 3,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de lima exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "honeysuckle-daiquiri",
+    "name": "Honeysuckle Daiquiri",
+    "parentId": "daiquiri",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "sours"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "sour",
+      "citrus",
+      "sweet"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de The Fine Art of Mixing Drinks, de David A. Embury, 1948.",
+      "year": 1948
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/970/honeysuckle-daiquiri"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Ron dorado ligero, de 1 a 3 años"
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 20,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange",
+            "amount": 15,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "honey-syrup",
+            "amount": 20,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            },
+            "note": "Tres partes de miel por una de agua, en peso"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Hoja de menta sobre el trago",
+        "garnishItems": [
+          {
+            "item": "mint",
+            "form": "leaf"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dry-daiquiri",
+    "name": "Dry Daiquiri",
+    "parentId": "daiquiri",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "sours"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "sour",
+      "bitter",
+      "fruity"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Kevin Armstrong, Match Bar, Londres, hacia 2005. Se difundió desde la carta de Trailer Happiness, en Notting Hill.",
+      "year": 2005
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2386/dry-daiquiri"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 50,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            },
+            "note": "Ron dorado ligero, de 1 a 3 años"
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "campari",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "passion-fruit-syrup",
+            "amount": 5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "salt",
+            "amount": 1,
+            "unit": "pinch",
+            "role": "modifier",
+            "optional": true,
+            "published": {
+              "amount": 2,
+              "unit": "drop"
+            },
+            "note": "La fuente pide solución salina (20 g de sal en 80 g de agua) o una pizca de sal"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja flameada y exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cable-car",
+    "name": "Cable Car",
+    "parentId": "sidecar",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "sours"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "sour",
+      "spiced",
+      "citrus"
+    ],
+    "difficulty": 3,
+    "origin": {
+      "text": "Tony Abou-Ganim, Starlight Room, San Francisco, 1996. Toma el nombre de los tranvías de cable que pasan frente al hotel.",
+      "year": 1996
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/349/cable-car"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "spiced-rum",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cointreau",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            },
+            "note": "La fuente pide curaçao seco"
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 30,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 10,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "egg-white",
+            "amount": 10,
+            "unit": "ml",
+            "role": "texture",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            },
+            "note": "Pasteurizada; la fuente admite un reemplazo vegano o un espumante para cócteles"
+          }
+        ],
+        "method": "shake",
+        "batch": "sour",
+        "ice": {
+          "serve": "none",
+          "dryShake": true,
+          "dryShakeLast": true,
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Borde de azúcar y canela; piel de naranja exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "sugar",
+            "form": "rim"
+          },
+          {
+            "item": "cinnamon",
+            "form": "rim"
+          },
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ],
+        "specNote": "El borde se humedece por fuera con jugo de lima y se pasa por una mezcla de 5 ml de canela molida en media taza de azúcar. Se agita primero con hielo y después sin hielo."
+      }
+    ]
+  },
+  {
+    "id": "corn-n-oil",
+    "name": "Corn 'n' Oil",
+    "family": "Old Fashioned",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "rum",
+    "profile": [
+      "spirit-forward",
+      "spiced",
+      "sweet"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "De Barbados, donde lo bebían los dueños de las plantaciones. La versión actual se definió en el siglo XX."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3029/corn-n-oil"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Mezcla caribeña añejada, de 6 a 10 años"
+          },
+          {
+            "ingredientId": "falernum",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 3,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 3,
+              "unit": "dash"
+            }
+          },
+          {
+            "ingredientId": "rum",
+            "amount": 10,
+            "unit": "ml",
+            "role": "modifier",
+            "stage": "float",
+            "optional": true,
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            },
+            "note": "Ron oscuro o blackstrap"
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "crushed"
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Gajo de lima",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "wedge"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "x-y-z",
+    "name": "X.Y.Z.",
+    "parentId": "sidecar",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "sours"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "sour",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de The Savoy Cocktail Book, de Harry Craddock, 1930.",
+      "year": 1930
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/11753/xyz"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Ron blanco ligero"
+          },
+          {
+            "ingredientId": "cointreau",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 2.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 2.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "salt",
+            "amount": 1,
+            "unit": "pinch",
+            "role": "modifier",
+            "optional": true,
+            "published": {
+              "amount": 2,
+              "unit": "drop"
+            },
+            "note": "La fuente pide solución salina o una pizca de sal"
+          },
+          {
+            "ingredientId": "orange-bitters",
+            "amount": 1,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "anejo-highball",
+    "name": "Anejo Highball",
+    "family": "Highball",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "highballs"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "highball",
+      "spiced",
+      "citrus",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Dale DeGroff, The Rainbow Room, Nueva York, fines de la década de 1990."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2248/anejo-highball"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Mezcla caribeña añejada, de 6 a 10 años"
+          },
+          {
+            "ingredientId": "cointreau",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "La fuente pide curaçao seco"
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 1,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            }
+          },
+          {
+            "ingredientId": "ginger-beer",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Highball",
+        "glassId": "highball",
+        "garnish": "Rodajas de naranja y de lima",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "wheel"
+          },
+          {
+            "item": "lime",
+            "form": "wheel"
+          }
+        ],
+        "specNote": "La fuente pone la mitad del ginger beer en el vaso antes de colar y completa con el resto."
+      }
+    ]
+  },
+  {
+    "id": "rum-old-fashioned",
+    "name": "Rum Old Fashioned",
+    "parentId": "old-fashioned",
+    "family": "Old Fashioned",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "rum",
+    "profile": [
+      "spirit-forward",
+      "spiced"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de Gonçalo de Sousa Monteiro, Berlín, 2009.",
+      "year": 2009
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2845/rum-old-fashioned"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 50,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            },
+            "note": "Mezcla caribeña añejada, de 6 a 10 años"
+          },
+          {
+            "ingredientId": "rum-jamaican",
+            "amount": 10,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            },
+            "note": "Blanco, sin añejar y de alta graduación"
+          },
+          {
+            "ingredientId": "falernum",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 2.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 2.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 1,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "large-cube"
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Piel de naranja o de lima exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rum-manhattan",
+    "name": "Rum Manhattan",
+    "parentId": "manhattan",
+    "family": "Manhattan",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "rum",
+    "profile": [
+      "spirit-forward",
+      "sweet",
+      "spiced"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/29698/rum-manhattan"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Mezcla caribeña añejada, de 6 a 10 años"
+          },
+          {
+            "ingredientId": "sweet-vermouth",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 2,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 2,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Cereza marrasquino en brocheta",
+        "garnishItems": [
+          {
+            "item": "cherry",
+            "form": "skewer"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "the-getaway",
+    "name": "The Getaway",
+    "parentId": "daiquiri",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "sours"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "sour",
+      "bitter",
+      "herbal"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de un trago de Wayne Curtis, The Passenger, Washington D. C., 2012. También se conoce como Cynar Daiquiri.",
+      "year": 2012
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3281/the-getaway-aka-cynar-daiquiri"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Ron oscuro o blackstrap"
+          },
+          {
+            "ingredientId": "cynar",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Gajo de lima",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "wedge"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "strawberry-daiquiri",
+    "name": "Strawberry Daiquiri",
+    "parentId": "daiquiri",
+    "family": "Sour",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [
+      "sours",
+      "verano"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "sour",
+      "fruity"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Trago popular en Cuba, donde se llama daiquiri de fresa."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1883/strawberry-daiquiri"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "strawberry",
+            "amount": 7,
+            "unit": "unit",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 7,
+              "unit": "unit"
+            },
+            "note": "Pequeñas, maduras y sin hojas; bastan 4 si son grandes"
+          },
+          {
+            "ingredientId": "rum",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Ron dorado ligero, de 1 a 3 años"
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "black-pepper",
+            "amount": 2,
+            "unit": "unit",
+            "role": "modifier",
+            "published": {
+              "amount": 2,
+              "unit": "unit"
+            },
+            "note": "Dos vueltas de molinillo"
+          },
+          {
+            "ingredientId": "salt",
+            "amount": 1,
+            "unit": "pinch",
+            "role": "modifier",
+            "optional": true,
+            "published": {
+              "amount": 3,
+              "unit": "drop"
+            },
+            "note": "La fuente pide solución salina (20 g de sal en 80 g de agua) o una pizca de sal"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Frutilla en el borde con hojas de menta",
+        "garnishItems": [
+          {
+            "item": "berries"
+          },
+          {
+            "item": "mint",
+            "form": "sprig"
+          }
+        ],
+        "specNote": "Conviene el doble colado, porque la pulpa tapa el colador."
+      }
+    ]
+  },
+  {
+    "id": "banana-daiquiri",
+    "name": "Banana Daiquiri",
+    "parentId": "daiquiri",
+    "family": "Sour",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [
+      "sours",
+      "verano"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "fruity",
+      "sweet",
+      "sour"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "A Harry K. Yee, del Hawaiian Village Hotel de Waikiki, se le atribuye ser el primero en sumar plátano a un daiquiri."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/162/banana-daiquiri"
+      }
+    ],
+    "omitted": [
+      {
+        "text": "goma xantana (opcional)",
+        "amount": 0.25,
+        "unit": "barspoon"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Ron dorado ligero, de 1 a 3 años"
+          },
+          {
+            "ingredientId": "banana-liqueur",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 10,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "banana",
+            "amount": 0.25,
+            "unit": "unit",
+            "role": "texture",
+            "published": {
+              "amount": 0.25,
+              "unit": "unit"
+            },
+            "note": "Fresco y muy maduro"
+          }
+        ],
+        "method": "blend",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Rodaja de plátano, seca o fresca, en el borde",
+        "garnishItems": [],
+        "specNote": "Se licúa primero sin hielo y después con una medida de unos 200 ml de hielo picado. La fuente suma, como opción, goma xantana para dar cuerpo."
+      }
+    ]
+  },
+  {
+    "id": "away-colors",
+    "name": "Away Colors",
+    "family": "Digestivo",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "rum",
+    "profile": [
+      "spirit-forward",
+      "bitter",
+      "fruity"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de Zachary Gelnaw-Rubin, Lion Lion Bar, East Harlem, Nueva York, 2016.",
+      "year": 2016
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/28557/away-colors"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Mezcla caribeña añejada, de 6 a 10 años"
+          },
+          {
+            "ingredientId": "banana-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "fernet",
+            "amount": 10,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "salt",
+            "amount": 1,
+            "unit": "pinch",
+            "role": "modifier",
+            "optional": true,
+            "published": {
+              "amount": 3,
+              "unit": "drop"
+            },
+            "note": "La fuente pide solución salina (20 g de sal en 80 g de agua) o una pizca de sal"
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "large-cube"
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Piel de naranja exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  }
+]

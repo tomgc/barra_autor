@@ -1,0 +1,2167 @@
+[
+  {
+    "id": "fish-house-punch",
+    "name": "Fish House Punch",
+    "family": "Punch",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "brandy",
+    "profile": [
+      "citrus",
+      "fruity"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Ligado a un club de pesca de Filadelfia fundado en 1732. La primera mención escrita sería de 1794; otra versión lo atribuye a Shippen Willing en 1848. Esta es una adaptación para una porción."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/752/fish-house-punch"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "cognac",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "rum",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Ron dorado ligero, de 1 a 3 años"
+          },
+          {
+            "ingredientId": "peach-liqueur",
+            "amount": 20,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "black-tea",
+            "amount": 30,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Frío"
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 10,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodaja de limón y nuez moscada rallada",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "wheel"
+          },
+          {
+            "item": "nutmeg",
+            "form": "grated"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rum-punch",
+    "name": "Rum Punch",
+    "family": "Punch",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "sweet",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Sigue la proporción tradicional del punch: una parte ácida, dos dulces, tres de destilado y cuatro de agua, jugo o té frío."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1712/rum-punch"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum-jamaican",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Blanco, sin añejar y de alta graduación"
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 45,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 30,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 2,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 2,
+              "unit": "dash"
+            }
+          },
+          {
+            "ingredientId": "water",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Es parte del trago: se agita con el resto"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodaja de naranja y cereza marrasquino en brocheta",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "wheel"
+          },
+          {
+            "item": "cherry",
+            "form": "skewer"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "good-hope-plantation-rum-punch",
+    "name": "Good Hope Plantation Rum Punch",
+    "family": "Punch",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "citrus",
+      "fruity",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Hotel Good Hope, en Falmouth, Jamaica: una casa de campo del siglo XVIII dentro de una plantación."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2427/good-hope-plantation-rum-punch"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum-jamaican",
+            "amount": 20,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            },
+            "note": "De alambique, añejo de 4 a 6 años y de alta graduación"
+          },
+          {
+            "ingredientId": "cointreau",
+            "amount": 20,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            },
+            "note": "Triple sec de 40 % de alcohol"
+          },
+          {
+            "ingredientId": "cointreau",
+            "amount": 20,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            },
+            "note": "La fuente pide curaçao seco"
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 20,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "soda",
+            "amount": 45,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Old Fashioned doble",
+        "glassId": "old-fashioned-doble",
+        "garnish": "Rodaja de lima y cereza marrasquino en brocheta, con ramillete de menta",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "wheel"
+          },
+          {
+            "item": "cherry",
+            "form": "skewer"
+          },
+          {
+            "item": "mint",
+            "form": "sprig"
+          }
+        ],
+        "specNote": "Lleva dos licores de naranja, triple sec y curaçao seco, en partes iguales."
+      }
+    ]
+  },
+  {
+    "id": "patrick-gavin-duffys-punch",
+    "name": "Patrick Gavin Duffy's Punch",
+    "family": "Punch",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "brandy",
+    "profile": [
+      "herbal",
+      "fruity",
+      "sweet"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de The Official Mixer's Manual, de Patrick Gavin Duffy, 1934.",
+      "year": 1934
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2537/patrick-gavin-duffys-punch"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "cognac",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "benedictine",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "orange",
+            "amount": 50,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Ramillete de menta",
+        "garnishItems": [
+          {
+            "item": "mint",
+            "form": "sprig"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "brandy-milk-punch",
+    "name": "Brandy Milk Punch",
+    "family": "Punch",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "brandy",
+    "profile": [
+      "sweet",
+      "spiced"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "De la época colonial de Estados Unidos y popular durante la Prohibición. En Nueva Orleans se sigue sirviendo, sobre todo en el brunch del domingo."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/314/brandy-milk-punch"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "cognac",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "milk",
+            "amount": 55,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 55,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "vanilla-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Highball",
+        "glassId": "highball",
+        "garnish": "Nuez moscada rallada",
+        "garnishItems": [
+          {
+            "item": "nutmeg",
+            "form": "grated"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "milk-punch",
+    "name": "Milk Punch",
+    "family": "Punch",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "brandy",
+    "profile": [
+      "sweet",
+      "spiced"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1317/milk-punch"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "cognac",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "rum",
+            "amount": 15,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "Ron oscuro o negro"
+          },
+          {
+            "ingredientId": "vanilla-syrup",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "milk",
+            "amount": 75,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 75,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "crushed"
+        },
+        "glass": "Vaso Highball",
+        "glassId": "highball",
+        "garnish": "Nuez moscada rallada",
+        "garnishItems": [
+          {
+            "item": "nutmeg",
+            "form": "grated"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "reggae-rum-punch",
+    "name": "Reggae Rum Punch",
+    "family": "Punch",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "fruity",
+      "sweet"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Difford's lo presenta como el punch más popular de Jamaica. Cambia de nombre y de detalles según el lugar, pero siempre lleva naranja, piña y ron de alta graduación."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1667/reggae-rum-punch"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum-jamaican",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Blanco, sin añejar y de alta graduación"
+          },
+          {
+            "ingredientId": "pineapple",
+            "amount": 45,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange",
+            "amount": 45,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "strawberry-syrup",
+            "amount": 12.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 12.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 10,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Cuña de piña con cereza marrasquino en brocheta y ramillete de menta",
+        "garnishItems": [
+          {
+            "item": "pineapple",
+            "form": "wedge"
+          },
+          {
+            "item": "cherry",
+            "form": "skewer"
+          },
+          {
+            "item": "mint",
+            "form": "sprig"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gun-club-punch-no-1",
+    "name": "Gun Club Punch No.1",
+    "family": "Punch",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "fruity",
+      "citrus"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Adaptado de la edición de 1972 de Trader Vic's Bartender's Guide, de Victor Bergeron, que lo servía en una taza verde con forma de cartucho.",
+      "year": 1972
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2680/gun-club-punch-no1"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 25,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 25,
+              "unit": "ml"
+            },
+            "note": "Ron blanco ligero, filtrado, de 1 a 4 años"
+          },
+          {
+            "ingredientId": "rum-jamaican",
+            "amount": 25,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 25,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cointreau",
+            "amount": 10,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            },
+            "note": "La fuente pide curaçao seco"
+          },
+          {
+            "ingredientId": "grenadine",
+            "amount": 5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "pineapple",
+            "amount": 45,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 20,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "crushed"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Brocheta de piña y cereza marrasquino, con ramillete de menta y pajita",
+        "garnishItems": [
+          {
+            "item": "pineapple",
+            "form": "skewer"
+          },
+          {
+            "item": "cherry",
+            "form": "skewer"
+          },
+          {
+            "item": "mint",
+            "form": "sprig"
+          },
+          {
+            "item": "straw"
+          }
+        ],
+        "specNote": "La versión original se licuaba con hielo; la fuente actual la agita y la sirve sobre hielo picado."
+      }
+    ]
+  },
+  {
+    "id": "myrtle-bank-special-rum-punch",
+    "name": "Myrtle Bank Special Rum Punch",
+    "family": "Punch",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "sour",
+      "fruity"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Hotel Myrtle Bank, en Kingston, Jamaica, reconstruido tras el terremoto de 1907 y reabierto en 1918."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2513/myrtle-bank-special-rum-punch"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum-jamaican",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "De alambique, añejo de 4 a 6 años y de alta graduación"
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 30,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cherry-liqueur",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Cereza marrasquino",
+        "garnishItems": [
+          {
+            "item": "cherry"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "marama-rum-punch",
+    "name": "Marama Rum Punch",
+    "family": "Punch",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "citrus",
+      "herbal",
+      "sweet",
+      "sparkling"
+    ],
+    "difficulty": 2,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1253/marama-rum-punch"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "mint",
+            "amount": 12,
+            "unit": "leaf",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 12,
+              "unit": "leaf"
+            },
+            "note": "Se presiona con suavidad, sin romper las hojas"
+          },
+          {
+            "ingredientId": "rum-jamaican",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Blanco, sin añejar y de alta graduación"
+          },
+          {
+            "ingredientId": "cointreau",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orgeat",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "La fuente pide orgeat 2:1"
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 3,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 3,
+              "unit": "dash"
+            }
+          },
+          {
+            "ingredientId": "lemon-lime-soda",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "note": "La fuente no da la cantidad: 60 ml es un volumen nominal"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Copa sling",
+        "glassId": "sling",
+        "garnish": "Ramita de menta y cuña de lima, con pajita",
+        "garnishItems": [
+          {
+            "item": "mint",
+            "form": "sprig"
+          },
+          {
+            "item": "lime",
+            "form": "wedge"
+          },
+          {
+            "item": "straw"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ti-punch",
+    "name": "Ti Punch",
+    "family": "Punch",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "spirit-forward",
+      "herbal"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Trago nacional de Martinica y Guadalupe. El nombre viene de petit, «pequeño» en francés. La primera mención escrita conocida está en un libro de Lafcadio Hearn de 1890."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1952/ti-punch"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rhum-agricole",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Blanco, sin añejar"
+          },
+          {
+            "ingredientId": "cane-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 1,
+            "unit": "slice",
+            "role": "acid",
+            "published": {
+              "amount": 1,
+              "unit": "slice"
+            },
+            "note": "Disco cortado del costado, con cáscara y algo de pulpa: se exprime con los dedos y se deja en el vaso"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "large-cube"
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Sin garnish",
+        "garnishItems": [],
+        "specNote": "Se revuelve primero sin hielo y el hielo se agrega al final: uno o dos cubos grandes. También es común servirlo sin hielo."
+      }
+    ]
+  },
+  {
+    "id": "gin-punch-no-1",
+    "name": "Gin Punch No. 1",
+    "family": "Punch",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "gin",
+      "verano"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "citrus",
+      "sour"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Versión del punch de gin que dio fama al hotel Limmer's de Londres a comienzos del siglo XIX. Es pariente cercano del Collins."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2174/gin-punch-no-1"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 20,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 30,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 20,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "water",
+            "amount": 50,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            },
+            "note": "Es parte del trago: se agita con el resto"
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 1,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodaja de limón",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "wheel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cold-whisky-punch",
+    "name": "Cold Whisky Punch",
+    "family": "Punch",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "whiskey"
+    ],
+    "baseSpirit": "whiskey",
+    "profile": [
+      "citrus",
+      "dry"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Versión simplificada del punch de whisky escocés que Jerry Thomas publicó en 1862, en una forma caliente y otra fría.",
+      "year": 1862
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3581/cold-whisky-punch"
+      }
+    ],
+    "omitted": [
+      {
+        "text": "piel de limón, agitada con el trago",
+        "amount": 2,
+        "unit": "unit"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "scotch",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Blended"
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 10,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "water",
+            "amount": 45,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Es parte del trago: se agita con el resto"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Piel de limón exprimida sobre el trago y frutos rojos de temporada",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          },
+          {
+            "item": "berries"
+          }
+        ],
+        "specNote": "La fuente exprime además dos pieles de limón dentro de la coctelera y las agita con el resto."
+      }
+    ]
+  },
+  {
+    "id": "st-charles-punch",
+    "name": "St. Charles Punch",
+    "family": "Punch",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "wine",
+    "profile": [
+      "fruity",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de The Bar-Tender's Guide, de Jerry Thomas, 1862.",
+      "year": 1862
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/5813/st-charles-punch"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "tawny-port",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cognac",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 10,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "crushed"
+        },
+        "glass": "Vaso Old Fashioned doble",
+        "glassId": "old-fashioned-doble",
+        "garnish": "Frutos rojos de temporada, con pajita",
+        "garnishItems": [
+          {
+            "item": "berries"
+          },
+          {
+            "item": "straw"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prince-of-wales-punch",
+    "name": "Prince of Wales Punch",
+    "family": "Punch",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "brandy",
+    "profile": [
+      "fruity",
+      "sweet"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Adaptado de The Bar-Tender's Guide, de Jerry Thomas, 1862.",
+      "year": 1862
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2966/prince-of-wales-punch"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "pineapple-chunks",
+            "amount": 0.25,
+            "unit": "slice",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 0.25,
+              "unit": "slice"
+            },
+            "note": "Un cuarto de rodaja fresca, sin cáscara ni centro, picado"
+          },
+          {
+            "ingredientId": "cognac",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "rum",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            },
+            "note": "Ron caribeño añejo, de 6 a 10 años"
+          },
+          {
+            "ingredientId": "orange-cognac-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "maraschino",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange",
+            "amount": 45,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "tawny-port",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "stage": "float",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Frambuesas",
+        "garnishItems": [
+          {
+            "item": "raspberry"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "roman-punch",
+    "name": "Roman Punch",
+    "family": "Punch",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "fruity",
+      "citrus"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Aparece por primera vez en la guía de Jerry Thomas de 1862 y cambia mucho en los libros posteriores. Esta receta es de Simon Difford y reúne elementos de varias versiones antiguas.",
+      "year": 1862
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1688/roman-punch"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum-jamaican",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cognac",
+            "amount": 20,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cointreau",
+            "amount": 10,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            },
+            "note": "La fuente pide curaçao seco"
+          },
+          {
+            "ingredientId": "maraschino",
+            "amount": 10,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange",
+            "amount": 40,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 40,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 10,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "ruby-port",
+            "amount": 5,
+            "unit": "ml",
+            "role": "modifier",
+            "stage": "float",
+            "published": {
+              "amount": 5,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "crushed"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodaja de naranja y brocheta de piña, frambuesa y cereza marrasquino, con pajita",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "wheel"
+          },
+          {
+            "item": "pineapple",
+            "form": "skewer"
+          },
+          {
+            "item": "raspberry",
+            "form": "skewer"
+          },
+          {
+            "item": "cherry",
+            "form": "skewer"
+          },
+          {
+            "item": "straw"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mississippi-punch",
+    "name": "Mississippi Punch",
+    "family": "Punch",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "whiskey"
+    ],
+    "baseSpirit": "whiskey",
+    "profile": [
+      "sour",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1335/mississippi-punch"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "bourbon",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cognac",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "water",
+            "amount": 45,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Es parte del trago: se agita con el resto"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodaja de limón",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "wheel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sauvignon-blanc-punch",
+    "name": "Sauvignon Blanc Punch",
+    "family": "Punch",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "low-abv",
+      "verano"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "low-abv",
+      "citrus",
+      "bitter",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de Alex Day, Death & Co, Nueva York."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/19393/sauvignon-blanc-punch"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "dry-white-wine",
+            "amount": 90,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 90,
+              "unit": "ml"
+            },
+            "note": "Sauvignon Blanc"
+          },
+          {
+            "ingredientId": "aperol",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "grapefruit",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "Pomelo rosado"
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 10,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "soda",
+            "amount": 20,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodaja de pomelo rosado o de limón",
+        "garnishItems": [
+          {
+            "item": "grapefruit",
+            "form": "wheel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "franco-russian-punch",
+    "name": "Franco Russian Punch",
+    "parentId": "russian-spring-punch",
+    "family": "Punch",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "vodka",
+    "profile": [
+      "sparkling",
+      "fruity",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Sean Ware, London Cocktail Club, Londres, enero de 2014. Variación del Russian Spring Punch de Dick Bradsell.",
+      "year": 2014
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3345/franco-russian-punch"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "vodka",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "raspberry-liqueur",
+            "amount": 20,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            },
+            "note": "De frambuesa negra"
+          },
+          {
+            "ingredientId": "raspberry",
+            "amount": 2,
+            "unit": "unit",
+            "role": "modifier",
+            "published": {
+              "amount": 2,
+              "unit": "unit"
+            },
+            "note": "Frescas: se rompen al agitar"
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "sparkling-wine",
+            "amount": 120,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 120,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Cuña de limón, frambuesa y mora",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "wedge"
+          },
+          {
+            "item": "raspberry"
+          },
+          {
+            "item": "blackberry"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "knickerbocker",
+    "name": "Knickerbocker",
+    "family": "Punch",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "fruity",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "La receta más antigua conocida está en la guía de Jerry Thomas de 1862. Se supone que nació en Nueva York, de autor desconocido, y es anterior al hotel del mismo nombre.",
+      "year": 1862
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3974/knickerbocker"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 75,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 75,
+              "unit": "ml"
+            },
+            "note": "Ron dorado ligero, de 1 a 3 años"
+          },
+          {
+            "ingredientId": "cointreau",
+            "amount": 5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 5,
+              "unit": "ml"
+            },
+            "note": "La fuente pide curaçao seco"
+          },
+          {
+            "ingredientId": "raspberry-syrup",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Media lima ya exprimida y frutos rojos de temporada, con pajita",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "half"
+          },
+          {
+            "item": "berries"
+          },
+          {
+            "item": "straw"
+          }
+        ],
+        "specNote": "El vaso lleva cubos hasta dos tercios y se termina de llenar con hielo picado después de colar."
+      }
+    ]
+  },
+  {
+    "id": "scotch-milk-punch",
+    "name": "Scotch Milk Punch",
+    "family": "Punch",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "whiskey"
+    ],
+    "baseSpirit": "whiskey",
+    "profile": [
+      "sweet",
+      "spiced"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1758/scotch-milk-punch"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "scotch",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Blended"
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "cream",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "texture",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "milk",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa Martini",
+        "glassId": "martini",
+        "garnish": "Nuez moscada rallada",
+        "garnishItems": [
+          {
+            "item": "nutmeg",
+            "form": "grated"
+          }
+        ]
+      }
+    ]
+  }
+]

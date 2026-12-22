@@ -1,0 +1,1981 @@
+[
+  {
+    "id": "eggnog",
+    "name": "Eggnog",
+    "family": "Flip",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "brandy",
+    "profile": [
+      "sweet",
+      "spiced"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Bebida navideña antigua. La fuente la adapta a una porción, sin batir la yema y la clara por separado."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/4708/eggnog"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "cognac",
+            "amount": 25,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 25,
+              "unit": "ml"
+            },
+            "note": "VSOP"
+          },
+          {
+            "ingredientId": "rum",
+            "amount": 25,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 25,
+              "unit": "ml"
+            },
+            "note": "Añejo, de 6 a 10 años"
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 10,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "milk",
+            "amount": 25,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 25,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "whole-egg",
+            "amount": 1,
+            "unit": "unit",
+            "role": "texture",
+            "published": {
+              "amount": 1,
+              "unit": "unit"
+            },
+            "note": "Clara y yema"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes",
+          "dryShake": true,
+          "dryShakeLast": true,
+          "chilledGlass": true
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Nuez moscada recién rallada",
+        "garnishItems": [
+          {
+            "item": "nutmeg",
+            "form": "grated"
+          }
+        ],
+        "specNote": "Primero se agita con hielo y después en seco. La fuente propone una versión caliente, con la leche, los destilados y el jarabe calentados antes."
+      }
+    ]
+  },
+  {
+    "id": "death-flip",
+    "name": "Death Flip",
+    "family": "Flip",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "tequila",
+    "profile": [
+      "herbal",
+      "sweet",
+      "spiced"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Adaptado de una receta de Chris Hysted-Adams, Black Pearl, Melbourne, 2010.",
+      "year": 2010
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3244/death-flip"
+      }
+    ],
+    "omitted": [
+      {
+        "text": "nuez moscada recién rallada (va en el garnish)",
+        "amount": 1,
+        "unit": "pinch"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "tequila",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Blanco"
+          },
+          {
+            "ingredientId": "german-amaro",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "yellow-chartreuse",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "La fuente admite génépy en su lugar"
+          },
+          {
+            "ingredientId": "vanilla-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            },
+            "note": "Dos partes de azúcar por una de agua"
+          },
+          {
+            "ingredientId": "whole-egg",
+            "amount": 1,
+            "unit": "unit",
+            "role": "texture",
+            "published": {
+              "amount": 1,
+              "unit": "unit"
+            },
+            "note": "Clara y yema"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "dryShake": true,
+          "dryShakeLast": true,
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Nuez moscada recién rallada",
+        "garnishItems": [
+          {
+            "item": "nutmeg",
+            "form": "grated"
+          }
+        ],
+        "specNote": "Primero se agita con hielo y después en seco."
+      }
+    ]
+  },
+  {
+    "id": "new-york-flip",
+    "name": "New York Flip",
+    "family": "Flip",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "whiskey"
+    ],
+    "baseSpirit": "whiskey",
+    "profile": [
+      "sweet",
+      "spiced"
+    ],
+    "difficulty": 2,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2520/new-york-flip"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "bourbon",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "tawny-port",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "whole-egg",
+            "amount": 1,
+            "unit": "unit",
+            "role": "texture",
+            "published": {
+              "amount": 1,
+              "unit": "unit"
+            },
+            "note": "Clara y yema"
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "dryShake": true,
+          "dryShakeLast": true,
+          "chilledGlass": true
+        },
+        "glass": "Copa de vino",
+        "glassId": "vino",
+        "garnish": "Nuez moscada recién rallada",
+        "garnishItems": [
+          {
+            "item": "nutmeg",
+            "form": "grated"
+          }
+        ],
+        "specNote": "Primero se agita con hielo y después en seco."
+      }
+    ]
+  },
+  {
+    "id": "boston-flip",
+    "name": "Boston Flip",
+    "family": "Flip",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "whiskey"
+    ],
+    "baseSpirit": "whiskey",
+    "profile": [
+      "sweet",
+      "spiced"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Publicado por primera vez en el libro de Frank P. Newman de 1904. Libros de la década de 1930 lo preparan solo con la yema.",
+      "year": 1904
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/296/boston-flip"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rye",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "De 50 % de alcohol"
+          },
+          {
+            "ingredientId": "madeira",
+            "amount": 45,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Rainwater o Verdelho"
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "whole-egg",
+            "amount": 1,
+            "unit": "unit",
+            "role": "texture",
+            "published": {
+              "amount": 1,
+              "unit": "unit"
+            },
+            "note": "Clara y yema"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "dryShake": true,
+          "dryShakeLast": true,
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Nuez moscada recién rallada",
+        "garnishItems": [
+          {
+            "item": "nutmeg",
+            "form": "grated"
+          }
+        ],
+        "specNote": "Primero se agita con hielo y después en seco."
+      }
+    ]
+  },
+  {
+    "id": "colleen-bawn",
+    "name": "Colleen Bawn",
+    "family": "Flip",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "whiskey"
+    ],
+    "baseSpirit": "whiskey",
+    "profile": [
+      "herbal",
+      "sweet",
+      "spiced"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "La receta impresa más antigua que cita la fuente está en el libro de Frederick y Seymour Davies de 1896. Comparte nombre con un melodrama de Dion Boucicault estrenado en 1860.",
+      "year": 1896
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3877/colleen-bawn"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "whole-egg",
+            "amount": 1,
+            "unit": "unit",
+            "role": "texture",
+            "published": {
+              "amount": 1,
+              "unit": "unit"
+            },
+            "note": "Clara y yema, batidas antes de ir a la coctelera"
+          },
+          {
+            "ingredientId": "rye",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            },
+            "note": "De 50 % de alcohol"
+          },
+          {
+            "ingredientId": "yellow-chartreuse",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            },
+            "note": "La fuente admite génépy en su lugar"
+          },
+          {
+            "ingredientId": "benedictine",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "dryShake": true,
+          "dryShakeLast": true,
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Nuez moscada y canela recién ralladas",
+        "garnishItems": [
+          {
+            "item": "nutmeg",
+            "form": "grated"
+          },
+          {
+            "item": "cinnamon",
+            "form": "grated"
+          }
+        ],
+        "specNote": "El huevo se bate antes de sumar lo demás. Primero se agita con hielo y después en seco."
+      }
+    ]
+  },
+  {
+    "id": "egg-sour",
+    "name": "Egg Sour",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "sours"
+    ],
+    "baseSpirit": "brandy",
+    "profile": [
+      "sour",
+      "citrus",
+      "sweet"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Cóctel antiguo de origen desconocido."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/4594/egg-sour"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "cognac",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "VSOP"
+          },
+          {
+            "ingredientId": "cointreau",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "La fuente pide curaçao seco"
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 10,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "whole-egg",
+            "amount": 1,
+            "unit": "unit",
+            "role": "texture",
+            "published": {
+              "amount": 1,
+              "unit": "unit"
+            },
+            "note": "Clara y yema"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "dryShake": true,
+          "dryShakeLast": true,
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Tres dashes cortos de amargo aromático sobre la espuma",
+        "garnishItems": [
+          {
+            "item": "angostura"
+          }
+        ],
+        "specNote": "Primero se agita con hielo y después en seco."
+      }
+    ]
+  },
+  {
+    "id": "gaelic-flip",
+    "name": "Gaelic Flip",
+    "family": "Flip",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "whiskey"
+    ],
+    "baseSpirit": "whiskey",
+    "profile": [
+      "sweet",
+      "spiced"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Adaptado de una receta de Charles Joly, Estados Unidos."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/7882/gaelic-flip"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "irish-whiskey",
+            "amount": 40,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 40,
+              "unit": "ml"
+            },
+            "note": "Single pot still"
+          },
+          {
+            "ingredientId": "sweet-vermouth",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "allspice-dram",
+            "amount": 5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "whole-egg",
+            "amount": 1,
+            "unit": "unit",
+            "role": "texture",
+            "published": {
+              "amount": 1,
+              "unit": "unit"
+            },
+            "note": "Clara y yema"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "dryShake": true,
+          "dryShakeLast": true,
+          "chilledGlass": true
+        },
+        "glass": "Copa Irish Coffee",
+        "glassId": "irish-coffee",
+        "garnish": "Nuez moscada recién rallada",
+        "garnishItems": [
+          {
+            "item": "nutmeg",
+            "form": "grated"
+          }
+        ],
+        "specNote": "Primero se agita con hielo y después en seco. La fuente pide un vaso toddy; se sirve frío."
+      }
+    ]
+  },
+  {
+    "id": "golden-girl",
+    "name": "Golden Girl",
+    "family": "Flip",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "rum",
+    "profile": [
+      "fruity",
+      "sweet"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Adaptado de una receta de Dale DeGroff, Nueva York. La fuente subió un poco el ron y el oporto respecto de la original."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/878/golden-girl"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 37.5,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 37.5,
+              "unit": "ml"
+            },
+            "note": "Añejo, de 6 a 10 años"
+          },
+          {
+            "ingredientId": "pineapple",
+            "amount": 30,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "tawny-port",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "whole-egg",
+            "amount": 1,
+            "unit": "unit",
+            "role": "texture",
+            "published": {
+              "amount": 1,
+              "unit": "unit"
+            },
+            "note": "Clara y yema"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Ralladura de naranja",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "grated"
+          }
+        ],
+        "specNote": "La fuente agita una sola vez, con hielo."
+      }
+    ]
+  },
+  {
+    "id": "lazy-man-flip",
+    "name": "Lazy Man Flip",
+    "family": "Flip",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "wine",
+    "profile": [
+      "sweet",
+      "fruity"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Adaptado de una receta de Chris Jepson, Milk & Honey, Londres, 2007. La original llevaba también crema.",
+      "year": 2007
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2815/lazy-man-flip"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "ruby-port",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "apple-brandy",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            },
+            "note": "Calvados u otro brandy de manzana"
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "egg-yolk",
+            "amount": 1,
+            "unit": "unit",
+            "role": "texture",
+            "published": {
+              "amount": 1,
+              "unit": "unit"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "dryShake": true,
+          "dryShakeLast": true,
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja exprimida y descartada, y nuez moscada recién rallada",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          },
+          {
+            "item": "nutmeg",
+            "form": "grated"
+          }
+        ],
+        "specNote": "Primero se agita con hielo y después en seco."
+      }
+    ]
+  },
+  {
+    "id": "negroni-flip",
+    "name": "Negroni Flip",
+    "parentId": "negroni",
+    "family": "Flip",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [
+      "negroni-variations",
+      "gin"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "bitter",
+      "sweet"
+    ],
+    "difficulty": 2,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/28918/negroni-flip"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "campari",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "sweet-vermouth",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "La fuente pide un vermut rojo con vainilla"
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 2.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 2.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "salt",
+            "amount": 1,
+            "unit": "pinch",
+            "role": "modifier",
+            "optional": true,
+            "published": {
+              "amount": 2,
+              "unit": "drop"
+            },
+            "note": "La fuente pide dos gotas de solución salina al 20 % o una pizca de sal"
+          },
+          {
+            "ingredientId": "whole-egg",
+            "amount": 1,
+            "unit": "unit",
+            "role": "texture",
+            "published": {
+              "amount": 1,
+              "unit": "unit"
+            },
+            "note": "Clara y yema"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "dryShake": true,
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ],
+        "specNote": "Primero se agita en seco y después con hielo."
+      }
+    ]
+  },
+  {
+    "id": "barbary-coast",
+    "name": "Barbary Coast",
+    "family": "Digestivo",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "whiskey"
+    ],
+    "baseSpirit": "whiskey",
+    "profile": [
+      "sweet"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "De la época de la Prohibición en Estados Unidos (1920 a 1933), sin creador conocido. Barbary Coast era el nombre de una zona roja de San Francisco."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/170/barbary-coast"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "scotch",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Blended"
+          },
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "creme-de-cacao-white",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cream",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "texture",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Nuez moscada recién rallada",
+        "garnishItems": [
+          {
+            "item": "nutmeg",
+            "form": "grated"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pink-squirrel",
+    "name": "Pink Squirrel",
+    "family": "Digestivo",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "liqueur",
+    "profile": [
+      "sweet"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Creado en 1941 por Bryant Sharp en Bryant's Cocktail Lounge, Milwaukee.",
+      "year": 1941
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2736/pink-squirrel"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "creme-de-noyaux",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "creme-de-cacao-white",
+            "amount": 30,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cream",
+            "amount": 45,
+            "unit": "ml",
+            "role": "texture",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa Nick & Nora",
+        "glassId": "nick-and-nora",
+        "garnish": "Nuez moscada recién rallada y una línea de amargo criollo sobre la superficie",
+        "garnishItems": [
+          {
+            "item": "nutmeg",
+            "form": "grated"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "velvet-hammer",
+    "name": "Velvet Hammer",
+    "family": "Digestivo",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "vodka",
+    "profile": [
+      "sweet",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2039/velvet-hammer"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "vodka",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cointreau",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "creme-de-cacao-white",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cream",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "texture",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "milk",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "grenadine",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Nuez moscada recién rallada",
+        "garnishItems": [
+          {
+            "item": "nutmeg",
+            "form": "grated"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tequila-alexander",
+    "name": "Tequila Alexander",
+    "parentId": "alexander",
+    "family": "Digestivo",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "tequila",
+    "profile": [
+      "sweet"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Creado por Simon Difford en The Cabinet Room, Londres, en febrero de 2017.",
+      "year": 2017
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/4074/tequila-alexander"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "tequila",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Añejo"
+          },
+          {
+            "ingredientId": "creme-de-cacao-dark",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "Con vainilla"
+          },
+          {
+            "ingredientId": "creme-de-cacao-white",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cream",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "texture",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "egg-white",
+            "amount": 10,
+            "unit": "ml",
+            "role": "texture",
+            "optional": true,
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            },
+            "note": "La fuente admite en su lugar un reemplazo vegano o tres dashes de espumante para cócteles"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "dryShake": true,
+          "dryShakeLast": true,
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Nuez moscada recién rallada",
+        "garnishItems": [
+          {
+            "item": "nutmeg",
+            "form": "grated"
+          }
+        ],
+        "specNote": "Primero se agita con hielo y después en seco."
+      }
+    ]
+  },
+  {
+    "id": "dominicana",
+    "name": "Dominicana",
+    "family": "Café",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "rum",
+    "profile": [
+      "sweet"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Adaptado de una receta de Sasha Petraske, de los primeros años de Milk & Honey, Nueva York."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/6856/dominicana"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Añejo, de 6 a 10 años"
+          },
+          {
+            "ingredientId": "coffee-liqueur",
+            "amount": 45,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cream",
+            "amount": 30,
+            "unit": "ml",
+            "role": "texture",
+            "stage": "float",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Espesa, batida ligeramente antes de verterla"
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Nuez moscada recién rallada",
+        "garnishItems": [
+          {
+            "item": "nutmeg",
+            "form": "grated"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bird-of-paradise",
+    "name": "Bird of Paradise",
+    "family": "Digestivo",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "tequila",
+    "profile": [
+      "sweet"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/216/bird-of-paradise"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "tequila",
+            "amount": 37.5,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 37.5,
+              "unit": "ml"
+            },
+            "note": "Reposado"
+          },
+          {
+            "ingredientId": "creme-de-cacao-white",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "amaretto",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cream",
+            "amount": 45,
+            "unit": "ml",
+            "role": "texture",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Nuez moscada recién rallada",
+        "garnishItems": [
+          {
+            "item": "nutmeg",
+            "form": "grated"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "parisian-blonde",
+    "name": "Parisian Blonde",
+    "family": "Digestivo",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "rum",
+    "profile": [
+      "sweet",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta del libro de cócteles del Savoy, de Harry Craddock, 1930.",
+      "year": 1930
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/8712/parisian-blonde"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum-jamaican",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cointreau",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "La fuente pide curaçao seco"
+          },
+          {
+            "ingredientId": "cream",
+            "amount": 30,
+            "unit": "ml",
+            "role": "texture",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "optional": true,
+            "published": {
+              "amount": 5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Nuez moscada recién rallada",
+        "garnishItems": [
+          {
+            "item": "nutmeg",
+            "form": "grated"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "blushin-russian",
+    "name": "Blushin' Russian",
+    "parentId": "white-russian",
+    "family": "Café",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "vodka",
+    "profile": [
+      "sweet"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/279/blushin-russian"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "vodka",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "amaretto",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "coffee-liqueur",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cream",
+            "amount": 30,
+            "unit": "ml",
+            "role": "texture",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa Martini",
+        "glassId": "martini",
+        "garnish": "Tres granos de café sobre la espuma",
+        "garnishItems": [
+          {
+            "item": "coffee-beans"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chatham-hotel-special",
+    "name": "Chatham Hotel Special",
+    "family": "Digestivo",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "brandy",
+    "profile": [
+      "sweet",
+      "fruity"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Del hotel Chatham de Nueva York, a mediados del siglo XX. Figura en el libro de Ted Saucier de 1951 y Ted Haigh lo recuperó en 2004.",
+      "year": 1951
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/579/chatham-hotel-special"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "cognac",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "VSOP"
+          },
+          {
+            "ingredientId": "tawny-port",
+            "amount": 20,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            },
+            "note": "Frío"
+          },
+          {
+            "ingredientId": "creme-de-cacao-dark",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "Con vainilla"
+          },
+          {
+            "ingredientId": "cream",
+            "amount": 20,
+            "unit": "ml",
+            "role": "texture",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            },
+            "note": "Fría"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Nuez moscada recién rallada",
+        "garnishItems": [
+          {
+            "item": "nutmeg",
+            "form": "grated"
+          }
+        ]
+      }
+    ],
+    "parentId": "alexander"
+  },
+  {
+    "id": "zoom",
+    "name": "Zoom",
+    "family": "Digestivo",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "brandy",
+    "profile": [
+      "sweet"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2132/zoom"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "cognac",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "VSOP"
+          },
+          {
+            "ingredientId": "honey-syrup",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "Tres partes de miel por una de agua, en peso"
+          },
+          {
+            "ingredientId": "cream",
+            "amount": 30,
+            "unit": "ml",
+            "role": "texture",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Cacao en polvo",
+        "garnishItems": [
+          {
+            "item": "cocoa"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "banana-alexander",
+    "name": "Banana Alexander",
+    "parentId": "alexander",
+    "family": "Digestivo",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "brandy",
+    "profile": [
+      "sweet",
+      "fruity"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de Kaleb Cribb, Holeman & Finch Public House, Atlanta, 2016.",
+      "year": 2016
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/11284/banana-alexander"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "cognac",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "VSOP"
+          },
+          {
+            "ingredientId": "banana-liqueur",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cream",
+            "amount": 25,
+            "unit": "ml",
+            "role": "texture",
+            "published": {
+              "amount": 25,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Nuez moscada recién rallada",
+        "garnishItems": [
+          {
+            "item": "nutmeg",
+            "form": "grated"
+          }
+        ]
+      }
+    ]
+  }
+]

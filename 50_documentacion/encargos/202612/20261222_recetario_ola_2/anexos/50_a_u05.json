@@ -1,0 +1,1966 @@
+[
+  {
+    "id": "revolver",
+    "name": "Revolver",
+    "family": "Old Fashioned",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "whiskey"
+    ],
+    "baseSpirit": "whiskey",
+    "profile": [
+      "spirit-forward",
+      "sweet"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Adaptado de una receta de Jon Santer, Bruno's, San Francisco, 2004. Se difundió cuando su autor pasó a Bourbon & Branch.",
+      "year": 2004
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/5009/revolver"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "bourbon",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "coffee-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 2.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "optional": true,
+            "published": {
+              "amount": 2.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            },
+            "note": "Según lo dulce que sea el licor de café"
+          },
+          {
+            "ingredientId": "orange-bitters",
+            "amount": 3,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 3,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa Nick & Nora",
+        "glassId": "nick-and-nora",
+        "garnish": "Piel de naranja flameada, exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "coffee-negroni",
+    "name": "Coffee Negroni",
+    "parentId": "negroni",
+    "family": "Negroni",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "negroni-variations",
+      "gin"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "spirit-forward",
+      "bitter"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Creado por Simon Difford en The Cabinet Room, Londres, en enero de 2017.",
+      "year": 2017
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/4089/coffee-negroni"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "campari",
+            "amount": 20,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "sweet-vermouth",
+            "amount": 20,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "coffee-liqueur",
+            "amount": 10,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Piel de naranja exprimida y descartada, y tres granos de café en la superficie",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          },
+          {
+            "item": "coffee-beans"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "espresso-daiquiri",
+    "name": "Espresso Daiquiri",
+    "parentId": "espresso-martini",
+    "family": "Café",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "rum",
+    "profile": [
+      "sweet"
+    ],
+    "difficulty": 2,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/724/espresso-daiquiri"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Dorado ligero, de 1 a 3 años"
+          },
+          {
+            "ingredientId": "coffee",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Recién hecho"
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 10,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "salt",
+            "amount": 1,
+            "unit": "pinch",
+            "role": "modifier",
+            "optional": true,
+            "published": {
+              "amount": 2,
+              "unit": "drop"
+            },
+            "note": "La fuente pide dos gotas de solución salina al 20 % o una pizca de sal"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Tres granos de café sobre la espuma",
+        "garnishItems": [
+          {
+            "item": "coffee-beans"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jalisco-espresso",
+    "name": "Jalisco Espresso",
+    "family": "Café",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "tequila",
+    "profile": [
+      "sweet"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Adaptado de una receta de Henry Besant y Andres Masso, Londres, 2005. El nombre remite a Jalisco, zona tequilera de México.",
+      "year": 2005
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1048/jalisco-espresso"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "tequila",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Blanco"
+          },
+          {
+            "ingredientId": "coffee",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Recién hecho"
+          },
+          {
+            "ingredientId": "coffee-liqueur",
+            "amount": 20,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "salt",
+            "amount": 1,
+            "unit": "pinch",
+            "role": "modifier",
+            "optional": true,
+            "published": {
+              "amount": 2,
+              "unit": "drop"
+            },
+            "note": "La fuente pide dos gotas de solución salina al 20 % o una pizca de sal"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Tres granos de café sobre la espuma",
+        "garnishItems": [
+          {
+            "item": "coffee-beans"
+          }
+        ]
+      }
+    ],
+    "parentId": "espresso-martini"
+  },
+  {
+    "id": "lazarus",
+    "name": "Lazarus",
+    "family": "Café",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "vodka",
+    "profile": [
+      "sweet"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Creado por David Whitehead en Atrium, Leeds, Inglaterra, en 2000.",
+      "year": 2000
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1134/lazarus"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "vodka",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cognac",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "VSOP"
+          },
+          {
+            "ingredientId": "coffee-liqueur",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "coffee",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Recién hecho"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Tres granos de café sobre la espuma",
+        "garnishItems": [
+          {
+            "item": "coffee-beans"
+          }
+        ]
+      }
+    ],
+    "parentId": "espresso-martini"
+  },
+  {
+    "id": "margarita-negra",
+    "name": "Margarita Negra",
+    "parentId": "margarita",
+    "family": "Sour",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [
+      "sours"
+    ],
+    "baseSpirit": "tequila",
+    "profile": [
+      "sour",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/15753/margarita-negra"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "tequila",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Blanco"
+          },
+          {
+            "ingredientId": "coffee-liqueur",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "agave-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            },
+            "note": "Se ajusta según lo dulce que sea el licor de café"
+          },
+          {
+            "ingredientId": "salt",
+            "amount": 1,
+            "unit": "pinch",
+            "role": "modifier",
+            "optional": true,
+            "published": {
+              "amount": 3,
+              "unit": "drop"
+            },
+            "note": "La fuente pide tres gotas de solución salina al 20 % o una pizca de sal"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Borde de sal y rodaja de lima deshidratada",
+        "garnishItems": [
+          {
+            "item": "salt",
+            "form": "rim"
+          },
+          {
+            "item": "lime",
+            "form": "wheel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "keoke-coffee",
+    "name": "Keoke Coffee",
+    "family": "Café",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "brandy",
+    "profile": [
+      "sweet",
+      "spiced"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Se atribuye a George Bullington, dueño del restaurante Bully's North, Del Mar, California, en 1967.",
+      "year": 1967
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/17405/keoke-coffee"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "cognac",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            },
+            "note": "La fuente pide un brandy de 50 a 55 % de alcohol"
+          },
+          {
+            "ingredientId": "creme-de-cacao-dark",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            },
+            "note": "Con vainilla"
+          },
+          {
+            "ingredientId": "coffee-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "filter-coffee",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Caliente"
+          },
+          {
+            "ingredientId": "cream",
+            "amount": 30,
+            "unit": "ml",
+            "role": "texture",
+            "stage": "float",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Espesa, batida ligeramente y de preferencia tibia"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none"
+        },
+        "glass": "Copa Irish Coffee",
+        "glassId": "irish-coffee",
+        "garnish": "Canela en polvo",
+        "garnishItems": [
+          {
+            "item": "cinnamon",
+            "form": "grated"
+          }
+        ],
+        "specNote": "Se sirve caliente, en vaso precalentado."
+      }
+    ],
+    "parentId": "irish-coffee"
+  },
+  {
+    "id": "mexican-coffee",
+    "name": "Mexican Coffee",
+    "parentId": "irish-coffee",
+    "family": "Café",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "tequila",
+    "profile": [
+      "sweet"
+    ],
+    "difficulty": 2,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1302/mexican-coffee-hot"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "tequila",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Reposado"
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "filter-coffee",
+            "amount": 120,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "note": "Caliente; la fuente no da la cantidad"
+          },
+          {
+            "ingredientId": "cream",
+            "amount": 30,
+            "unit": "ml",
+            "role": "texture",
+            "stage": "float",
+            "note": "Batida ligeramente; la fuente no da la cantidad"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none"
+        },
+        "glass": "Copa Irish Coffee",
+        "glassId": "irish-coffee",
+        "garnish": "Granos de café",
+        "garnishItems": [
+          {
+            "item": "coffee-beans"
+          }
+        ],
+        "specNote": "Se sirve caliente. El café se revuelve con el tequila y el jarabe antes de poner la crema."
+      }
+    ]
+  },
+  {
+    "id": "maxims-coffee",
+    "name": "Maxim's Coffee",
+    "family": "Café",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "brandy",
+    "profile": [
+      "herbal",
+      "sweet"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1279/maxims-coffee-hot"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "cognac",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "VSOP"
+          },
+          {
+            "ingredientId": "benedictine",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "vanilla-anise-liqueur",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "filter-coffee",
+            "amount": 120,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "note": "Caliente; la fuente no da la cantidad"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none"
+        },
+        "glass": "Copa Irish Coffee",
+        "glassId": "irish-coffee",
+        "garnish": "Granos de café",
+        "garnishItems": [
+          {
+            "item": "coffee-beans"
+          }
+        ],
+        "specNote": "Se sirve caliente, en vaso precalentado, y se revuelve después de sumar el café."
+      }
+    ]
+  },
+  {
+    "id": "coffee-collins",
+    "name": "Coffee Collins",
+    "parentId": "tom-collins",
+    "family": "Collins",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "low-abv"
+    ],
+    "baseSpirit": "liqueur",
+    "profile": [
+      "highball",
+      "citrus",
+      "sparkling",
+      "low-abv"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/4915/coffee-collins"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "coffee-liqueur",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 30,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 17.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 12.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "soda",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Highball",
+        "glassId": "highball",
+        "garnish": "Rodaja de limón y cereza marrasquino",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "wheel"
+          },
+          {
+            "item": "cherry"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "the-coffee-house",
+    "name": "The Coffee House",
+    "family": "Old Fashioned",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "whiskey"
+    ],
+    "baseSpirit": "whiskey",
+    "profile": [
+      "spirit-forward",
+      "sweet"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Figura en un manual satírico de cócteles de la década de 1930, de George S. Chappell y Ridgley Hunt. Esta versión es la adaptación de Richie Boccato, Fresh Kills, Brooklyn."
+    },
+    "references": [
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/the-coffee-house/"
+      }
+    ],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rye",
+            "amount": 52.5,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 1.75,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "coffee-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 0.5,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "orange-bitters",
+            "amount": 2,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 2,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "large-cube"
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Piel larga de naranja",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hot-toddy",
+    "name": "Hot Toddy",
+    "family": "Digestivo",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "whiskey"
+    ],
+    "baseSpirit": "whiskey",
+    "profile": [
+      "citrus",
+      "spiced",
+      "sweet"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "La referencia más antigua a un toddy que cita la fuente se publicó en Inglaterra en 1741. Jerry Thomas incluyó uno de whisky en su guía de 1862."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/987/hot-toddy-hot-scotch-and-lemon"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "scotch",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Blended"
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "honey-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            },
+            "note": "Tres partes de miel por una de agua, en peso"
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "clove",
+            "amount": 3,
+            "unit": "unit",
+            "role": "modifier",
+            "published": {
+              "amount": 3,
+              "unit": "unit"
+            },
+            "note": "Secos y enteros"
+          },
+          {
+            "ingredientId": "water",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Hirviendo"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none"
+        },
+        "glass": "Copa Irish Coffee",
+        "glassId": "irish-coffee",
+        "garnish": "Rodaja de limón en el borde y rama de canela dentro del vaso",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "wheel"
+          },
+          {
+            "item": "cinnamon"
+          }
+        ],
+        "specNote": "Se sirve caliente, en vaso precalentado. El agua va hirviendo, no fría."
+      }
+    ]
+  },
+  {
+    "id": "hot-tommy",
+    "name": "Hot Tommy",
+    "parentId": "tommys-margarita",
+    "family": "Digestivo",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "tequila",
+    "profile": [
+      "citrus",
+      "sweet"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Creado por Alan Brown, Menzel's Bar, en diciembre de 2009, como guiño al Tommy's Margarita.",
+      "year": 2009
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2808/hot-tommy"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "tequila",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Reposado"
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "agave-syrup",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "water",
+            "amount": 90,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "note": "Hirviendo; la fuente no da la cantidad"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none"
+        },
+        "glass": "Copa Irish Coffee",
+        "glassId": "irish-coffee",
+        "garnish": "Piel de lima",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "peel"
+          }
+        ],
+        "specNote": "Se sirve caliente. El agua va hirviendo, no fría, y se revuelve después de sumarla, hasta disolver el agave."
+      }
+    ]
+  },
+  {
+    "id": "negus",
+    "name": "Negus",
+    "family": "Digestivo",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "low-abv"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "low-abv",
+      "sweet",
+      "spiced"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Bebida popular en los siglos XVIII y XIX, que lleva el nombre del coronel inglés Francis Negus (1670 a 1732). La fuente recoge que él la habría creado para diluir el vino."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1393/negus-hot"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "ruby-port",
+            "amount": 50,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 10,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "water",
+            "amount": 105,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 105,
+              "unit": "ml"
+            },
+            "note": "Hirviendo"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none"
+        },
+        "glass": "Copa Irish Coffee",
+        "glassId": "irish-coffee",
+        "garnish": "Nuez moscada rallada y, si se quiere, una rama de canela",
+        "garnishItems": [
+          {
+            "item": "nutmeg",
+            "form": "grated"
+          },
+          {
+            "item": "cinnamon",
+            "optional": true
+          }
+        ],
+        "specNote": "Se sirve caliente, en vaso precalentado. El agua va hirviendo, no fría."
+      }
+    ]
+  },
+  {
+    "id": "midnight-marauder",
+    "name": "Midnight Marauder",
+    "family": "Digestivo",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "mezcal",
+    "profile": [
+      "bitter",
+      "herbal"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de Joaquín Simó, Pouring Ribbons, Nueva York, 2018.",
+      "year": 2018
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/5405/midnight-marauder"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "mezcal",
+            "amount": 25,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 25,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lillet-blanc",
+            "amount": 25,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 25,
+              "unit": "ml"
+            },
+            "note": "La fuente pide una quinquina blanca"
+          },
+          {
+            "ingredientId": "cynar",
+            "amount": 25,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 25,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cocoa-bitters",
+            "amount": 1,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            },
+            "note": "La fuente pide amargo de mole, con cacao y especias"
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa Nick & Nora",
+        "glassId": "nick-and-nora",
+        "garnish": "Sin garnish",
+        "garnishItems": []
+      }
+    ]
+  },
+  {
+    "id": "pied-a-terre",
+    "name": "Pied-à-terre",
+    "family": "Digestivo",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "brandy",
+    "profile": [
+      "herbal",
+      "sweet"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de J. E. Clapham, Clapham Cocktails, 2021.",
+      "year": 2021
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/7704/pied-a-terre"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "cognac",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "VSOP"
+          },
+          {
+            "ingredientId": "german-amaro",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lillet-blanc",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "peychauds",
+            "amount": 1,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Anís estrellado en la superficie",
+        "garnishItems": [
+          {
+            "item": "star-anise"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ce-soir",
+    "name": "Ce Soir",
+    "family": "Digestivo",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "brandy",
+    "profile": [
+      "spirit-forward",
+      "herbal",
+      "bitter"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de Nicole Lebedevitch, The Hawthorne, Boston, 2010.",
+      "year": 2010
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/4858/ce-soir-this-evening"
+      }
+    ],
+    "omitted": [
+      {
+        "text": "agua fría",
+        "amount": 10,
+        "unit": "ml"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "cognac",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "VSOP"
+          },
+          {
+            "ingredientId": "cynar",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "yellow-chartreuse",
+            "amount": 12.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 12.5,
+              "unit": "ml"
+            },
+            "note": "La fuente admite génépy en su lugar"
+          },
+          {
+            "ingredientId": "orange-bitters",
+            "amount": 1,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 1,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            }
+          },
+          {
+            "ingredientId": "salt",
+            "amount": 1,
+            "unit": "pinch",
+            "role": "modifier",
+            "optional": true,
+            "published": {
+              "amount": 2,
+              "unit": "drop"
+            },
+            "note": "La fuente pide dos gotas de solución salina al 20 % o una pizca de sal"
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón exprimida y descartada",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          }
+        ],
+        "specNote": "Con hielo muy frío y seco, suma 10 ml de agua fría."
+      }
+    ]
+  },
+  {
+    "id": "midnight-stinger",
+    "name": "Midnight Stinger",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "whiskey",
+      "sours"
+    ],
+    "baseSpirit": "whiskey",
+    "profile": [
+      "sour",
+      "bitter",
+      "herbal"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de Sam Ross, Attaboy, Nueva York. La original lleva limón y jarabe 1:1 en partes iguales."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/4573/midnight-stinger"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "bourbon",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "fernet",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 17.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 12.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "crushed"
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Ramillete de menta",
+        "garnishItems": [
+          {
+            "item": "mint",
+            "form": "sprig"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wardays-cocktail",
+    "name": "Warday's Cocktail",
+    "family": "Manhattan",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "brandy",
+    "profile": [
+      "spirit-forward",
+      "herbal",
+      "fruity"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Figura en el libro de cócteles del Savoy, de Harry Craddock, 1930.",
+      "year": 1930
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/9077/wardays-cocktail"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "apple-brandy",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Calvados u otro brandy de manzana"
+          },
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "sweet-vermouth",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "green-chartreuse",
+            "amount": 5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 5,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón (o de naranja) exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "death-taxes",
+    "name": "Death & Taxes",
+    "family": "Manhattan",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "whiskey"
+    ],
+    "baseSpirit": "whiskey",
+    "profile": [
+      "spirit-forward",
+      "herbal",
+      "bitter"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de Michael Madrusan, Milk & Honey, Nueva York, 2011. Se hizo conocida en su bar The Everleigh, Melbourne.",
+      "year": 2011
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/11108/death-and-taxes"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "scotch",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Blended"
+          },
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "vermouth-amaro",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "benedictine",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange-bitters",
+            "amount": 2,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 2,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa Nick & Nora",
+        "glassId": "nick-and-nora",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vancouver",
+    "name": "Vancouver",
+    "family": "Martini",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "martini-specs",
+      "gin"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "spirit-forward",
+      "herbal"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de un libro de cócteles publicado en Vancouver en 1925, que lleva solo vermut seco.",
+      "year": 1925
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2759/vancouver"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 50,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "benedictine",
+            "amount": 20,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "dry-vermouth",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "sweet-vermouth",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange-bitters",
+            "amount": 1,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja exprimida sobre el trago; cereza opcional",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          },
+          {
+            "item": "cherry",
+            "optional": true
+          }
+        ],
+        "specNote": "La fuente reparte el vermut en mitades de seco y rojo, a medio camino entre la receta de 1925 y la versión con vermut rojo que se difundió después."
+      }
+    ]
+  }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "id": "strawberry",
+    "name": "Frutilla",
+    "category": "fresh",
+    "abv": 0,
+    "aliases": ["fresa", "strawberry"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "demerara-syrup",
+    "name": "Jarabe de azúcar demerara",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": ["jarabe demerara", "demerara syrup"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "blue-curacao",
+    "name": "Curaçao azul",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 21,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "balanceClass": "sweet-liqueur",
+    "aliases": ["blue curaçao", "blue curacao", "licor de naranja azul"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "pear-eau-de-vie",
+    "name": "Aguardiente de pera",
+    "category": "spirit",
+    "spiritFamily": "brandy",
+    "abv": 40,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "aliases": ["poire williams", "eau-de-vie de pera", "pear eau de vie"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  }
+]

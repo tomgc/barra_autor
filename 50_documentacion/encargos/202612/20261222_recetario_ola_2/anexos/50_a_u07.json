@@ -1,0 +1,1949 @@
+[
+  {
+    "id": "harvey-wallbanger",
+    "name": "Harvey Wallbanger",
+    "parentId": "screwdriver",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "highballs"
+    ],
+    "baseSpirit": "vodka",
+    "profile": [
+      "highball",
+      "fruity",
+      "sweet"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Su origen se discute. Robert Simonson cita un artículo de prensa de 1977 que lo atribuye a Donato «Duke» Antone."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/936/harvey-wallbanger"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "vodka",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange",
+            "amount": 67.5,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 67.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "orange-bitters",
+            "amount": 2,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 2,
+              "unit": "dash"
+            }
+          },
+          {
+            "ingredientId": "vanilla-anise-liqueur",
+            "amount": 12.5,
+            "unit": "ml",
+            "role": "modifier",
+            "stage": "float",
+            "published": {
+              "amount": 12.5,
+              "unit": "ml"
+            },
+            "note": "La fuente pide Galliano L'Autentico"
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Highball",
+        "glassId": "highball",
+        "garnish": "Rodaja de naranja",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "wheel"
+          }
+        ],
+        "specNote": "Se revuelve poco tiempo y no se agita. El jarabe y el amargo son un agregado de la fuente: la versión tradicional no los lleva."
+      }
+    ]
+  },
+  {
+    "id": "bernice",
+    "name": "Bernice",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "sours"
+    ],
+    "baseSpirit": "vodka",
+    "profile": [
+      "sour",
+      "citrus",
+      "herbal"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Creado por C. S. Berner. Ganó en 1950 el concurso de la U.K.B.G. de la costa oeste de Estados Unidos y se publicó en su guía de 1953.",
+      "year": 1950
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2901/bernice"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "vodka",
+            "amount": 50,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "vanilla-anise-liqueur",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            },
+            "note": "La fuente pide Galliano L'Autentico"
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 10,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "absinthe",
+            "amount": 1,
+            "unit": "dash",
+            "role": "modifier",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Hoja de menta en el borde o punta de una ramita sobre el trago",
+        "garnishItems": [
+          {
+            "item": "mint",
+            "form": "leaf"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "greyhounds-tooth",
+    "name": "Greyhound's Tooth",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "sours"
+    ],
+    "baseSpirit": "vodka",
+    "profile": [
+      "sour",
+      "citrus",
+      "herbal"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Creado en 2010 por Brandon Clements, San Francisco, Estados Unidos.",
+      "year": 2010
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2803/greyhounds-tooth"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "benedictine",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "vodka",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "grapefruit",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            },
+            "note": "Pomelo rosado"
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "grapefruit-bitters",
+            "amount": 8,
+            "unit": "drop",
+            "role": "bitters",
+            "published": {
+              "amount": 8,
+              "unit": "drop"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Twist de piel de limón, exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "courtside",
+    "name": "Courtside",
+    "family": "Collins",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "verano"
+    ],
+    "baseSpirit": "vodka",
+    "profile": [
+      "highball",
+      "fruity",
+      "sparkling"
+    ],
+    "difficulty": 2,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/4198/courtside"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "strawberry",
+            "amount": 1,
+            "unit": "unit",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 1,
+              "unit": "unit"
+            },
+            "note": "Pequeña, madura y sin hojas"
+          },
+          {
+            "ingredientId": "raspberry",
+            "amount": 3,
+            "unit": "unit",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 3,
+              "unit": "unit"
+            }
+          },
+          {
+            "ingredientId": "vodka",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "st-germain",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "apple-juice",
+            "amount": 45,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Turbio y sin azúcar"
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 10,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "soda",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "note": "La fuente no da la cantidad: se completa el vaso"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Frutos rojos y ramitas de menta",
+        "garnishItems": [
+          {
+            "item": "berries"
+          },
+          {
+            "item": "mint",
+            "form": "sprig"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gypsy-queen",
+    "name": "Gypsy Queen",
+    "family": "Martini",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "martini-specs"
+    ],
+    "baseSpirit": "vodka",
+    "profile": [
+      "spirit-forward",
+      "herbal"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "La referencia más antigua que se conoce es un folleto de 1938 del Russian Tea Room de Nueva York, hallado por David Wondrich.",
+      "year": 1938
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2804/gypsy-queen"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "vodka",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "benedictine",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 1,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa Nick & Nora",
+        "glassId": "nick-and-nora",
+        "garnish": "Twist de piel de naranja, exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "balalaika",
+    "name": "Balalaika",
+    "family": "Daisy",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "sours"
+    ],
+    "baseSpirit": "vodka",
+    "profile": [
+      "sour",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta del libro de Stanley M. Jones, Jones' Complete Barguide, de 1977.",
+      "year": 1977
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/149/balalaika"
+      }
+    ],
+    "omitted": [
+      {
+        "text": "agua fría (opcional)",
+        "amount": 10,
+        "unit": "ml"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "cointreau",
+            "amount": 35,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 35,
+              "unit": "ml"
+            },
+            "note": "Triple sec de 40 % de alcohol"
+          },
+          {
+            "ingredientId": "vodka",
+            "amount": 25,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 25,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa Martini",
+        "glassId": "martini",
+        "garnish": "Twist de piel de naranja, exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ],
+        "specNote": "La fuente suma, como opción, 10 ml de agua fría antes de agitar."
+      }
+    ],
+    "parentId": "sidecar"
+  },
+  {
+    "id": "caipirovska",
+    "name": "Caipirovska",
+    "parentId": "caipirinha",
+    "family": "Sour",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [
+      "sours",
+      "verano"
+    ],
+    "baseSpirit": "vodka",
+    "profile": [
+      "sour",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Caipirinha con vodka en lugar de cachaça. También se la conoce como Caipiroska o Caipivodka."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/356/caipirovska"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "lime",
+            "amount": 0.75,
+            "unit": "unit",
+            "role": "acid",
+            "stage": "muddle",
+            "published": {
+              "amount": 0.75,
+              "unit": "unit"
+            },
+            "note": "Tres cuartos de lima fresca en gajos picados"
+          },
+          {
+            "ingredientId": "vodka",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "shake",
+        "strain": false,
+        "ice": {
+          "serve": "crushed"
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Con pajitas",
+        "garnishItems": [
+          {
+            "item": "straw"
+          }
+        ],
+        "specNote": "Se agita con hielo picado y se vierte todo en el vaso, con el hielo y la lima."
+      }
+    ]
+  },
+  {
+    "id": "dawa",
+    "name": "Dawa",
+    "parentId": "caipirinha",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "sours",
+      "verano"
+    ],
+    "baseSpirit": "vodka",
+    "profile": [
+      "sour",
+      "citrus",
+      "sweet"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Restaurante Carnivore, Nairobi, década de 1980. Está inspirado en la Caipirinha y su nombre significa medicina en suajili."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/668/dawa"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "lime",
+            "amount": 0.5,
+            "unit": "unit",
+            "role": "acid",
+            "stage": "muddle",
+            "published": {
+              "amount": 0.5,
+              "unit": "unit"
+            },
+            "note": "Media lima fresca, sin el centro y en seis trozos"
+          },
+          {
+            "ingredientId": "vodka",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "honey-syrup",
+            "amount": 1,
+            "unit": "barspoon",
+            "role": "sweetener",
+            "published": {
+              "amount": 1,
+              "unit": "barspoon"
+            },
+            "note": "La fuente pide miel pura, disuelta en el vodka"
+          },
+          {
+            "ingredientId": "demerara-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            },
+            "note": "Dos partes de azúcar por una de agua"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "crushed"
+        },
+        "glass": "Vaso Old Fashioned doble",
+        "glassId": "old-fashioned-doble",
+        "garnish": "Palito para miel, bañado en miel y dejado en el vaso para revolver",
+        "garnishItems": [],
+        "specNote": "Con miel pura, revuelve el vodka y la miel sobre la lima hasta disolverla; después van el jarabe y el hielo picado."
+      }
+    ]
+  },
+  {
+    "id": "screwdriver",
+    "name": "Screwdriver",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "highballs"
+    ],
+    "baseSpirit": "vodka",
+    "profile": [
+      "highball",
+      "fruity",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "La leyenda lo ubica en Irán a fines de los años cuarenta, entre ingenieros petroleros de Estados Unidos. La revista Time lo menciona en octubre de 1949.",
+      "year": 1949
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1762/screwdriver-diffords-recipe"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "vodka",
+            "amount": 50,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            },
+            "note": "Del congelador"
+          },
+          {
+            "ingredientId": "orange",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Recién exprimido y frío"
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "orange-bitters",
+            "amount": 2,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 2,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Highball",
+        "glassId": "highball",
+        "garnish": "Rodaja de naranja",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "wheel"
+          }
+        ],
+        "specNote": "Se revuelve poco tiempo. Va en un highball chico, de hasta 300 ml."
+      }
+    ]
+  },
+  {
+    "id": "vodka-collins",
+    "name": "Vodka Collins",
+    "parentId": "tom-collins",
+    "family": "Collins",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "verano"
+    ],
+    "baseSpirit": "vodka",
+    "profile": [
+      "highball",
+      "fizz",
+      "citrus",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Tom Collins con vodka, también llamado Joe Collins. No se conoce su origen exacto; Ted Saucier lo publicó en Bottoms Up y lo atribuyó a Ted Majeski, de United Press International."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2050/vodka-collins"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "vodka",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 25,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 25,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "soda",
+            "amount": 50,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodaja de naranja y cereza en un palillo",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "wheel"
+          },
+          {
+            "item": "cherry",
+            "form": "skewer"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vodka-sour",
+    "name": "Vodka Sour",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "sours"
+    ],
+    "baseSpirit": "vodka",
+    "profile": [
+      "sour",
+      "citrus"
+    ],
+    "difficulty": 2,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2053/vodka-sour"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "vodka",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 30,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 3,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 3,
+              "unit": "dash"
+            }
+          },
+          {
+            "ingredientId": "salt",
+            "amount": 1,
+            "unit": "pinch",
+            "role": "modifier",
+            "optional": true,
+            "published": {
+              "amount": 2,
+              "unit": "drop"
+            },
+            "note": "La fuente pide dos gotas de solución salina (20 g de sal en 80 g de agua) o una pizca de sal"
+          },
+          {
+            "ingredientId": "egg-white",
+            "amount": 15,
+            "unit": "ml",
+            "role": "texture",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "La fuente admite un reemplazo vegano o un espumante para cócteles"
+          }
+        ],
+        "method": "shake",
+        "batch": "sour",
+        "ice": {
+          "serve": "cubes",
+          "dryShake": true,
+          "dryShakeLast": true
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Rodaja de limón y cereza en un palillo",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "wheel"
+          },
+          {
+            "item": "cherry",
+            "form": "skewer"
+          }
+        ],
+        "specNote": "Se agita primero con hielo, se cuela y se agita otra vez sin hielo, para levantar la espuma."
+      }
+    ]
+  },
+  {
+    "id": "negroski",
+    "name": "Negroski",
+    "parentId": "negroni",
+    "family": "Negroni",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [
+      "negroni-variations"
+    ],
+    "baseSpirit": "vodka",
+    "profile": [
+      "spirit-forward",
+      "bitter"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Negroni con vodka en lugar de gin. La misma mezcla se conoce también como Milano."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2517/negroski"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "vodka",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "sweet-vermouth",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "campari",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Rodaja de naranja",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "wheel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "godmother",
+    "name": "Godmother",
+    "parentId": "godfather",
+    "family": "Digestivo",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "vodka",
+    "profile": [
+      "spirit-forward",
+      "sweet"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Versión con vodka del Godfather. Aparece en Brian's Booze Guide, de Brian F. Rea, en 1976.",
+      "year": 1976
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/9219/godmother"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "vodka",
+            "amount": 50,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "amaretto",
+            "amount": 25,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 25,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Twist de piel de naranja, exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "blue-lagoon",
+    "name": "Blue Lagoon",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "verano"
+    ],
+    "baseSpirit": "vodka",
+    "profile": [
+      "highball",
+      "citrus",
+      "sweet",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "La versión licuada se atribuye a Andy MacElhone, del Harry's New York Bar de París, en los años sesenta o en 1972. De esta, armada en el vaso, no se conoce el autor."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/264/blue-lagoon"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "vodka",
+            "amount": 40,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 40,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "blue-curacao",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 20,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon-lime-soda",
+            "amount": 75,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 75,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodaja de naranja y cereza",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "wheel"
+          },
+          {
+            "item": "cherry"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bay-breeze",
+    "name": "Bay Breeze",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "verano"
+    ],
+    "baseSpirit": "vodka",
+    "profile": [
+      "highball",
+      "fruity",
+      "sweet"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/183/bay-breeze"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "vodka",
+            "amount": 50,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cranberry-juice",
+            "amount": 80,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 80,
+              "unit": "ml"
+            },
+            "note": "Endulzado"
+          },
+          {
+            "ingredientId": "pineapple",
+            "amount": 35,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 35,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Gajo de piña en el borde",
+        "garnishItems": [
+          {
+            "item": "pineapple",
+            "form": "wedge"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cape-codder",
+    "name": "Cape Codder",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "verano"
+    ],
+    "baseSpirit": "vodka",
+    "profile": [
+      "highball",
+      "fruity",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Lleva el nombre de Cape Cod, en la costa de Massachusetts. Sin lima se llama Cape Cod y con jugo de naranja, Madras."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/368/cape-codder"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "vodka",
+            "amount": 50,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            },
+            "note": "Del congelador"
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cranberry-juice",
+            "amount": 105,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 105,
+              "unit": "ml"
+            },
+            "note": "Endulzado y frío"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Gajo de lima",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "wedge"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "flame-of-love-martini",
+    "name": "Flame Of Love Martini",
+    "family": "Martini",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "martini-specs"
+    ],
+    "baseSpirit": "vodka",
+    "profile": [
+      "spirit-forward",
+      "ultra-dry",
+      "citrus"
+    ],
+    "difficulty": 3,
+    "origin": {
+      "text": "Creado por Pepe Ruiz en el restaurante Chasen's, de Hollywood, para Dean Martin."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2410/flame-of-love-martini"
+      }
+    ],
+    "omitted": [
+      {
+        "text": "piel de naranja",
+        "amount": 3,
+        "unit": "unit"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "fino-sherry",
+            "amount": 5,
+            "unit": "ml",
+            "role": "modifier",
+            "stage": "rinse",
+            "published": {
+              "amount": 5,
+              "unit": "ml"
+            },
+            "note": "Se descarta el exceso"
+          },
+          {
+            "ingredientId": "vodka",
+            "amount": 75,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 75,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa Martini",
+        "glassId": "martini",
+        "garnish": "Twist de piel de naranja flameada, exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ],
+        "specNote": "Antes de servir, flamea piel de naranja sobre la copa enjuagada con jerez, para que el aceite cubra el interior. La fuente cuenta tres trozos de piel en total."
+      }
+    ],
+    "parentId": "vodka-martini"
+  },
+  {
+    "id": "basil-grande",
+    "name": "Basil Grande",
+    "family": "Martini",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "vodka",
+    "profile": [
+      "fruity",
+      "sweet",
+      "herbal"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Creado en 2001 por Jamie Wilkinson, Living Room, Mánchester, Inglaterra.",
+      "year": 2001
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/179/basil-grande"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "strawberry",
+            "amount": 4,
+            "unit": "unit",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 4,
+              "unit": "unit"
+            },
+            "note": "Pequeñas, maduras y sin hojas"
+          },
+          {
+            "ingredientId": "basil",
+            "amount": 4,
+            "unit": "leaf",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 4,
+              "unit": "leaf"
+            }
+          },
+          {
+            "ingredientId": "vodka",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "raspberry-liqueur",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            },
+            "note": "La fuente pide licor de frambuesa negra"
+          },
+          {
+            "ingredientId": "orange-cognac-liqueur",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cranberry-juice",
+            "amount": 45,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Endulzado"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa Martini",
+        "glassId": "martini",
+        "garnish": "Pimienta negra recién molida",
+        "garnishItems": [
+          {
+            "item": "black-pepper"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pernelle",
+    "name": "Pernelle",
+    "family": "Collins",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "verano"
+    ],
+    "baseSpirit": "vodka",
+    "profile": [
+      "highball",
+      "citrus",
+      "herbal",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Creado en 2007 por Colin Asare-Appiah, Londres. Lleva el nombre de la esposa del alquimista Nicolas Flamel.",
+      "year": 2007
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2543/pernelle"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "vodka",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "st-germain",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "pear-eau-de-vie",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 30,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "soda",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "note": "La fuente no da la cantidad: se completa el vaso"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "crushed"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Twist de piel de limón, exprimida sobre el trago, y ramita de romero",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bucket-list",
+    "name": "Bucket List",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "sours"
+    ],
+    "baseSpirit": "vodka",
+    "profile": [
+      "sour",
+      "herbal",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/4891/bucket-list"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "vodka",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "genepy",
+            "amount": 20,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "honey-syrup",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "Tres partes de miel por una de agua, en peso"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Ramita de romero",
+        "garnishItems": []
+      }
+    ]
+  },
+  {
+    "id": "apple-martini",
+    "name": "Apple Martini",
+    "family": "Martini",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "martini-specs"
+    ],
+    "baseSpirit": "vodka",
+    "profile": [
+      "spirit-forward",
+      "fruity"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Versión de Simon Difford, de 2004, con jugo de manzana en lugar de licor.",
+      "year": 2004
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/81/apple-martini-simple"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "vodka",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "apple-juice",
+            "amount": 45,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Turbio y sin azúcar"
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa Martini",
+        "glassId": "martini",
+        "garnish": "Cereza marrasquino dentro de la copa",
+        "garnishItems": [
+          {
+            "item": "cherry"
+          }
+        ]
+      }
+    ]
+  }
+]

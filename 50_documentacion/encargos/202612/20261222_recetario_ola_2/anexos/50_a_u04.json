@@ -1,0 +1,2572 @@
+[
+  {
+    "id": "jet-pilot",
+    "name": "Jet Pilot",
+    "parentId": "test-pilot",
+    "family": "Tiki",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "spirit-forward",
+      "spiced",
+      "citrus"
+    ],
+    "difficulty": 3,
+    "origin": {
+      "text": "Creado hacia 1958 en el restaurante Luau de Steven Crane, en Hollywood. Variación del Test Pilot de Donn Beach, con jugo de pomelo y jarabe de canela.",
+      "year": 1958
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/4963/jet-pilot"
+      }
+    ],
+    "omitted": [
+      {
+        "text": "goma xantana (opcional)",
+        "amount": 0.25,
+        "unit": "barspoon"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum-jamaican",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "De alambique, añejo de 4 a 6 años y de alta graduación"
+          },
+          {
+            "ingredientId": "rum",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            },
+            "note": "Ron añejo ligero de alta graduación, de 2 a 5 años"
+          },
+          {
+            "ingredientId": "rum",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            },
+            "note": "Ron dorado ligero, de 1 a 3 años"
+          },
+          {
+            "ingredientId": "falernum",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cinnamon-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "grapefruit",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "Pomelo rosado"
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "absinthe",
+            "amount": 2,
+            "unit": "dash",
+            "role": "modifier",
+            "published": {
+              "amount": 2,
+              "unit": "dash"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 1,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "blend",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Old Fashioned doble",
+        "glassId": "old-fashioned-doble",
+        "garnish": "Cereza marrasquino en brocheta, con pajita",
+        "garnishItems": [
+          {
+            "item": "cherry",
+            "form": "skewer"
+          },
+          {
+            "item": "straw"
+          }
+        ],
+        "specNote": "Se licúa con una pala de 7 oz de hielo picado y se vierte sin colar. La goma xantana, que da textura, es opcional y aquí no se incluye."
+      }
+    ]
+  },
+  {
+    "id": "test-pilot",
+    "name": "Test Pilot",
+    "family": "Tiki",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "spirit-forward",
+      "spiced",
+      "citrus"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Creado por Donn Beach hacia 1941. La receta está adaptada de la guía de Trader Vic de 1972.",
+      "year": 1941
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1940/test-pilot"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum-jamaican",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "rum",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            },
+            "note": "Ron blanco ligero, filtrado, de 1 a 4 años"
+          },
+          {
+            "ingredientId": "cointreau",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "falernum",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Piel de lima exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nui-nui",
+    "name": "Nui Nui",
+    "family": "Tiki",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "spiced",
+      "citrus"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Adaptado de una receta de Donn Beach de los años treinta, de su restaurante Don the Beachcomber."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/4884/nui-nui"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Ron dorado ligero, de 1 a 3 años"
+          },
+          {
+            "ingredientId": "allspice-dram",
+            "amount": 5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange",
+            "amount": 15,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cinnamon-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "vanilla-syrup",
+            "amount": 5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 1,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "blend",
+        "ice": {
+          "serve": "crushed"
+        },
+        "glass": "Vaso tiki",
+        "glassId": "tiki",
+        "garnish": "Piel de naranja larga y gruesa, que cuelgue del borde",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ],
+        "specNote": "Se licúa con 6 oz de hielo picado. La piel se acomoda en el vaso antes de servir y al final se completa con más hielo picado. También sirve un vaso Collins."
+      }
+    ]
+  },
+  {
+    "id": "ancient-mariner",
+    "name": "Ancient Mariner",
+    "family": "Tiki",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "spiced",
+      "citrus"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Jeff Berry, Los Ángeles, 1994. Fue un intento temprano de recrear el sabor de un trago de Trader Vic's; se publicó en su libro Grog Log, de 1998.",
+      "year": 1994
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/4853/ancient-mariner"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Ron caribeño de mezcla, añejo de 6 a 10 años"
+          },
+          {
+            "ingredientId": "rum",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Ron oscuro o negro"
+          },
+          {
+            "ingredientId": "allspice-dram",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "grapefruit",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "Pomelo rosado"
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "crushed"
+        },
+        "glass": "Vaso Old Fashioned doble",
+        "glassId": "old-fashioned-doble",
+        "garnish": "Cuña de lima y ramillete de menta",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "wedge"
+          },
+          {
+            "item": "mint",
+            "form": "sprig"
+          }
+        ],
+        "specNote": "La versión original de Berry lleva ron demerara, ron jamaicano oscuro y pomelo blanco."
+      }
+    ]
+  },
+  {
+    "id": "rum-runner",
+    "name": "Rum Runner",
+    "family": "Tiki",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "fruity",
+      "sweet",
+      "citrus"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Lo reclama el Holiday Isle Tiki Bar de Islamorada, en los cayos de Florida. Se cuenta que su encargado, conocido como Tiki John, lo creó para gastar licores sobrantes, pero la fuente considera débil la evidencia."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1715/rum-runner"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum-jamaican",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "rum",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Ron dorado ligero, de 1 a 3 años"
+          },
+          {
+            "ingredientId": "banana-liqueur",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "blackberry-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "pineapple",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 30,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "grenadine",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "crushed"
+        },
+        "glass": "Copa Hurricane",
+        "glassId": "hurricane",
+        "garnish": "Cuña de piña y cereza marrasquino",
+        "garnishItems": [
+          {
+            "item": "pineapple",
+            "form": "wedge"
+          },
+          {
+            "item": "cherry"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "blue-hawaii",
+    "name": "Blue Hawaii",
+    "family": "Tiki",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "fruity",
+      "citrus"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Harry K. Yee, hotel Hawaiian Village, Waikiki, 1957. Fue un encargo de una marca de licores para promover su curaçao azul. El nombre viene de una canción de una película de Bing Crosby de 1937.",
+      "year": 1957
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2309/blue-hawaii"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            },
+            "note": "Ron blanco ligero, filtrado, de 1 a 4 años"
+          },
+          {
+            "ingredientId": "vodka",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "blue-curacao",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "pineapple",
+            "amount": 90,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 90,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 10,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 10,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 10,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "crushed"
+        },
+        "glass": "Copa Hurricane",
+        "glassId": "hurricane",
+        "garnish": "Cuña de piña y cereza marrasquino en una sombrilla de papel, con pajita",
+        "garnishItems": [
+          {
+            "item": "pineapple",
+            "form": "wedge"
+          },
+          {
+            "item": "cherry"
+          },
+          {
+            "item": "umbrella"
+          },
+          {
+            "item": "straw"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "doctor-funk",
+    "name": "Doctor Funk",
+    "family": "Tiki",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "spirit-forward",
+      "citrus",
+      "herbal"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Donn Beach, Don the Beachcomber, Palm Springs, comienzos de los años cincuenta. Adapta una limonada medicinal con absenta que el médico alemán Bernard Funk recetaba en Samoa."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/657/doctor-funk"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 70,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 70,
+              "unit": "ml"
+            },
+            "note": "Ron oscuro o negro"
+          },
+          {
+            "ingredientId": "absinthe",
+            "amount": 5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "grenadine",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "crushed"
+        },
+        "glass": "Vaso Old Fashioned doble",
+        "glassId": "old-fashioned-doble",
+        "garnish": "Cuña de lima, con pajita",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "wedge"
+          },
+          {
+            "item": "straw"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scorpion",
+    "name": "Scorpion",
+    "family": "Tiki",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "citrus",
+      "fruity"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Victor Bergeron, Trader Vic, hacia los años cincuenta. Adaptado de la edición de 1972 de su guía."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1756/scorpion"
+      }
+    ],
+    "omitted": [
+      {
+        "text": "goma xantana (opcional)",
+        "amount": 0.25,
+        "unit": "barspoon"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Ron dorado ligero, de 1 a 3 años"
+          },
+          {
+            "ingredientId": "cognac",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            },
+            "note": "V.S.O.P."
+          },
+          {
+            "ingredientId": "orange",
+            "amount": 50,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 30,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orgeat",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "La fuente pide orgeat 2:1"
+          }
+        ],
+        "method": "blend",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Old Fashioned doble",
+        "glassId": "old-fashioned-doble",
+        "garnish": "Rodaja de naranja, ramillete de menta y, si hay, una flor comestible blanca, con pajita",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "wheel"
+          },
+          {
+            "item": "mint",
+            "form": "sprig"
+          },
+          {
+            "item": "flower"
+          },
+          {
+            "item": "straw"
+          }
+        ],
+        "specNote": "Se licúa con media pala de 7 oz de hielo picado y se vierte sin colar. La goma xantana, que da textura, es opcional y aquí no se incluye."
+      }
+    ]
+  },
+  {
+    "id": "royal-hawaiian",
+    "name": "Royal Hawaiian",
+    "family": "Tiki",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "gin",
+      "verano"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "fruity",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Hotel Moana, Waikiki, 1948. Se publicó por primera vez en Bottoms Up, de Ted Saucier, en 1951. Al parecer, después fue el trago emblema del hotel Princess Kaiulani.",
+      "year": 1948
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/20191/royal-hawaiian"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "pineapple",
+            "amount": 30,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orgeat",
+            "amount": 12.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 12.5,
+              "unit": "ml"
+            },
+            "note": "La fuente pide orgeat 2:1"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Cuña de piña y cereza marrasquino en brocheta",
+        "garnishItems": [
+          {
+            "item": "pineapple",
+            "form": "wedge"
+          },
+          {
+            "item": "cherry",
+            "form": "skewer"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aku-aku",
+    "name": "Aku Aku",
+    "family": "Tiki",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "fruity",
+      "herbal",
+      "citrus"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Adaptado de la edición de 1972 de Trader Vic's Bartender's Guide, de Victor Bergeron.",
+      "year": 1972
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/513/aku-aku"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Ron blanco ligero, filtrado, de 1 a 4 años"
+          },
+          {
+            "ingredientId": "peach-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "La fuente pide peach schnapps"
+          },
+          {
+            "ingredientId": "pineapple",
+            "amount": 45,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "mint",
+            "amount": 10,
+            "unit": "leaf",
+            "role": "modifier",
+            "published": {
+              "amount": 10,
+              "unit": "leaf"
+            }
+          }
+        ],
+        "method": "blend",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Cuña de piña en brocheta, cereza marrasquino y ramillete de menta",
+        "garnishItems": [
+          {
+            "item": "pineapple",
+            "form": "wedge"
+          },
+          {
+            "item": "cherry",
+            "form": "skewer"
+          },
+          {
+            "item": "mint",
+            "form": "sprig"
+          }
+        ],
+        "specNote": "Se licúa con 4 oz de hielo picado y se cuela fino a la copa, ayudando con una cuchara para que pase por el colador."
+      }
+    ]
+  },
+  {
+    "id": "halekulani",
+    "name": "Halekulani",
+    "family": "Tiki",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "whiskey",
+      "verano"
+    ],
+    "baseSpirit": "whiskey",
+    "profile": [
+      "fruity",
+      "citrus"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Adaptado de una receta del libro Tiki: Modern Tropical Cocktails, de Shannon Mustipher, 2019."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/11559/halekulani"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rye",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "De 50 % de alcohol"
+          },
+          {
+            "ingredientId": "demerara-syrup",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "Proporción 2:1"
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange",
+            "amount": 15,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "pineapple",
+            "amount": 15,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "grenadine",
+            "amount": 5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 1,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Cereza marrasquino en brocheta y cuña de piña en el borde",
+        "garnishItems": [
+          {
+            "item": "cherry",
+            "form": "skewer"
+          },
+          {
+            "item": "pineapple",
+            "form": "wedge"
+          }
+        ],
+        "specNote": "La versión original lleva bourbon de alta graduación; la fuente prefiere rye por su perfil especiado."
+      }
+    ]
+  },
+  {
+    "id": "pago-pago",
+    "name": "Pago Pago",
+    "family": "Tiki",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "fruity",
+      "herbal",
+      "citrus"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Adaptado de la segunda edición de The How and When, de Hyman Gale y Gerald F. Marco, 1940.",
+      "year": 1940
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1453/pago-pago"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "pineapple-chunks",
+            "amount": 3,
+            "unit": "wedge",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 3,
+              "unit": "wedge"
+            },
+            "note": "Piña fresca"
+          },
+          {
+            "ingredientId": "rum",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Ron caribeño de mezcla, añejo de 6 a 10 años"
+          },
+          {
+            "ingredientId": "green-chartreuse",
+            "amount": 10,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "creme-de-cacao-white",
+            "amount": 10,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "pineapple",
+            "amount": 10,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Cuña de piña en el borde",
+        "garnishItems": [
+          {
+            "item": "pineapple",
+            "form": "wedge"
+          }
+        ],
+        "specNote": "Se cuela fino para retener la pulpa. La fuente también admite una flor comestible como garnish."
+      }
+    ]
+  },
+  {
+    "id": "honi-honi",
+    "name": "Honi Honi",
+    "family": "Tiki",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "whiskey",
+      "verano"
+    ],
+    "baseSpirit": "whiskey",
+    "profile": [
+      "citrus",
+      "spirit-forward"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de la edición de 1972 de Trader Vic's Bartender's Guide, de Victor Bergeron. Según la fuente, el nombre significa «beso beso».",
+      "year": 1972
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2446/honi-honi"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "bourbon",
+            "amount": 50,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cointreau",
+            "amount": 10,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orgeat",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            },
+            "note": "La fuente pide orgeat 2:1"
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "crushed"
+        },
+        "glass": "Vaso Old Fashioned doble",
+        "glassId": "old-fashioned-doble",
+        "garnish": "Cuña de piña, cereza marrasquino y ramillete de menta",
+        "garnishItems": [
+          {
+            "item": "pineapple",
+            "form": "wedge"
+          },
+          {
+            "item": "cherry"
+          },
+          {
+            "item": "mint",
+            "form": "sprig"
+          }
+        ]
+      }
+    ],
+    "parentId": "mai-tai"
+  },
+  {
+    "id": "mr-bali-hai",
+    "name": "Mr. Bali Hai",
+    "family": "Tiki",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "fruity",
+      "citrus"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Trago emblema del restaurante Bali Hai de Shelter Island, San Diego, abierto en 1955. Lleva el nombre de la estatua de madera de la entrada. Basado en la versión de Jeff Berry de 2010."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/6568/mr-bali-hai"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum-jamaican",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "rum",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Ron blanco ligero, filtrado, de 1 a 4 años"
+          },
+          {
+            "ingredientId": "coffee-liqueur",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            },
+            "note": "La fuente pide un licor de café espresso"
+          },
+          {
+            "ingredientId": "pineapple",
+            "amount": 45,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 30,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 10,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "crushed"
+        },
+        "glass": "Vaso tiki",
+        "glassId": "tiki",
+        "garnish": "Cuña de piña, ramillete de menta y 3 granos de café",
+        "garnishItems": [
+          {
+            "item": "pineapple",
+            "form": "wedge"
+          },
+          {
+            "item": "mint",
+            "form": "sprig"
+          },
+          {
+            "item": "coffee-beans"
+          }
+        ],
+        "specNote": "También sirve un vaso Collins."
+      }
+    ]
+  },
+  {
+    "id": "rum-barrel",
+    "name": "Rum Barrel",
+    "family": "Tiki",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "spirit-forward",
+      "spiced",
+      "fruity"
+    ],
+    "difficulty": 3,
+    "origin": {
+      "text": "Adaptado de un trago de Donn Beach, de su bar de Hollywood."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2287/rum-barrel-by-donn-beach"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Ron blanco ligero, filtrado, de 1 a 4 años"
+          },
+          {
+            "ingredientId": "rum-jamaican",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "De alambique, añejo de 4 a 6 años y de alta graduación"
+          },
+          {
+            "ingredientId": "orange",
+            "amount": 30,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "pineapple",
+            "amount": 30,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "grapefruit",
+            "amount": 30,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Pomelo rosado"
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "honey-syrup",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "La línea de la fuente no indica la proporción"
+          },
+          {
+            "ingredientId": "grenadine",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "allspice-dram",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "falernum",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "absinthe",
+            "amount": 5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 1,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "blend",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Vaso tiki",
+        "glassId": "tiki",
+        "garnish": "Cuña de piña, cereza marrasquino y ramita de menta, con pajitas",
+        "garnishItems": [
+          {
+            "item": "pineapple",
+            "form": "wedge"
+          },
+          {
+            "item": "cherry"
+          },
+          {
+            "item": "mint",
+            "form": "sprig"
+          },
+          {
+            "item": "straw"
+          }
+        ],
+        "specNote": "Se licúa con una pala de 7 oz de hielo picado y se sirve en una taza con forma de barril o en un vaso de pinta. Es un trago grande: lleva 120 ml de ron."
+      }
+    ]
+  },
+  {
+    "id": "kamaniwanalaya",
+    "name": "Kamaniwanalaya",
+    "family": "Tiki",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "fruity",
+      "sweet",
+      "sparkling"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "De origen desconocido. Adaptado de la receta que Mark Torre publicó en The Bartender's Cherry, en 1987."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1088/kamaniwanalaya"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Ron blanco ligero, filtrado, de 1 a 4 años"
+          },
+          {
+            "ingredientId": "amaretto",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "navy-rum",
+            "amount": 15,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "Idealmente de unos 55 % de alcohol"
+          },
+          {
+            "ingredientId": "rum-jamaican",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            },
+            "note": "Blanco, sin añejar y de alta graduación"
+          },
+          {
+            "ingredientId": "pineapple",
+            "amount": 90,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 90,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "sparkling-wine",
+            "amount": 30,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Prosecco extra dry"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Cuña de piña, cereza marrasquino y ramillete de menta, con pajita",
+        "garnishItems": [
+          {
+            "item": "pineapple",
+            "form": "wedge"
+          },
+          {
+            "item": "cherry"
+          },
+          {
+            "item": "mint",
+            "form": "sprig"
+          },
+          {
+            "item": "straw"
+          }
+        ],
+        "specNote": "Después de colar sobre el hielo se agrega hielo picado, y el espumante va al final. También sirve una taza tiki."
+      }
+    ]
+  },
+  {
+    "id": "yellow-bird",
+    "name": "Yellow Bird",
+    "family": "Tiki",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "fruity",
+      "sweet"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "De autor desconocido. El nombre vendría de su color o de la melodía haitiana Choucoune, conocida en inglés como Yellow Bird; algunos sitúan su origen en el Shell Bar del Hawaiian Village."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2113/yellow-bird"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 20,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            },
+            "note": "Ron dorado ligero, de 1 a 3 años"
+          },
+          {
+            "ingredientId": "rum",
+            "amount": 20,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            },
+            "note": "Ron blanco ligero, filtrado, de 1 a 4 años"
+          },
+          {
+            "ingredientId": "banana-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "vanilla-anise-liqueur",
+            "amount": 10,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange",
+            "amount": 45,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "pineapple",
+            "amount": 25,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 25,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 5,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Cuña de piña en brocheta, cereza marrasquino y media rodaja de naranja",
+        "garnishItems": [
+          {
+            "item": "pineapple",
+            "form": "wedge"
+          },
+          {
+            "item": "cherry",
+            "form": "skewer"
+          },
+          {
+            "item": "orange",
+            "form": "half-wheel"
+          }
+        ],
+        "specNote": "La fuente cuela al vaso frío y no menciona hielo de servicio."
+      }
+    ]
+  },
+  {
+    "id": "menehune-juice",
+    "name": "Menehune Juice",
+    "family": "Tiki",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "sours",
+      "verano"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "sour",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de la guía de Victor Bergeron, Trader Vic, en su edición de 1972.",
+      "year": 1972
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1293/menehune-juice"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Ron blanco ligero, filtrado, de 1 a 4 años"
+          },
+          {
+            "ingredientId": "cointreau",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orgeat",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            },
+            "note": "La fuente pide orgeat 2:1"
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Old Fashioned doble",
+        "glassId": "old-fashioned-doble",
+        "garnish": "Cuña de lima y ramillete de menta, con pajita",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "wedge"
+          },
+          {
+            "item": "mint",
+            "form": "sprig"
+          },
+          {
+            "item": "straw"
+          }
+        ],
+        "specNote": "La fuente cuela al vaso frío y no menciona hielo de servicio; la receta de 1972 llenaba el vaso con hielo raspado."
+      }
+    ],
+    "parentId": "mai-tai"
+  },
+  {
+    "id": "undead-gentleman",
+    "name": "Undead Gentleman",
+    "family": "Tiki",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "spirit-forward",
+      "spiced",
+      "citrus"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Adaptado de una receta de Martin Cate, Smuggler's Cove, San Francisco."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/16367/undead-gentleman"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "absinthe",
+            "amount": 1.25,
+            "unit": "ml",
+            "role": "modifier",
+            "stage": "rinse",
+            "published": {
+              "amount": 1.25,
+              "unit": "ml"
+            },
+            "note": "La fuente pide absenta blanca"
+          },
+          {
+            "ingredientId": "rum",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Ron caribeño de mezcla, añejo de 6 a 10 años"
+          },
+          {
+            "ingredientId": "rum-jamaican",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "De alambique, añejo de 4 a 6 años y de alta graduación"
+          },
+          {
+            "ingredientId": "falernum",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cinnamon-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "grapefruit",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "Pomelo rosado"
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 1,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de pomelo exprimida y descartada, y cuña de lima en el borde",
+        "garnishItems": [
+          {
+            "item": "grapefruit",
+            "form": "peel"
+          },
+          {
+            "item": "lime",
+            "form": "wedge"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "western-sour",
+    "name": "Western Sour",
+    "family": "Tiki",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "whiskey",
+      "sours",
+      "verano"
+    ],
+    "baseSpirit": "whiskey",
+    "profile": [
+      "sour",
+      "citrus",
+      "spiced"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta creada hacia 1960 en los restaurantes Kon-Tiki de Steve Crane.",
+      "year": 1960
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/13347/western-sour"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rye",
+            "amount": 50,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            },
+            "note": "De 50 % de alcohol"
+          },
+          {
+            "ingredientId": "grapefruit",
+            "amount": 20,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            },
+            "note": "Pomelo rosado"
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "falernum",
+            "amount": 10,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "crushed"
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Rodaja de limón y cereza marrasquino en brocheta",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "wheel"
+          },
+          {
+            "item": "cherry",
+            "form": "skewer"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bitter-mai-tai",
+    "name": "Bitter Mai Tai",
+    "parentId": "mai-tai",
+    "family": "Tiki",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "bitter",
+    "profile": [
+      "bitter",
+      "citrus",
+      "fruity"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Jeremy Oertel, Donna, Brooklyn, 2019. Variación del Mai Tai con bitter rojo como base.",
+      "year": 2019
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/12890/bitter-mai-tai"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "campari",
+            "amount": 40,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 40,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "rum-jamaican",
+            "amount": 20,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cointreau",
+            "amount": 10,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            },
+            "note": "La fuente pide curaçao seco"
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 25,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 25,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orgeat",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            },
+            "note": "La fuente pide orgeat 2:1"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "crushed"
+        },
+        "glass": "Vaso Old Fashioned doble",
+        "glassId": "old-fashioned-doble",
+        "garnish": "Rodaja de lima y ramillete de menta",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "wheel"
+          },
+          {
+            "item": "mint",
+            "form": "sprig"
+          }
+        ]
+      }
+    ]
+  }
+]

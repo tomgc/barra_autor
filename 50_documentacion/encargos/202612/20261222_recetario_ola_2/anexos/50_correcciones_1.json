@@ -1,0 +1,7 @@
+[
+  { "id": "eponine-collins", "lectura": "b", "campo": "lines.5.amount", "valor": 15, "decision": "aplicar", "pagina": "Sugar syrup 'rich' (2 sugar to 1 water): 15 ml", "motivo": "Arbitraje: la segunda lectura anotó 30 ml" },
+  { "id": "horsefeather", "campo": "specs.0.ingredients.3.published", "valor": { "amount": 1, "unit": "splash" }, "decision": "aplicar", "pagina": "Lemon: 1 squeeze", "motivo": "Arbitraje: la página sí da una cifra, un chorro exprimido" },
+  { "id": "horsefeather", "campo": "specs.0.ingredients.3.amount", "valor": 15, "decision": "aplicar", "pagina": "Lemon: 1 squeeze", "motivo": "Un chorro se carga como 15 ml" },
+  { "id": "horsefeather", "campo": "specs.0.ingredients.3.note", "valor": "La fuente pide exprimir un poco de limón, sin volumen: se carga como un chorro de 15 ml.", "decision": "aplicar", "motivo": "La nota anterior decía 5 ml y que no había cantidad" },
+  { "id": "strawberry-daiquiri", "lectura": "b", "campo": "lines.4.unit", "valor": "pinch", "decision": "aplicar", "pagina": "Black pepper: 2 grind", "motivo": "Arbitraje: misma cifra en las dos lecturas; la vuelta de molinillo no existe en el vocabulario y se anota como pizca" }
+]

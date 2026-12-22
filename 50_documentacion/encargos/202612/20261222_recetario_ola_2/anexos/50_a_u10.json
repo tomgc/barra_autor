@@ -1,0 +1,1937 @@
+[
+  {
+    "id": "caneflower",
+    "name": "Caneflower",
+    "family": "Martini",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "martini-specs"
+    ],
+    "baseSpirit": "cachaca",
+    "profile": [
+      "spirit-forward",
+      "bitter",
+      "sweet"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de Jeffrey Morgenthaler, Portland, Oregón, 2009, inspirada en parte en el Comte de Sureau. La original lleva piel de limón en lugar de naranja.",
+      "year": 2009
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3513/caneflower-cocktail"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "cachaca",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "La fuente pide cachaça sin añejar"
+          },
+          {
+            "ingredientId": "aperol",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "st-germain",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja, exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "esmeralda",
+    "name": "Esmeralda",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "sours"
+    ],
+    "baseSpirit": "cachaca",
+    "profile": [
+      "sour",
+      "citrus",
+      "herbal"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de Ben Sandrof, Drink, Boston."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3514/esmeralda-cocktail"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "cachaca",
+            "amount": 50,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            },
+            "note": "La fuente pide cachaça sin añejar"
+          },
+          {
+            "ingredientId": "islay-scotch",
+            "amount": 10,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "st-germain",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Gajo de lima",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "wedge"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "red-grape-caipirinha",
+    "name": "Red Grape Caipirinha",
+    "parentId": "caipirinha",
+    "family": "Sour",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [
+      "sours",
+      "verano"
+    ],
+    "baseSpirit": "cachaca",
+    "profile": [
+      "sour",
+      "fruity",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/4138/red-grape-caipirinha"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "lime",
+            "amount": 0.5,
+            "unit": "unit",
+            "role": "acid",
+            "stage": "muddle",
+            "published": {
+              "amount": 0.5,
+              "unit": "unit"
+            },
+            "note": "Media lima cortada en ocho medias rodajas finas"
+          },
+          {
+            "ingredientId": "sugar",
+            "amount": 3,
+            "unit": "barspoon",
+            "role": "sweetener",
+            "stage": "muddle",
+            "published": {
+              "amount": 3,
+              "unit": "barspoon"
+            },
+            "note": "Azúcar blanca fina"
+          },
+          {
+            "ingredientId": "red-grape",
+            "amount": 8,
+            "unit": "unit",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 8,
+              "unit": "unit"
+            },
+            "note": "Sin semillas; se agregan después de machacar la lima con el azúcar"
+          },
+          {
+            "ingredientId": "cachaca",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Sin añejar y sacada del congelador"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Highball",
+        "glassId": "highball",
+        "garnish": "Agitador",
+        "garnishItems": [],
+        "specNote": "La fuente machaca en un vaso corto y firme, pasa todo al vaso alto y enjuaga el primero con la cachaça para no perder nada. Se revuelve antes de poner el hielo y otra vez con el vaso lleno; al final se agrega más hielo."
+      }
+    ]
+  },
+  {
+    "id": "strawberry-basil-caipirinha",
+    "name": "Strawberry & Basil Caipirinha",
+    "parentId": "caipirinha",
+    "family": "Sour",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [
+      "sours",
+      "verano"
+    ],
+    "baseSpirit": "cachaca",
+    "profile": [
+      "sour",
+      "fruity",
+      "herbal"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/4134/strawberry-and-basil-caipirinha"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "lime",
+            "amount": 0.5,
+            "unit": "unit",
+            "role": "acid",
+            "stage": "muddle",
+            "published": {
+              "amount": 0.5,
+              "unit": "unit"
+            },
+            "note": "Media lima cortada en ocho medias rodajas finas"
+          },
+          {
+            "ingredientId": "sugar",
+            "amount": 3,
+            "unit": "barspoon",
+            "role": "sweetener",
+            "stage": "muddle",
+            "published": {
+              "amount": 3,
+              "unit": "barspoon"
+            },
+            "note": "Azúcar en polvo"
+          },
+          {
+            "ingredientId": "strawberry",
+            "amount": 3,
+            "unit": "unit",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 3,
+              "unit": "unit"
+            },
+            "note": "Pequeñas, maduras y sin hojas; se agregan después de machacar la lima con el azúcar"
+          },
+          {
+            "ingredientId": "basil",
+            "amount": 3,
+            "unit": "leaf",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 3,
+              "unit": "leaf"
+            }
+          },
+          {
+            "ingredientId": "cachaca",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Sin añejar y sacada del congelador"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Highball",
+        "glassId": "highball",
+        "garnish": "Agitador",
+        "garnishItems": [],
+        "specNote": "La fuente machaca en un vaso corto y firme, pasa todo al vaso alto y enjuaga el primero con la cachaça. Se revuelve antes de poner el hielo y otra vez con el vaso lleno; al final se agrega más hielo. Se sirve sin pajita."
+      }
+    ]
+  },
+  {
+    "id": "rio-grande-sour",
+    "name": "Rio Grande Sour",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "sours"
+    ],
+    "baseSpirit": "cachaca",
+    "profile": [
+      "sour",
+      "herbal",
+      "bitter"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Ranjini Bose, Seamstress, Nueva York."
+    },
+    "references": [
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/rio-grande-sour/"
+      }
+    ],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "egg-white",
+            "amount": 1,
+            "unit": "unit",
+            "role": "texture",
+            "published": {
+              "amount": 1,
+              "unit": "unit"
+            }
+          },
+          {
+            "ingredientId": "orange",
+            "amount": 1,
+            "unit": "slice",
+            "role": "modifier",
+            "published": {
+              "amount": 1,
+              "unit": "slice"
+            },
+            "note": "Se agita entera con lo demás"
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 0.75,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 0.75,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "german-amaro",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 0.5,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "cachaca",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 1.5,
+              "unit": "oz"
+            },
+            "note": "La fuente pide cachaça añejada en barrica"
+          }
+        ],
+        "method": "shake",
+        "batch": "sour",
+        "ice": {
+          "serve": "none",
+          "dryShake": true,
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ],
+        "specNote": "Doble colado, para retener la pulpa y los restos de la rodaja de naranja."
+      }
+    ]
+  },
+  {
+    "id": "death-in-the-afternoon",
+    "name": "Death in the Afternoon",
+    "family": "Champagne Cocktail",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "wine",
+    "profile": [
+      "sparkling",
+      "herbal",
+      "dry"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Ernest Hemingway, publicado en 1935 en el libro So Red the Nose, or Breath in the Afternoon. Su receta llevaba bastante más absenta.",
+      "year": 1935
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/623/death-in-the-afternoon"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "absinthe",
+            "amount": 10,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "sparkling-wine",
+            "amount": 135,
+            "unit": "ml",
+            "role": "base",
+            "top": true,
+            "published": {
+              "amount": 135,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa flauta",
+        "glassId": "flauta",
+        "garnish": "Piel de limón, exprimida y descartada, y un pétalo de rosa",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          },
+          {
+            "item": "flower"
+          }
+        ],
+        "specNote": "La absenta y el jarabe se revuelven un momento en la copa antes de completar con el espumante."
+      }
+    ]
+  },
+  {
+    "id": "rossini",
+    "name": "Rossini",
+    "parentId": "bellini",
+    "family": "Champagne Cocktail",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "low-abv",
+      "verano"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "low-abv",
+      "sparkling",
+      "fruity"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Variante del Bellini, muy popular en Venecia. Lleva el nombre del compositor Gioachino Rossini."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1697/rossini"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "strawberry",
+            "amount": 4,
+            "unit": "unit",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 4,
+              "unit": "unit"
+            },
+            "note": "Pequeñas, maduras y sin hojas"
+          },
+          {
+            "ingredientId": "strawberry-liqueur",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "La fuente pide licor de frutilla silvestre"
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "sparkling-wine",
+            "amount": 105,
+            "unit": "ml",
+            "role": "base",
+            "top": true,
+            "published": {
+              "amount": 105,
+              "unit": "ml"
+            },
+            "note": "La fuente pide prosecco extra dry, algo más dulce que un brut"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa flauta",
+        "glassId": "flauta",
+        "garnish": "Lámina de frutilla en el borde",
+        "garnishItems": [
+          {
+            "item": "berries"
+          }
+        ],
+        "specNote": "Doble colado, para retener las semillas y la pulpa. Después de completar con el espumante se revuelve un momento."
+      }
+    ]
+  },
+  {
+    "id": "puccini",
+    "name": "Puccini",
+    "parentId": "bellini",
+    "family": "Champagne Cocktail",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "low-abv",
+      "verano"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "low-abv",
+      "sparkling",
+      "citrus"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Popular en Venecia y en otras zonas del norte de Italia. Lleva el nombre del compositor de Madame Butterfly."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1611/puccini"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "mandarin",
+            "amount": 8,
+            "unit": "wedge",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 8,
+              "unit": "wedge"
+            },
+            "note": "Gajos naturales de la fruta pelada; sirve cualquier tipo de mandarina"
+          },
+          {
+            "ingredientId": "mandarin-liqueur",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "sparkling-wine",
+            "amount": 90,
+            "unit": "ml",
+            "role": "base",
+            "top": true,
+            "note": "La fuente pide completar con prosecco extra dry y no da la cantidad"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa flauta",
+        "glassId": "flauta",
+        "garnish": "Gajo de mandarina",
+        "garnishItems": [
+          {
+            "item": "mandarin",
+            "form": "wedge"
+          }
+        ],
+        "specNote": "Doble colado. Después de completar con el espumante se revuelve con suavidad. Muchas veces se prepara sin el licor de mandarina."
+      }
+    ]
+  },
+  {
+    "id": "spritzer",
+    "name": "Spritzer",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "low-abv",
+      "highballs",
+      "verano"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "low-abv",
+      "sparkling",
+      "dry"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1862/spritzer"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "dry-white-wine",
+            "amount": 90,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 90,
+              "unit": "ml"
+            },
+            "note": "La fuente pide sauvignon blanc"
+          },
+          {
+            "ingredientId": "soda",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "note": "La fuente pide completar y no da la cantidad"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa goblet",
+        "glassId": "goblet",
+        "garnish": "Piel de limón",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          }
+        ],
+        "specNote": "Se sirve sin hielo, en copa fría. Al final se revuelve con suavidad."
+      }
+    ]
+  },
+  {
+    "id": "elderflower-spritz",
+    "name": "Elderflower Spritz",
+    "parentId": "spritz",
+    "family": "Highball",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "low-abv",
+      "highballs",
+      "verano"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "low-abv",
+      "sparkling",
+      "herbal",
+      "sweet"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Simon Difford, 2006, antes del lanzamiento de un licor de flor de saúco que lo adoptó como trago emblema.",
+      "year": 2006
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2743/elderflower-spritz"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "dry-white-wine",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "La fuente pide sauvignon blanc"
+          },
+          {
+            "ingredientId": "st-germain",
+            "amount": 45,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "soda",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodaja de lima",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "wheel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aigua-de-valencia",
+    "name": "Aigua de València",
+    "family": "Champagne Cocktail",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "sparkling",
+      "fruity",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Constante Gil, Café Madrid, Valencia, España, 1959.",
+      "year": 1959
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/4802/aigua-de-valencia"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "sparkling-wine",
+            "amount": 75,
+            "unit": "ml",
+            "role": "base",
+            "top": true,
+            "published": {
+              "amount": 75,
+              "unit": "ml"
+            },
+            "note": "La fuente pide cava"
+          },
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "vodka",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange",
+            "amount": 30,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 10,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Copa goblet",
+        "glassId": "goblet",
+        "garnish": "Rodaja de naranja",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "wheel"
+          }
+        ],
+        "specNote": "La fuente sirve primero el cava sobre el hielo y cuela encima la mezcla ya fría."
+      }
+    ]
+  },
+  {
+    "id": "p-g",
+    "name": "P & G",
+    "family": "Martini",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "martini-specs",
+      "low-abv"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "low-abv",
+      "herbal",
+      "dry"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de Hayden Lambert, Merchant Hotel, Belfast, 2008. Semanas después la presentó en una competencia con el nombre Pomp & Glory.",
+      "year": 2008
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/6584/p-and-g"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "fino-sherry",
+            "amount": 40,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 40,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "st-germain",
+            "amount": 25,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 25,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange-bitters",
+            "amount": 1,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa Nick & Nora",
+        "glassId": "nick-and-nora",
+        "garnish": "Piel de limón, exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          }
+        ],
+        "specNote": "El equilibrio depende mucho del jerez y de la acidez del limón: conviene probar y ajustar."
+      }
+    ]
+  },
+  {
+    "id": "sherry-sour",
+    "name": "Sherry Sour",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "sours",
+      "low-abv"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "sour",
+      "low-abv",
+      "citrus"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Adaptado de un trago que la fuente encontró en 2007 en Suba, Nueva York.",
+      "year": 2007
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2578/sherry-sour"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "palo-cortado-sherry",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "egg-white",
+            "amount": 15,
+            "unit": "ml",
+            "role": "texture",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "batch": "sour",
+        "ice": {
+          "serve": "cubes",
+          "dryShake": true,
+          "dryShakeLast": true
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Cereza marrasquino",
+        "garnishItems": [
+          {
+            "item": "cherry"
+          }
+        ],
+        "specNote": "Se agita primero con hielo y después sin hielo. También se puede servir sin hielo en copa coupé."
+      }
+    ]
+  },
+  {
+    "id": "nice-one",
+    "name": "Nice One",
+    "parentId": "adonis",
+    "family": "Martini",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "martini-specs",
+      "low-abv"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "low-abv",
+      "sweet",
+      "fruity"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Dan Greenbaum, Diamond Reef, Brooklyn. Es un Adonis en partes iguales con licor de plátano."
+    },
+    "references": [
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/nice-one/"
+      }
+    ],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "sweet-vermouth",
+            "amount": 45,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 1.5,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "amontillado-sherry",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 1.5,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "banana-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 0.5,
+              "unit": "oz"
+            },
+            "note": "La fuente pide un poco menos de esta medida"
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa cóctel",
+        "glassId": "coctel",
+        "garnish": "Piel de naranja",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "absinthe-frappe",
+    "name": "Absinthe Frappé",
+    "family": "Digestivo",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "liqueur",
+    "profile": [
+      "herbal",
+      "sweet"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Se atribuye a Cayetano Ferrer, Aleix's Coffee House, Nueva Orleans, hacia 1873 o 1874.",
+      "year": 1873
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/6/absinthe-frappe"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "absinthe",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "anisette",
+            "amount": 10,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "water",
+            "amount": 30,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Fría; es parte del trago"
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "crushed"
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Ramillete de menta y pajita",
+        "garnishItems": [
+          {
+            "item": "mint",
+            "form": "sprig"
+          },
+          {
+            "item": "straw"
+          }
+        ],
+        "specNote": "Una vez colado sobre el hielo molido, se revuelve de abajo hacia arriba."
+      }
+    ]
+  },
+  {
+    "id": "pimms-cup",
+    "name": "Pimm's Cup",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "low-abv",
+      "highballs",
+      "verano"
+    ],
+    "baseSpirit": "liqueur",
+    "profile": [
+      "low-abv",
+      "highball",
+      "fruity",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1523/pimms-cup-or-classic-pimms"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "fruit-cup-liqueur",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange",
+            "amount": 1,
+            "unit": "slice",
+            "role": "texture",
+            "published": {
+              "amount": 1,
+              "unit": "slice"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 1,
+            "unit": "slice",
+            "role": "texture",
+            "published": {
+              "amount": 1,
+              "unit": "slice"
+            }
+          },
+          {
+            "ingredientId": "cucumber",
+            "amount": 1,
+            "unit": "slice",
+            "role": "texture",
+            "published": {
+              "amount": 1,
+              "unit": "slice"
+            }
+          },
+          {
+            "ingredientId": "strawberry",
+            "amount": 2,
+            "unit": "slice",
+            "role": "texture",
+            "published": {
+              "amount": 2,
+              "unit": "slice"
+            }
+          },
+          {
+            "ingredientId": "lemon-lime-soda",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "La fuente pide limonada con gas de estilo inglés"
+          },
+          {
+            "ingredientId": "ginger-ale",
+            "amount": 75,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 75,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Ramillete de menta",
+        "garnishItems": [
+          {
+            "item": "mint",
+            "form": "sprig"
+          }
+        ],
+        "specNote": "Las rodajas de fruta van entre el hielo, sin machacar, y al final se revuelve un momento. También funciona solo con la limonada o solo con el ginger ale."
+      }
+    ]
+  },
+  {
+    "id": "mona-lisa",
+    "name": "Mona Lisa",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "verano"
+    ],
+    "baseSpirit": "liqueur",
+    "profile": [
+      "highball",
+      "herbal",
+      "fruity",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1347/mona-lisa"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "green-chartreuse",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 2,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 2,
+              "unit": "dash"
+            }
+          },
+          {
+            "ingredientId": "tonic",
+            "amount": 45,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodaja de naranja",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "wheel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "spumoni",
+    "name": "Spumoni",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "low-abv",
+      "highballs",
+      "verano"
+    ],
+    "baseSpirit": "bitter",
+    "profile": [
+      "low-abv",
+      "highball",
+      "bitter",
+      "citrus",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Trago de baja graduación muy popular en Japón, sobre todo en Tokio."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/6857/spumoni"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "campari",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "grapefruit",
+            "amount": 45,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "La fuente pide pomelo rojo"
+          },
+          {
+            "ingredientId": "tonic",
+            "amount": 90,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 90,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Gajo de pomelo",
+        "garnishItems": [
+          {
+            "item": "grapefruit",
+            "form": "wedge"
+          }
+        ],
+        "specNote": "Después de completar con la tónica se revuelve un momento más."
+      }
+    ]
+  },
+  {
+    "id": "hop-toad-no-3",
+    "name": "Hop Toad No. 3",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "sours"
+    ],
+    "baseSpirit": "liqueur",
+    "profile": [
+      "sour",
+      "fruity",
+      "sweet"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de The Savoy Cocktail Book, de Harry Craddock, 1930.",
+      "year": 1930
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2688/hop-toad-no-3"
+      }
+    ],
+    "omitted": [
+      {
+        "text": "agua fría",
+        "amount": 10,
+        "unit": "ml"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "apricot-liqueur",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón, exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          }
+        ],
+        "specNote": "Con hielo muy frío y seco, suma 10 ml de agua fría."
+      }
+    ]
+  },
+  {
+    "id": "alabama-slammer",
+    "name": "Alabama Slammer",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "sours"
+    ],
+    "baseSpirit": "liqueur",
+    "profile": [
+      "fruity",
+      "sweet",
+      "sour"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/30/alabama-slammer"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "southern-whiskey-liqueur",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "amaretto",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "sloe-gin",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Lámina de durazno",
+        "garnishItems": []
+      }
+    ]
+  },
+  {
+    "id": "midori-sour",
+    "name": "Midori Sour",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "low-abv",
+      "highballs",
+      "verano"
+    ],
+    "baseSpirit": "liqueur",
+    "profile": [
+      "low-abv",
+      "highball",
+      "sweet",
+      "citrus",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "El licor de melón que le da nombre se presentó en 1978 en Studio 54, Nueva York."
+    },
+    "references": [
+      {
+        "source": "vinepair",
+        "url": "https://vinepair.com/cocktail-recipe/midori-sour-recipe/"
+      }
+    ],
+    "specs": [
+      {
+        "id": "vinepair",
+        "source": "vinepair",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "melon-liqueur",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 1,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "vodka",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "optional": true,
+            "published": {
+              "amount": 1,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 0.5,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 0.5,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "soda",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 2,
+              "unit": "oz"
+            },
+            "note": "La fuente da de 2 a 3 oz"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Highball",
+        "glassId": "highball",
+        "garnish": "Gajo de limón",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "wedge"
+          }
+        ]
+      }
+    ]
+  }
+]

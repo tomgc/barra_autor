@@ -1,0 +1,43 @@
+[
+  {
+    "id": "blackberry",
+    "name": "Mora",
+    "category": "fresh",
+    "abv": 0,
+    "aliases": ["mora fresca", "zarzamora", "blackberry"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "strawberry",
+    "name": "Frutilla",
+    "category": "fresh",
+    "abv": 0,
+    "aliases": ["fresa", "strawberry"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "peach",
+    "name": "Durazno",
+    "category": "fresh",
+    "abv": 0,
+    "aliases": ["durazno fresco", "melocotón", "peach"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "demerara-syrup",
+    "name": "Jarabe de azúcar demerara",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": ["jarabe demerara", "demerara syrup"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "spiced-rum",
+    "name": "Ron especiado",
+    "category": "spirit",
+    "spiritFamily": "rum",
+    "abv": 35,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "aliases": ["spiced rum", "ron con especias"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "banana",
+    "name": "Plátano",
+    "category": "fresh",
+    "abv": 0,
+    "aliases": ["banana", "banano", "plátano maduro"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "strawberry",
+    "name": "Frutilla",
+    "category": "fresh",
+    "abv": 0,
+    "aliases": ["fresa", "strawberry"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  }
+]

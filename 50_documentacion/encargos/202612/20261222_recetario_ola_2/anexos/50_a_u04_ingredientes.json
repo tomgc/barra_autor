@@ -1,0 +1,37 @@
+[
+  {
+    "id": "blue-curacao",
+    "name": "Curaçao azul",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 21,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "balanceClass": "sweet-liqueur",
+    "aliases": ["blue curaçao", "blue curacao", "licor de naranja azul"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "demerara-syrup",
+    "name": "Jarabe de azúcar demerara",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": ["demerara syrup", "jarabe de azúcar morena"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "vanilla-syrup",
+    "name": "Jarabe de vainilla",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": ["vanilla syrup", "almíbar de vainilla"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  }
+]

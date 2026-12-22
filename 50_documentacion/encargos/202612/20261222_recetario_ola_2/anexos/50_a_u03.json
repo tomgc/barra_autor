@@ -1,0 +1,2210 @@
+[
+  {
+    "id": "champagne-julep",
+    "name": "Champagne Julep",
+    "parentId": "mint-julep",
+    "family": "Julep",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano",
+      "low-abv"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "low-abv",
+      "sparkling",
+      "herbal"
+    ],
+    "difficulty": 2,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/4628/champagne-julep"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "mint",
+            "amount": 8,
+            "unit": "leaf",
+            "role": "modifier",
+            "published": {
+              "amount": 8,
+              "unit": "leaf"
+            }
+          },
+          {
+            "ingredientId": "cognac",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "V.S.O.P."
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 1,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            }
+          },
+          {
+            "ingredientId": "sparkling-wine",
+            "amount": 90,
+            "unit": "ml",
+            "role": "base",
+            "top": true,
+            "published": {
+              "amount": 90,
+              "unit": "ml"
+            },
+            "note": "Champaña u otro espumante brut"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "crushed"
+        },
+        "glass": "Vaso julep",
+        "glassId": "julep",
+        "garnish": "Twist de limón descartado y ramitas de menta con azúcar flor; con pajita metálica",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          },
+          {
+            "item": "mint",
+            "form": "sprig"
+          },
+          {
+            "item": "sugar"
+          },
+          {
+            "item": "straw"
+          }
+        ],
+        "specNote": "La fuente suma el espumante a la coctelera y lo pasa dos veces de un recipiente a otro antes de colar; aquí va al final para conservar el gas."
+      }
+    ]
+  },
+  {
+    "id": "cognac-julep",
+    "name": "Cognac Julep",
+    "parentId": "mint-julep",
+    "family": "Julep",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "brandy",
+    "profile": [
+      "spirit-forward",
+      "herbal",
+      "sweet"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Hoy el julep se asocia al bourbon, pero es probable que los primeros se hicieran con coñac."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2916/cognac-julep"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "mint",
+            "amount": 12,
+            "unit": "leaf",
+            "role": "modifier",
+            "published": {
+              "amount": 12,
+              "unit": "leaf"
+            }
+          },
+          {
+            "ingredientId": "cognac",
+            "amount": 75,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 75,
+              "unit": "ml"
+            },
+            "note": "V.S.O.P."
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 30,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 20,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "crushed",
+          "chilledGlass": true
+        },
+        "glass": "Vaso julep",
+        "glassId": "julep",
+        "garnish": "Ramillete de menta",
+        "garnishItems": [
+          {
+            "item": "mint",
+            "form": "sprig"
+          }
+        ],
+        "specNote": "Se cuela fino sobre el vaso a medio llenar de hielo picado, se revuelve con cuchara de bar y se agrega más hielo hasta llenarlo."
+      }
+    ]
+  },
+  {
+    "id": "grapefruit-julep",
+    "name": "Grapefruit Julep",
+    "family": "Julep",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "vodka",
+    "profile": [
+      "citrus",
+      "fruity",
+      "herbal"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de Dale DeGroff, Nueva York."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/901/grapefruit-julep"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "honey-syrup",
+            "amount": 1,
+            "unit": "barspoon",
+            "role": "sweetener",
+            "published": {
+              "amount": 1,
+              "unit": "barspoon"
+            },
+            "note": "La fuente pide miel pura, disuelta en el vodka antes de agitar"
+          },
+          {
+            "ingredientId": "vodka",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "mint",
+            "amount": 4,
+            "unit": "leaf",
+            "role": "modifier",
+            "published": {
+              "amount": 4,
+              "unit": "leaf"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "grapefruit",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            },
+            "note": "Pomelo rosado"
+          },
+          {
+            "ingredientId": "grenadine",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "crushed"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Ramita de menta",
+        "garnishItems": [
+          {
+            "item": "mint",
+            "form": "sprig"
+          }
+        ],
+        "specNote": "Si usas miel pura, revuélvela con el vodka en la coctelera hasta disolverla y después agrega el resto."
+      }
+    ]
+  },
+  {
+    "id": "mixed-berry-julep",
+    "name": "Mixed Berry Julep",
+    "parentId": "mint-julep",
+    "family": "Julep",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "whiskey",
+      "verano"
+    ],
+    "baseSpirit": "whiskey",
+    "profile": [
+      "fruity",
+      "herbal",
+      "sweet"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Creado en 2009 por Dre Masso, Colombia.",
+      "year": 2009
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2990/mixed-berry-julep"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "mint",
+            "amount": 12,
+            "unit": "leaf",
+            "role": "modifier",
+            "published": {
+              "amount": 12,
+              "unit": "leaf"
+            }
+          },
+          {
+            "ingredientId": "blackberry",
+            "amount": 2,
+            "unit": "unit",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 2,
+              "unit": "unit"
+            }
+          },
+          {
+            "ingredientId": "raspberry",
+            "amount": 3,
+            "unit": "unit",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 3,
+              "unit": "unit"
+            }
+          },
+          {
+            "ingredientId": "bourbon",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cognac",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "V.S.O.P."
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 32.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "crushed",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Moras y ramillete de menta; con pajita",
+        "garnishItems": [
+          {
+            "item": "blackberry"
+          },
+          {
+            "item": "mint",
+            "form": "sprig"
+          },
+          {
+            "item": "straw"
+          }
+        ],
+        "specNote": "El hielo picado se agrega en tandas: dos tercios del vaso, se revuelve con cuchara de bar y se repite hasta llenarlo."
+      }
+    ]
+  },
+  {
+    "id": "jumbled-fruit-julep",
+    "name": "Jumbled Fruit Julep",
+    "family": "Julep",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "vodka",
+    "profile": [
+      "fruity",
+      "citrus",
+      "herbal"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Creado en 2005 por Michael Butt y Giles Looker, de Soulshakers, Inglaterra.",
+      "year": 2005
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1079/jumbled-fruit-julep"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "mint",
+            "amount": 4,
+            "unit": "leaf",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 4,
+              "unit": "leaf"
+            },
+            "note": "Va después de las frutillas, con suavidad"
+          },
+          {
+            "ingredientId": "strawberry",
+            "amount": 3,
+            "unit": "unit",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 3,
+              "unit": "unit"
+            },
+            "note": "Pequeñas, maduras y sin hojas"
+          },
+          {
+            "ingredientId": "vodka",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "apple-juice",
+            "amount": 30,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Turbio y sin azúcar"
+          },
+          {
+            "ingredientId": "passion-fruit-syrup",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "crushed"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Frutilla y ramita de menta",
+        "garnishItems": [
+          {
+            "item": "berries"
+          },
+          {
+            "item": "mint",
+            "form": "sprig"
+          }
+        ],
+        "specNote": "Se machacan primero las frutillas y después la menta, solo hasta marcarla."
+      }
+    ]
+  },
+  {
+    "id": "honeysuckle-julep",
+    "name": "Honeysuckle Julep",
+    "family": "Julep",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "gin",
+      "verano"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "spirit-forward",
+      "herbal",
+      "fruity"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Damon Boelte, Prime Meats, Brooklyn, Nueva York. Reemplaza el aguardiente de durazno de los juleps de Georgia por durazno fresco machacado."
+    },
+    "references": [
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/honeysuckle-julep/"
+      }
+    ],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "old-tom-gin",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 2,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "yellow-chartreuse",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 0.25,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "honey-syrup",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "stage": "muddle",
+            "published": {
+              "amount": 0.5,
+              "unit": "oz"
+            },
+            "note": "La fuente usa dos partes de miel por una de agua"
+          },
+          {
+            "ingredientId": "peach",
+            "amount": 2,
+            "unit": "slice",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 2,
+              "unit": "slice"
+            },
+            "note": "Durazno blanco"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "crushed"
+        },
+        "glass": "Vaso julep",
+        "glassId": "julep",
+        "garnish": "Flor de madreselva u otra flor comestible dulce y fragante, y una rodaja fina de limón",
+        "garnishItems": [
+          {
+            "item": "flower"
+          },
+          {
+            "item": "lemon",
+            "form": "wheel"
+          }
+        ],
+        "specNote": "Se revuelve con hielo picado y después se agrega más hasta formar un montículo. También sirve un vaso Old Fashioned."
+      }
+    ]
+  },
+  {
+    "id": "claret-cobbler",
+    "name": "Claret Cobbler",
+    "parentId": "sherry-cobbler",
+    "family": "Cobbler",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "fruity",
+      "dry"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Aparece en el libro de Jerry Thomas de 1862, como variante del cobbler de vino Catawba.",
+      "year": 1862
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/439/claret-cobbler"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "cognac",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "V.S.O.P."
+          },
+          {
+            "ingredientId": "orange-cognac-liqueur",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "red-wine",
+            "amount": 50,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            },
+            "note": "Tinto de Burdeos"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "crushed",
+          "chilledGlass": true
+        },
+        "glass": "Copa goblet",
+        "glassId": "goblet",
+        "garnish": "Ramillete de menta y, si quieres, frutos rojos de la estación; con pajita",
+        "garnishItems": [
+          {
+            "item": "mint",
+            "form": "sprig"
+          },
+          {
+            "item": "berries"
+          },
+          {
+            "item": "straw"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gage-cobbler",
+    "name": "Gage Cobbler",
+    "parentId": "sherry-cobbler",
+    "family": "Cobbler",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "low-abv",
+      "verano"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "low-abv",
+      "fruity"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Creado en 2020 por Azrhiel Frost, jefe de barra de The Gage, Chicago. Variación del Sherry Cobbler.",
+      "year": 2020
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/11730/gage-cobbler"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "fino-sherry",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "raspberry-liqueur",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "De frambuesa negra"
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "crushed",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Highball",
+        "glassId": "highball",
+        "garnish": "Mora, frambuesa y ramillete de menta",
+        "garnishItems": [
+          {
+            "item": "blackberry"
+          },
+          {
+            "item": "raspberry"
+          },
+          {
+            "item": "mint",
+            "form": "sprig"
+          }
+        ],
+        "specNote": "La fuente pide un vaso de hasta 300 ml."
+      }
+    ]
+  },
+  {
+    "id": "dunmore-cobbler",
+    "name": "Dunmore Cobbler",
+    "parentId": "sherry-cobbler",
+    "family": "Cobbler",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "low-abv",
+      "verano"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "low-abv",
+      "fruity",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de Ryan Fitzgerald y Todd Smith, ABV, San Francisco."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/5006/dunmore-cobbler"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "amontillado-sherry",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "scotch",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "Mezclado (blended)"
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "pineapple-syrup",
+            "amount": 12.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 12.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 1,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "crushed",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "2 dashes de amargo aromático sobre el hielo y gajo de piña",
+        "garnishItems": [
+          {
+            "item": "angostura"
+          },
+          {
+            "item": "pineapple",
+            "form": "wedge"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tellico-cobbler",
+    "name": "Tellico Cobbler",
+    "family": "Cobbler",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "whiskey",
+      "verano"
+    ],
+    "baseSpirit": "whiskey",
+    "profile": [
+      "fruity",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de 2023 de Cam Dawson, pensada para quienes dicen que no les gustan los tragos con whiskey.",
+      "year": 2023
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/23044/tellico-cobbler"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "jack-daniels",
+            "amount": 40,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 40,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "fino-sherry",
+            "amount": 20,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "pineapple-syrup",
+            "amount": 20,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 10,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange-bitters",
+            "amount": 2,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 2,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "crushed",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Maíz baby tostado al fuego o un trozo de mazorca tostada",
+        "garnishItems": [],
+        "specNote": "El aroma del maíz tostado es parte del trago."
+      }
+    ]
+  },
+  {
+    "id": "vitamin-c-cobbler",
+    "name": "Vitamin C Cobbler",
+    "parentId": "sherry-cobbler",
+    "family": "Cobbler",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "low-abv",
+      "verano"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "low-abv",
+      "citrus",
+      "fruity"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de 2021 de Colin Bugbee, bar Cure, Nueva Orleans.",
+      "year": 2021
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/10510/vitamin-c-cobbler"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "fino-sherry",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "La fuente pide manzanilla, un jerez seco del mismo estilo"
+          },
+          {
+            "ingredientId": "apple-brandy",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            },
+            "note": "Applejack de 50 % de alcohol"
+          },
+          {
+            "ingredientId": "orange",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orgeat",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            },
+            "note": "La fuente usa orgeat 2:1"
+          },
+          {
+            "ingredientId": "orange-bitters",
+            "amount": 2,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 2,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "crushed",
+          "chilledGlass": true
+        },
+        "glass": "Copa de vino",
+        "glassId": "vino",
+        "garnish": "Ramillete de menta",
+        "garnishItems": [
+          {
+            "item": "mint",
+            "form": "sprig"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "champagne-cobbler",
+    "name": "Champagne Cobbler",
+    "parentId": "sherry-cobbler",
+    "family": "Cobbler",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "low-abv",
+      "verano"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "low-abv",
+      "sparkling",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado del libro de Jerry Thomas de 1862. Cambia el jerez del Sherry Cobbler por champaña.",
+      "year": 1862
+    },
+    "references": [
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/champagne-cobbler/"
+      }
+    ],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "sparkling-wine",
+            "amount": 120,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 4,
+              "unit": "oz"
+            },
+            "note": "Champaña"
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "stage": "muddle",
+            "published": {
+              "amount": 0.75,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 1,
+            "unit": "slice",
+            "role": "acid",
+            "stage": "muddle",
+            "published": {
+              "amount": 1,
+              "unit": "slice"
+            },
+            "note": "Rodaja entera, machacada con suavidad"
+          },
+          {
+            "ingredientId": "orange",
+            "amount": 0.5,
+            "unit": "slice",
+            "role": "acid",
+            "stage": "muddle",
+            "published": {
+              "amount": 0.5,
+              "unit": "slice"
+            },
+            "note": "Media rodaja, machacada con suavidad"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "crushed"
+        },
+        "glass": "Vaso Highball",
+        "glassId": "highball",
+        "garnish": "Frutos rojos de la estación",
+        "garnishItems": [
+          {
+            "item": "berries"
+          }
+        ],
+        "specNote": "Después de machacar, llena el vaso con hielo picado y completa con la champaña."
+      }
+    ]
+  },
+  {
+    "id": "rum-cobbler",
+    "name": "Rum Cobbler",
+    "family": "Cobbler",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "sweet",
+      "citrus",
+      "herbal"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Receta de Shannon Mustipher. Con otra decoración, la misma mezcla se sirve como julep."
+    },
+    "references": [
+      {
+        "source": "vinepair",
+        "url": "https://vinepair.com/cocktail-recipe/rum-cobbler-recipe-shannon-mustipher/"
+      }
+    ],
+    "specs": [
+      {
+        "id": "vinepair",
+        "source": "vinepair",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 2,
+              "unit": "oz"
+            },
+            "note": "Añejo de Barbados"
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 45,
+            "unit": "ml",
+            "role": "sweetener",
+            "stage": "muddle",
+            "published": {
+              "amount": 1,
+              "unit": "oz",
+              "as": "jarabe 2:1"
+            },
+            "note": "La fuente pide jarabe rico, sin decir la proporción"
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 0.5,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "mint",
+            "amount": 8,
+            "unit": "leaf",
+            "role": "modifier",
+            "stage": "muddle",
+            "note": "La fuente no da la cantidad"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "crushed",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Ramillete grande de menta, naranja y frutos rojos",
+        "garnishItems": [
+          {
+            "item": "mint",
+            "form": "sprig"
+          },
+          {
+            "item": "orange",
+            "form": "half-wheel"
+          },
+          {
+            "item": "berries"
+          }
+        ],
+        "specNote": "El ron va en dos partes: 22,5 ml con la lima y hielo hasta la mitad, se revuelve, y después el resto con más hielo. La fuente no precisa el tipo de hielo; el picado es el tradicional."
+      }
+    ]
+  },
+  {
+    "id": "maestro-smash",
+    "name": "Maestro Smash",
+    "family": "Smash",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "sours",
+      "verano"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "sour",
+      "citrus",
+      "herbal"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Karim Bibars, Pergamin Bar, Cracovia, Polonia. Ganó la edición polaca de un concurso de cócteles de ron en 2015.",
+      "year": 2015
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3940/maestro-smash"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "lime",
+            "amount": 0.5,
+            "unit": "unit",
+            "role": "acid",
+            "stage": "muddle",
+            "published": {
+              "amount": 0.5,
+              "unit": "unit"
+            },
+            "note": "Media lima en trozos, machacada"
+          },
+          {
+            "ingredientId": "basil",
+            "amount": 7,
+            "unit": "leaf",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 7,
+              "unit": "leaf"
+            }
+          },
+          {
+            "ingredientId": "rum",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Dorado claro, de 1 a 3 años"
+          },
+          {
+            "ingredientId": "maraschino",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "demerara-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            },
+            "note": "Proporción 2:1; también sirve de azúcar mascabado"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Rodaja de lima deshidratada y hojas de albahaca",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "wheel"
+          },
+          {
+            "item": "basil",
+            "form": "leaf"
+          }
+        ],
+        "specNote": "Se cuela fino."
+      }
+    ]
+  },
+  {
+    "id": "tj-smash",
+    "name": "TJ Smash",
+    "family": "Smash",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "whiskey",
+      "sours"
+    ],
+    "baseSpirit": "whiskey",
+    "profile": [
+      "sour",
+      "herbal",
+      "spiced"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de TJ Lynch, Mother's Ruin, Nueva York."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/18979/tj-smash"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "mint",
+            "amount": 12,
+            "unit": "leaf",
+            "role": "modifier",
+            "published": {
+              "amount": 12,
+              "unit": "leaf"
+            }
+          },
+          {
+            "ingredientId": "rye",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            },
+            "note": "De 50 % de alcohol"
+          },
+          {
+            "ingredientId": "bourbon",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 6,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 6,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Ramillete de menta",
+        "garnishItems": [
+          {
+            "item": "mint",
+            "form": "sprig"
+          }
+        ],
+        "specNote": "Se cuela fino."
+      }
+    ],
+    "parentId": "whiskey-smash"
+  },
+  {
+    "id": "antonella-basil-smash",
+    "name": "Antonella Basil Smash",
+    "parentId": "gin-basil-smash",
+    "family": "Smash",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "sours",
+      "verano"
+    ],
+    "baseSpirit": "brandy",
+    "profile": [
+      "sour",
+      "herbal",
+      "citrus"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Adaptado de una receta que Joerg Meyer creó en 2024 en Bar Convent Berlin. Versión con grappa de su Gin Basil Smash.",
+      "year": 2024
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/36377/antonella-basil-smash"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "basil",
+            "amount": 12,
+            "unit": "leaf",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 12,
+              "unit": "leaf"
+            },
+            "note": "Con sus tallos"
+          },
+          {
+            "ingredientId": "grappa",
+            "amount": 70,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 70,
+              "unit": "ml"
+            },
+            "note": "De uva moscatel"
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 30,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 30,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 20,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "salt",
+            "amount": 1,
+            "unit": "pinch",
+            "role": "modifier",
+            "optional": true,
+            "published": {
+              "amount": 3,
+              "unit": "drop"
+            },
+            "note": "La fuente pide 3 gotas de solución salina o una pizca de sal"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Ramita de albahaca",
+        "garnishItems": [
+          {
+            "item": "basil",
+            "form": "sprig"
+          }
+        ],
+        "specNote": "Se cuela fino. La fuente prepara una ramita de albahaca como garnish, pero en el último paso nombra menta."
+      }
+    ]
+  },
+  {
+    "id": "maple-bourbon-smash",
+    "name": "Maple Bourbon Smash",
+    "family": "Smash",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [
+      "whiskey"
+    ],
+    "baseSpirit": "whiskey",
+    "profile": [
+      "citrus",
+      "sweet",
+      "spiced",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/30507/maple-bourbon-smash"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "orange",
+            "amount": 15,
+            "unit": "ml",
+            "role": "mixer",
+            "stage": "muddle",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "acid",
+            "stage": "muddle",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "maple-syrup",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "stage": "muddle",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "De color ámbar"
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 3,
+            "unit": "dash",
+            "role": "bitters",
+            "stage": "muddle",
+            "published": {
+              "amount": 3,
+              "unit": "dash"
+            }
+          },
+          {
+            "ingredientId": "orange",
+            "amount": 0.5,
+            "unit": "slice",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 0.5,
+              "unit": "slice"
+            },
+            "note": "Media rodaja, lo único que se machaca"
+          },
+          {
+            "ingredientId": "bourbon",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "soda",
+            "amount": 30,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Piel de naranja exprimida sobre el trago y cerezas marrasquino en brocheta",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          },
+          {
+            "item": "cherry",
+            "form": "skewer"
+          }
+        ],
+        "specNote": "Los jugos, el jarabe y el amargo van en el vaso con la media rodaja, y ahí se machaca. Al final se revuelve apenas."
+      }
+    ]
+  },
+  {
+    "id": "tequila-smash",
+    "name": "Tequila Smash",
+    "parentId": "brandy-smash",
+    "family": "Smash",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "tequila",
+    "profile": [
+      "spirit-forward",
+      "herbal"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptación del Brandy Smash con tequila y agave."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1933/tequila-smash"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "mint",
+            "amount": 7,
+            "unit": "leaf",
+            "role": "modifier",
+            "published": {
+              "amount": 7,
+              "unit": "leaf"
+            }
+          },
+          {
+            "ingredientId": "tequila",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Reposado"
+          },
+          {
+            "ingredientId": "agave-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Ramillete de menta",
+        "garnishItems": [
+          {
+            "item": "mint",
+            "form": "sprig"
+          }
+        ],
+        "specNote": "Se cuela fino."
+      }
+    ]
+  },
+  {
+    "id": "bourbon-berry-smash",
+    "name": "Bourbon Berry Smash",
+    "family": "Smash",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "whiskey",
+      "sours",
+      "verano"
+    ],
+    "baseSpirit": "whiskey",
+    "profile": [
+      "sour",
+      "fruity",
+      "citrus",
+      "herbal"
+    ],
+    "difficulty": 2,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/301/bourbon-smash"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "raspberry",
+            "amount": 5,
+            "unit": "unit",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 5,
+              "unit": "unit"
+            }
+          },
+          {
+            "ingredientId": "mint",
+            "amount": 7,
+            "unit": "leaf",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 7,
+              "unit": "leaf"
+            }
+          },
+          {
+            "ingredientId": "bourbon",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cranberry-juice",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Endulzado"
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 2,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 2,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodaja de limón y frambuesa en brocheta",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "wheel"
+          },
+          {
+            "item": "raspberry",
+            "form": "skewer"
+          }
+        ],
+        "specNote": "Se cuela fino."
+      }
+    ],
+    "parentId": "whiskey-smash"
+  },
+  {
+    "id": "whiskey-peach-smash",
+    "name": "Whiskey Peach Smash",
+    "parentId": "whiskey-smash",
+    "family": "Smash",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [
+      "whiskey",
+      "sours",
+      "verano"
+    ],
+    "baseSpirit": "whiskey",
+    "profile": [
+      "sour",
+      "fruity",
+      "citrus",
+      "herbal"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Dale DeGroff, Nueva York. Versión de verano de su Whiskey Smash, con durazno fresco."
+    },
+    "references": [
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/whiskey-peach-smash/"
+      }
+    ],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "bourbon",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 2,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "cointreau",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 1,
+              "unit": "oz"
+            },
+            "note": "La fuente pide curaçao"
+          },
+          {
+            "ingredientId": "peach",
+            "amount": 2,
+            "unit": "slice",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 2,
+              "unit": "slice"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 3,
+            "unit": "wedge",
+            "role": "acid",
+            "stage": "muddle",
+            "published": {
+              "amount": 3,
+              "unit": "wedge"
+            }
+          },
+          {
+            "ingredientId": "mint",
+            "amount": 4,
+            "unit": "leaf",
+            "role": "modifier",
+            "published": {
+              "amount": 4,
+              "unit": "leaf"
+            },
+            "note": "De 4 a 5 hojas"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Old Fashioned doble",
+        "glassId": "old-fashioned-doble",
+        "garnish": "Tajada de durazno y ramita de menta",
+        "garnishItems": [
+          {
+            "item": "mint",
+            "form": "sprig"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "green-whiskey-smash",
+    "name": "Green Whiskey Smash",
+    "parentId": "whiskey-smash",
+    "family": "Smash",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [
+      "whiskey",
+      "sours"
+    ],
+    "baseSpirit": "whiskey",
+    "profile": [
+      "sour",
+      "herbal",
+      "sparkling"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Adaptado de una receta que promocionó una marca de whiskey irlandés para el Día de San Patricio de 2025.",
+      "year": 2025
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/33351/green-whiskey-smash"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "basil",
+            "amount": 8,
+            "unit": "leaf",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 8,
+              "unit": "leaf"
+            }
+          },
+          {
+            "ingredientId": "irish-whiskey",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "sparkling-wine",
+            "amount": 45,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Prosecco extra dry"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Old Fashioned doble",
+        "glassId": "old-fashioned-doble",
+        "garnish": "Hoja de albahaca",
+        "garnishItems": [
+          {
+            "item": "basil",
+            "form": "leaf"
+          }
+        ],
+        "specNote": "Se cuela fino y, después del espumante, se revuelve apenas."
+      }
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "strawberry",
+    "name": "Frutilla",
+    "category": "fresh",
+    "abv": 0,
+    "aliases": ["fresa", "strawberry"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "demerara-syrup",
+    "name": "Jarabe de azúcar demerara",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": ["demerara syrup", "jarabe de azúcar rubia"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  }
+]

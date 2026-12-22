@@ -1,0 +1,45 @@
+[
+  {
+    "id": "black-tea",
+    "name": "Té negro",
+    "category": "mixer",
+    "abv": 0,
+    "aliases": ["té negro frío"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "milk",
+    "name": "Leche entera",
+    "category": "other",
+    "abv": 0,
+    "aliases": ["leche"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "vanilla-syrup",
+    "name": "Jarabe de vainilla",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": ["vainilla"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "passion-fruit",
+    "name": "Maracuyá (fruta fresca)",
+    "category": "fresh",
+    "abv": 0,
+    "aliases": ["maracuyá", "parchita", "fruta de la pasión"],
+    "brands": [],
+    "substitutes": [
+      { "id": "passion-fruit-puree", "note": "Es la misma fruta, ya en puré" }
+    ],
+    "inInitialInventory": false
+  }
+]

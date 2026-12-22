@@ -1,0 +1,132 @@
+[
+  { "id": "harvey-wallbanger", "method": "stir", "lines": [
+    { "text": "Ketel One Vodka", "amount": 45, "unit": "ml" },
+    { "text": "Orange juice (freshly squeezed)", "amount": 67.5, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 5, "unit": "ml" },
+    { "text": "Orange Bitters by Angostura", "amount": 2, "unit": "dash" },
+    { "text": "Galliano L'Autentico liqueur", "amount": 12.5, "unit": "ml" }
+  ] },
+  { "id": "bernice", "method": "shake", "lines": [
+    { "text": "Ketel One Vodka", "amount": 50, "unit": "ml" },
+    { "text": "Galliano L'Autentico liqueur", "amount": 7.5, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 10, "unit": "ml" },
+    { "text": "La Fée Parisienne absinthe", "amount": 1, "unit": "dash" }
+  ] },
+  { "id": "greyhounds-tooth", "method": "shake", "lines": [
+    { "text": "Bénédictine D.O.M. liqueur", "amount": 22.5, "unit": "ml" },
+    { "text": "Ketel One Vodka", "amount": 45, "unit": "ml" },
+    { "text": "Pink grapefruit juice (freshly squeezed)", "amount": 22.5, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 7.5, "unit": "ml" },
+    { "text": "Bob's Grapefruit Bitters", "amount": 8, "unit": "drop" }
+  ] },
+  { "id": "courtside", "method": "shake", "lines": [
+    { "text": "Strawberries (hulled, small & ripe)", "amount": 1, "unit": "unit" },
+    { "text": "Raspberries", "amount": 3, "unit": "unit" },
+    { "text": "Ketel One Vodka", "amount": 45, "unit": "ml" },
+    { "text": "Elderflower liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Apple juice/apple cider (cloudy & unsweetened)", "amount": 45, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 10, "unit": "ml" },
+    { "text": "Thomas Henry Soda Water", "amount": null, "unit": null }
+  ] },
+  { "id": "gypsy-queen", "method": "stir", "lines": [
+    { "text": "Ketel One Vodka", "amount": 45, "unit": "ml" },
+    { "text": "Bénédictine D.O.M. liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Angostura Aromatic Bitters", "amount": 1, "unit": "dash" }
+  ] },
+  { "id": "balalaika", "method": "shake", "lines": [
+    { "text": "Triple sec liqueur (40% alc./vol.)", "amount": 35, "unit": "ml" },
+    { "text": "Ketel One Vodka", "amount": 25, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Chilled water/mineral water (optional)", "amount": 10, "unit": "ml" }
+  ] },
+  { "id": "caipirovska", "method": "shake", "lines": [
+    { "text": "Lime (fresh), chopped wedges", "amount": 0.75, "unit": "unit" },
+    { "text": "Ketel One Vodka", "amount": 60, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "dawa", "method": "build", "lines": [
+    { "text": "Lime (fresh), chopped wedges", "amount": 0.5, "unit": "unit" },
+    { "text": "Ketel One Vodka", "amount": 60, "unit": "ml" },
+    { "text": "Honey", "amount": 1, "unit": "barspoon" },
+    { "text": "Demerara/Muscovado/brown sugar syrup (2 sugar to 1 water)", "amount": 10, "unit": "ml" }
+  ] },
+  { "id": "screwdriver", "method": "stir", "lines": [
+    { "text": "Ketel One Vodka (from freezer)", "amount": 50, "unit": "ml" },
+    { "text": "Orange juice (freshly squeezed) (chilled)", "amount": 60, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 5, "unit": "ml" },
+    { "text": "Orange Bitters by Angostura", "amount": 2, "unit": "dash" }
+  ] },
+  { "id": "vodka-collins", "method": "shake", "lines": [
+    { "text": "Ketel One Vodka", "amount": 60, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 25, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 15, "unit": "ml" },
+    { "text": "Thomas Henry Soda Water", "amount": 50, "unit": "ml" }
+  ] },
+  { "id": "vodka-sour", "method": "shake", "lines": [
+    { "text": "Ketel One Vodka", "amount": 60, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 30, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 15, "unit": "ml" },
+    { "text": "Angostura Aromatic Bitters", "amount": 3, "unit": "dash" },
+    { "text": "Saline solution (20g sea salt to 80g water) or pinch of salt", "amount": 2, "unit": "drop" },
+    { "text": "Egg white (pasteurised) or Vegg White vegan egg white alternative or 3 dash Fee Brothers Fee Foam cocktail foamer", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "negroski", "method": "build", "lines": [
+    { "text": "Ketel One Vodka", "amount": 30, "unit": "ml" },
+    { "text": "Strucchi Rosso Vermouth", "amount": 30, "unit": "ml" },
+    { "text": "Strucchi Red Bitter (Campari-style liqueur)", "amount": 30, "unit": "ml" }
+  ] },
+  { "id": "godmother", "method": "stir", "lines": [
+    { "text": "Ketel One Vodka", "amount": 50, "unit": "ml" },
+    { "text": "Adriatico Amaretto Liqueur", "amount": 25, "unit": "ml" }
+  ] },
+  { "id": "blue-lagoon", "method": "build", "lines": [
+    { "text": "Ketel One Vodka", "amount": 40, "unit": "ml" },
+    { "text": "Bols Blue Curaçao", "amount": 30, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 20, "unit": "ml" },
+    { "text": "Lemon-lime soda (Sprite/7-Up)", "amount": 75, "unit": "ml" }
+  ] },
+  { "id": "bay-breeze", "method": "shake", "lines": [
+    { "text": "Ketel One Vodka", "amount": 50, "unit": "ml" },
+    { "text": "Cranberry juice (sweetened)", "amount": 80, "unit": "ml" },
+    { "text": "Pineapple juice", "amount": 35, "unit": "ml" }
+  ] },
+  { "id": "cape-codder", "method": "build", "lines": [
+    { "text": "Ketel One Vodka (from freezer)", "amount": 50, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 7.5, "unit": "ml" },
+    { "text": "Cranberry juice (sweetened) (chilled)", "amount": 105, "unit": "ml" }
+  ] },
+  { "id": "flame-of-love-martini", "method": "shake", "lines": [
+    { "text": "Lustau Jarana Fino Sherry", "amount": 5, "unit": "ml" },
+    { "text": "Orange zest/swath (twist)", "amount": 3, "unit": "unit" },
+    { "text": "Ketel One Vodka", "amount": 75, "unit": "ml" }
+  ] },
+  { "id": "basil-grande", "method": "shake", "lines": [
+    { "text": "Strawberries (hulled, small & ripe)", "amount": 4, "unit": "unit" },
+    { "text": "Basil leaves", "amount": 4, "unit": "leaf" },
+    { "text": "Ketel One Vodka", "amount": 22.5, "unit": "ml" },
+    { "text": "Black raspberry liqueur (e.g. Chambord)", "amount": 22.5, "unit": "ml" },
+    { "text": "Grand Marnier or other cognac orange liqueur", "amount": 22.5, "unit": "ml" },
+    { "text": "Cranberry juice (sweetened)", "amount": 45, "unit": "ml" }
+  ] },
+  { "id": "pernelle", "method": "shake", "lines": [
+    { "text": "Ketel One Vodka", "amount": 30, "unit": "ml" },
+    { "text": "Elderflower liqueur", "amount": 30, "unit": "ml" },
+    { "text": "Poire William eau-de-vie", "amount": 30, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 30, "unit": "ml" },
+    { "text": "Thomas Henry Soda Water", "amount": null, "unit": null }
+  ] },
+  { "id": "bucket-list", "method": "shake", "lines": [
+    { "text": "Ketel One Vodka", "amount": 30, "unit": "ml" },
+    { "text": "Génépi liqueur", "amount": 20, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Honey syrup (3 parts honey to 1 water by weight)", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "apple-martini", "method": "shake", "lines": [
+    { "text": "Ketel One Vodka", "amount": 60, "unit": "ml" },
+    { "text": "Hayman's London Dry Gin", "amount": 30, "unit": "ml" },
+    { "text": "Apple juice/apple cider (cloudy & unsweetened)", "amount": 45, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 5, "unit": "ml" }
+  ] }
+]

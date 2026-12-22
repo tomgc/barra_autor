@@ -1,0 +1,2217 @@
+[
+  {
+    "id": "golden-fizz",
+    "name": "Golden Fizz",
+    "parentId": "gin-fizz",
+    "family": "Fizz",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "gin"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "fizz",
+      "citrus",
+      "sparkling"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Clásico de mediados del siglo XIX: un Gin Fizz con yema de huevo."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/876/golden-fizz"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 30,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "egg-yolk",
+            "amount": 1,
+            "unit": "unit",
+            "role": "texture",
+            "published": {
+              "amount": 1,
+              "unit": "unit"
+            }
+          },
+          {
+            "ingredientId": "soda",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "note": "De sifón. La fuente no da la cantidad: 60 ml es un volumen nominal."
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Highball",
+        "glassId": "highball",
+        "garnish": "Rodaja de limón y ramita de menta",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "wheel"
+          },
+          {
+            "item": "mint",
+            "form": "sprig"
+          }
+        ],
+        "specNote": "Se cuela fino al vaso frío. Conviene un vaso de 240 a 300 ml."
+      }
+    ]
+  },
+  {
+    "id": "diamond-fizz",
+    "name": "Diamond Fizz",
+    "parentId": "gin-fizz",
+    "family": "Fizz",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "gin"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "fizz",
+      "citrus",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/642/diamond-fizz"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 30,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "sparkling-wine",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "note": "Brut. La fuente no da la cantidad: 60 ml es un volumen nominal."
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Highball",
+        "glassId": "highball",
+        "garnish": "Rodaja de limón",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "wheel"
+          }
+        ],
+        "specNote": "Es un Gin Fizz con espumante en lugar de soda. Se sirve sin hielo, en un vaso de 240 a 300 ml."
+      }
+    ]
+  },
+  {
+    "id": "green-fizz",
+    "name": "Green Fizz",
+    "parentId": "gin-fizz",
+    "family": "Fizz",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "gin"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "fizz",
+      "citrus",
+      "herbal",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Clásico atribuido a mediados del siglo XIX. Su primera publicación está en el libro de R. de Fleury de 1934, en una receta que omitía la soda.",
+      "year": 1934
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/912/green-fizz"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 50,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "creme-de-menthe-green",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "soda",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "top": true,
+            "note": "Bien fría"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Highball",
+        "glassId": "highball",
+        "garnish": "Hoja de menta y rodaja de limón en el borde",
+        "garnishItems": [
+          {
+            "item": "mint",
+            "form": "leaf"
+          },
+          {
+            "item": "lemon",
+            "form": "wheel"
+          }
+        ],
+        "specNote": "Se sirve sin hielo, en un vaso frío de 240 a 300 ml."
+      }
+    ]
+  },
+  {
+    "id": "albemarle-fizz",
+    "name": "Albemarle Fizz",
+    "parentId": "gin-fizz",
+    "family": "Fizz",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "gin"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "fizz",
+      "fruity",
+      "citrus",
+      "sparkling"
+    ],
+    "difficulty": 3,
+    "origin": {
+      "text": "Aparece en la guía Old Mr. Boston de 1934, con jarabe de frambuesa y sin clara; esta versión usa fruta fresca y clara de huevo.",
+      "year": 1934
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/17768/albemarle-fizz"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "raspberry",
+            "amount": 3,
+            "unit": "unit",
+            "role": "modifier",
+            "published": {
+              "amount": 3,
+              "unit": "unit"
+            },
+            "note": "Frescas. No hace falta machacarlas: se deshacen al agitar."
+          },
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "egg-white",
+            "amount": 15,
+            "unit": "ml",
+            "role": "texture",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "soda",
+            "amount": 80,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 80,
+              "unit": "ml"
+            },
+            "top": true
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "dryShake": true,
+          "dryShakeLast": true,
+          "chilledGlass": true
+        },
+        "glass": "Vaso Highball",
+        "glassId": "highball",
+        "garnish": "Frambuesas en brocheta",
+        "garnishItems": [
+          {
+            "item": "raspberry",
+            "form": "skewer"
+          }
+        ],
+        "specNote": "Se cuela fino la mitad, se agrega la mitad de la soda y luego el resto de la mezcla. Cuando la espuma se separa del líquido, el resto de la soda la levanta."
+      }
+    ]
+  },
+  {
+    "id": "merry-widow-fizz",
+    "name": "Merry Widow Fizz",
+    "parentId": "sloe-gin-fizz",
+    "family": "Fizz",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "liqueur",
+    "profile": [
+      "fizz",
+      "fruity",
+      "citrus",
+      "sparkling"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Adaptado de una receta de la guía de bar de Stan Jones, publicada en 1977.",
+      "year": 1977
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/4265/merry-widow-fizz"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "sloe-gin",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 30,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange",
+            "amount": 30,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "sugar",
+            "amount": 1,
+            "unit": "barspoon",
+            "role": "sweetener",
+            "published": {
+              "amount": 1,
+              "unit": "barspoon"
+            },
+            "note": "Azúcar blanca molida fina en mortero; la fuente admite 5 ml de jarabe 2:1 en su lugar."
+          },
+          {
+            "ingredientId": "egg-white",
+            "amount": 0.5,
+            "unit": "unit",
+            "role": "texture",
+            "published": {
+              "amount": 0.5,
+              "unit": "unit"
+            },
+            "note": "Media clara"
+          },
+          {
+            "ingredientId": "soda",
+            "amount": 90,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 90,
+              "unit": "ml"
+            },
+            "top": true
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "dryShake": true,
+          "dryShakeLast": true,
+          "chilledGlass": true
+        },
+        "glass": "Vaso Highball",
+        "glassId": "highball",
+        "garnish": "Rodajas de limón y de naranja",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "wheel"
+          },
+          {
+            "item": "orange",
+            "form": "wheel"
+          }
+        ],
+        "specNote": "Primero se agita con hielo y después en seco. Conviene un vaso de hasta 300 ml."
+      }
+    ]
+  },
+  {
+    "id": "grapefruit-whisky-fizz",
+    "name": "Grapefruit Whisky Fizz",
+    "family": "Fizz",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "whiskey"
+    ],
+    "baseSpirit": "whiskey",
+    "profile": [
+      "fizz",
+      "citrus",
+      "fruity",
+      "sparkling"
+    ],
+    "difficulty": 3,
+    "origin": {
+      "text": "Adaptado de una receta de Sam Ross, bar Attaboy, Nueva York."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/11288/grapefruit-whisky-fizz"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "scotch",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Blended"
+          },
+          {
+            "ingredientId": "grapefruit",
+            "amount": 45,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Pomelo rosado"
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "egg-white",
+            "amount": 20,
+            "unit": "ml",
+            "role": "texture",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "peychauds",
+            "amount": 3,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 3,
+              "unit": "dash"
+            }
+          },
+          {
+            "ingredientId": "grapefruit-soda",
+            "amount": 70,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 70,
+              "unit": "ml"
+            },
+            "top": true
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "dryShake": true,
+          "dryShakeLast": true,
+          "chilledGlass": true
+        },
+        "glass": "Vaso Highball",
+        "glassId": "highball",
+        "garnish": "Piel de pomelo, exprimida y descartada",
+        "garnishItems": [
+          {
+            "item": "grapefruit",
+            "form": "peel"
+          }
+        ],
+        "specNote": "Se vierten desde altura dos tercios de la mezcla junto con la soda, se deja reposar al menos un minuto y se termina con el resto para que suba la espuma."
+      }
+    ]
+  },
+  {
+    "id": "early-evening-fizz",
+    "name": "Early Evening Fizz",
+    "family": "Fizz",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "brandy",
+    "profile": [
+      "fizz",
+      "herbal",
+      "fruity",
+      "sparkling"
+    ],
+    "difficulty": 3,
+    "origin": {
+      "text": "Nick Caputo, Sovereign Loss, Brixton, Inglaterra, 2015. El nombre alude al Morning Glory Fizz.",
+      "year": 2015
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3746/early-evening-fizz"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "cognac",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "VSOP"
+          },
+          {
+            "ingredientId": "green-chartreuse",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "sloe-gin",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 30,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "salt",
+            "amount": 1,
+            "unit": "pinch",
+            "role": "modifier",
+            "published": {
+              "amount": 1,
+              "unit": "pinch"
+            },
+            "note": "Sal de mar"
+          },
+          {
+            "ingredientId": "egg-white",
+            "amount": 15,
+            "unit": "ml",
+            "role": "texture",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "soda",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "top": true
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "dryShake": true,
+          "dryShakeLast": true,
+          "chilledGlass": true
+        },
+        "glass": "Vaso Highball",
+        "glassId": "highball",
+        "garnish": "Piel de limón, exprimida y descartada; gajo de limón y cereza marrasquino",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          },
+          {
+            "item": "lemon",
+            "form": "wedge"
+          },
+          {
+            "item": "cherry"
+          }
+        ],
+        "specNote": "La soda se vierte despacio y desde altura para formar una espuma densa. Se sirve con pajita, en un vaso de hasta 300 ml."
+      }
+    ]
+  },
+  {
+    "id": "seapea-fizz",
+    "name": "Seapea Fizz",
+    "family": "Fizz",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "liqueur",
+    "profile": [
+      "fizz",
+      "herbal",
+      "citrus",
+      "sparkling"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Del libro de Frank Meier de 1934, que lo hacía con un anisado dulce y sin clara. Se dice que el nombre alude a las iniciales del compositor Cole Porter.",
+      "year": 1934
+    },
+    "references": [
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/seapea-fizz/"
+      }
+    ],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "absinthe",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 0.75,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 0.75,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 0.75,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "egg-white",
+            "amount": 1,
+            "unit": "unit",
+            "role": "texture",
+            "published": {
+              "amount": 1,
+              "unit": "unit"
+            }
+          },
+          {
+            "ingredientId": "soda",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "note": "La fuente no da la cantidad: 60 ml es un volumen nominal."
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "dryShake": true,
+          "chilledGlass": true
+        },
+        "glass": "Vaso Highball",
+        "glassId": "highball",
+        "garnish": "Sin garnish",
+        "garnishItems": [],
+        "specNote": "Primero se agita en seco y después con hielo. La fuente pide un vaso fizz o una copa coupé."
+      }
+    ]
+  },
+  {
+    "id": "pierre-collins",
+    "name": "Pierre Collins",
+    "parentId": "tom-collins",
+    "family": "Collins",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "verano"
+    ],
+    "baseSpirit": "brandy",
+    "profile": [
+      "highball",
+      "citrus",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Versión del Tom Collins con coñac. David A. Embury la nombra en su libro de 1948, entre los parientes del Collins.",
+      "year": 1948
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1520/pierre-collins"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "cognac",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "VSOP"
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 25,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 25,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "soda",
+            "amount": 50,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            },
+            "top": true
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodaja de naranja y cereza marrasquino en brocheta",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "wheel"
+          },
+          {
+            "item": "cherry",
+            "form": "skewer"
+          }
+        ],
+        "specNote": "Después de la soda se revuelve apenas. Se sirve con pajitas."
+      }
+    ]
+  },
+  {
+    "id": "jack-collins",
+    "name": "Jack Collins",
+    "parentId": "tom-collins",
+    "family": "Collins",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "verano"
+    ],
+    "baseSpirit": "brandy",
+    "profile": [
+      "highball",
+      "citrus",
+      "fruity",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Versión del Collins que toma su nombre del applejack. David A. Embury la nombra en su libro de 1948.",
+      "year": 1948
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1034/jack-collins"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "apple-brandy",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Calvados, brandy de manzana o applejack puro"
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 25,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 25,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "soda",
+            "amount": 50,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            },
+            "top": true
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodaja de naranja",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "wheel"
+          }
+        ],
+        "specNote": "Después de la soda se revuelve apenas."
+      }
+    ]
+  },
+  {
+    "id": "elderflower-collins",
+    "name": "Elderflower Collins",
+    "parentId": "tom-collins",
+    "family": "Collins",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [
+      "gin",
+      "highballs",
+      "verano"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "highball",
+      "citrus",
+      "herbal",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/704/elderflower-collins"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 50,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "st-germain",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "maraschino",
+            "amount": 5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 30,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 10,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "soda",
+            "amount": 25,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 25,
+              "unit": "ml"
+            },
+            "top": true
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Flores de saúco o gipsófila, o una rodaja de limón",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "wheel"
+          }
+        ],
+        "specNote": "La soda se vierte al mismo tiempo que se cuela la mezcla."
+      }
+    ]
+  },
+  {
+    "id": "eponine-collins",
+    "name": "Eponine Collins",
+    "parentId": "tom-collins",
+    "family": "Collins",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "gin",
+      "highballs"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "highball",
+      "bitter",
+      "citrus",
+      "sparkling"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Adaptado de una receta de Sarah Morrissey, restaurante Frenchette, Nueva York, hacia 2023.",
+      "year": 2023
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/41324/eponine-collins"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "grapefruit",
+            "amount": 30,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Pomelo rosado"
+          },
+          {
+            "ingredientId": "montenegro",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "gentian-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "soda",
+            "amount": 30,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "top": true,
+            "note": "Bien fría"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodajas de pepino y ramita de albahaca",
+        "garnishItems": [
+          {
+            "item": "cucumber",
+            "form": "wheel"
+          },
+          {
+            "item": "basil",
+            "form": "sprig"
+          }
+        ],
+        "specNote": "La soda se vierte al mismo tiempo que se cuela la mezcla."
+      }
+    ]
+  },
+  {
+    "id": "irish-buck",
+    "name": "Irish Buck",
+    "parentId": "gin-buck",
+    "family": "Buck",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [
+      "whiskey",
+      "highballs"
+    ],
+    "baseSpirit": "whiskey",
+    "profile": [
+      "highball",
+      "spiced",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Versión del buck con whiskey irlandés. La fuente sitúa el origen de la familia en los años de la Ley Seca."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/7883/irish-buck"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "irish-whiskey",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "ginger-ale",
+            "amount": 105,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 105,
+              "unit": "ml"
+            },
+            "top": true
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodaja de lima",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "wheel"
+          }
+        ],
+        "specNote": "Se arma en el vaso con hielo y se revuelve apenas."
+      }
+    ]
+  },
+  {
+    "id": "brandy-buck",
+    "name": "Brandy Buck",
+    "parentId": "gin-buck",
+    "family": "Buck",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [
+      "highballs"
+    ],
+    "baseSpirit": "brandy",
+    "profile": [
+      "highball",
+      "citrus",
+      "spiced",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/309/brandy-buck"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "cognac",
+            "amount": 50,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            },
+            "note": "VSOP"
+          },
+          {
+            "ingredientId": "orange-cognac-liqueur",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "ginger-ale",
+            "amount": 75,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 75,
+              "unit": "ml"
+            },
+            "top": true
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Gajo de limón",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "wedge"
+          }
+        ],
+        "specNote": "El ginger ale se vierte al mismo tiempo que se cuela la mezcla."
+      }
+    ]
+  },
+  {
+    "id": "kentucky-buck",
+    "name": "Kentucky Buck",
+    "family": "Buck",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "whiskey",
+      "highballs",
+      "verano"
+    ],
+    "baseSpirit": "whiskey",
+    "profile": [
+      "highball",
+      "fruity",
+      "spiced",
+      "sparkling"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Adaptado de una receta de Erick Castro, Bourbon & Branch, San Francisco, 2009.",
+      "year": 2009
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/4121/kentucky-buck"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "strawberry",
+            "amount": 1,
+            "unit": "unit",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 1,
+              "unit": "unit"
+            },
+            "note": "Pequeña, madura y sin el cabo"
+          },
+          {
+            "ingredientId": "bourbon",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 2,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 2,
+              "unit": "dash"
+            }
+          },
+          {
+            "ingredientId": "ginger-beer",
+            "amount": 75,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 75,
+              "unit": "ml"
+            },
+            "top": true,
+            "note": "Bien fría"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodajas de limón y de frutilla",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "wheel"
+          },
+          {
+            "item": "berries"
+          }
+        ],
+        "specNote": "Se cuela fino y, después de la ginger beer, se revuelve apenas."
+      }
+    ]
+  },
+  {
+    "id": "andalusian-buck",
+    "name": "Andalusian Buck",
+    "parentId": "gin-buck",
+    "family": "Buck",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "gin",
+      "highballs"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "highball",
+      "dry",
+      "spiced",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Jeffrey Morgenthaler, Clyde Common, Portland, Oregón, hacia 2010.",
+      "year": 2010
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/19256/andalusian-buck"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "amontillado-sherry",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "demerara-syrup",
+            "amount": 5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 5,
+              "unit": "ml"
+            },
+            "note": "Proporción 2:1; la fuente admite también azúcar mascabado o rubia."
+          },
+          {
+            "ingredientId": "ginger-beer",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "top": true
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodaja de lima en brocheta",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "wheel"
+          }
+        ],
+        "specNote": "La fuente agrega la ginger beer a la coctelera ya abierta, después de agitar, y cuela todo junto; aquí se completa en el vaso."
+      }
+    ]
+  },
+  {
+    "id": "italian-buck",
+    "name": "Italian Buck",
+    "family": "Buck",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "highballs"
+    ],
+    "baseSpirit": "bitter",
+    "profile": [
+      "highball",
+      "bitter",
+      "herbal",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de Jamie Boudreau, bar Canon, Seattle, hacia 2015.",
+      "year": 2015
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/19258/italian-buck"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "cynar",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "montenegro",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "ginger-beer",
+            "amount": 75,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 75,
+              "unit": "ml"
+            },
+            "top": true
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Gajo de lima",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "wedge"
+          }
+        ],
+        "specNote": "La ginger beer se vierte al mismo tiempo que se cuela la mezcla."
+      }
+    ]
+  },
+  {
+    "id": "floradora",
+    "name": "Floradora",
+    "family": "Buck",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "gin",
+      "highballs",
+      "verano"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "highball",
+      "fruity",
+      "citrus",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "De alrededor de 1900, con el nombre de una comedia musical estrenada en Londres en 1899. Figura en el manual de Jacques Straub de 1913.",
+      "year": 1913
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3482/floradora"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 52.5,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 52.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "raspberry-liqueur",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            },
+            "note": "Crema de frambuesa"
+          },
+          {
+            "ingredientId": "ginger-ale",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "top": true
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Frambuesa y gajo de lima",
+        "garnishItems": [
+          {
+            "item": "raspberry"
+          },
+          {
+            "item": "lime",
+            "form": "wedge"
+          }
+        ],
+        "specNote": "El ginger ale se vierte al mismo tiempo que se cuela la mezcla."
+      }
+    ],
+    "parentId": "gin-buck"
+  },
+  {
+    "id": "horsefeather",
+    "name": "Horsefeather",
+    "family": "Buck",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "whiskey",
+      "highballs"
+    ],
+    "baseSpirit": "whiskey",
+    "profile": [
+      "highball",
+      "spiced",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Versión de Ryan Maybee, bar Manifesto, Kansas City. Él lo creía un clásico y descubrió que casi no se conocía fuera de esa ciudad."
+    },
+    "references": [
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/horsefeather/"
+      }
+    ],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "bourbon",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 1.5,
+              "unit": "oz"
+            },
+            "note": "La fuente pide whiskey sin precisar el tipo, de preferencia uno de Kansas City."
+          },
+          {
+            "ingredientId": "ginger-beer",
+            "amount": 120,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 4,
+              "unit": "oz"
+            },
+            "top": true
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 4,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 4,
+              "unit": "dash"
+            },
+            "note": "La fuente da de 4 a 5 dashes"
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "note": "La fuente pide exprimir un poco de limón, sin volumen: se carga como un chorro de 15 ml.",
+            "published": {
+              "amount": 1,
+              "unit": "splash"
+            }
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Sin garnish",
+        "garnishItems": [],
+        "specNote": "Se arma directamente en el vaso, sobre hielo."
+      }
+    ]
+  },
+  {
+    "id": "french-mule",
+    "name": "French Mule",
+    "parentId": "moscow-mule",
+    "family": "Mule",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [
+      "highballs"
+    ],
+    "baseSpirit": "brandy",
+    "profile": [
+      "highball",
+      "citrus",
+      "spiced",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Versión del Moscow Mule con coñac en lugar de vodka."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/800/french-mule"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "cognac",
+            "amount": 50,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            },
+            "note": "VSOP"
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 25,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 25,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 17.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 12.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 2,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 2,
+              "unit": "dash"
+            }
+          },
+          {
+            "ingredientId": "ginger-beer",
+            "amount": 75,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 75,
+              "unit": "ml"
+            },
+            "top": true
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Gajo de lima o ramillete de menta",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "wedge"
+          }
+        ],
+        "specNote": "La ginger beer se vierte al mismo tiempo que se cuela la mezcla. Vale también una taza mule."
+      }
+    ]
+  },
+  {
+    "id": "monte-mule",
+    "name": "Monte Mule",
+    "parentId": "moscow-mule",
+    "family": "Mule",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "low-abv"
+    ],
+    "baseSpirit": "bitter",
+    "profile": [
+      "highball",
+      "bitter",
+      "spiced",
+      "sparkling",
+      "low-abv"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/5578/monte-mule"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "montenegro",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 20,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "ginger-beer",
+            "amount": 135,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 135,
+              "unit": "ml"
+            },
+            "top": true
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Taza Mule",
+        "glassId": "mule",
+        "garnish": "Gajo de lima",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "wedge"
+          }
+        ],
+        "specNote": "Se arma en la taza con hielo y se revuelve apenas. Vale también un vaso Collins."
+      }
+    ]
+  }
+]

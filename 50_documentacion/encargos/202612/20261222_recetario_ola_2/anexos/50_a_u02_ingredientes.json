@@ -1,0 +1,50 @@
+[
+  {
+    "id": "milk",
+    "name": "Leche entera",
+    "category": "other",
+    "abv": 0,
+    "aliases": ["leche"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "vanilla-syrup",
+    "name": "Jarabe de vainilla",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": ["vainilla"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "madeira",
+    "name": "Vino de Madeira semiseco",
+    "category": "modifier",
+    "spiritFamily": "fortified-wine",
+    "abv": 19,
+    "abvNote": "Valor supuesto, verificar en la etiqueta",
+    "aliases": ["madeira", "rainwater", "verdelho"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "creme-de-noyaux",
+    "name": "Licor de carozos de damasco (noyaux)",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 30,
+    "abvNote": "Valor supuesto, verificar en la etiqueta",
+    "balanceClass": "sweet-liqueur",
+    "aliases": ["crème de noyaux", "crema de noyaux"],
+    "brands": ["Tempus Fugit"],
+    "substitutes": [
+      { "id": "amaretto", "note": "Sabor de almendra parecido; no da el color rosado" }
+    ],
+    "inInitialInventory": false
+  }
+]

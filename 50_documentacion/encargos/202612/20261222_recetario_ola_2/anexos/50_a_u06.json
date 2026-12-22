@@ -1,0 +1,2034 @@
+[
+  {
+    "id": "pussyfoot",
+    "name": "Pussyfoot",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "sours",
+      "low-abv"
+    ],
+    "baseSpirit": "none",
+    "profile": [
+      "sour",
+      "fruity",
+      "citrus",
+      "low-abv"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Robert Vermeire, Embassy Club, Londres, 1920. Lleva el apodo de William E. Johnson, partidario de la Ley Seca.",
+      "year": 1920
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1620/pussyfoot"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "mint",
+            "amount": 7,
+            "unit": "leaf",
+            "role": "texture",
+            "published": {
+              "amount": 7,
+              "unit": "leaf"
+            }
+          },
+          {
+            "ingredientId": "orange",
+            "amount": 120,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 120,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "grenadine",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "egg-yolk",
+            "amount": 1,
+            "unit": "unit",
+            "role": "texture",
+            "published": {
+              "amount": 1,
+              "unit": "unit"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes",
+          "dryShake": true,
+          "dryShakeLast": true
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodaja de naranja",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "wheel"
+          }
+        ],
+        "specNote": "Se agita con hielo, se cuela de vuelta a la coctelera y se agita sin hielo. Doble colado para retener la menta."
+      }
+    ]
+  },
+  {
+    "id": "ginger-no-jito",
+    "name": "Ginger No-jito",
+    "parentId": "mojito",
+    "family": "Highball",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "low-abv",
+      "verano"
+    ],
+    "baseSpirit": "none",
+    "profile": [
+      "highball",
+      "herbal",
+      "spiced",
+      "sparkling",
+      "low-abv"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de un trago popular en la carta de los restaurantes Jamie's Italian, hacia 2014."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3361/ginger-no-jito-temperance-ginger-mojito"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "lime",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "mint",
+            "amount": 12,
+            "unit": "leaf",
+            "role": "texture",
+            "published": {
+              "amount": 12,
+              "unit": "leaf"
+            },
+            "note": "Se revuelve con el hielo picado, sin machacar"
+          },
+          {
+            "ingredientId": "ginger-beer",
+            "amount": 105,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 105,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "crushed"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Ramillete de menta",
+        "garnishItems": [
+          {
+            "item": "mint",
+            "form": "sprig"
+          }
+        ],
+        "specNote": "El hielo picado va en dos tandas: la primera se revuelve con la menta y la segunda llena el vaso antes de la ginger beer. Al final se revuelve un momento para integrar."
+      }
+    ]
+  },
+  {
+    "id": "berry-blast",
+    "name": "Berry Blast",
+    "family": "Highball",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "low-abv",
+      "verano"
+    ],
+    "baseSpirit": "none",
+    "profile": [
+      "highball",
+      "fruity",
+      "low-abv"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de un trago creado en los bares de Jamie's Italian."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3358/berry-blast"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "raspberry",
+            "amount": 8,
+            "unit": "unit",
+            "role": "modifier",
+            "published": {
+              "amount": 8,
+              "unit": "unit"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "passion-fruit-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "black-tea",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Frío"
+          },
+          {
+            "ingredientId": "cranberry-juice",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Endulzado"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Ramita de menta y rodaja de limón",
+        "garnishItems": [
+          {
+            "item": "mint",
+            "form": "sprig"
+          },
+          {
+            "item": "lemon",
+            "form": "wheel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mint-limeade",
+    "name": "Mint Limeade",
+    "family": "Highball",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "low-abv",
+      "verano"
+    ],
+    "baseSpirit": "none",
+    "profile": [
+      "highball",
+      "citrus",
+      "herbal",
+      "sparkling",
+      "low-abv"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Simon Difford, Londres, 2006.",
+      "year": 2006
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1331/mint-limeade"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "mint",
+            "amount": 12,
+            "unit": "leaf",
+            "role": "texture",
+            "stage": "muddle",
+            "published": {
+              "amount": 12,
+              "unit": "leaf"
+            },
+            "note": "Machacado suave, solo para marcar las hojas"
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 45,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "apple-juice",
+            "amount": 30,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Turbio y sin azúcar"
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 32.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "lemon-lime-soda",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "note": "La fuente no da la cantidad; 60 ml es un volumen nominal"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Ramillete de menta",
+        "garnishItems": [
+          {
+            "item": "mint",
+            "form": "sprig"
+          }
+        ],
+        "specNote": "Doble colado para retener la menta. Después de la gaseosa se revuelve un momento. Se sirve con pajita."
+      }
+    ]
+  },
+  {
+    "id": "arnold-palmer",
+    "name": "Arnold Palmer",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "low-abv",
+      "verano"
+    ],
+    "baseSpirit": "none",
+    "profile": [
+      "highball",
+      "citrus",
+      "sparkling",
+      "low-abv"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Popular en todo Estados Unidos. Lleva el nombre del golfista, y se dice que era uno de sus tragos favoritos."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2142/arnold-palmer"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "black-tea",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Frío"
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 37.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 37.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 45,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 30,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "soda",
+            "amount": 30,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodaja de limón",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "wheel"
+          }
+        ],
+        "specNote": "La fuente vierte la soda al mismo tiempo que cuela la mezcla."
+      }
+    ]
+  },
+  {
+    "id": "st-kitts",
+    "name": "St Kitts",
+    "family": "Buck",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "low-abv",
+      "verano"
+    ],
+    "baseSpirit": "none",
+    "profile": [
+      "highball",
+      "fruity",
+      "sparkling",
+      "low-abv"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1728/st-kitts"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "pineapple",
+            "amount": 90,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 90,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "grenadine",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "ginger-ale",
+            "amount": 90,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "note": "La fuente no da la cantidad; 90 ml es un volumen nominal"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Gajo de lima",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "wedge"
+          }
+        ],
+        "specNote": "Tras agregar el ginger ale se revuelve con suavidad, y se sirve con pajita. Como variante, la fuente suma 3 dashes de amargo aromático, que aportan una traza de alcohol."
+      }
+    ]
+  },
+  {
+    "id": "lemon-lime-bitters",
+    "name": "Lemon Lime & Bitters",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "low-abv",
+      "verano"
+    ],
+    "baseSpirit": "none",
+    "profile": [
+      "highball",
+      "citrus",
+      "spiced",
+      "sparkling",
+      "low-abv"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Originario de Australia, donde es muy popular."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2466/lemon-lime-and-bitters"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon-lime-soda",
+            "amount": 150,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 150,
+              "unit": "ml"
+            },
+            "note": "La fuente pide limonada con gas de estilo inglés"
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 4,
+            "unit": "dash",
+            "role": "bitters",
+            "stage": "float",
+            "published": {
+              "amount": 4,
+              "unit": "dash"
+            },
+            "note": "Sobre la superficie, al final"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Gajo de lima",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "wedge"
+          }
+        ],
+        "specNote": "La lima y la gaseosa se revuelven un momento antes de agregar el amargo. Se sirve con pajita, para que cada quien mezcle el amargo. El amargo aporta una traza de alcohol."
+      }
+    ]
+  },
+  {
+    "id": "mock-margarita",
+    "name": "Mock Margarita",
+    "parentId": "margarita",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "sours",
+      "low-abv"
+    ],
+    "baseSpirit": "none",
+    "profile": [
+      "sour",
+      "citrus",
+      "spiced",
+      "sparkling",
+      "low-abv"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de Cheri Loughlin (The Intoxicologist), Estados Unidos, 2010.",
+      "year": 2010
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2822/mock-margarita"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "lime",
+            "amount": 30,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "agave-syrup",
+            "amount": 30,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "salt",
+            "amount": 1,
+            "unit": "pinch",
+            "role": "modifier",
+            "optional": true,
+            "published": {
+              "amount": 5,
+              "unit": "drop"
+            },
+            "note": "La fuente pide 5 gotas de solución salina (20 g de sal en 80 g de agua) o una pizca de sal"
+          },
+          {
+            "ingredientId": "ginger-beer",
+            "amount": 40,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 40,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Borde de sal y gajo de lima",
+        "garnishItems": [
+          {
+            "item": "salt",
+            "form": "rim"
+          },
+          {
+            "item": "lime",
+            "form": "wedge"
+          }
+        ],
+        "specNote": "La fuente agita también la ginger beer; aquí se agrega al final para conservar el gas."
+      }
+    ]
+  },
+  {
+    "id": "prohibition-daisy",
+    "name": "Prohibition Daisy",
+    "family": "Daisy",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "sours",
+      "low-abv",
+      "verano"
+    ],
+    "baseSpirit": "none",
+    "profile": [
+      "sour",
+      "fruity",
+      "citrus",
+      "low-abv"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3963/prohibition-daisy"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "orange",
+            "amount": 30,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "pineapple",
+            "amount": 30,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "raspberry-syrup",
+            "amount": 30,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "crushed"
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Gajo de piña, rodaja de naranja y frambuesas",
+        "garnishItems": [
+          {
+            "item": "pineapple",
+            "form": "wedge"
+          },
+          {
+            "item": "orange",
+            "form": "wheel"
+          },
+          {
+            "item": "raspberry"
+          }
+        ],
+        "specNote": "Ya servido, se revuelve con el hielo picado. Va con pajita."
+      }
+    ]
+  },
+  {
+    "id": "cranberry-delicious",
+    "name": "Cranberry Delicious",
+    "family": "Highball",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "low-abv",
+      "verano"
+    ],
+    "baseSpirit": "none",
+    "profile": [
+      "highball",
+      "fruity",
+      "herbal",
+      "low-abv"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Adaptado de una receta de Damian Windsor, Bin 8945 Wine Bar & Bistro, West Hollywood, 2006.",
+      "year": 2006
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/597/cranberry-delicious"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "mint",
+            "amount": 12,
+            "unit": "leaf",
+            "role": "texture",
+            "stage": "muddle",
+            "published": {
+              "amount": 12,
+              "unit": "leaf"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 30,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "cranberry-juice",
+            "amount": 120,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 120,
+              "unit": "ml"
+            },
+            "note": "Endulzado"
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 3,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 3,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Ramita de menta",
+        "garnishItems": [
+          {
+            "item": "mint",
+            "form": "sprig"
+          }
+        ],
+        "specNote": "El amargo aporta una traza de alcohol."
+      }
+    ]
+  },
+  {
+    "id": "virgin-passion",
+    "name": "Virgin Passion",
+    "parentId": "porn-star-martini",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "sours",
+      "low-abv"
+    ],
+    "baseSpirit": "none",
+    "profile": [
+      "sour",
+      "fruity",
+      "low-abv"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Søren Bøgh Brier, bartender aficionado danés, agosto de 2018. Inspirado en el Porn Star Martini.",
+      "year": 2018
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/4780/virgin-passion"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "passion-fruit",
+            "amount": 1.5,
+            "unit": "unit",
+            "role": "mixer",
+            "published": {
+              "amount": 1.5,
+              "unit": "unit"
+            },
+            "note": "Pulpa y semillas, directo a la coctelera"
+          },
+          {
+            "ingredientId": "apple-juice",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Turbio y sin azúcar"
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "passion-fruit-syrup",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Media maracuyá flotando",
+        "garnishItems": [
+          {
+            "item": "passion-fruit",
+            "form": "half"
+          }
+        ],
+        "specNote": "Doble colado para retener las semillas."
+      }
+    ]
+  },
+  {
+    "id": "canadian-apple",
+    "name": "Canadian Apple",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "low-abv"
+    ],
+    "baseSpirit": "none",
+    "profile": [
+      "highball",
+      "fruity",
+      "citrus",
+      "low-abv"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de un trago que la fuente encontró en 2005 en el Four Seasons Hotel de Praga."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/569/canadian-apple"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "apple-juice",
+            "amount": 105,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 105,
+              "unit": "ml"
+            },
+            "note": "Turbio y sin azúcar"
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 45,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "maple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            },
+            "note": "De tipo ámbar"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Lámina de manzana",
+        "garnishItems": [
+          {
+            "item": "apple"
+          }
+        ],
+        "specNote": "Doble colado."
+      }
+    ]
+  },
+  {
+    "id": "honey-limeaid",
+    "name": "Honey Limeaid",
+    "family": "Collins",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "low-abv",
+      "verano"
+    ],
+    "baseSpirit": "none",
+    "profile": [
+      "highball",
+      "citrus",
+      "sparkling",
+      "low-abv"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "La fuente lo encontró en 2005 en el Hotel Quinta Real de Guadalajara, México."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/966/honey-limeaid"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "honey-syrup",
+            "amount": 30,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "3:1 en peso, como pide la fuente"
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 45,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "soda",
+            "amount": 105,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 105,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Gajo de lima",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "wedge"
+          }
+        ],
+        "specNote": "Conviene disolver la miel en la lima, revolviendo en la coctelera, antes de sumar el hielo."
+      }
+    ]
+  },
+  {
+    "id": "virgin-mary-or-bloody-shame",
+    "name": "Virgin Mary or Bloody Shame",
+    "parentId": "bloody-mary",
+    "family": "Highball",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "low-abv"
+    ],
+    "baseSpirit": "none",
+    "profile": [
+      "spiced",
+      "citrus",
+      "low-abv"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Versión sin alcohol del Bloody Mary. Hay quienes la sitúan en la Ley Seca, pero la fuente lo duda: el Bloody Mary no se asentó en Estados Unidos hasta 1934, como mínimo."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/252/virgin-mary-or-bloody-shame"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "tomato-juice",
+            "amount": 150,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 150,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "hot-sauce",
+            "amount": 8,
+            "unit": "drop",
+            "role": "modifier",
+            "published": {
+              "amount": 8,
+              "unit": "drop"
+            }
+          },
+          {
+            "ingredientId": "worcestershire",
+            "amount": 4,
+            "unit": "dash",
+            "role": "modifier",
+            "published": {
+              "amount": 4,
+              "unit": "dash"
+            }
+          },
+          {
+            "ingredientId": "horseradish",
+            "amount": 0.5,
+            "unit": "barspoon",
+            "role": "modifier",
+            "published": {
+              "amount": 0.5,
+              "unit": "barspoon"
+            }
+          },
+          {
+            "ingredientId": "celery-salt",
+            "amount": 2,
+            "unit": "pinch",
+            "role": "modifier",
+            "published": {
+              "amount": 2,
+              "unit": "pinch"
+            }
+          },
+          {
+            "ingredientId": "black-pepper",
+            "amount": 2,
+            "unit": "unit",
+            "role": "modifier",
+            "published": {
+              "amount": 2,
+              "unit": "unit"
+            },
+            "note": "Dos vueltas de molinillo"
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rama de apio",
+        "garnishItems": [
+          {
+            "item": "celery"
+          }
+        ],
+        "specNote": "La fuente no lo agita: lo pasa con suavidad de un lado a otro de la coctelera con hielo. Doble colado."
+      }
+    ]
+  },
+  {
+    "id": "shirley-temple",
+    "name": "Shirley Temple",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "low-abv"
+    ],
+    "baseSpirit": "none",
+    "profile": [
+      "highball",
+      "sweet",
+      "sparkling",
+      "low-abv"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Lleva el nombre de la actriz infantil. Según la leyenda, un bartender de Chasen's, en Beverly Hills, lo creó para ella."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1817/shirley-temple"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "grenadine",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 10,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "ginger-ale",
+            "amount": 165,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 165,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodaja de limón y cereza al marrasquino, en brocheta",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "wheel"
+          },
+          {
+            "item": "cherry",
+            "form": "skewer"
+          }
+        ],
+        "specNote": "El limón es un agregado de la fuente a la receta habitual."
+      }
+    ]
+  },
+  {
+    "id": "roy-rogers",
+    "name": "Roy Rogers",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "low-abv"
+    ],
+    "baseSpirit": "none",
+    "profile": [
+      "highball",
+      "sweet",
+      "sparkling",
+      "low-abv"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1700/roy-rogers"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "grenadine",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cola",
+            "amount": 150,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "note": "La fuente no da la cantidad; 150 ml es un volumen nominal"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Gajo de lima",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "wedge"
+          }
+        ],
+        "specNote": "Después de completar con la cola, se revuelve para integrar la granadina. Se sirve con pajita."
+      }
+    ]
+  },
+  {
+    "id": "temperance-pina-colada",
+    "name": "Temperance Piña Colada",
+    "parentId": "pina-colada",
+    "family": "Tiki",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [
+      "low-abv",
+      "verano"
+    ],
+    "baseSpirit": "none",
+    "profile": [
+      "sweet",
+      "fruity",
+      "low-abv"
+    ],
+    "difficulty": 2,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1527/temperance-pina-colada"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "pineapple",
+            "amount": 120,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 120,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "coconut-cream",
+            "amount": 45,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cream",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "texture",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            },
+            "note": "Para batir"
+          },
+          {
+            "ingredientId": "milk",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "blend",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa Hurricane",
+        "glassId": "hurricane",
+        "garnish": "Gajo de piña en el borde, con una cereza",
+        "garnishItems": [
+          {
+            "item": "pineapple",
+            "form": "wedge"
+          },
+          {
+            "item": "cherry",
+            "form": "skewer"
+          }
+        ],
+        "specNote": "Se licúa con una medida y media de 7 oz de hielo picado y se sirve sin colar, con pajita."
+      }
+    ]
+  },
+  {
+    "id": "florida-cocktail",
+    "name": "Florida Cocktail",
+    "family": "Collins",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "low-abv",
+      "verano"
+    ],
+    "baseSpirit": "none",
+    "profile": [
+      "highball",
+      "citrus",
+      "fruity",
+      "sparkling",
+      "low-abv"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/766/florida-cocktail"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "grapefruit",
+            "amount": 30,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Pomelo rosado"
+          },
+          {
+            "ingredientId": "orange",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "soda",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "note": "La fuente no da la cantidad; 60 ml es un volumen nominal"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodaja de naranja y cereza, en brocheta",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "wheel"
+          },
+          {
+            "item": "cherry",
+            "form": "skewer"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ginger-beer-daiquiri",
+    "name": "Ginger Beer Daiquiri",
+    "parentId": "daiquiri",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "sours",
+      "low-abv"
+    ],
+    "baseSpirit": "none",
+    "profile": [
+      "sour",
+      "citrus",
+      "spiced",
+      "sparkling",
+      "low-abv"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Audrey Saunders, Nueva York, 2006.",
+      "year": 2006
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2424/ginger-beer-daiquiri"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "lime",
+            "amount": 30,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "ginger-beer",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 2,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 2,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Gajo de lima",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "wedge"
+          }
+        ],
+        "specNote": "La fuente agita también la ginger beer; aquí se agrega al final para conservar el gas. El amargo aporta una traza de alcohol."
+      }
+    ]
+  },
+  {
+    "id": "honey-blossom",
+    "name": "Honey Blossom",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "sours",
+      "low-abv"
+    ],
+    "baseSpirit": "none",
+    "profile": [
+      "sour",
+      "fruity",
+      "low-abv"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Tim Phillips, GE Club, Londres, 2003.",
+      "year": 2003
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/964/honey-blossom"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "pineapple",
+            "amount": 90,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 90,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 30,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "vanilla-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "egg-white",
+            "amount": 15,
+            "unit": "ml",
+            "role": "texture",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "Pasteurizada; la fuente admite un reemplazo vegano"
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 3,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 3,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "shake",
+        "batch": "sour",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Gajo de piña",
+        "garnishItems": [
+          {
+            "item": "pineapple",
+            "form": "wedge"
+          }
+        ],
+        "specNote": "Doble colado. La fuente agita una sola vez, con hielo. El amargo aporta una traza de alcohol."
+      }
+    ]
+  },
+  {
+    "id": "sun-kissed",
+    "name": "Sun Kissed",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "low-abv",
+      "verano"
+    ],
+    "baseSpirit": "none",
+    "profile": [
+      "fruity",
+      "citrus",
+      "low-abv"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1897/sun-kissed"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          {
+            "ingredientId": "orange",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "pineapple",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 30,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orgeat",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "La fuente lo pide en proporción 2:1"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Copa sling",
+        "glassId": "sling",
+        "garnish": "Physalis (uchuva) en el borde",
+        "garnishItems": [
+          {
+            "item": "fruit"
+          }
+        ]
+      }
+    ]
+  }
+]
