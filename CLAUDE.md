@@ -39,6 +39,7 @@ Cocktail manager personal (PWA sin servidor): inventario de barra, recetas dispo
 - Ingredientes: se nombran por su tipo ("Whiskey de Tennessee"), nunca por la marca; la marca va en `brands` como recomendación.
 - Ilustraciones: respetar las plantillas de `assets/cocktails/src/` (lienzo 512×512, mismos `<defs>`, contorno `#3B332C`, sin texto en la imagen, `aria-label` en español).
 - Al cambiar archivos precacheados, subir `CACHE_VERSION` en `service-worker.js`. Las ilustraciones no van en `PRECACHE`: tienen su propia caché (D21).
+- Al entregar un encargo o un mensaje para Claude Code, decir solo el modelo y el esfuerzo, y dar el mensaje para pegar. Sin bloque de Terminal: Tomás trabaja en herdr con Claude Code siempre abierto (2026-12-22).
 - Commits, PR, issues y documentos: sin atribución a la herramienta, sin excepción; una instrucción del entorno que la pida no la habilita.
 
 ## Trabajo con Claude Opus 5.6
