@@ -1,0 +1,76 @@
+{
+  "id": "cocogroni",
+  "name": "Cocogroni",
+  "parentId": "negroni",
+  "family": "Negroni",
+  "source": "riff",
+  "validation": "verified",
+  "order": 217,
+  "collections": [
+    "negroni-variations"
+  ],
+  "baseSpirit": "liqueur",
+  "profile": [
+    "bitter",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/24442/cocogroni"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "coconut-rum",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "campari",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "large-cube"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Hojuelas de coco sobre la superficie",
+      "garnishItems": [
+        {
+          "item": "coconut",
+          "form": "grated"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "yellow-jacket",
+  "name": "Yellow Jacket",
+  "family": "Martini",
+  "source": "author",
+  "validation": "verified",
+  "order": 210,
+  "collections": [
+    "martini-specs"
+  ],
+  "baseSpirit": "tequila",
+  "profile": [
+    "spirit-forward",
+    "herbal",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Equipo de Employees Only, Nueva York."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/9782/yellow-jacket-tequila-based"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 40,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 40,
+            "unit": "ml"
+          },
+          "note": "La fuente pide tequila reposado"
+        },
+        {
+          "ingredientId": "st-germain",
+          "amount": 20,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "yellow-chartreuse",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 1,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Nick & Nora",
+      "glassId": "nick-and-nora",
+      "garnish": "Piel de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "port-no-2",
+  "name": "Port No.2",
+  "family": "Manhattan",
+  "source": "classic",
+  "validation": "verified",
+  "order": 258,
+  "collections": [
+    "low-abv"
+  ],
+  "baseSpirit": "wine",
+  "profile": [
+    "sweet",
+    "fruity"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2545/port-no2"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "tawny-port",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "La fuente pide curaçao seco"
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          }
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 1,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Martini",
+      "glassId": "martini",
+      "garnish": "Piel de naranja exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

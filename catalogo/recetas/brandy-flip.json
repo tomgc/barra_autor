@@ -1,0 +1,80 @@
+{
+  "id": "brandy-flip",
+  "name": "Brandy Flip",
+  "family": "Flip",
+  "source": "classic",
+  "validation": "verified",
+  "order": 382,
+  "collections": [],
+  "baseSpirit": "brandy",
+  "profile": [
+    "sweet",
+    "spiced"
+  ],
+  "difficulty": 2,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/313/brandy-flip"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "cognac",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "VSOP"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "whole-egg",
+          "amount": 1,
+          "unit": "unit",
+          "role": "texture",
+          "published": {
+            "amount": 1,
+            "unit": "unit"
+          },
+          "note": "Clara y yema"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "dryShake": true,
+        "dryShakeLast": true,
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Nuez moscada recién rallada",
+      "garnishItems": [
+        {
+          "item": "nutmeg",
+          "form": "grated"
+        }
+      ],
+      "specNote": "Primero se agita con hielo y después en seco."
+    }
+  ]
+}

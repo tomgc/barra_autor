@@ -1,0 +1,115 @@
+{
+  "id": "juicebox-cobbler",
+  "name": "Juicebox Cobbler",
+  "family": "Cobbler",
+  "source": "author",
+  "validation": "verified",
+  "order": 251,
+  "collections": [
+    "low-abv",
+    "verano"
+  ],
+  "baseSpirit": "vermouth",
+  "profile": [
+    "low-abv",
+    "fruity",
+    "sweet"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Dan Greenbaum, Diamond Reef, Brooklyn."
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/juicebox-cobbler/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "pineapple-chunks",
+          "amount": 1,
+          "unit": "unit",
+          "role": "modifier",
+          "published": {
+            "amount": 1,
+            "unit": "unit"
+          },
+          "stage": "muddle",
+          "note": "Un trozo de piña fresca de unos 2,5 cm por lado"
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 1,
+          "unit": "slice",
+          "role": "modifier",
+          "published": {
+            "amount": 1,
+            "unit": "unit"
+          },
+          "stage": "muddle",
+          "note": "Media rodaja"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 1,
+          "unit": "wedge",
+          "role": "acid",
+          "published": {
+            "amount": 1,
+            "unit": "unit"
+          },
+          "stage": "muddle"
+        },
+        {
+          "ingredientId": "passion-fruit-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          },
+          "note": "La fuente lo prepara con una parte de puré de maracuyá y dos de jarabe simple"
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 90,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 3,
+            "unit": "oz"
+          },
+          "note": "La fuente prefiere un rosso con cuerpo, tipo Carpano Antica"
+        }
+      ],
+      "method": "build",
+      "strain": false,
+      "ice": {
+        "serve": "crushed"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Piña, ramita de menta y naranja",
+      "garnishItems": [
+        {
+          "item": "pineapple"
+        },
+        {
+          "item": "mint",
+          "form": "sprig"
+        },
+        {
+          "item": "orange"
+        }
+      ],
+      "specNote": "La fruta se machaca con el jarabe en la coctelera, se suma el vermut y todo se vuelca al vaso sin colar. Se llena con hielo picado hasta tres cuartos y se revuelve un momento."
+    }
+  ]
+}

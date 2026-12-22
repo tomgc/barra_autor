@@ -1,0 +1,78 @@
+{
+  "id": "reverse-manhattan",
+  "name": "Reverse Manhattan",
+  "family": "Manhattan",
+  "source": "riff",
+  "validation": "verified",
+  "order": 244,
+  "parentId": "manhattan",
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "vermouth",
+  "profile": [
+    "sweet",
+    "spiced"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/5169/reverse-manhattan"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "rye",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "La fuente pide un rye de 50 % de alcohol"
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Cereza marrasquino",
+      "garnishItems": [
+        {
+          "item": "cherry"
+        }
+      ],
+      "specNote": "Invierte la proporción del Manhattan: dos partes de vermut por una de whiskey."
+    }
+  ]
+}

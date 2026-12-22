@@ -1,0 +1,105 @@
+{
+  "id": "libra",
+  "name": "Libra",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 229,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "tequila",
+  "profile": [
+    "sour",
+    "herbal",
+    "citrus"
+  ],
+  "difficulty": 3,
+  "origin": {
+    "text": "Creado por Morgan Schick en Trick Dog, San Francisco, para una carta de invierno basada en el zodíaco."
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/libra/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 2,
+            "unit": "oz"
+          },
+          "note": "La fuente prefiere uno blanco"
+        },
+        {
+          "ingredientId": "dill-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          },
+          "note": "Dos partes de azúcar por una de agua, con eneldo infusionado en caliente"
+        },
+        {
+          "ingredientId": "mandarin",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 1,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "texture",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "dryShake": true,
+        "chilledGlass": true
+      },
+      "glass": "Copa cóctel o coupé",
+      "glassId": "coupe",
+      "garnish": "Té matcha en polvo y ramita de eneldo",
+      "garnishItems": [
+        {
+          "item": "dill",
+          "form": "sprig"
+        }
+      ],
+      "batch": "sour",
+      "specNote": "Se agita primero sin hielo y luego con hielo."
+    }
+  ]
+}

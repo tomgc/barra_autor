@@ -1,0 +1,83 @@
+{
+  "id": "pisco-naranja",
+  "name": "Pisco Naranja",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 277,
+  "collections": [
+    "pisco",
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "pisco",
+  "profile": [
+    "highball",
+    "citrus",
+    "fruity"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Parte de la mezcla tradicional chilena de pisco con jugo de naranja."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1561/pisco-naranja"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "pisco",
+          "amount": 40,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 40,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 20,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          },
+          "note": "La fuente pide curaçao seco de naranja"
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 90,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 90,
+            "unit": "ml"
+          },
+          "note": "Jugo recién exprimido"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Rodaja de naranja",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "wheel"
+        }
+      ]
+    }
+  ]
+}

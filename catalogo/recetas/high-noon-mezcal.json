@@ -1,0 +1,100 @@
+{
+  "id": "high-noon-mezcal",
+  "name": "High Noon (con mezcal)",
+  "family": "Daisy",
+  "source": "author",
+  "validation": "verified",
+  "order": 334,
+  "collections": [],
+  "baseSpirit": "mezcal",
+  "profile": [
+    "bitter",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Versión con mezcal, de Empellón Cocina, Nueva York. El High Noon original, de Naren Young (2013), lleva tequila."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/11286/high-noon-mezcal-based"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "mezcal",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "campari",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "grapefruit",
+          "amount": 30,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "La fuente pide pomelo rosado"
+        },
+        {
+          "ingredientId": "salt",
+          "amount": 1,
+          "unit": "pinch",
+          "role": "modifier",
+          "published": {
+            "amount": 4,
+            "unit": "drop"
+          },
+          "note": "La fuente usa 4 gotas de solución salina al 20 %; una pizca pequeña cumple lo mismo",
+          "optional": true
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de pomelo exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "grapefruit",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

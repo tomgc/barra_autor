@@ -1,0 +1,104 @@
+{
+  "id": "siesta",
+  "name": "Siesta",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 355,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "tequila",
+  "profile": [
+    "sour",
+    "citrus",
+    "bitter"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Katie Stipe, Flatiron Lounge, Nueva York, hacia 2006.",
+    "year": 2006
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/5086/siesta"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Blanco"
+        },
+        {
+          "ingredientId": "campari",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "grapefruit",
+          "amount": 15,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "Pomelo rosado"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de pomelo exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "grapefruit",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

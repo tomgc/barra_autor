@@ -1,0 +1,88 @@
+{
+  "id": "velasco-and-sand",
+  "name": "Velasco & Sand",
+  "family": "Daisy",
+  "source": "author",
+  "validation": "verified",
+  "order": 324,
+  "collections": [],
+  "baseSpirit": "mezcal",
+  "profile": [
+    "fruity",
+    "sweet",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Variación con mezcal del Blood & Sand, sugerida por Adéle Robberstad. Simon Difford la nombró por la batalla de Velasco, de 1832."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3808/velasco-and-sand"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "mezcal",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cherry-liqueur",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 30,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de naranja exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

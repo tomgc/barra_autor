@@ -1,0 +1,94 @@
+{
+  "id": "monte-sour",
+  "name": "Monte Sour",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 353,
+  "collections": [
+    "low-abv",
+    "sours"
+  ],
+  "baseSpirit": "bitter",
+  "profile": [
+    "low-abv",
+    "sour",
+    "citrus",
+    "bitter"
+  ],
+  "difficulty": 2,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/5581/monte-sour"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "montenegro",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 50,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 25,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 25,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 10,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 20,
+          "unit": "ml",
+          "role": "texture",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          },
+          "note": "En su lugar sirven 3 dashes de espumador para cócteles"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes",
+        "dryShake": true,
+        "dryShakeLast": true
+      },
+      "batch": "sour",
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de limón exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Se agita con hielo, se cuela y se agita otra vez en seco antes de servir."
+    }
+  ]
+}

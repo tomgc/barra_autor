@@ -1,0 +1,78 @@
+{
+  "id": "lemon-beat",
+  "name": "Lemon Beat",
+  "family": "Sour",
+  "source": "classic",
+  "validation": "verified",
+  "order": 303,
+  "collections": [
+    "sours",
+    "verano"
+  ],
+  "baseSpirit": "cachaca",
+  "profile": [
+    "sour",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1139/lemon-beat"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "cachaca",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "Sin añejar"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "honey-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "Tres partes de miel por una de agua, en peso"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Rodaja de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "wheel"
+        }
+      ]
+    }
+  ]
+}

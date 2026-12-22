@@ -1,0 +1,78 @@
+{
+  "id": "teqroni",
+  "name": "Teqroni",
+  "parentId": "negroni",
+  "family": "Negroni",
+  "source": "riff",
+  "validation": "verified",
+  "order": 368,
+  "collections": [
+    "negroni-variations"
+  ],
+  "baseSpirit": "tequila",
+  "profile": [
+    "spirit-forward",
+    "bitter",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3311/teqroni"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "Blanco"
+        },
+        {
+          "ingredientId": "aperol",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de naranja exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

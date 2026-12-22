@@ -1,0 +1,100 @@
+{
+  "id": "brazil-66",
+  "name": "Brazil 66",
+  "family": "Daisy",
+  "source": "author",
+  "validation": "verified",
+  "order": 297,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "cachaca",
+  "profile": [
+    "sour",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de una receta de Absinthe Brasserie & Bar, San Francisco. El nombre puede aludir a la banda de Sérgio Mendes o al Mundial de 1966."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3512/brazil-66"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "cachaca",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Sin añejar"
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 15,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Gajo de lima",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wedge"
+        }
+      ]
+    }
+  ]
+}

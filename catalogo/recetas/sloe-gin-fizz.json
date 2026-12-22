@@ -1,0 +1,96 @@
+{
+  "id": "sloe-gin-fizz",
+  "name": "Sloe Gin Fizz",
+  "family": "Fizz",
+  "source": "classic",
+  "validation": "verified",
+  "order": 352,
+  "parentId": "gin-fizz",
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "liqueur",
+  "profile": [
+    "fizz",
+    "sour",
+    "fruity",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Lawton Mackall lo comenta en la revista Esquire de agosto de 1941, en un texto que rescató David Wondrich."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1780/sloe-gin-fizz"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "sloe-gin",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "sugar",
+          "amount": 1,
+          "unit": "barspoon",
+          "role": "sweetener",
+          "published": {
+            "amount": 1,
+            "unit": "barspoon"
+          },
+          "note": "Azúcar blanca molida fina en mortero"
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 120,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 120,
+            "unit": "ml"
+          },
+          "note": "La fuente admite soda en su lugar",
+          "top": true
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Highball",
+      "glassId": "highball",
+      "garnish": "Rodaja de limón en el borde",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "El espumante se agrega al final, en el vaso y sin hielo. Conviene un vaso de hasta 300 ml."
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "fernando",
+  "name": "Fernando",
+  "family": "Digestivo",
+  "source": "author",
+  "validation": "verified",
+  "order": 248,
+  "collections": [],
+  "baseSpirit": "vermouth",
+  "profile": [
+    "bitter",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Employees Only, Nueva York. La fuente lo conoció allí en 2010 y no nombra a su creador."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2798/fernando"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "blanc-vermouth",
+          "amount": 35,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 35,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "fernet",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "vanilla-anise-liqueur",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "La fuente pide Galliano L'Autentico"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Nick & Nora",
+      "glassId": "nick-and-nora",
+      "garnish": "Sin garnish",
+      "garnishItems": []
+    }
+  ]
+}

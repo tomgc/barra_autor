@@ -1,0 +1,94 @@
+{
+  "id": "chirulin",
+  "name": "Chirulín",
+  "family": "Sour",
+  "source": "classic",
+  "validation": "verified",
+  "order": 280,
+  "collections": [
+    "pisco",
+    "verano"
+  ],
+  "baseSpirit": "pisco",
+  "profile": [
+    "citrus",
+    "fruity",
+    "spiced",
+    "sour"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Trago peruano de las comunidades afroperuanas de El Ingenio, provincia de Nasca. La versión tradicional lleva pampelmusa en lugar de pomelo."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/24542/chirulin"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "pisco",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "grapefruit",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "Pomelo rosado recién exprimido"
+        },
+        {
+          "ingredientId": "cinnamon-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "salt",
+          "amount": 1,
+          "unit": "pinch",
+          "role": "modifier",
+          "published": {
+            "amount": 3,
+            "unit": "drop"
+          },
+          "note": "La fuente usa 3 gotas de solución salina al 20 %; una pizca pequeña cumple lo mismo",
+          "optional": true
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Gajo de pomelo rosado",
+      "garnishItems": [
+        {
+          "item": "grapefruit",
+          "form": "wedge"
+        }
+      ]
+    }
+  ]
+}

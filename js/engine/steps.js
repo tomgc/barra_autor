@@ -29,7 +29,7 @@ export function buildSteps(recipe) {
   if (chilledGlass) add("chill", "Enfría el vaso", glass);
   if (hasRim) add("rim", "Prepara el borde", garnish);
   if (at("rinse").length) add("rinse", "Enjuaga el vaso", "Cubre el interior y descarta el exceso.", at("rinse"));
-  if (at("muddle").length) add("muddle", "Machaca", inGlass ? `En el vaso (${glass}).` : "En el recipiente donde vas a mezclar.", at("muddle"));
+  if (at("muddle").length) add("muddle", "Machaca", inGlass ? (recipe.strain === false ? "En la coctelera; después vuelca todo al vaso, sin colar." : `En el vaso (${glass}).`) : "En el recipiente donde vas a mezclar.", at("muddle"));
 
   const main = at("main");
   if (inGlass) {

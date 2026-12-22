@@ -1,0 +1,78 @@
+{
+  "id": "montgomery-smith",
+  "name": "Montgomery Smith",
+  "family": "Digestivo",
+  "source": "author",
+  "validation": "verified",
+  "order": 392,
+  "collections": [],
+  "baseSpirit": "brandy",
+  "profile": [
+    "spirit-forward",
+    "herbal",
+    "bitter"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Nate Dumas, PDT, Nueva York."
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/montgomery-smith/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "cognac",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 2,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "benedictine",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "fernet",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.25,
+            "unit": "oz"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé o copa cóctel",
+      "glassId": "coupe",
+      "garnish": "Piel de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

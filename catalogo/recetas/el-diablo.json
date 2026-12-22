@@ -1,0 +1,95 @@
+{
+  "id": "el-diablo",
+  "name": "El Diablo",
+  "family": "Buck",
+  "source": "classic",
+  "validation": "verified",
+  "order": 354,
+  "collections": [
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "tequila",
+  "profile": [
+    "highball",
+    "fruity",
+    "spiced",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "La versión con tequila aparece en un libro de Trader Vic de 1946 como Mexican El Diablo; hay una anterior con ron, de 1940. Quedó como El Diablo hacia 1968.",
+    "year": 1946
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/700/el-diablo-cocktail"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Reposado"
+        },
+        {
+          "ingredientId": "cassis",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "ginger-beer",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "top": true
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Gajo de lima",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wedge"
+        }
+      ],
+      "specNote": "Se agitan los tres primeros ingredientes; la ginger beer se agrega en el vaso."
+    }
+  ]
+}

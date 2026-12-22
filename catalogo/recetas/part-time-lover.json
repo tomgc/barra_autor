@@ -1,0 +1,101 @@
+{
+  "id": "part-time-lover",
+  "name": "Part-time Lover",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 206,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "tequila",
+  "profile": [
+    "sour",
+    "citrus",
+    "bitter"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Jon Weimorts, Idle Hour, Los Ángeles, 2016.",
+    "year": 2016
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/10381/part-time-lover"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "La fuente pide tequila reposado"
+        },
+        {
+          "ingredientId": "aperol",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "st-germain",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de pomelo",
+      "garnishItems": [
+        {
+          "item": "grapefruit",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

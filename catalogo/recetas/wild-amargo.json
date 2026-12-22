@@ -1,0 +1,126 @@
+{
+  "id": "wild-amargo",
+  "name": "Wild Amargo",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 234,
+  "collections": [
+    "sours",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "sour",
+    "bitter",
+    "fruity"
+  ],
+  "difficulty": 3,
+  "origin": {
+    "text": "Creado por Lou Bernard en Mita, Washington D. C."
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/wild-amargo/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "lemon",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 1,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          },
+          "note": "La fuente no pide un estilo de gin"
+        },
+        {
+          "ingredientId": "gentian-liqueur",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "fino-sherry",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "gooseberry-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          },
+          "note": "Partes iguales de jugo de la fruta y azúcar, con jugo de limón"
+        },
+        {
+          "ingredientId": "pineapple-liqueur",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "aquafaba",
+          "amount": 15,
+          "unit": "ml",
+          "role": "texture",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "dryShake": true,
+        "dryShakeLast": true,
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Flores comestibles",
+      "garnishItems": [
+        {
+          "item": "flower"
+        }
+      ],
+      "batch": "sour",
+      "specNote": "Se agita con hielo, se cuela y se agita otra vez sin hielo."
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "cynar-sour",
+  "name": "Cynar Sour",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 346,
+  "collections": [
+    "low-abv",
+    "sours"
+  ],
+  "baseSpirit": "bitter",
+  "profile": [
+    "low-abv",
+    "sour",
+    "bitter",
+    "herbal"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Guido Martelli, Filadelfia."
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/cynar-sour/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "cynar",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 2,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "maraschino",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.25,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 1,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "agave-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 0.25,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 1,
+          "unit": "unit",
+          "role": "texture",
+          "optional": true,
+          "published": {
+            "amount": 1,
+            "unit": "unit"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "dryShake": true,
+        "chilledGlass": true
+      },
+      "batch": "sour",
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Rodaja de pepino o piel de naranja",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Con clara, se agita primero sin hielo y después con hielo."
+    }
+  ]
+}

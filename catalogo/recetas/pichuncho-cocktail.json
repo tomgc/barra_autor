@@ -1,0 +1,90 @@
+{
+  "id": "pichuncho-cocktail",
+  "name": "Pichuncho",
+  "family": "Manhattan",
+  "source": "classic",
+  "validation": "verified",
+  "order": 276,
+  "collections": [
+    "pisco"
+  ],
+  "baseSpirit": "pisco",
+  "profile": [
+    "spirit-forward",
+    "sweet",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Parte del trago tradicional chileno de pisco con vermut."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1519/pichuncho-cocktail"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "pisco",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 20,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "blanc-vermouth",
+          "amount": 20,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 2.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 2.5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de naranja exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

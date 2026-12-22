@@ -1,0 +1,89 @@
+{
+  "id": "loaded-pistol",
+  "name": "Loaded Pistol",
+  "family": "Manhattan",
+  "source": "author",
+  "validation": "verified",
+  "order": 327,
+  "collections": [],
+  "baseSpirit": "mezcal",
+  "profile": [
+    "spirit-forward",
+    "herbal",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Erick Castro, Polite Provisions, San Diego, 2019.",
+    "year": 2019
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/5457/loaded-pistol"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "mezcal",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "saffron-herbal-liqueur",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "grapefruit-bitters",
+          "amount": 4,
+          "unit": "drop",
+          "role": "bitters",
+          "published": {
+            "amount": 4,
+            "unit": "drop"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "large-cube"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Borde con sal",
+      "garnishItems": [
+        {
+          "item": "salt",
+          "form": "rim"
+        }
+      ],
+      "specNote": "El borde se humedece con jugo de pomelo antes de pasarlo por la sal."
+    }
+  ]
+}

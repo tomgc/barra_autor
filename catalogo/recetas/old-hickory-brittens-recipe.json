@@ -1,0 +1,92 @@
+{
+  "id": "old-hickory-brittens-recipe",
+  "name": "Old Hickory",
+  "family": "Manhattan",
+  "source": "author",
+  "validation": "verified",
+  "order": 241,
+  "collections": [
+    "low-abv"
+  ],
+  "baseSpirit": "vermouth",
+  "profile": [
+    "low-abv",
+    "herbal",
+    "spiced"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Maxwell Britten, Maison Premiere, Brooklyn, 2017, a partir de un cóctel de Nueva Orleans del mismo nombre, que alude al presidente Andrew Jackson.",
+    "year": 2017
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/4132/old-hickory-brittens-recipe"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "La fuente pide un rosso con cuerpo, tipo Carpano Antica"
+        },
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "peychauds",
+          "amount": 4,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 4,
+            "unit": "dash"
+          },
+          "note": "Tipo Peychaud's"
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de pomelo exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "grapefruit",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "tommys-mezcal-margarita",
+  "name": "Tommy's Mezcal Margarita",
+  "parentId": "tommys-margarita",
+  "family": "Sour",
+  "source": "riff",
+  "validation": "verified",
+  "order": 319,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "mezcal",
+  "profile": [
+    "sour",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/8709/tommys-mezcal-margarita"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "mezcal",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "agave-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Gajo de lima",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wedge"
+        }
+      ],
+      "specNote": "La fuente suma 4 gotas de un amargo para margarita."
+    }
+  ]
+}

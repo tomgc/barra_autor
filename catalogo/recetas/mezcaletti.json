@@ -1,0 +1,79 @@
+{
+  "id": "mezcaletti",
+  "name": "Mezcaletti",
+  "family": "Old Fashioned",
+  "source": "author",
+  "validation": "verified",
+  "order": 332,
+  "collections": [],
+  "baseSpirit": "mezcal",
+  "profile": [
+    "spirit-forward",
+    "bitter",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Richard Boccato, Bar Clacson, Los Ángeles."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/22520/mezcaletti"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "mezcal",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "averna",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "La fuente pide un amaro tipo Meletti, con azafrán y anís; con el siciliano queda más oscuro"
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de limón exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ]
+    }
+  ],
+  "parentId": "m-and-m"
+}

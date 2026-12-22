@@ -1,0 +1,89 @@
+{
+  "id": "almond-old-fashioned",
+  "name": "Almond Old Fashioned",
+  "parentId": "old-fashioned",
+  "family": "Old Fashioned",
+  "source": "author",
+  "validation": "verified",
+  "order": 367,
+  "collections": [],
+  "baseSpirit": "tequila",
+  "profile": [
+    "spirit-forward",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Mark Prat, Maze, Londres, 2005.",
+    "year": 2005
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/52/almond-old-fashioned"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "Reposado"
+        },
+        {
+          "ingredientId": "amaretto",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "agave-syrup",
+          "amount": 5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "large-cube"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de naranja exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

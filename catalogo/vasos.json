@@ -1,19 +1,31 @@
 [
   {
     "id": "old-fashioned",
-    "name": "Vaso Old Fashioned"
+    "name": "Vaso Old Fashioned",
+    "aliases": [
+      "Old Fashioned"
+    ]
   },
   {
     "id": "old-fashioned-doble",
-    "name": "Vaso Old Fashioned doble"
+    "name": "Vaso Old Fashioned doble",
+    "aliases": [
+      "Old Fashioned doble"
+    ]
   },
   {
     "id": "highball",
-    "name": "Vaso Highball"
+    "name": "Vaso Highball",
+    "aliases": [
+      "Highball"
+    ]
   },
   {
     "id": "collins",
-    "name": "Vaso Collins"
+    "name": "Vaso Collins",
+    "aliases": [
+      "Collins"
+    ]
   },
   {
     "id": "tumbler-alto",
@@ -29,15 +41,25 @@
   },
   {
     "id": "coupe",
-    "name": "Copa coupé"
+    "name": "Copa coupé",
+    "aliases": [
+      "Coupe",
+      "Copa coupe"
+    ]
   },
   {
     "id": "nick-and-nora",
-    "name": "Copa Nick & Nora"
+    "name": "Copa Nick & Nora",
+    "aliases": [
+      "Nick & Nora"
+    ]
   },
   {
     "id": "flauta",
-    "name": "Copa flauta"
+    "name": "Copa flauta",
+    "aliases": [
+      "Flauta"
+    ]
   },
   {
     "id": "copa-champana",
@@ -53,7 +75,10 @@
   },
   {
     "id": "hurricane",
-    "name": "Copa Hurricane"
+    "name": "Copa Hurricane",
+    "aliases": [
+      "Hurricane"
+    ]
   },
   {
     "id": "sling",

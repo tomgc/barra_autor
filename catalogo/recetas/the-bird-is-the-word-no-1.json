@@ -1,0 +1,93 @@
+{
+  "id": "the-bird-is-the-word-no-1",
+  "name": "The Bird is the Word No.1",
+  "parentId": "last-word",
+  "family": "Daisy",
+  "source": "author",
+  "validation": "verified",
+  "order": 364,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "tequila",
+  "profile": [
+    "sour",
+    "herbal",
+    "fruity"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Fraser Campbell, Tony Starr's Kitten Club, Melbourne, mayo de 2010; inspirado en el Last Word.",
+    "year": 2010
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2779/the-bird-is-the-word-no1"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 37.5,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 37.5,
+            "unit": "ml"
+          },
+          "note": "Reposado"
+        },
+        {
+          "ingredientId": "yellow-chartreuse",
+          "amount": 25,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 25,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "apricot-liqueur",
+          "amount": 12.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 12.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 25,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 25,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de limón exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

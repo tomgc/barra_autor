@@ -1,0 +1,116 @@
+{
+  "id": "white-linen",
+  "name": "White Linen",
+  "family": "Collins",
+  "source": "author",
+  "validation": "verified",
+  "order": 207,
+  "collections": [
+    "gin",
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "highball",
+    "citrus",
+    "sparkling"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Rene Dominguez, Ella Dining Room, Sacramento, 2008.",
+    "year": 2008
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/21466/white-linen"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "cucumber",
+          "amount": 6,
+          "unit": "slice",
+          "role": "texture",
+          "stage": "muddle",
+          "published": {
+            "amount": 6,
+            "unit": "unit"
+          }
+        },
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Según la fuente, el original usaba un gin con notas de pepino; la receta publicada pide London Dry"
+        },
+        {
+          "ingredientId": "st-germain",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 10,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Cinta de pepino enrollada en brocheta",
+      "garnishItems": [
+        {
+          "item": "cucumber",
+          "form": "ribbon"
+        }
+      ]
+    }
+  ]
+}

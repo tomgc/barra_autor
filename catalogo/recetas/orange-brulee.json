@@ -1,0 +1,92 @@
+{
+  "id": "orange-brulee",
+  "name": "Orange Brûlée",
+  "family": "Digestivo",
+  "source": "author",
+  "validation": "verified",
+  "order": 349,
+  "collections": [],
+  "baseSpirit": "liqueur",
+  "profile": [
+    "spirit-forward",
+    "sweet",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Xavier Laigle, Bar le Forum, París, 2005.",
+    "year": 2005
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1441/orange-brulee"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "amaretto",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "orange-cognac-liqueur",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cognac",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          },
+          "note": "VSOP"
+        },
+        {
+          "ingredientId": "cream",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "texture",
+          "stage": "float",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          },
+          "note": "Crema espesa, en una capa fina sobre todo el trago"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Cacao en polvo o nuez moscada recién rallada",
+      "garnishItems": [
+        {
+          "item": "nutmeg",
+          "form": "grated"
+        }
+      ]
+    }
+  ]
+}

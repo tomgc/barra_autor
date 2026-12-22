@@ -1,0 +1,93 @@
+{
+  "id": "king-neptunes-tonic",
+  "name": "King Neptune's Tonic",
+  "family": "Highball",
+  "source": "author",
+  "validation": "verified",
+  "order": 266,
+  "collections": [
+    "low-abv"
+  ],
+  "baseSpirit": "wine",
+  "profile": [
+    "low-abv",
+    "sweet",
+    "bitter"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Karen Fu, Brooklyn; publicado en el libro Winter Drinks, de 2018. La fuente lo presenta como un spritz de invierno."
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/king-neptunes-tonic/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "oloroso-sherry",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 1.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "rum",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          },
+          "note": "Oscuro; con un ron blanco pierde cuerpo"
+        },
+        {
+          "ingredientId": "coffee-liqueur",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          },
+          "note": "De preferencia uno intenso, tipo ristretto"
+        },
+        {
+          "ingredientId": "tonic",
+          "amount": 15,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          },
+          "top": true
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "large-cube"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de pomelo",
+      "garnishItems": [
+        {
+          "item": "grapefruit",
+          "form": "peel"
+        }
+      ],
+      "specNote": "La tónica se agrega en el vaso, sin revolverla con hielo."
+    }
+  ]
+}

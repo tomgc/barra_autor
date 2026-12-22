@@ -1,0 +1,99 @@
+{
+  "id": "mexican-firing-squad-special",
+  "name": "Mexican Firing Squad Special",
+  "family": "Sour",
+  "source": "classic",
+  "validation": "verified",
+  "order": 357,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "tequila",
+  "profile": [
+    "sour",
+    "fruity",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Charles H. Baker la probó en el bar La Cucaracha, Ciudad de México, en 1937 y la publicó en 1939.",
+    "year": 1937
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/4945/mexican-firing-squad-special"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "Reposado"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 20,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "grenadine",
+          "amount": 12.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 12.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Highball",
+      "glassId": "highball",
+      "garnish": "Rodaja de naranja, trozo de piña y cereza marrasquino",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "wheel"
+        },
+        {
+          "item": "pineapple",
+          "form": "wedge"
+        },
+        {
+          "item": "cherry"
+        }
+      ],
+      "specNote": "Se sirve en vaso Highball de hasta 300 ml, sin completar con soda."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "golden-slipper",
+  "name": "Golden Slipper",
+  "family": "Flip",
+  "source": "classic",
+  "validation": "verified",
+  "order": 338,
+  "collections": [],
+  "baseSpirit": "liqueur",
+  "profile": [
+    "sweet",
+    "herbal",
+    "fruity"
+  ],
+  "difficulty": 2,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/884/golden-slipper"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "yellow-chartreuse",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "La fuente admite génépy"
+        },
+        {
+          "ingredientId": "apricot-liqueur",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "egg-yolk",
+          "amount": 1,
+          "unit": "unit",
+          "role": "texture",
+          "published": {
+            "amount": 1,
+            "unit": "unit"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Martini",
+      "glassId": "martini",
+      "garnish": "Lámina de damasco",
+      "garnishItems": [
+        {
+          "item": "apricot",
+          "form": "wedge"
+        }
+      ]
+    }
+  ]
+}

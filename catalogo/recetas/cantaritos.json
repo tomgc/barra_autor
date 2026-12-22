@@ -1,0 +1,118 @@
+{
+  "id": "cantaritos",
+  "name": "Cantaritos",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 372,
+  "collections": [
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "tequila",
+  "profile": [
+    "highball",
+    "citrus",
+    "fruity",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Trago popular de Jalisco, México, que se sirve en una vasija de barro."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3074/cantaritos"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "Reposado"
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 45,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "grapefruit",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          },
+          "note": "Pomelo rosado"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "salt",
+          "amount": 1,
+          "unit": "pinch",
+          "role": "modifier",
+          "published": {
+            "amount": 1,
+            "unit": "pinch"
+          },
+          "note": "Sal de mar"
+        },
+        {
+          "ingredientId": "grapefruit-soda",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vasija de barro o vaso Collins",
+      "glassId": "collins",
+      "garnish": "Gajo de lima y pajita",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wedge"
+        },
+        {
+          "item": "straw"
+        }
+      ],
+      "specNote": "Si se usa la vasija de barro, se sumerge antes en agua fría."
+    }
+  ]
+}

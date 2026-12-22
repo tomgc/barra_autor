@@ -1,0 +1,114 @@
+{
+  "id": "the-monarch",
+  "name": "The Monarch",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 225,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "sour",
+    "herbal",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Creado en 2018 por Jenna Hemsworth, de Restaurant Hubert, Sídney, para el concurso Bacardí Legacy.",
+    "year": 2018
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/4733/the-monarch"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "rum",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Ron blanco ligero"
+        },
+        {
+          "ingredientId": "benedictine",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "mandarin",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "Jugo recién exprimido"
+        },
+        {
+          "ingredientId": "mandarin",
+          "amount": 1,
+          "unit": "unit",
+          "role": "modifier",
+          "published": {
+            "amount": 1,
+            "unit": "unit"
+          },
+          "note": "Solo la piel de una mandarina, agitada con el resto"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 20,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "basil",
+          "amount": 8,
+          "unit": "leaf",
+          "role": "modifier",
+          "published": {
+            "amount": 8,
+            "unit": "leaf"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Ramita de albahaca",
+      "garnishItems": [
+        {
+          "item": "basil",
+          "form": "sprig"
+        }
+      ]
+    }
+  ]
+}

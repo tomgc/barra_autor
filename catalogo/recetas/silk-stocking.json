@@ -1,0 +1,89 @@
+{
+  "id": "silk-stocking",
+  "name": "Silk Stocking",
+  "family": "Digestivo",
+  "source": "classic",
+  "validation": "verified",
+  "order": 361,
+  "collections": [],
+  "baseSpirit": "tequila",
+  "profile": [
+    "sweet",
+    "fruity"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "De fines de los setenta o comienzos de los ochenta; la primera referencia citada es de 1982. Esta spec es de Ryan Chetiyawardana, 2009."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1774/silk-stocking"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "Blanco"
+        },
+        {
+          "ingredientId": "creme-de-cacao-white",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "grenadine",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cream",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "texture",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          },
+          "note": "Crema para batir"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Nuez moscada rallada",
+      "garnishItems": [
+        {
+          "item": "nutmeg",
+          "form": "grated"
+        }
+      ]
+    }
+  ]
+}

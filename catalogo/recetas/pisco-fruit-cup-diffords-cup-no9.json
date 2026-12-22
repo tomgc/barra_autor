@@ -1,0 +1,124 @@
+{
+  "id": "pisco-fruit-cup-diffords-cup-no9",
+  "name": "Pisco Fruit Cup",
+  "family": "Highball",
+  "source": "author",
+  "validation": "verified",
+  "order": 287,
+  "collections": [
+    "pisco",
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "pisco",
+  "profile": [
+    "highball",
+    "fruity",
+    "sparkling"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Simon Difford, Cabinet Room, Londres, junio de 2017. Pertenece a los fruit cups, la familia inglesa del Pimm's.",
+    "year": 2017
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/4212/pisco-fruit-cup-diffords-cup-no9"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "pisco",
+          "amount": 25,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 25,
+            "unit": "ml"
+          },
+          "note": "La fuente pide un pisco de uva Italia, aromático"
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 25,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 25,
+            "unit": "ml"
+          },
+          "note": "La fuente pide curaçao seco de naranja"
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 25,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 25,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          },
+          "note": "La fuente pide amargo peruano Chuncho"
+        },
+        {
+          "ingredientId": "ginger-ale",
+          "amount": 50,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 50,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cola",
+          "amount": 50,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 50,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Rodajas de limón, naranja y frutilla, ramita de menta y borraja",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "wheel"
+        },
+        {
+          "item": "orange",
+          "form": "wheel"
+        },
+        {
+          "item": "mint",
+          "form": "sprig"
+        }
+      ],
+      "specNote": "Parte de la fruta y de la menta va entre el hielo, y el resto encima."
+    }
+  ]
+}

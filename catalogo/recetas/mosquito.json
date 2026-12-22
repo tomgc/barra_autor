@@ -1,0 +1,95 @@
+{
+  "id": "mosquito",
+  "name": "Mosquito",
+  "family": "Smash",
+  "source": "author",
+  "validation": "verified",
+  "order": 279,
+  "parentId": "mojito",
+  "collections": [
+    "pisco",
+    "sours",
+    "verano"
+  ],
+  "baseSpirit": "pisco",
+  "profile": [
+    "sour",
+    "citrus",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de una receta de Hans Hilburg, El Pisquerito, Cusco, 2008. Lleva el Mojito al pisco, en vaso corto y sin soda.",
+    "year": 2008
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2511/mosquito"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "mint",
+          "amount": 6,
+          "unit": "leaf",
+          "role": "modifier",
+          "published": {
+            "amount": 6,
+            "unit": "leaf"
+          }
+        },
+        {
+          "ingredientId": "pisco",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 32.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Ramillete de menta",
+      "garnishItems": [
+        {
+          "item": "mint",
+          "form": "sprig"
+        }
+      ],
+      "specNote": "La menta se agita con el resto, sin machacarla, y el trago se cuela fino. La fuente agrega de forma opcional unas gotas de un amargo para daiquiri."
+    }
+  ]
+}

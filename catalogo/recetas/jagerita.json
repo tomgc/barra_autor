@@ -1,0 +1,94 @@
+{
+  "id": "jagerita",
+  "name": "Jägerita",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 344,
+  "parentId": "margarita",
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "bitter",
+  "profile": [
+    "sour",
+    "herbal",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "David Cordoba, The Cabinet Room, Londres, 2008. Jeffrey Morgenthaler lo llevó a Portland y lo puso en la carta inaugural de Pépé Le Moko en 2014.",
+    "year": 2008
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2455/jagerita"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "german-amaro",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          },
+          "note": "Conviene uno de 40 % de alcohol"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Gajo de lima",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wedge"
+        }
+      ]
+    }
+  ]
+}

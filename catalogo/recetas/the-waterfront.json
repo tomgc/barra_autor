@@ -1,0 +1,92 @@
+{
+  "id": "the-waterfront",
+  "name": "The Waterfront",
+  "family": "Mule",
+  "source": "author",
+  "validation": "verified",
+  "order": 347,
+  "collections": [
+    "highballs"
+  ],
+  "baseSpirit": "bitter",
+  "profile": [
+    "highball",
+    "bitter",
+    "herbal",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Damon Boelte, para la carta inaugural de Prime Meats, Brooklyn."
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/the-waterfront/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "fernet",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 2,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "mint-fernet",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 1,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "ginger-beer",
+          "amount": 90,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "note": "La fuente no da la cantidad; 90 ml como volumen nominal"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Highball",
+      "glassId": "highball",
+      "garnish": "Rodaja o gajo de lima y ramita de menta",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wheel"
+        },
+        {
+          "item": "mint",
+          "form": "sprig"
+        }
+      ]
+    }
+  ]
+}

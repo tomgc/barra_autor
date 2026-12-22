@@ -1,0 +1,104 @@
+{
+  "id": "suzie-cocktail",
+  "name": "Suzie Cocktail",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 286,
+  "collections": [
+    "pisco",
+    "verano"
+  ],
+  "baseSpirit": "pisco",
+  "profile": [
+    "fruity",
+    "bitter",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Simon Difford, Cabinet Room, Londres, agosto de 2015.",
+    "year": 2015
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3583/suzie-cocktail"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "pisco",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "gentian-liqueur",
+          "amount": 10,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 10,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "pineapple",
+          "amount": 37.5,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 37.5,
+            "unit": "ml"
+          },
+          "note": "Jugo"
+        },
+        {
+          "ingredientId": "dry-white-wine",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "Sauvignon Blanc"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 10,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Cuña de piña en el borde",
+      "garnishItems": [
+        {
+          "item": "pineapple",
+          "form": "wedge"
+        }
+      ]
+    }
+  ]
+}

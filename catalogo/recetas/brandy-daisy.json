@@ -1,0 +1,107 @@
+{
+  "id": "brandy-daisy",
+  "name": "Brandy Daisy",
+  "family": "Daisy",
+  "source": "classic",
+  "validation": "verified",
+  "order": 388,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "brandy",
+  "profile": [
+    "sour",
+    "herbal",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Figura en la segunda edición del manual de Harry Johnson, de 1888, que es la versión que prefiere la fuente. Jerry Thomas ya había publicado otra, con licor de naranja.",
+    "year": 1888
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2319/brandy-daisy"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "cognac",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "VSOP"
+        },
+        {
+          "ingredientId": "yellow-chartreuse",
+          "amount": 20,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 10,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 10,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 10,
+            "unit": "ml"
+          },
+          "top": true
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "crushed"
+      },
+      "glass": "Copa de vino",
+      "glassId": "vino",
+      "garnish": "Bayas de temporada y ramita de menta",
+      "garnishItems": [
+        {
+          "item": "berries"
+        },
+        {
+          "item": "mint",
+          "form": "sprig"
+        }
+      ],
+      "specNote": "Se revuelven los cuatro primeros ingredientes y se cuelan sobre hielo picado; la soda va al final."
+    }
+  ]
+}

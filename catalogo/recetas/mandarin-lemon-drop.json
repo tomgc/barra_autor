@@ -1,0 +1,92 @@
+{
+  "id": "mandarin-lemon-drop",
+  "name": "Mandarin Lemon Drop",
+  "parentId": "lemon-drop-martini",
+  "family": "Sour",
+  "source": "riff",
+  "validation": "verified",
+  "order": 228,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "vodka",
+  "profile": [
+    "sour",
+    "citrus",
+    "fruity"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Receta de Natalie Migliarini para VinePair."
+  },
+  "references": [
+    {
+      "source": "vinepair",
+      "url": "https://vinepair.com/cocktail-recipe/mandarin-lemon-drop-recipe/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "vinepair",
+      "source": "vinepair",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 1.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "mandarin",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 1,
+            "unit": "oz"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa cóctel",
+      "glassId": "coctel",
+      "garnish": "Borde de azúcar",
+      "garnishItems": [
+        {
+          "item": "sugar",
+          "form": "rim"
+        }
+      ],
+      "specNote": "La cucharadita de azúcar fina de la lista es para el borde; no entra en la coctelera."
+    }
+  ]
+}

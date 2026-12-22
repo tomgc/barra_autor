@@ -1,0 +1,88 @@
+{
+  "id": "another-sunken-boat",
+  "name": "Another Sunken Boat",
+  "family": "Manhattan",
+  "source": "author",
+  "validation": "verified",
+  "order": 326,
+  "collections": [],
+  "baseSpirit": "mezcal",
+  "profile": [
+    "spirit-forward",
+    "bitter",
+    "fruity"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Phil Ward, Long Island Bar, Nueva York, 2022.",
+    "year": 2022
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/16014/another-sunken-boat"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "mezcal",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "vermouth-amaro",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cherry-liqueur",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "absinthe",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Cereza marrasquino",
+      "garnishItems": [
+        {
+          "item": "cherry"
+        }
+      ]
+    }
+  ]
+}

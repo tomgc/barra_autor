@@ -1,0 +1,94 @@
+{
+  "id": "old-friend",
+  "name": "Old Friend",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 393,
+  "collections": [
+    "gin",
+    "sours"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "sour",
+    "bitter",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Jim Meehan, Chefs Club, Aspen (Colorado), 2012.",
+    "year": 2012
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/4258/old-friend"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "grapefruit",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          },
+          "note": "La fuente pide pomelo rosado"
+        },
+        {
+          "ingredientId": "campari",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "st-germain",
+          "amount": 10,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 10,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de pomelo",
+      "garnishItems": [
+        {
+          "item": "grapefruit",
+          "form": "peel"
+        }
+      ],
+      "specNote": "El original de Meehan lleva 7,5 ml de licor de flor de saúco; la fuente lo ajustó a 10 ml."
+    }
+  ]
+}

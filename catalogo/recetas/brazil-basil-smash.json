@@ -1,0 +1,96 @@
+{
+  "id": "brazil-basil-smash",
+  "name": "Brazil Basil Smash",
+  "parentId": "gin-basil-smash",
+  "family": "Smash",
+  "source": "riff",
+  "validation": "verified",
+  "order": 298,
+  "collections": [
+    "sours",
+    "verano"
+  ],
+  "baseSpirit": "cachaca",
+  "profile": [
+    "sour",
+    "herbal",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Jörg Meyer, Le Lion, Hamburgo, 2011; lo preparó para una feria de bares en Róterdam como homenaje a la Caipirinha.",
+    "year": 2011
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/23042/brazil-basil-smash"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "basil",
+          "amount": 12,
+          "unit": "leaf",
+          "role": "modifier",
+          "stage": "muddle",
+          "published": {
+            "amount": 12,
+            "unit": "leaf"
+          },
+          "note": "Machacada en la coctelera"
+        },
+        {
+          "ingredientId": "cachaca",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "Sin añejar"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "crushed"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Ramillete de albahaca",
+      "garnishItems": [
+        {
+          "item": "basil",
+          "form": "sprig"
+        }
+      ]
+    }
+  ]
+}

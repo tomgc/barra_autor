@@ -1,0 +1,102 @@
+{
+  "id": "ironbound",
+  "name": "Ironbound",
+  "family": "Old Fashioned",
+  "source": "author",
+  "validation": "verified",
+  "order": 306,
+  "collections": [],
+  "baseSpirit": "cachaca",
+  "profile": [
+    "spirit-forward",
+    "herbal",
+    "spiced"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Mayur Subbarao, Nueva York."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3614/ironbound"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "cachaca",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "Sin añejar"
+        },
+        {
+          "ingredientId": "apple-brandy",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "Calvados u otro brandy de manzana"
+        },
+        {
+          "ingredientId": "benedictine",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          },
+          "note": "La fuente lo pide de azúcar morena o demerara"
+        },
+        {
+          "ingredientId": "peychauds",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de limón exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "specNote": "El original lleva applejack de 50 %, más seco; con calvados se puede bajar el jarabe."
+    }
+  ]
+}

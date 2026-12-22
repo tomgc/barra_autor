@@ -1,0 +1,138 @@
+{
+  "id": "ruby",
+  "name": "Ruby",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 200,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "vodka",
+  "profile": [
+    "sour",
+    "citrus",
+    "bitter"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Tony Abou-Ganim, Las Vegas, 2016.",
+    "year": 2016
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/6392/ruby"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "st-germain",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "aperol",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "grapefruit",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          },
+          "note": "La fuente pide pomelo rojo"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 15,
+          "unit": "ml",
+          "role": "texture",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "grapefruit-bitters",
+          "amount": 6,
+          "unit": "drop",
+          "role": "bitters",
+          "published": {
+            "amount": 6,
+            "unit": "drop"
+          }
+        },
+        {
+          "ingredientId": "salt",
+          "amount": 1,
+          "unit": "pinch",
+          "role": "modifier",
+          "published": {
+            "amount": 2,
+            "unit": "drop"
+          },
+          "note": "La fuente usa 2 gotas de solución salina al 20 %; una pizca pequeña cumple lo mismo",
+          "optional": true
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "dryShake": true,
+        "dryShakeLast": true,
+        "chilledGlass": true
+      },
+      "batch": "sour",
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de pomelo",
+      "garnishItems": [
+        {
+          "item": "grapefruit",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Se agita con hielo, se cuela y se agita otra vez en seco antes de servir."
+    }
+  ]
+}

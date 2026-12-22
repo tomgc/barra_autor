@@ -1,0 +1,81 @@
+{
+  "id": "rose-by-johnny-milta",
+  "name": "Rose",
+  "family": "Martini",
+  "source": "classic",
+  "validation": "verified",
+  "order": 242,
+  "collections": [
+    "low-abv",
+    "martini-specs"
+  ],
+  "baseSpirit": "vermouth",
+  "profile": [
+    "dry",
+    "fruity"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Johnny Milta, bar del hotel Chatham, París, 1919 según un libro de 1922. La fuente adapta la versión que David Embury publicó en 1948.",
+    "year": 1919
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1691/rose-by-johnny-milta"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "kirsch",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "redcurrant-syrup",
+          "amount": 5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 5,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Cereza marrasquino en brocheta",
+      "garnishItems": [
+        {
+          "item": "cherry",
+          "form": "skewer"
+        }
+      ]
+    }
+  ]
+}

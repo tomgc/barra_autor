@@ -1,0 +1,92 @@
+{
+  "id": "pisco-kid",
+  "name": "Pisco Kid",
+  "family": "Digestivo",
+  "source": "author",
+  "validation": "verified",
+  "order": 285,
+  "collections": [
+    "pisco"
+  ],
+  "baseSpirit": "pisco",
+  "profile": [
+    "spirit-forward",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Simon Difford, Cabinet Room, Londres, hacia 2012. Se inspira en una barra de chocolate blanco y en su publicidad de los años ochenta.",
+    "year": 2012
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3491/pisco-kid"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "pisco",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "creme-de-cacao-white",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "dry-white-wine",
+          "amount": 10,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 10,
+            "unit": "ml"
+          },
+          "note": "Sauvignon Blanc, frío"
+        },
+        {
+          "ingredientId": "fino-sherry",
+          "amount": 10,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 10,
+            "unit": "ml"
+          },
+          "note": "Frío"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de naranja exprimida y descartada; chocolate blanco",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

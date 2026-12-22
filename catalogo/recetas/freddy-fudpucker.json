@@ -1,0 +1,82 @@
+{
+  "id": "freddy-fudpucker",
+  "name": "Freddy Fudpucker",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 363,
+  "collections": [
+    "highballs"
+  ],
+  "baseSpirit": "tequila",
+  "profile": [
+    "highball",
+    "fruity",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Atribuida a Donato Antone, a mediados de la década de 1960. Es un Harvey Wallbanger con tequila."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/788/freddy-fudpucker"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "Reposado"
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 105,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 105,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "vanilla-anise-liqueur",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "stage": "float",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "La fuente pide Galliano L'Autentico"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Rodaja de naranja",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "wheel"
+        }
+      ]
+    }
+  ]
+}

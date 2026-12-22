@@ -1,0 +1,102 @@
+{
+  "id": "the-sun-also-rises",
+  "name": "The Sun Also Rises",
+  "family": "Daisy",
+  "source": "author",
+  "validation": "verified",
+  "order": 253,
+  "parentId": "hemingway-special",
+  "collections": [
+    "low-abv",
+    "sours",
+    "verano"
+  ],
+  "baseSpirit": "vermouth",
+  "profile": [
+    "low-abv",
+    "sour",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Tim Heege, Horse Inn. Versión de baja graduación del daiquiri de Hemingway, con vermut seco en lugar de ron."
+  },
+  "references": [
+    {
+      "source": "vinepair",
+      "url": "https://vinepair.com/articles/low-abv-cocktail-recipes-top-bartenders/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "vinepair",
+      "source": "vinepair",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 1.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "grapefruit",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "maraschino",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.25,
+            "unit": "oz"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de pomelo",
+      "garnishItems": [
+        {
+          "item": "grapefruit",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

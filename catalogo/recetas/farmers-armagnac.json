@@ -1,0 +1,96 @@
+{
+  "id": "farmers-armagnac",
+  "name": "Farmer's Armagnac",
+  "parentId": "sidecar",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 381,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "brandy",
+  "profile": [
+    "sour",
+    "herbal",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Damon Boelte, Grand Army, Brooklyn (Nueva York). El nombre juega con el del almanaque Farmer's Almanac."
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/farmers-armagnac/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "armagnac",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 1.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "benedictine",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.25,
+            "unit": "oz"
+          },
+          "note": "La fuente pide curaçao"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé o copa cóctel",
+      "glassId": "coupe",
+      "garnish": "Media corona de azúcar y piel de limón",
+      "garnishItems": [
+        {
+          "item": "sugar",
+          "form": "rim"
+        },
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

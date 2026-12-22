@@ -1,0 +1,93 @@
+{
+  "id": "left-bank-martini",
+  "name": "Left Bank Martini",
+  "family": "Martini",
+  "source": "author",
+  "validation": "verified",
+  "order": 197,
+  "collections": [
+    "gin",
+    "martini-specs"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "spirit-forward",
+    "dry",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Simon Difford, The Cabinet Room, Londres, 2006.",
+    "year": 2006
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2464/left-bank-martini"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "st-germain",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "dry-white-wine",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "La fuente pide Chardonnay tipo Chablis"
+        },
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de lima",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

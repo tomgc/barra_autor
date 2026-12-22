@@ -1,0 +1,105 @@
+{
+  "id": "picante-de-la-casa",
+  "name": "Picante de la Casa",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 366,
+  "collections": [
+    "sours",
+    "verano"
+  ],
+  "baseSpirit": "tequila",
+  "profile": [
+    "sour",
+    "spiced",
+    "herbal"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Chris Ojeda, Soho House, West Hollywood."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/4723/picante-de-la-casa-soho-house-tonic"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "red-chili",
+          "amount": 1,
+          "unit": "slice",
+          "role": "modifier",
+          "stage": "muddle",
+          "published": {
+            "amount": 1,
+            "unit": "unit"
+          },
+          "note": "Jalapeño o fresno, sin semillas"
+        },
+        {
+          "ingredientId": "cilantro",
+          "amount": 3,
+          "unit": "sprig",
+          "role": "modifier",
+          "stage": "muddle",
+          "published": {
+            "amount": 3,
+            "unit": "sprig"
+          }
+        },
+        {
+          "ingredientId": "tequila",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "Reposado"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "agave-syrup",
+          "amount": 20,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Rodajas de ají",
+      "garnishItems": [
+        {
+          "item": "red-chili"
+        }
+      ],
+      "specNote": "El ají y el cilantro se machacan en la coctelera."
+    }
+  ],
+  "parentId": "tommys-margarita"
+}

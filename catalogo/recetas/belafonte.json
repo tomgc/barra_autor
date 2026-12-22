@@ -1,0 +1,84 @@
+{
+  "id": "belafonte",
+  "name": "Belafonte",
+  "family": "Highball",
+  "source": "author",
+  "validation": "verified",
+  "order": 261,
+  "collections": [
+    "low-abv",
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "bitter",
+  "profile": [
+    "low-abv",
+    "highball",
+    "bitter",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de una receta de Cas Oh, Londres, 2014; publicado en su libro Co-Specs, de 2020. El nombre viene del barco de la película The Life Aquatic.",
+    "year": 2014
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/10508/belafonte"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "campari",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "white-port",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "tonic",
+          "amount": 90,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 90,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Highball",
+      "glassId": "highball",
+      "garnish": "Rodaja de naranja",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "Los líquidos van primero y el hielo después."
+    }
+  ]
+}

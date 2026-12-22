@@ -1,0 +1,97 @@
+{
+  "id": "angostura-sour",
+  "name": "Angostura Sour",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 272,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "bitter",
+  "profile": [
+    "sour",
+    "bitter",
+    "spiced"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Adaptado de un trago de Maks Pazuniak y Kirk Estopinal, 2009, a partir del Angostura Fizz que Charles H. Baker publicó en 1939.",
+    "year": 2009
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/4815/angostura-sour"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "angostura",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Es la base del trago, no un toque"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 15,
+          "unit": "ml",
+          "role": "texture",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "En su lugar sirven 3 dashes de espumador para cócteles"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "dryShake": true,
+        "dryShakeLast": true,
+        "chilledGlass": true
+      },
+      "batch": "sour",
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Gotas de amargo aromático",
+      "garnishItems": [
+        {
+          "item": "angostura"
+        }
+      ],
+      "specNote": "Se agita con hielo, se cuela y se agita otra vez en seco antes de servir."
+    }
+  ]
+}

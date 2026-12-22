@@ -1,0 +1,125 @@
+{
+  "id": "the-grasshopper-lies-heavy",
+  "name": "The Grasshopper Lies Heavy",
+  "parentId": "grasshopper",
+  "family": "Digestivo",
+  "source": "author",
+  "validation": "verified",
+  "order": 230,
+  "collections": [],
+  "baseSpirit": "brandy",
+  "profile": [
+    "sweet",
+    "herbal"
+  ],
+  "difficulty": 3,
+  "origin": {
+    "text": "Creado por David Kinsey en Kindred, San Diego, como versión vegana del Grasshopper."
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/the-grasshopper-lies-heavy/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "cognac",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 1.5,
+            "unit": "oz"
+          },
+          "note": "La fuente pide un brandy francés VSOP que no es coñac; el coñac es el reemplazo"
+        },
+        {
+          "ingredientId": "creme-de-menthe-white",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "creme-de-cacao-white",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          },
+          "note": "La fuente no dice si es blanca u oscura"
+        },
+        {
+          "ingredientId": "oat-milk",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "texture",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          },
+          "note": "Entera"
+        },
+        {
+          "ingredientId": "coconut-cream",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 0.25,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "aquafaba",
+          "amount": 15,
+          "unit": "ml",
+          "role": "texture",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "cocoa-bitters",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          },
+          "note": "La fuente da de 2 a 3 dashes"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "dryShake": true,
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Virutas de chocolate de mesa",
+      "garnishItems": [
+        {
+          "item": "chocolate",
+          "form": "grated"
+        }
+      ],
+      "batch": "sour",
+      "specNote": "Se agita primero sin hielo y luego con hielo."
+    }
+  ]
+}

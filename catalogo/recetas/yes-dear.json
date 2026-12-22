@@ -1,0 +1,93 @@
+{
+  "id": "yes-dear",
+  "name": "Yes Dear!",
+  "family": "Daisy",
+  "source": "riff",
+  "validation": "verified",
+  "order": 292,
+  "parentId": "last-word",
+  "collections": [
+    "pisco",
+    "sours"
+  ],
+  "baseSpirit": "pisco",
+  "profile": [
+    "sour",
+    "herbal",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Variación del Last Word con pisco en lugar de gin."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/19909/yes-dear"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "pisco",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "green-chartreuse",
+          "amount": 20,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "maraschino",
+          "amount": 20,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 20,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Cereza marrasquino en brocheta",
+      "garnishItems": [
+        {
+          "item": "cherry",
+          "form": "skewer"
+        }
+      ],
+      "specNote": "Lleva un poco más de pisco que las partes iguales habituales. La fuente suma 10 ml de agua fría; sin ella, revuelve un poco más."
+    }
+  ]
+}

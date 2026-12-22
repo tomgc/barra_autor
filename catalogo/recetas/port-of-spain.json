@@ -1,0 +1,92 @@
+{
+  "id": "port-of-spain",
+  "name": "Port of Spain",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 321,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "mezcal",
+  "profile": [
+    "sour",
+    "bitter",
+    "spiced"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Dominic Alling, Beretta, San Francisco, 2013.",
+    "year": 2013
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/5800/port-of-spain-by-dominic-alling"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "mezcal",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "orgeat",
+          "amount": 20,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 20,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 15,
+          "unit": "ml",
+          "role": "bitters",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "Son 15 ml, no dashes: el amargo pesa como un ingrediente más"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Rodaja de lima flotando, fresca o deshidratada",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wheel"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "coconut-mojito",
+  "name": "Coconut Mojito",
+  "parentId": "mojito",
+  "family": "Highball",
+  "source": "riff",
+  "validation": "verified",
+  "order": 218,
+  "collections": [
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "highball",
+    "herbal",
+    "citrus",
+    "sparkling"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Creado por Simon Difford en septiembre de 2025.",
+    "year": 2025
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/37236/coconut-mojito"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "mint",
+          "amount": 14,
+          "unit": "leaf",
+          "role": "texture",
+          "published": {
+            "amount": 14,
+            "unit": "leaf"
+          },
+          "note": "Se revuelve con el hielo, sin machacar"
+        },
+        {
+          "ingredientId": "rum",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "Ron dorado ligero de 1 a 3 años"
+        },
+        {
+          "ingredientId": "malibu",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 15,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "crushed"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Ramillete de menta",
+      "garnishItems": [
+        {
+          "item": "mint",
+          "form": "sprig"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "bitter-in-brazil",
+  "name": "Bitter in Brazil",
+  "family": "Old Fashioned",
+  "source": "author",
+  "validation": "verified",
+  "order": 296,
+  "collections": [],
+  "baseSpirit": "cachaca",
+  "profile": [
+    "spirit-forward",
+    "bitter",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de una receta de The Citizen Wine Bar, Worcester (Massachusetts)."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3511/bitter-in-brazil"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "cachaca",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Sin añejar"
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          },
+          "note": "La fuente pide curaçao seco"
+        },
+        {
+          "ingredientId": "vermouth-amaro",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "fernet",
+          "amount": 0.5,
+          "unit": "barspoon",
+          "role": "modifier",
+          "published": {
+            "amount": 0.5,
+            "unit": "barspoon"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "large-cube"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de naranja exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ],
+      "specNote": "La fuente suma 15 ml de agua fría; sin ella, revuelve un poco más."
+    }
+  ]
+}

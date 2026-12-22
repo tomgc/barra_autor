@@ -1,0 +1,104 @@
+{
+  "id": "smokin-paloma",
+  "name": "Smokin' Paloma",
+  "parentId": "paloma",
+  "family": "Highball",
+  "source": "riff",
+  "validation": "verified",
+  "order": 322,
+  "collections": [
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "mezcal",
+  "profile": [
+    "highball",
+    "citrus",
+    "sparkling"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "La fuente la encontró en 2015 en Building on Bond, Brooklyn (Nueva York); no nombra a un creador."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3598/smokin-paloma"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "mezcal",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "grapefruit",
+          "amount": 45,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "La fuente pide pomelo rosado"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "agave-syrup",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 10,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "grapefruit-soda",
+          "amount": 30,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "No se agita; se vierte a la vez que el resto se cuela",
+          "top": true
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Borde con canela en polvo y sal de ají",
+      "garnishItems": [
+        {
+          "item": "salt",
+          "form": "rim"
+        }
+      ]
+    }
+  ]
+}

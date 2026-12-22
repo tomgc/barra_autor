@@ -2,7 +2,7 @@
 import { INGREDIENTS } from "../data/ingredients.js";
 import { RECIPES } from "../data/recipes.js";
 import { RECETAS_PROPIAS } from "../data/recetas-propias.js";
-import { COLLECTIONS, PROFILE_TAGS } from "../data/collections.js";
+import { COLLECTIONS, GLASSES, PROFILE_TAGS } from "../data/collections.js";
 import { DEMO_USER_STATE } from "../data/demo-user-state.js";
 import { indexById, normalizeText } from "./util.js";
 import { toMl, practicalAmount, formatAmount, nominalMl, UNIT_LABELS } from "./units.js";
@@ -21,7 +21,7 @@ import { levelsFor, needsRestock, safeMl, shoppingList } from "./engine/stock.js
 import { batchAmounts, batchPlan, nightMoment, nightNeeds, nightShopping, planMenu, sortMenu, splitServings } from "./engine/night.js";
 import { similarRecipes, whatToDrink, shoppingSuggestions, ingredientReport } from "./engine/discovery.js";
 import { applySpec } from "./engine/specs.js";
-import { buildSteps } from "./engine/steps.js";
+import { buildSteps, lineStage } from "./engine/steps.js";
 
 // Spec v1 §4. Desde D20 (2026-10-14) el catálogo solo muestra recetas del almanaque con fuente:
 // las 9 obligatorias de la casa quedan archivadas en data/recetas-propias.js (ARCHIVED).
@@ -400,6 +400,27 @@ export function runTests() {
     const r = (amount, ingredientId) => ({ id: "x", ingredients: [{ ingredientId, amount, unit: "unit" }] });
     const text = (rec, n) => formatAmount(scaleRecipe(rec, n).lines[0].scaled);
     eq([text(r(0.5, "lime"), 1), text(r(0.5, "lime"), 3), text(r(1, "egg-white"), 3)], ["½ unidad", "1 ½ unidades", "3 unidades"], "texto");
+  });
+  test("Lo que tiene gas nunca se agita ni se revuelve con hielo", () => {
+    const gas = new Set(["soda", "tonic", "ginger-beer", "ginger-ale", "cola", "sparkling-wine", "stout", "grapefruit-soda", "lemon-lime-soda"]);
+    const allowed = ["gin-gin-mule"];   // la fuente la agita con el resto
+    const bad = RECIPES.flatMap((r) => [r, ...(r.specs ?? [])].filter((s) => s.method !== "build" && s.ingredients.some((l) => gas.has(l.ingredientId) && lineStage(l) === "main")).map(() => r.id));
+    eq([...new Set(bad)].filter((id) => !allowed.includes(id)), [], "gas en la coctelera");
+  });
+  test("Si la nota pide agitar sin hielo, los pasos también", () => {
+    const bad = RECIPES.filter((r) => /agita[^.;]*(sin hielo|en seco)/i.test(r.specNote ?? "") && !r.ice?.dryShake).map((r) => r.id);
+    eq(bad, [], "sin paso");
+  });
+  test("Un sustituto no vale si la receta ya lleva ese ingrediente", () => {
+    const by = indexById([{ id: "a", name: "A", substitutes: [{ id: "b" }] }, { id: "b", name: "B" }]);
+    const inv = { b: { status: "available" } };
+    const can = (...ids) => evaluateRecipe({ id: "x", ingredients: ids.map((ingredientId) => ({ ingredientId, amount: 30, unit: "ml" })) }, inv, by).canMake;
+    eq([can("a"), can("a", "b")], [true, false], "sustituto repetido");
+  });
+  test("Cada vaso se escribe de una sola manera", () => {
+    const names = Object.fromEntries(GLASSES.map((g) => [g.id, g.name]));
+    const plain = new Set(["Highball", "Coupe", "Copa coupe", "Flauta", "Old Fashioned", "Old Fashioned doble", "Nick & Nora", "Collins", "Hurricane"]);
+    eq(RECIPES.filter((r) => plain.has(r.glass) || !names[r.glassId]).map((r) => r.id), [], "vasos");
   });
   test("Toda unidad del catálogo tiene nombre, y el Laboratorio las ofrece todas", () => {
     const used = [...new Set(RECIPES.flatMap((r) => r.ingredients.map((l) => l.unit)))];

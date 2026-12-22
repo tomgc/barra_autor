@@ -1,0 +1,84 @@
+{
+  "id": "toasted-almond",
+  "name": "Toasted Almond",
+  "family": "Digestivo",
+  "source": "classic",
+  "validation": "verified",
+  "order": 345,
+  "collections": [],
+  "baseSpirit": "liqueur",
+  "profile": [
+    "sweet"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1963/toasted-almond"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 25,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 25,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "amaretto",
+          "amount": 25,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 25,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "coffee-liqueur",
+          "amount": 20,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cream",
+          "amount": 40,
+          "unit": "ml",
+          "role": "texture",
+          "published": {
+            "amount": 40,
+            "unit": "ml"
+          },
+          "note": "Crema para batir"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Martini",
+      "glassId": "martini",
+      "garnish": "Cacao en polvo o nuez moscada recién molida",
+      "garnishItems": [
+        {
+          "item": "nutmeg",
+          "form": "grated"
+        }
+      ]
+    }
+  ]
+}

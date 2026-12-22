@@ -1,0 +1,79 @@
+{
+  "id": "italian-espresso-martini",
+  "name": "Italian Espresso Martini",
+  "family": "Café",
+  "source": "author",
+  "validation": "verified",
+  "order": 348,
+  "parentId": "espresso-martini",
+  "collections": [],
+  "baseSpirit": "bitter",
+  "profile": [
+    "bitter",
+    "sweet"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Adaptado de una receta de Nicholas Boden, Tavernonna Italian Kitchen, Kansas City, hacia 2022.",
+    "year": 2022
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/20323/italian-espresso-martini"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "averna",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "coffee",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "Recién hecho y caliente"
+        },
+        {
+          "ingredientId": "coffee-liqueur",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Nick & Nora",
+      "glassId": "nick-and-nora",
+      "garnish": "Tres granos de café sobre la espuma",
+      "garnishItems": [
+        {
+          "item": "coffee-beans"
+        }
+      ]
+    }
+  ]
+}

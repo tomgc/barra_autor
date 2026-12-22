@@ -1,0 +1,102 @@
+{
+  "id": "brazilian-cosmopolitan",
+  "name": "Brazilian Cosmopolitan",
+  "parentId": "cosmopolitan",
+  "family": "Daisy",
+  "source": "riff",
+  "validation": "verified",
+  "order": 311,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "cachaca",
+  "profile": [
+    "sour",
+    "fruity",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/565/brazilian-cosmopolitan"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "cachaca",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "Sin añejar"
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 25,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 25,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cranberry-juice",
+          "amount": 40,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 40,
+            "unit": "ml"
+          },
+          "note": "Endulzado"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "salt",
+          "amount": 1,
+          "unit": "pinch",
+          "role": "modifier",
+          "published": {
+            "amount": 2,
+            "unit": "drop"
+          },
+          "note": "La fuente usa 2 gotas de solución salina al 20 %; una pizca pequeña cumple lo mismo",
+          "optional": true
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de naranja exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

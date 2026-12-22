@@ -1,0 +1,106 @@
+{
+  "id": "glasgow-mule",
+  "name": "Glasgow Mule",
+  "family": "Mule",
+  "source": "riff",
+  "validation": "verified",
+  "order": 212,
+  "parentId": "moscow-mule",
+  "collections": [
+    "whiskey",
+    "highballs"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "highball",
+    "spiced",
+    "citrus",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Damon Boelte, Prime Meats, Brooklyn (Nueva York)."
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/glasgow-mule/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "scotch",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 1.5,
+            "unit": "oz"
+          },
+          "note": "La fuente pide un blended"
+        },
+        {
+          "ingredientId": "st-germain",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 1,
+            "unit": "dash"
+          }
+        },
+        {
+          "ingredientId": "ginger-beer",
+          "amount": 120,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 4,
+            "unit": "oz"
+          }
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "crushed"
+      },
+      "glass": "Taza mule grande o vaso Collins",
+      "glassId": "mule",
+      "garnish": "Rodaja de limón y jengibre confitado",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "wheel"
+        },
+        {
+          "item": "candied-ginger"
+        }
+      ]
+    }
+  ]
+}

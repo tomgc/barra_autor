@@ -1,0 +1,91 @@
+{
+  "id": "chimayo",
+  "name": "Chimayo",
+  "family": "Sour",
+  "source": "classic",
+  "validation": "verified",
+  "order": 373,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "tequila",
+  "profile": [
+    "fruity",
+    "sour"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Toma el nombre de El Potrero de Chimayó, en el norte de Nuevo México, Estados Unidos."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/415/chimayo"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 50,
+            "unit": "ml"
+          },
+          "note": "Blanco"
+        },
+        {
+          "ingredientId": "cassis",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "apple-juice",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          },
+          "note": "Turbio y sin azúcar"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Lámina de manzana roja en el borde",
+      "garnishItems": [
+        {
+          "item": "apple",
+          "form": "wedge"
+        }
+      ]
+    }
+  ]
+}

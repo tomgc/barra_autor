@@ -1,0 +1,134 @@
+{
+  "id": "brazuca-remedy",
+  "name": "Brazuca Remedy",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 313,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "cachaca",
+  "profile": [
+    "sour",
+    "citrus",
+    "herbal",
+    "bitter"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "João Paulo Balzani, Aqua Spirit, Hong Kong."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/4245/brazuca-remedy"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "basil",
+          "amount": 3,
+          "unit": "leaf",
+          "role": "modifier",
+          "stage": "muddle",
+          "published": {
+            "amount": 3,
+            "unit": "leaf"
+          },
+          "note": "Machacada en la coctelera"
+        },
+        {
+          "ingredientId": "cachaca",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Sin añejar"
+        },
+        {
+          "ingredientId": "limoncello",
+          "amount": 20,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "aperol",
+          "amount": 20,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 10,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 10,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "honey-syrup",
+          "amount": 5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 5,
+            "unit": "ml"
+          },
+          "note": "Tres partes de miel por una de agua, en peso"
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 15,
+          "unit": "ml",
+          "role": "texture",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "En su lugar sirven 3 dashes de espumador para cócteles"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "dryShake": true,
+        "dryShakeLast": true,
+        "chilledGlass": true
+      },
+      "glass": "Copa sour o Martini",
+      "glassId": "martini",
+      "garnish": "Piel de limón exprimida y descartada; hoja de albahaca flotando",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        },
+        {
+          "item": "basil",
+          "form": "leaf"
+        }
+      ],
+      "batch": "sour",
+      "specNote": "Se agita con hielo, se cuela y se agita otra vez sin hielo."
+    }
+  ]
+}

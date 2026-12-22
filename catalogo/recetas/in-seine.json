@@ -1,0 +1,91 @@
+{
+  "id": "in-seine",
+  "name": "In-Seine",
+  "family": "Old Fashioned",
+  "source": "author",
+  "validation": "verified",
+  "order": 204,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "brandy",
+  "profile": [
+    "spirit-forward",
+    "sweet",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Simon Difford, The Cabinet Room, Londres, 2006.",
+    "year": 2006
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2451/in-seine"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "cognac",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "De preferencia VSOP"
+        },
+        {
+          "ingredientId": "bourbon",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "st-germain",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "absinthe",
+          "amount": 3,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 3,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "large-cube"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Brocheta de uvas blancas",
+      "garnishItems": [
+        {
+          "item": "grapes",
+          "form": "skewer"
+        }
+      ]
+    }
+  ]
+}

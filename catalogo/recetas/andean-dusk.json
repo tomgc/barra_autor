@@ -1,0 +1,103 @@
+{
+  "id": "andean-dusk",
+  "name": "Andean Dusk",
+  "family": "Champagne Cocktail",
+  "source": "author",
+  "validation": "verified",
+  "order": 283,
+  "collections": [
+    "pisco"
+  ],
+  "baseSpirit": "pisco",
+  "profile": [
+    "fruity",
+    "citrus",
+    "sparkling"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Adaptado de una receta de Meaghan Dorman, Raines Law Room, Nueva York, hacia 2011. El nombre alude al pisco peruano y al color del espumante rosado.",
+    "year": 2011
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3600/andean-dusk-cocktail"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "red-grape",
+          "amount": 3,
+          "unit": "unit",
+          "role": "modifier",
+          "published": {
+            "amount": 3,
+            "unit": "unit"
+          },
+          "stage": "muddle",
+          "note": "Sin semillas; se machacan en la coctelera"
+        },
+        {
+          "ingredientId": "pisco",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "La fuente pide un pisco de uva Italia, aromático"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 75,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "note": "La fuente pide champaña rosada, que da el color del trago, y no da la cantidad; 75 ml es un valor nominal"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa flauta",
+      "glassId": "flauta",
+      "garnish": "Uva roja fría dentro de la copa",
+      "garnishItems": [
+        {
+          "item": "grapes"
+        }
+      ],
+      "specNote": "El espumante se agrega al final, en la copa."
+    }
+  ]
+}

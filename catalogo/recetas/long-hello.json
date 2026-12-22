@@ -1,0 +1,87 @@
+{
+  "id": "long-hello",
+  "name": "The Long Hello",
+  "family": "Champagne Cocktail",
+  "source": "author",
+  "validation": "verified",
+  "order": 214,
+  "collections": [],
+  "baseSpirit": "brandy",
+  "profile": [
+    "sparkling",
+    "fruity",
+    "spiced"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Damon Boelte, Prime Meats, Brooklyn (Nueva York), para una edición de bodas de invierno de la revista New York."
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/long-hello/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "apple-brandy",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "st-germain",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 1,
+            "unit": "dash"
+          },
+          "note": "La fuente pide un amargo aromático estilo old fashioned o añejado en barril de whiskey"
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 90,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "note": "Champaña u otro espumante seco. La fuente no da la cantidad; 90 ml como volumen nominal."
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé o flauta",
+      "glassId": "coupe",
+      "garnish": "Nuez moscada rallada",
+      "garnishItems": [
+        {
+          "item": "nutmeg",
+          "form": "grated"
+        }
+      ]
+    }
+  ]
+}

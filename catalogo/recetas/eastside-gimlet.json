@@ -1,0 +1,124 @@
+{
+  "id": "eastside-gimlet",
+  "name": "Eastside Gimlet",
+  "family": "Sour",
+  "source": "riff",
+  "validation": "verified",
+  "order": 208,
+  "parentId": "south-side",
+  "collections": [
+    "gin",
+    "sours",
+    "verano"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "sour",
+    "citrus",
+    "herbal"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "George Delgado, Libation, Nueva York, 2004, como trago largo. Christy Pope lo llevó a Milk & Honey, donde pasó a servirse sin hielo.",
+    "year": 2004
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3628/eastside-gimlet"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "cucumber",
+          "amount": 2,
+          "unit": "slice",
+          "role": "texture",
+          "stage": "muddle",
+          "published": {
+            "amount": 2,
+            "unit": "unit"
+          },
+          "note": "Mejor sin cáscara"
+        },
+        {
+          "ingredientId": "mint",
+          "amount": 8,
+          "unit": "leaf",
+          "role": "texture",
+          "stage": "muddle",
+          "published": {
+            "amount": 8,
+            "unit": "leaf"
+          }
+        },
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 15,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Hoja de menta en el borde y rodaja de pepino flotando",
+      "garnishItems": [
+        {
+          "item": "mint",
+          "form": "leaf"
+        },
+        {
+          "item": "cucumber",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "La menta va después del pepino y se presiona apenas: machacada fuerte, amarga. El pepino viene de un gin aromatizado que salía al mercado en esos años."
+    }
+  ]
+}

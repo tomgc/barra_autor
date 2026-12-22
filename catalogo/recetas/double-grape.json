@@ -1,0 +1,84 @@
+{
+  "id": "double-grape",
+  "name": "Double Grape",
+  "family": "Manhattan",
+  "source": "author",
+  "validation": "verified",
+  "order": 282,
+  "collections": [
+    "pisco"
+  ],
+  "baseSpirit": "pisco",
+  "profile": [
+    "spirit-forward",
+    "fruity",
+    "bitter"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Simon Difford, Cabinet Room, Londres."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3472/double-grape"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "pisco",
+          "amount": 52.5,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 52.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "dubonnet",
+          "amount": 52.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 52.5,
+            "unit": "ml"
+          },
+          "note": "La fuente usa Byrrh y admite Dubonnet"
+        },
+        {
+          "ingredientId": "grapefruit-bitters",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 1,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de naranja exprimida y descartada; dos uvas rojas",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        },
+        {
+          "item": "grapes"
+        }
+      ]
+    }
+  ]
+}

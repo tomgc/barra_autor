@@ -1,0 +1,117 @@
+{
+  "id": "picasso-sour",
+  "name": "Picasso Sour",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 288,
+  "collections": [
+    "pisco",
+    "sours"
+  ],
+  "baseSpirit": "pisco",
+  "profile": [
+    "sour",
+    "citrus",
+    "herbal"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Adaptado de una receta de Sean Halse, Gold On 27, Burj Al Arab, Dubái, 2016.",
+    "year": 2016
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3946/picasso-sour"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "pisco",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 25,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 25,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 20,
+          "unit": "ml",
+          "role": "texture",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 10,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "absinthe",
+          "amount": 4,
+          "unit": "dash",
+          "role": "modifier",
+          "published": {
+            "amount": 4,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "shake",
+      "batch": "sour",
+      "ice": {
+        "serve": "none",
+        "dryShake": true,
+        "dryShakeLast": true,
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Amargo aromático sobre la espuma, con plantilla o en gotas",
+      "garnishItems": [
+        {
+          "item": "angostura"
+        }
+      ],
+      "specNote": "Se agita primero con hielo y después sin hielo, para levantar la espuma."
+    }
+  ],
+  "parentId": "pisco-sour"
+}

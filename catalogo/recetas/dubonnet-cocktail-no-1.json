@@ -1,0 +1,72 @@
+{
+  "id": "dubonnet-cocktail-no-1",
+  "name": "Dubonnet Cocktail No.1",
+  "family": "Martini",
+  "source": "classic",
+  "validation": "verified",
+  "order": 269,
+  "collections": [
+    "gin",
+    "martini-specs"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "spirit-forward",
+    "fruity",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Popular en Gran Bretaña en la década de 1920. The Savoy Cocktail Book, de 1930, lo publica en partes iguales.",
+    "year": 1930
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://diffordsguide.com/cocktails/recipe/2387/the-dubonnet-cocktail-1"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "dubonnet",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de limón exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

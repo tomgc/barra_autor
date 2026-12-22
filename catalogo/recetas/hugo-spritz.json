@@ -1,0 +1,99 @@
+{
+  "id": "hugo-spritz",
+  "name": "Hugo Spritz",
+  "family": "Highball",
+  "source": "author",
+  "validation": "verified",
+  "order": 209,
+  "parentId": "spritz",
+  "collections": [
+    "low-abv",
+    "verano",
+    "highballs"
+  ],
+  "baseSpirit": "liqueur",
+  "profile": [
+    "low-abv",
+    "sparkling",
+    "herbal",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Roland Gruber, Naturno, Tirol del Sur (Italia), 2005.",
+    "year": 2005
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/5039/hugo-spritz"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "mint",
+          "amount": 8,
+          "unit": "leaf",
+          "role": "texture",
+          "published": {
+            "amount": 8,
+            "unit": "leaf"
+          }
+        },
+        {
+          "ingredientId": "st-germain",
+          "amount": 40,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 40,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "La fuente pide prosecco extra dry, algo más dulce que un brut"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Copa de vino",
+      "glassId": "vino",
+      "garnish": "Gajo de lima y ramitas de menta",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wedge"
+        },
+        {
+          "item": "mint",
+          "form": "sprig"
+        }
+      ]
+    }
+  ]
+}

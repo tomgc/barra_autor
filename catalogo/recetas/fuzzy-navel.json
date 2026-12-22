@@ -1,0 +1,74 @@
+{
+  "id": "fuzzy-navel",
+  "name": "Fuzzy Navel",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 341,
+  "collections": [
+    "low-abv",
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "liqueur",
+  "profile": [
+    "low-abv",
+    "highball",
+    "fruity",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Nació en 1984 en Estados Unidos, dentro de la campaña de lanzamiento de un licor de durazno. El nombre lo puso la agencia de publicidad.",
+    "year": 1984
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/822/fuzzy-navel"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "peach-liqueur",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "La fuente pide peach schnapps"
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 120,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 120,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Rodaja de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "wheel"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "tinto-de-verano",
+  "name": "Tinto de Verano",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 267,
+  "collections": [
+    "low-abv",
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "wine",
+  "profile": [
+    "low-abv",
+    "citrus",
+    "sparkling",
+    "fruity"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Bebida española de vino tinto, que suele alargarse con gaseosa. La receta es del libro Spritz, de Talia Baiocchi y Leslie Pariseau, 2016."
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/tinto-de-verano/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "red-wine",
+          "amount": 90,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 3,
+            "unit": "oz"
+          },
+          "note": "Seco y con cuerpo"
+        },
+        {
+          "ingredientId": "lemon-syrup",
+          "amount": 30,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 1,
+            "unit": "oz"
+          },
+          "note": "Partes iguales de jugo de limón y azúcar, a fuego muy bajo hasta disolver"
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "note": "La fuente no da la cantidad; 60 ml como volumen nominal"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Tumbler o copa de vino",
+      "glassId": "vino",
+      "garnish": "Limón, naranja u otra fruta de estación",
+      "garnishItems": [
+        {
+          "item": "fruit"
+        }
+      ],
+      "specNote": "El vino y el jarabe se agitan con suavidad; la soda se agrega al final, en la copa."
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "donna-reed",
+  "name": "Donna Reed",
+  "parentId": "negroni",
+  "family": "Negroni",
+  "source": "author",
+  "validation": "verified",
+  "order": 219,
+  "collections": [
+    "negroni-variations",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "spirit-forward",
+    "bitter"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Creado por Sarah Morrissey, de Frenchette, Nueva York, tras servir un Negroni con un medidor que tenía restos de licor de coco."
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/donna-reed/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "campari",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 1,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 1,
+            "unit": "oz"
+          },
+          "note": "La fuente prefiere un gin estilo Plymouth"
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.25,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "malibu",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.25,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "stage": "side",
+          "note": "Champaña en una copa pequeña aparte; la fuente no da la cantidad, 60 ml como volumen nominal"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "large-cube"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de pomelo",
+      "garnishItems": [
+        {
+          "item": "grapefruit",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

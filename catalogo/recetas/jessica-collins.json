@@ -1,0 +1,124 @@
+{
+  "id": "jessica-collins",
+  "name": "Jessica Collins",
+  "family": "Collins",
+  "source": "author",
+  "validation": "verified",
+  "order": 213,
+  "parentId": "tom-collins",
+  "collections": [
+    "gin",
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "highball",
+    "citrus",
+    "bitter",
+    "sparkling"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Publicado por Leslie Pariseau en Punch; la página no dice quién lo creó."
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/jessica-collins/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "gin-pajarillo",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 2,
+            "unit": "oz"
+          },
+          "note": "La fuente prefiere un gin con notas de pepino y rosa"
+        },
+        {
+          "ingredientId": "aperol",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.25,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "grapefruit",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          },
+          "note": "La fuente pide pomelo rojo"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 0.25,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "grapefruit-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 0.25,
+            "unit": "oz"
+          },
+          "note": "Casero: azúcar aromatizada con piel de pomelo, disuelta en el mismo volumen de agua"
+        },
+        {
+          "ingredientId": "rhubarb-bitters",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          }
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "note": "La fuente no da la cantidad; 60 ml como volumen nominal"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Piel larga de pomelo",
+      "garnishItems": [
+        {
+          "item": "grapefruit",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

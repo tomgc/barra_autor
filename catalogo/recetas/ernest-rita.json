@@ -1,0 +1,103 @@
+{
+  "id": "ernest-rita",
+  "name": "Ernest + Rita",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 394,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "tequila",
+  "profile": [
+    "sour",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Jamie Lewis, Bath & Bottle, Douglas (Isla de Man), 2014.",
+    "year": 2014
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/9418/ernest-rita"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 35,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 35,
+            "unit": "ml"
+          },
+          "note": "La fuente pide tequila blanco"
+        },
+        {
+          "ingredientId": "st-germain",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "grapefruit",
+          "amount": 35,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 35,
+            "unit": "ml"
+          },
+          "note": "La fuente pide pomelo rosado"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 25,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 25,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 10,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de pomelo rosado",
+      "garnishItems": [
+        {
+          "item": "grapefruit",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

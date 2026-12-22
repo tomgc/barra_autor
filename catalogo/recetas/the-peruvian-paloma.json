@@ -1,0 +1,83 @@
+{
+  "id": "the-peruvian-paloma",
+  "name": "The Peruvian Paloma",
+  "family": "Highball",
+  "source": "author",
+  "validation": "verified",
+  "order": 294,
+  "parentId": "paloma",
+  "collections": [
+    "pisco",
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "pisco",
+  "profile": [
+    "highball",
+    "citrus",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Natalie Migliarini. Una Paloma con pisco en lugar de tequila."
+  },
+  "references": [
+    {
+      "source": "vinepair",
+      "url": "https://vinepair.com/cocktail-recipe/the-peruvian-paloma-recipe/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "vinepair",
+      "source": "vinepair",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "pisco",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 2,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "grapefruit-soda",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 2,
+            "unit": "oz"
+          },
+          "top": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Old Fashioned o Collins",
+      "glassId": "collins",
+      "garnish": "Borde de sal",
+      "garnishItems": [
+        {
+          "item": "salt",
+          "form": "rim"
+        }
+      ]
+    }
+  ]
+}

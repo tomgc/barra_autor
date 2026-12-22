@@ -1,0 +1,61 @@
+{
+  "id": "shakerato",
+  "name": "Shakerato",
+  "family": "Negroni",
+  "source": "classic",
+  "validation": "verified",
+  "order": 270,
+  "collections": [
+    "low-abv",
+    "negroni-variations"
+  ],
+  "baseSpirit": "bitter",
+  "profile": [
+    "low-abv",
+    "bitter"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Aperitivo tradicional de Italia, sobre todo de Milán."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1769/shakerato"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "campari",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Martini",
+      "glassId": "martini",
+      "garnish": "Piel de naranja exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Es un solo ingrediente: la textura y la dilución dependen de la agitación."
+    }
+  ]
+}

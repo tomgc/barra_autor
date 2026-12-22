@@ -1,0 +1,103 @@
+{
+  "id": "irish-maid",
+  "name": "Irish Maid",
+  "family": "Smash",
+  "source": "author",
+  "validation": "verified",
+  "order": 202,
+  "collections": [
+    "whiskey",
+    "sours"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "sour",
+    "citrus",
+    "herbal"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Jack McGarry, The Dead Rabbit, Nueva York; deriva del Kentucky Maid de Sam Ross."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3646/irish-maid"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "cucumber",
+          "amount": 2,
+          "unit": "slice",
+          "role": "texture",
+          "stage": "muddle",
+          "published": {
+            "amount": 2,
+            "unit": "unit"
+          },
+          "note": "Mejor sin cáscara"
+        },
+        {
+          "ingredientId": "irish-whiskey",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "st-germain",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 20,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 10,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Rodaja de pepino",
+      "garnishItems": [
+        {
+          "item": "cucumber",
+          "form": "wheel"
+        }
+      ]
+    }
+  ]
+}

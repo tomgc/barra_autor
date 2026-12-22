@@ -1,0 +1,101 @@
+{
+  "id": "golden-cadillac",
+  "name": "Golden Cadillac",
+  "family": "Digestivo",
+  "source": "classic",
+  "validation": "verified",
+  "order": 335,
+  "collections": [],
+  "baseSpirit": "liqueur",
+  "profile": [
+    "sweet",
+    "herbal",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "El bar Poor Red's lo atribuye a su bartender Frank Klein, que lo habría preparado en 1952 para una pareja recién comprometida. Entre 1964 y 1967 lo difundió una campaña publicitaria del licor de vainilla y anís.",
+    "year": 1952
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/872/golden-cadillac"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "creme-de-cacao-white",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "vanilla-anise-liqueur",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 45,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cream",
+          "amount": 30,
+          "unit": "ml",
+          "role": "texture",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "Crema para batir"
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Nuez moscada recién rallada",
+      "garnishItems": [
+        {
+          "item": "nutmeg",
+          "form": "grated"
+        }
+      ],
+      "specNote": "La fórmula clásica no lleva jugo de naranja ni amargo; esta es la versión de la fuente."
+    }
+  ]
+}

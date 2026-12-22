@@ -1,0 +1,73 @@
+{
+  "id": "reverse-martini",
+  "name": "Reverse Martini",
+  "family": "Martini",
+  "source": "riff",
+  "validation": "verified",
+  "order": 245,
+  "parentId": "dry-martini",
+  "collections": [
+    "martini-specs"
+  ],
+  "baseSpirit": "vermouth",
+  "profile": [
+    "dry",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2560/reverse-martini"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Martini",
+      "glassId": "martini",
+      "garnish": "Aceituna verde en brocheta o piel de limón",
+      "garnishItems": [
+        {
+          "item": "olive",
+          "form": "skewer"
+        },
+        {
+          "item": "lemon",
+          "form": "peel",
+          "or": true
+        }
+      ],
+      "specNote": "Invierte la proporción del Martini: dos partes de vermut por una de gin."
+    }
+  ]
+}

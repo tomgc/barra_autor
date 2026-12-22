@@ -1,0 +1,81 @@
+{
+  "id": "sherry-flip",
+  "name": "Sherry Flip",
+  "family": "Flip",
+  "source": "classic",
+  "validation": "verified",
+  "order": 263,
+  "collections": [
+    "low-abv"
+  ],
+  "baseSpirit": "wine",
+  "profile": [
+    "low-abv",
+    "sweet"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Los flips nacen a fines del siglo XVII como mezcla caliente de cerveza, ron y azúcar; en el siglo XIX pasan a agitarse con huevo entero. Jerry Thomas menciona el de jerez en su libro de 1887."
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/sherry-flip/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "oloroso-sherry",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 2,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "whole-egg",
+          "amount": 1,
+          "unit": "unit",
+          "role": "texture",
+          "published": {
+            "amount": 1,
+            "unit": "unit"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "dryShake": true,
+        "chilledGlass": true
+      },
+      "glass": "Copita de jerez o copa de vino pequeña",
+      "glassId": "vino",
+      "garnish": "Nuez moscada recién rallada",
+      "garnishItems": [
+        {
+          "item": "nutmeg",
+          "form": "grated"
+        }
+      ],
+      "specNote": "Se agita 30 segundos sin hielo y otros 30 con hielo."
+    }
+  ]
+}

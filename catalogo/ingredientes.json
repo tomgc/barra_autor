@@ -925,12 +925,7 @@
       "Lazzaroni",
       "Adriatico"
     ],
-    "substitutes": [
-      {
-        "id": "orgeat",
-        "note": "Sin alcohol"
-      }
-    ],
+    "substitutes": [],
     "inInitialInventory": false
   },
   {
@@ -2518,6 +2513,582 @@
       {
         "id": "tawny-port",
         "note": "Más oxidado y seco"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "cucumber",
+    "name": "Pepino",
+    "category": "fresh",
+    "abv": 0,
+    "aliases": [
+      "pepino fresco",
+      "pepino de ensalada"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "grapefruit-syrup",
+    "name": "Jarabe de pomelo",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": [
+      "jarabe de cáscara de pomelo"
+    ],
+    "brands": [],
+    "substitutes": [
+      {
+        "id": "simple-syrup",
+        "note": "Sin el aroma de la cáscara"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "rhubarb-bitters",
+    "name": "Amargo de ruibarbo",
+    "category": "bitters",
+    "spiritFamily": "bitters",
+    "abv": 40,
+    "abvNote": "Supuesto; verificar en la etiqueta",
+    "aliases": [
+      "bitter de ruibarbo",
+      "rhubarb bitters"
+    ],
+    "brands": [],
+    "substitutes": [
+      {
+        "id": "grapefruit-bitters",
+        "note": "Más cítrico"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "blanc-vermouth",
+    "name": "Vermut Blanco",
+    "category": "modifier",
+    "spiritFamily": "vermouth",
+    "abv": 16,
+    "abvNote": "Valor supuesto, varía por marca (15 a 18 %)",
+    "balanceClass": "sweet-vermouth",
+    "aliases": [
+      "vermut bianco",
+      "vermouth blanc",
+      "vermouth bianco"
+    ],
+    "brands": [
+      "Contratto Bianco",
+      "Dolin Blanc"
+    ],
+    "substitutes": [
+      {
+        "id": "lillet-blanc",
+        "note": "Más amargo y con más cítrico"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "saffron-herbal-liqueur",
+    "name": "Licor de hierbas con azafrán",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 40,
+    "balanceClass": "sweet-liqueur",
+    "aliases": [
+      "strega",
+      "licor de azafrán"
+    ],
+    "brands": [
+      "Strega"
+    ],
+    "substitutes": [
+      {
+        "id": "yellow-chartreuse",
+        "note": "Más miel y sin azafrán tan marcado"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "mandarin-liqueur",
+    "name": "Licor de mandarina",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 38,
+    "abvNote": "Valor supuesto, varía por marca",
+    "balanceClass": "sweet-liqueur",
+    "aliases": [
+      "mandarine liqueur",
+      "mandarine napoléon"
+    ],
+    "brands": [
+      "Mandarine Napoléon"
+    ],
+    "substitutes": [
+      {
+        "id": "cointreau",
+        "note": "Naranja en lugar de mandarina"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "raspberry",
+    "name": "Frambuesa",
+    "category": "fresh",
+    "abv": 0,
+    "aliases": [
+      "frambuesas frescas",
+      "raspberry"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "dill-syrup",
+    "name": "Jarabe de eneldo",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": [
+      "dill syrup"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "oat-milk",
+    "name": "Bebida de avena",
+    "category": "other",
+    "abv": 0,
+    "aliases": [
+      "leche de avena",
+      "oat milk"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "hibiscus-syrup",
+    "name": "Jarabe de hibisco",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": [
+      "hibiscus syrup",
+      "jarabe de flor de jamaica"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "cayenne-cilantro-honey-syrup",
+    "name": "Jarabe de miel, cayena y cilantro",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": [
+      "cayenne-cilantro syrup"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "yuzu",
+    "name": "Yuzu (jugo)",
+    "category": "fresh",
+    "abv": 0,
+    "balanceClass": "citrus",
+    "aliases": [
+      "jugo de yuzu",
+      "yuzu juice"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "gooseberry-syrup",
+    "name": "Jarabe de grosella espinosa",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": [
+      "gooseberry syrup"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "kirsch",
+    "name": "Aguardiente de cereza (kirsch)",
+    "category": "spirit",
+    "spiritFamily": "brandy",
+    "abv": 40,
+    "abvNote": "Valor supuesto, verificar en la etiqueta",
+    "aliases": [
+      "kirsch",
+      "kirschwasser",
+      "eau-de-vie de cereza"
+    ],
+    "brands": [
+      "G. Miclo"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "redcurrant-syrup",
+    "name": "Jarabe de grosella roja",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": [
+      "groseille",
+      "redcurrant syrup",
+      "sirope de grosella"
+    ],
+    "brands": [],
+    "substitutes": [
+      {
+        "id": "raspberry-syrup",
+        "note": "Otra fruta roja, menos ácida"
+      },
+      {
+        "id": "grenadine",
+        "note": "Color similar, cambia la fruta"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "vanilla-anise-liqueur",
+    "name": "Licor de vainilla y anís",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 42.3,
+    "abvNote": "Valor supuesto, verificar en la etiqueta",
+    "balanceClass": "sweet-liqueur",
+    "aliases": [
+      "galliano",
+      "galliano l'autentico"
+    ],
+    "brands": [
+      "Galliano L'Autentico"
+    ],
+    "substitutes": [
+      {
+        "id": "vanilla-citrus-liqueur",
+        "note": "Más dulce y sin anís"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "white-port",
+    "name": "Oporto blanco",
+    "category": "modifier",
+    "spiritFamily": "wine",
+    "abv": 20,
+    "abvNote": "Valor supuesto, verificar en la etiqueta",
+    "aliases": [
+      "white port",
+      "porto branco"
+    ],
+    "brands": [
+      "Cockburn's White Heights"
+    ],
+    "substitutes": [
+      {
+        "id": "lillet-blanc",
+        "note": "Menos alcohol y más cítrico"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "whole-egg",
+    "name": "Huevo entero",
+    "category": "other",
+    "abv": 0,
+    "aliases": [
+      "huevo completo",
+      "whole egg"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "lemon-lime-soda",
+    "name": "Gaseosa de lima limón",
+    "category": "mixer",
+    "abv": 0,
+    "aliases": [
+      "lemon-lime soda",
+      "bebida lima limón"
+    ],
+    "brands": [
+      "Sprite",
+      "7-Up"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "lemon-syrup",
+    "name": "Jarabe de limón",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": [
+      "lemon syrup",
+      "sirope de limón"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "red-grape",
+    "name": "Uva roja",
+    "category": "fresh",
+    "abv": 0,
+    "aliases": [
+      "uva roja sin semillas",
+      "uvas rojas",
+      "red grape"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "apple-juice",
+    "name": "Manzana (jugo)",
+    "category": "mixer",
+    "abv": 0,
+    "aliases": [
+      "jugo de manzana",
+      "apple juice"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "condensed-milk",
+    "name": "Leche condensada",
+    "category": "sweetener",
+    "abv": 0,
+    "aliases": [
+      "leche condensada azucarada",
+      "condensed milk"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false,
+    "balanceClass": "syrup"
+  },
+  {
+    "id": "banana-liqueur",
+    "name": "Licor de plátano",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 25,
+    "abvNote": "Valor supuesto, verificar en la etiqueta",
+    "balanceClass": "sweet-liqueur",
+    "aliases": [
+      "licor de banana",
+      "crema de banana",
+      "crème de banane"
+    ],
+    "brands": [
+      "Giffard Banane du Brésil"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "montenegro",
+    "name": "Amaro ligero de hierbas y cítricos",
+    "category": "modifier",
+    "spiritFamily": "amaro",
+    "abv": 23,
+    "abvNote": "Valor supuesto, verificar en la etiqueta",
+    "aliases": [
+      "amaro montenegro",
+      "amaro boloñés"
+    ],
+    "brands": [
+      "Amaro Montenegro"
+    ],
+    "substitutes": [
+      {
+        "id": "amaro-nonino",
+        "note": "También ligero, con más alcohol"
+      },
+      {
+        "id": "averna",
+        "note": "Más oscuro y más dulce"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "ginger-syrup",
+    "name": "Jarabe de jengibre",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": [
+      "ginger syrup",
+      "sirope de jengibre"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "ginger-liqueur",
+    "name": "Licor de jengibre",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 25,
+    "abvNote": "Valor supuesto, varía por marca; verificar en la etiqueta",
+    "balanceClass": "sweet-liqueur",
+    "aliases": [
+      "ginger liqueur"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "pineapple-syrup",
+    "name": "Jarabe de piña",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": [
+      "pineapple syrup",
+      "sirope de piña"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "sloe-gin",
+    "name": "Licor de endrinas (sloe gin)",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 26,
+    "abvNote": "Valor supuesto, verificar en la etiqueta",
+    "balanceClass": "sweet-liqueur",
+    "aliases": [
+      "sloe gin",
+      "gin de endrinas",
+      "licor de endrina"
+    ],
+    "brands": [
+      "Hayman's Sloe Gin"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "german-amaro",
+    "name": "Licor de hierbas alemán",
+    "category": "modifier",
+    "spiritFamily": "amaro",
+    "abv": 35,
+    "abvNote": "Valor supuesto, verificar en la etiqueta",
+    "aliases": [
+      "jägermeister",
+      "jagermeister",
+      "amaro alemán",
+      "kräuterlikör"
+    ],
+    "brands": [
+      "Jägermeister"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "mint-fernet",
+    "name": "Fernet de menta",
+    "category": "modifier",
+    "spiritFamily": "amaro",
+    "abv": 28,
+    "abvNote": "Valor supuesto, verificar en la etiqueta",
+    "aliases": [
+      "branca menta",
+      "amaro de menta",
+      "fernet mentolado"
+    ],
+    "brands": [
+      "Branca Menta"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "cilantro",
+    "name": "Cilantro",
+    "category": "fresh",
+    "abv": 0,
+    "aliases": [
+      "coriandro",
+      "hojas de cilantro",
+      "coriander"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "armagnac",
+    "name": "Armañac",
+    "category": "spirit",
+    "spiritFamily": "brandy",
+    "abv": 40,
+    "abvNote": "Valor supuesto, verificar en la etiqueta",
+    "aliases": [
+      "armagnac",
+      "brandy de Armagnac"
+    ],
+    "brands": [],
+    "substitutes": [
+      {
+        "id": "cognac",
+        "note": "Más suave y menos rústico"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "coconut-rum",
+    "name": "Ron de coco",
+    "category": "spirit",
+    "spiritFamily": "rum",
+    "abv": 37,
+    "balanceClass": "sweet-liqueur",
+    "aliases": [
+      "licor de ron de coco",
+      "coconut rum"
+    ],
+    "brands": [],
+    "substitutes": [
+      {
+        "id": "malibu",
+        "note": "Más dulce y con cerca de la mitad del alcohol"
       }
     ],
     "inInitialInventory": false

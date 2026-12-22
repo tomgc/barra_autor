@@ -1,0 +1,132 @@
+{
+  "id": "vampiro",
+  "name": "Vampiro",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 369,
+  "collections": [
+    "highballs"
+  ],
+  "baseSpirit": "tequila",
+  "profile": [
+    "spiced",
+    "citrus",
+    "fruity"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Trago popular de México, sin autor identificado."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2024/vampiro"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "Reposado"
+        },
+        {
+          "ingredientId": "tomato-juice",
+          "amount": 30,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 30,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "grenadine",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "hot-sauce",
+          "amount": 7,
+          "unit": "drop",
+          "role": "modifier",
+          "published": {
+            "amount": 7,
+            "unit": "drop"
+          }
+        },
+        {
+          "ingredientId": "salt",
+          "amount": 1,
+          "unit": "pinch",
+          "role": "modifier",
+          "published": {
+            "amount": 1,
+            "unit": "pinch"
+          },
+          "note": "Sal de mar"
+        },
+        {
+          "ingredientId": "black-pepper",
+          "amount": 1,
+          "unit": "pinch",
+          "role": "modifier",
+          "published": {
+            "amount": 1,
+            "unit": "unit"
+          },
+          "note": "Una vuelta de molinillo"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Gajo de lima",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wedge"
+        }
+      ]
+    }
+  ]
+}

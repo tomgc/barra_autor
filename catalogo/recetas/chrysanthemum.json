@@ -1,0 +1,83 @@
+{
+  "id": "chrysanthemum",
+  "name": "Chrysanthemum",
+  "family": "Martini",
+  "source": "classic",
+  "validation": "verified",
+  "order": 235,
+  "collections": [
+    "low-abv",
+    "martini-specs"
+  ],
+  "baseSpirit": "vermouth",
+  "profile": [
+    "low-abv",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Figura en el recetario de Hugo Ensslin de 1917 y en The Savoy Cocktail Book de 1930.",
+    "year": 1917
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2338/chrysanthemum"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 50,
+            "unit": "ml"
+          },
+          "note": "Frío de refrigerador"
+        },
+        {
+          "ingredientId": "benedictine",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "absinthe",
+          "amount": 4,
+          "unit": "dash",
+          "role": "modifier",
+          "published": {
+            "amount": 4,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Nick & Nora",
+      "glassId": "nick-and-nora",
+      "garnish": "Piel de naranja exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Conviene revolver más de lo habitual, porque gana con la dilución."
+    }
+  ]
+}

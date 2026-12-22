@@ -1,0 +1,87 @@
+{
+  "id": "feeling-bubbly",
+  "name": "Feeling Bubbly",
+  "family": "Highball",
+  "source": "author",
+  "validation": "verified",
+  "order": 254,
+  "collections": [
+    "low-abv",
+    "verano"
+  ],
+  "baseSpirit": "vermouth",
+  "profile": [
+    "low-abv",
+    "citrus",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Receta de Tyler Zielinski."
+  },
+  "references": [
+    {
+      "source": "vinepair",
+      "url": "https://vinepair.com/articles/best-low-alcohol-cocktails-recipes-trend/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "vinepair",
+      "source": "vinepair",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 2,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "tonic",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 2,
+            "unit": "oz"
+          },
+          "note": "Tónica cítrica, entre 60 y 90 ml, a gusto",
+          "top": true
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Flor comestible y piel de limón exprimida",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        },
+        {
+          "item": "flower"
+        }
+      ],
+      "specNote": "Solo el vermut y el limón se revuelven con hielo; la tónica se agrega en la copa."
+    }
+  ]
+}

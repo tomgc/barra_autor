@@ -1,0 +1,119 @@
+{
+  "id": "aperol-sour",
+  "name": "Aperol Sour",
+  "family": "Sour",
+  "source": "riff",
+  "validation": "verified",
+  "order": 273,
+  "parentId": "whiskey-sour",
+  "collections": [
+    "low-abv",
+    "sours"
+  ],
+  "baseSpirit": "bitter",
+  "profile": [
+    "low-abv",
+    "sour",
+    "bitter",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "La fuente no le conoce un origen documentado y lo emparenta con el Paper Plane y el Whiskey Sour."
+  },
+  "references": [
+    {
+      "source": "vinepair",
+      "url": "https://vinepair.com/cocktail-recipe/aperol-sour/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "vinepair",
+      "source": "vinepair",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "aperol",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 2,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          },
+          "note": "La fuente pide gin, sin indicar el estilo"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 1,
+          "unit": "unit",
+          "role": "texture",
+          "published": {
+            "amount": 1,
+            "unit": "unit"
+          }
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "optional": true,
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          },
+          "note": "La fuente admite también amargo de pomelo"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "dryShake": true,
+        "chilledGlass": true
+      },
+      "batch": "sour",
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Se agita unos 30 segundos sin hielo y después entre uno y dos minutos con hielo. Con hielo, 15 a 20 segundos suelen bastar; más tiempo solo agrega agua."
+    }
+  ]
+}

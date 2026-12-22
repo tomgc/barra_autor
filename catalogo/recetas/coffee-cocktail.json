@@ -1,0 +1,93 @@
+{
+  "id": "coffee-cocktail",
+  "name": "Coffee Cocktail",
+  "family": "Flip",
+  "source": "classic",
+  "validation": "verified",
+  "order": 256,
+  "collections": [],
+  "baseSpirit": "wine",
+  "profile": [
+    "sweet",
+    "fruity"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Adaptado de la guía de Jerry Thomas publicada en 1887, después de su muerte. No lleva café, pese al nombre.",
+    "year": 1887
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2350/coffee-cocktail"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "tawny-port",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cognac",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "VSOP"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "whole-egg",
+          "amount": 1,
+          "unit": "unit",
+          "role": "texture",
+          "published": {
+            "amount": 1,
+            "unit": "unit"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "dryShake": true,
+        "dryShakeLast": true,
+        "chilledGlass": true
+      },
+      "glass": "Copa de vino",
+      "glassId": "vino",
+      "garnish": "Nuez moscada recién rallada",
+      "garnishItems": [
+        {
+          "item": "nutmeg",
+          "form": "grated"
+        }
+      ],
+      "specNote": "Se agita con hielo, se cuela y se agita otra vez en seco antes de servir."
+    }
+  ]
+}

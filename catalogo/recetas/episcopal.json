@@ -1,0 +1,63 @@
+{
+  "id": "episcopal",
+  "name": "Episcopal",
+  "family": "Digestivo",
+  "source": "classic",
+  "validation": "verified",
+  "order": 339,
+  "collections": [],
+  "baseSpirit": "liqueur",
+  "profile": [
+    "spirit-forward",
+    "herbal",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Lo promovió la propia casa productora de los dos licores. El nombre alude al verde y al dorado, colores del clero."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/721/episcopal"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "green-chartreuse",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "yellow-chartreuse",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "La fuente admite génépy"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Sin garnish",
+      "garnishItems": []
+    }
+  ]
+}

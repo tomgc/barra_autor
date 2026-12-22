@@ -1,0 +1,101 @@
+{
+  "id": "orange-wine",
+  "name": "Orange Wine",
+  "family": "Champagne Cocktail",
+  "source": "author",
+  "validation": "verified",
+  "order": 226,
+  "collections": [
+    "low-abv",
+    "verano"
+  ],
+  "baseSpirit": "vermouth",
+  "profile": [
+    "low-abv",
+    "sparkling",
+    "herbal",
+    "fruity"
+  ],
+  "difficulty": 2,
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/orange-wine/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "blanc-vermouth",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 1,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "saffron-herbal-liqueur",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.25,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "mandarin",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 90,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 3,
+            "unit": "oz"
+          },
+          "note": "Prosecco"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Copa de vino",
+      "glassId": "vino",
+      "garnish": "Tres uvas blancas remojadas en aperitivo de naranja amargo, en brocheta",
+      "garnishItems": [
+        {
+          "item": "grapes",
+          "form": "skewer"
+        }
+      ],
+      "specNote": "El trago imita el color y el sabor de un vino naranja. Las uvas se cuecen unos 5 minutos a fuego bajo en aperitivo de naranja amargo con un poco de agua, y al final va el triple sec; sin ellas el trago sale igual."
+    }
+  ]
+}

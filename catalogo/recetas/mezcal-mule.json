@@ -1,0 +1,113 @@
+{
+  "id": "mezcal-mule",
+  "name": "Mezcal Mule",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 330,
+  "collections": [
+    "sours",
+    "verano"
+  ],
+  "baseSpirit": "mezcal",
+  "profile": [
+    "sour",
+    "fruity",
+    "spiced"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Jim Meehan, PDT, Nueva York, 2008.",
+    "year": 2008
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/14828/mezcal-mule"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "cucumber",
+          "amount": 4,
+          "unit": "slice",
+          "role": "texture",
+          "stage": "muddle",
+          "published": {
+            "amount": 4,
+            "unit": "unit"
+          }
+        },
+        {
+          "ingredientId": "mezcal",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "ginger-liqueur",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "passion-fruit-puree",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "agave-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Jengibre confitado en brocheta y ají en hojuelas espolvoreado",
+      "garnishItems": [
+        {
+          "item": "candied-ginger",
+          "form": "skewer"
+        }
+      ],
+      "specNote": "El original llevaba 30 ml de un jarabe de jengibre casero en lugar del licor. No lleva ginger beer."
+    }
+  ]
+}

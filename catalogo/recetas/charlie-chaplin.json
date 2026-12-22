@@ -1,0 +1,80 @@
+{
+  "id": "charlie-chaplin",
+  "name": "Charlie Chaplin",
+  "family": "Daisy",
+  "source": "classic",
+  "validation": "verified",
+  "order": 342,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "liqueur",
+  "profile": [
+    "sour",
+    "fruity"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Creado en el antiguo Waldorf-Astoria de Nueva York antes de 1920, en honor al actor. Albert Stevens Crockett lo recoge en su libro de 1935, en tercios iguales."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2914/charlie-chaplin-cocktail"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "apricot-liqueur",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "sloe-gin",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Gajo de damasco, o medio damasco seco, en el borde",
+      "garnishItems": [
+        {
+          "item": "apricot",
+          "form": "wedge"
+        }
+      ],
+      "specNote": "Con hielo muy frío y seco, suma 7,5 ml de agua fría."
+    }
+  ]
+}

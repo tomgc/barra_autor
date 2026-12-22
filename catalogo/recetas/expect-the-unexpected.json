@@ -1,0 +1,103 @@
+{
+  "id": "expect-the-unexpected",
+  "name": "Expect the Unexpected",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 232,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "tequila",
+  "profile": [
+    "sour",
+    "spiced",
+    "citrus"
+  ],
+  "difficulty": 3,
+  "origin": {
+    "text": "Creado por Eric Simmons en Maple & Ash, Chicago."
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/expect-the-unexpected/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 2,
+            "unit": "oz"
+          },
+          "note": "Reposado"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "grapefruit",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "aquafaba",
+          "amount": 30,
+          "unit": "ml",
+          "role": "texture",
+          "published": {
+            "amount": 1,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "cayenne-cilantro-honey-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          },
+          "note": "Dos partes de miel por una de agua. Para 2 tazas de miel, 1 g de cayena y 8 hojas de cilantro"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Hoja de cilantro",
+      "garnishItems": [
+        {
+          "item": "cilantro",
+          "form": "leaf"
+        }
+      ],
+      "batch": "sour"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "saratoga-cocktail",
+  "name": "Saratoga Cocktail",
+  "family": "Manhattan",
+  "source": "classic",
+  "validation": "verified",
+  "order": 376,
+  "collections": [],
+  "baseSpirit": "brandy",
+  "profile": [
+    "spirit-forward",
+    "spiced"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de la edición póstuma de 1887 del manual de Jerry Thomas. El nombre viene de Saratoga Springs, ciudad termal del estado de Nueva York.",
+    "year": 1887
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2196/saratoga-cocktail"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "cognac",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "VSOP"
+        },
+        {
+          "ingredientId": "rye",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "De 50 % de alcohol"
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 1,
+            "unit": "dash"
+          },
+          "optional": true,
+          "note": "La fuente pide un amargo aromático de estilo Boker's"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de naranja o de limón exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ],
+      "specNote": "La fuente prefiere escanciar el trago de un vaso a otro con hielo; revolver es la alternativa que ofrece."
+    }
+  ],
+  "parentId": "manhattan"
+}

@@ -1,0 +1,103 @@
+{
+  "id": "tropical-caipirinha",
+  "name": "Tropical Caipirinha",
+  "parentId": "caipirinha",
+  "family": "Sour",
+  "source": "riff",
+  "validation": "verified",
+  "order": 222,
+  "collections": [
+    "sours",
+    "verano"
+  ],
+  "baseSpirit": "cachaca",
+  "profile": [
+    "sour",
+    "fruity",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Creado por Simon Difford en 2003.",
+    "year": 2003
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1995/tropical-caipirinha"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "lime",
+          "amount": 0.5,
+          "unit": "unit",
+          "role": "acid",
+          "stage": "muddle",
+          "published": {
+            "amount": 0.5,
+            "unit": "unit"
+          },
+          "note": "Media lima en ocho medias rodajas, machacada con el azúcar"
+        },
+        {
+          "ingredientId": "sugar",
+          "amount": 3,
+          "unit": "barspoon",
+          "role": "sweetener",
+          "stage": "muddle",
+          "published": {
+            "amount": 3,
+            "unit": "barspoon"
+          },
+          "note": "Azúcar blanca molida fina"
+        },
+        {
+          "ingredientId": "cachaca",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Del congelador"
+        },
+        {
+          "ingredientId": "coconut-rum",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "pineapple",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Highball",
+      "glassId": "highball",
+      "garnish": "Sin garnish",
+      "garnishItems": [],
+      "specNote": "Cubos grandes quebrados y más hielo encima. Se sirve con revolvedor."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" data-origen="compuesta" aria-label="Ilustración de Brazilian Contessa: Vaso Old Fashioned, Rodaja de naranja">
+<defs>
+<filter id="paper" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="56" result="n"></feTurbulence>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.36  0 0 0 0 0.25  0 0 0 0.22 -0.06" result="speck"></feColorMatrix>
+<feComposite in="speck" in2="SourceGraphic" operator="over"></feComposite>
+</filter>
+<filter id="pencil" x="-10%" y="-10%" width="120%" height="120%">
+<feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="49" result="grain"></feTurbulence>
+<feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.6 1.25" result="mask"></feColorMatrix>
+<feComposite in="SourceGraphic" in2="mask" operator="in" result="tex"></feComposite>
+<feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="54" result="warp"></feTurbulence>
+<feDisplacementMap in="tex" in2="warp" scale="3.5" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+</filter>
+<filter id="line" x="-10%" y="-10%" width="120%" height="120%">
+<feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="51" result="w"></feTurbulence>
+<feDisplacementMap in="SourceGraphic" in2="w" scale="2.2" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+</filter>
+<pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+<line x1="0" y1="0" x2="0" y2="7" stroke="#FEAB74" stroke-width="3.2" stroke-opacity="0.75"></line>
+</pattern>
+<pattern id="hatch2" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(52)">
+<line x1="0" y1="0" x2="0" y2="11" stroke="#FFCFB0" stroke-width="2" stroke-opacity="0.6"></line>
+</pattern>
+<linearGradient id="liq" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#ED8B47"></stop>
+<stop offset="1" stop-color="#CE681A"></stop>
+</linearGradient>
+<pattern id="foam" width="5" height="5" patternUnits="userSpaceOnUse">
+<rect width="5" height="5" fill="#F9E8D3"></rect>
+<circle cx="1.5" cy="1.5" r="0.9" fill="#E7D6C0"></circle>
+</pattern>
+<pattern id="shadow" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-20)">
+<line x1="0" y1="0" x2="0" y2="6" stroke="#9C8F7E" stroke-width="2" stroke-opacity="0.5"></line>
+</pattern></defs>
+<rect width="512" height="512" fill="#F3EBDD" filter="url(#paper)"></rect>
+<g filter="url(#pencil)">
+<g>
+<g transform="translate(0 46)"><path d="M150 250 C140 150 230 104 300 120 C380 138 400 230 372 300 C346 366 262 392 196 360 C150 338 156 300 150 250 Z" fill="url(#hatch)"></path>
+<path d="M170 240 C176 170 250 136 312 156 C360 172 372 250 344 304 C318 352 244 362 206 334 C178 312 168 276 170 240 Z" fill="url(#hatch2)"></path></g>
+<ellipse cx="256" cy="418" rx="86" ry="12" fill="url(#shadow)"></ellipse>
+</g>
+</g>
+<g filter="url(#pencil)">
+<g>
+<path d="M190.1 376 Q256 376 321.9 376 L320.1 404 Q256 404 191.9 404 L190.1 376 Z" fill="#FFFFFF" fill-opacity="0.34"></path>
+<path d="M183.2 270 Q256 270 328.8 270 L321.9 376 Q256 376 190.1 376 L183.2 270 Z" fill="url(#liq)"></path>
+</g>
+<rect x="212" y="296" width="86" height="84" rx="7" transform="rotate(-4 255 338)" fill="#F4FBFB" fill-opacity="0.55"></rect>
+</g>
+<g filter="url(#line)">
+<g fill="none" stroke="#3B332C" stroke-linecap="round" stroke-linejoin="round">
+<path d="M182 252 L192 406 Q256 414 320 406 L330 252" stroke-width="2.4"></path>
+<ellipse cx="256" cy="252" rx="74" ry="10.7" stroke-width="2.2"></ellipse>
+<path d="M190.1 376 Q256 385 321.9 376" stroke-width="1.6" stroke-opacity="0.7"></path>
+<path d="M183.2 270 Q256 278 328.8 270" stroke="#9B4D11" stroke-width="1.6" stroke-opacity="0.8"></path>
+</g>
+<g fill="none" stroke-linecap="round">
+<path d="M196.8 264L203.1 362" stroke="#FFFFFF" stroke-width="3" stroke-opacity="0.9"></path>
+<path d="M315.4 262L310.5 336" stroke="#FFFFFF" stroke-width="2.4" stroke-opacity="0.8"></path>
+</g>
+<g fill="none" stroke-linejoin="round"><rect x="212" y="296" width="86" height="84" rx="7" transform="rotate(-4 255 338)" stroke="#7FB3B6" stroke-width="1.6"></rect></g>
+</g>
+<g filter="url(#pencil)">
+<g transform="translate(330 252)">
+<g transform="translate(-330 -172)" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(0 322 163)"><circle cx="322" cy="163" r="27" fill="#F08A1C"></circle><circle cx="322" cy="163" r="23" fill="#FBE7B5"></circle><circle cx="322" cy="163" r="19" fill="#F7A63C"></circle><path d="M324.9 163.6 L339.6 166.7 M323.8 165.4 L333.1 177.2 M321.9 166 L321.4 181 M320 165.2 L310 176.4 M319 163.4 L304.2 165.5 M319.5 161.4 L306.7 153.5 M321.1 160.1 L316.4 145.9 M323.1 160.2 L328.7 146.3 M324.6 161.6 L337.9 154.5 " fill="none" stroke="#FBE7B5" stroke-width="2.2" stroke-linecap="round"></path></g>
+</g>
+</g>
+</g>
+<g filter="url(#line)">
+<g transform="translate(330 252)">
+<g transform="translate(-330 -172)" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(0 322 163)"><circle cx="322" cy="163" r="27" fill="none" stroke="#9A4E10" stroke-width="1.8"></circle><circle cx="322" cy="163" r="19" fill="none" stroke="#9A4E10" stroke-width="0.9" stroke-opacity="0.55"></circle></g>
+</g>
+</g>
+</g>
+</svg>

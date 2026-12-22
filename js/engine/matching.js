@@ -22,8 +22,12 @@ export function kindsOf(ingredientsById) {
   return kindsCache.get(ingredientsById);
 }
 
-/** Resuelve un ingrediente de receta contra el inventario. */
-export function resolveIngredient(line, inventory, ingredientsById) {
+/**
+ * Resuelve un ingrediente de receta contra el inventario.
+ * taken: los ingredientes que la receta ya pide en otras líneas. Un sustituto no puede ser uno de ellos: con licor
+ * amarillo en lugar del verde, un trago mitad y mitad queda con el doble del mismo.
+ */
+export function resolveIngredient(line, inventory, ingredientsById, taken = new Set()) {
   const id = line.ingredientId;
   if (isAvailable(inventory, id)) {
     return { ...line, match: MATCH.EXACT, usedId: id, low: inventory[id].status === "low" };
@@ -39,7 +43,7 @@ export function resolveIngredient(line, inventory, ingredientsById) {
     return { ...line, match: MATCH.SUBSTITUTE, usedId: kind, substituteNote: `Es un tipo de ${ingredientsById[id].name}`, low: inventory[kind].status === "low" };
   }
   const subs = ingredientsById[id]?.substitutes ?? [];
-  const sub = subs.find((s) => isAvailable(inventory, s.id));
+  const sub = subs.find((s) => !taken.has(s.id) && isAvailable(inventory, s.id));
   if (sub) {
     return { ...line, match: MATCH.SUBSTITUTE, usedId: sub.id, substituteNote: sub.note ?? "", low: inventory[sub.id].status === "low" };
   }
@@ -51,8 +55,9 @@ export function resolveIngredient(line, inventory, ingredientsById) {
  * @param {object} options.allowSubstitutes si es false, una sustitución cuenta como faltante.
  */
 export function evaluateRecipe(recipe, inventory, ingredientsById, { allowSubstitutes = true } = {}) {
+  const taken = new Set(recipe.ingredients.map((l) => l.ingredientId));
   const lines = recipe.ingredients.map((line) => {
-    const r = resolveIngredient(line, inventory, ingredientsById);
+    const r = resolveIngredient(line, inventory, ingredientsById, taken);
     if (!allowSubstitutes && r.match === MATCH.SUBSTITUTE) return { ...r, match: MATCH.MISSING, usedId: null };
     return r;
   });

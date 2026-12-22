@@ -1,0 +1,93 @@
+{
+  "id": "classic-vermouth-cocktail",
+  "name": "Classic Vermouth Cocktail",
+  "family": "Manhattan",
+  "source": "classic",
+  "validation": "verified",
+  "order": 237,
+  "collections": [
+    "low-abv"
+  ],
+  "baseSpirit": "vermouth",
+  "profile": [
+    "low-abv",
+    "sweet",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Versión con vermut rosso, cercana a la que Harry Johnson publicó en 1882 con jarabe de goma, marrasquino y amargo de naranja.",
+    "year": 1882
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/27283/classic-vermouth-cocktail"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "maraschino",
+          "amount": 2.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 2.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 2.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 2.5,
+            "unit": "ml"
+          },
+          "note": "La fuente pide jarabe de goma y no indica la proporción de azúcar"
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          },
+          "note": "La fuente pide un amargo aromático de estilo Boker's"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Nick & Nora",
+      "glassId": "nick-and-nora",
+      "garnish": "Piel de limón exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

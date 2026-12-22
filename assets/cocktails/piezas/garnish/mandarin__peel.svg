@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-256 -256 512 512" role="img" aria-label="Pieza: mandarin__peel">
+<g id="tinta" transform="translate(-340 -222)" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(22 42)"><path d="M296 178 C312 160 330 168 342 150 C350 138 364 140 368 146 C354 150 350 166 332 176 C320 184 306 186 296 178 Z" fill="#F29A2E"></path><path d="M304 176 C318 166 334 168 346 154" fill="none" stroke="#FFD08A" stroke-width="3" stroke-linecap="round"></path></g>
+</g>
+<g id="linea" transform="translate(-340 -222)" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(22 42)"><path d="M296 178 C312 160 330 168 342 150 C350 138 364 140 368 146 C354 150 350 166 332 176 C320 184 306 186 296 178 Z" fill="none" stroke="#9A4E10" stroke-width="1.8" stroke-linejoin="round"></path></g>
+</g>
+</svg>

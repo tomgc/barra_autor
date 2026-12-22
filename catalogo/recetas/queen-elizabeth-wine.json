@@ -1,0 +1,82 @@
+{
+  "id": "queen-elizabeth-wine",
+  "name": "Queen Elizabeth Wine",
+  "family": "Daisy",
+  "source": "classic",
+  "validation": "verified",
+  "order": 246,
+  "collections": [
+    "low-abv",
+    "sours"
+  ],
+  "baseSpirit": "vermouth",
+  "profile": [
+    "herbal",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Herbert L. Quick, hotel Benjamin Franklin, Filadelfia, hacia 1934. Lleva el nombre de su esposa, Elizabeth, y ganó un concurso de Bénédictine.",
+    "year": 1934
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/14241/queen-elizabeth-wine"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "benedictine",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "Tipo Bénédictine"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de lima exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

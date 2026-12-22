@@ -1,0 +1,80 @@
+{
+  "id": "flying-frenchman-absinthe-espresso-martini",
+  "name": "Flying Frenchman",
+  "family": "Café",
+  "source": "author",
+  "validation": "verified",
+  "order": 350,
+  "parentId": "espresso-martini",
+  "collections": [],
+  "baseSpirit": "liqueur",
+  "profile": [
+    "spirit-forward",
+    "herbal",
+    "sweet"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Andy Mil, London Cocktail Club, 2014. El original llevaba un licor de café con tequila y 15 ml de jarabe.",
+    "year": 2014
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3364/flying-frenchman-absinthe-espresso-martini"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "absinthe",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "coffee-liqueur",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "coffee",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "Recién hecho y caliente"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Anís estrellado flotando en la superficie",
+      "garnishItems": [
+        {
+          "item": "star-anise"
+        }
+      ]
+    }
+  ]
+}

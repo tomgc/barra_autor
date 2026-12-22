@@ -1,0 +1,129 @@
+{
+  "id": "bahama-mama",
+  "name": "Bahama Mama",
+  "family": "Tiki",
+  "source": "classic",
+  "validation": "verified",
+  "order": 216,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "fruity",
+    "sweet"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "El bartender Oswald Greenslade, de Bahamas, dice haberlo creado en 1963 en el club Pink Elephant; hay quienes lo discuten. Su receta lleva granadina y naranja; esta, con café y limón, es la versión de la fuente.",
+    "year": 1963
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/144/bahama-mama"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "rum-jamaican",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "De graduación normal"
+        },
+        {
+          "ingredientId": "rum-jamaican",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          },
+          "note": "Ron añejo de alambique, de alta graduación y muy aromático"
+        },
+        {
+          "ingredientId": "coconut-rum",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "malibu",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          },
+          "note": "El de graduación baja, que acompaña al ron de coco"
+        },
+        {
+          "ingredientId": "coffee-liqueur",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "pineapple",
+          "amount": 90,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 90,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso tiki o Collins",
+      "glassId": "tiki",
+      "garnish": "Cuña de piña, cereza marrasquino y ramillete de menta",
+      "garnishItems": [
+        {
+          "item": "pineapple",
+          "form": "wedge"
+        },
+        {
+          "item": "cherry"
+        },
+        {
+          "item": "mint",
+          "form": "sprig"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "industry-sour",
+  "name": "Industry Sour",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 351,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "bitter",
+  "profile": [
+    "sour",
+    "bitter",
+    "herbal"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Adaptado de una receta de Ted Kilgore, Taste by Niche, San Luis, 2011. El original iba en partes iguales de fernet, licor de hierbas verde, lima y jarabe.",
+    "year": 2011
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/25001/industry-sour"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "fernet",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "green-chartreuse",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 15,
+          "unit": "ml",
+          "role": "texture",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "En su lugar sirven 3 dashes de espumador para cócteles"
+        },
+        {
+          "ingredientId": "salt",
+          "amount": 1,
+          "unit": "pinch",
+          "role": "modifier",
+          "published": {
+            "amount": 3,
+            "unit": "drop"
+          },
+          "note": "La fuente usa 3 gotas de solución salina al 20 %; una pizca pequeña cumple lo mismo",
+          "optional": true
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "dryShake": true,
+        "dryShakeLast": true,
+        "chilledGlass": true
+      },
+      "batch": "sour",
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Rodaja de lima, de preferencia deshidratada",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "Se agita con hielo, se cuela y se agita otra vez en seco antes de servir."
+    }
+  ]
+}

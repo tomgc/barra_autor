@@ -1,0 +1,78 @@
+{
+  "id": "vermouth-and-soda",
+  "name": "Vermouth & Soda",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 249,
+  "collections": [
+    "low-abv",
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "vermouth",
+  "profile": [
+    "low-abv",
+    "highball",
+    "herbal",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Aperitivo muy extendido en España, sobre todo en Cataluña, donde casi siempre se sirve con vermut rojo."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/35966/vermouth-and-soda"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "Frío; la fuente admite también vermut seco o bianco"
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "Bien fría"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Media rodaja de naranja y aceituna verde en brocheta",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "half-wheel"
+        },
+        {
+          "item": "olive",
+          "form": "skewer"
+        }
+      ]
+    }
+  ]
+}

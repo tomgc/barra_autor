@@ -1,0 +1,87 @@
+{
+  "id": "la-mandarina",
+  "name": "La Mandarina",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 227,
+  "collections": [
+    "sours",
+    "verano"
+  ],
+  "baseSpirit": "tequila",
+  "profile": [
+    "sour",
+    "citrus",
+    "fruity"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Receta de Emily Saladino para VinePair."
+  },
+  "references": [
+    {
+      "source": "vinepair",
+      "url": "https://vinepair.com/cocktail-recipe/la-mandarina-recipe/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "vinepair",
+      "source": "vinepair",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 2,
+            "unit": "oz"
+          },
+          "note": "Blanco"
+        },
+        {
+          "ingredientId": "mandarin",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 2,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 1,
+            "unit": "oz"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Martini o coupé",
+      "glassId": "coupe",
+      "garnish": "Borde de sal rosada y piel de mandarina",
+      "garnishItems": [
+        {
+          "item": "salt",
+          "form": "rim"
+        },
+        {
+          "item": "mandarin",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Si la mandarina no es muy dulce, queda ácido: suma un poco de jarabe de agave."
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "el-capitan",
+  "name": "El Capitán",
+  "family": "Manhattan",
+  "source": "classic",
+  "validation": "verified",
+  "order": 275,
+  "collections": [
+    "pisco"
+  ],
+  "baseSpirit": "pisco",
+  "profile": [
+    "spirit-forward",
+    "sweet",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Perú. Se atribuye a la llegada del vermut con inmigrantes italianos en el siglo XIX; el nombre quizá venga de los capitanes del ejército en Puno, en la década de 1920."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/19910/el-capitan"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "pisco",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 45,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Frío de refrigerador"
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 1,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Aceitunas verdes en brocheta",
+      "garnishItems": [
+        {
+          "item": "olive",
+          "form": "skewer"
+        }
+      ]
+    }
+  ]
+}

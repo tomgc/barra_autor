@@ -1,0 +1,106 @@
+{
+  "id": "search-for-delicious",
+  "name": "Search for Delicious",
+  "family": "Manhattan",
+  "source": "author",
+  "validation": "verified",
+  "order": 395,
+  "parentId": "bitter-giuseppe",
+  "collections": [
+    "low-abv"
+  ],
+  "baseSpirit": "bitter",
+  "profile": [
+    "low-abv",
+    "bitter",
+    "herbal"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Kirk Estopinal, Nueva Orleans. Salió de un intento de reproducir de memoria el Bitter Giuseppe, de Stephen Cole, con la receta mal recordada."
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/search-for-delicious/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "salt",
+          "amount": 1,
+          "unit": "pinch",
+          "role": "modifier",
+          "published": {
+            "amount": 1,
+            "unit": "pinch"
+          },
+          "note": "Sal de mar, a gusto; apenas debe notarse"
+        },
+        {
+          "ingredientId": "cynar",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 2,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "vermouth-amaro",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 18,
+          "unit": "drop",
+          "role": "acid",
+          "published": {
+            "amount": 18,
+            "unit": "drop"
+          }
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 6,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 6,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Sal en un octavo del borde; cinco pieles de limón exprimidas sobre el trago, una de ellas dentro del vaso",
+      "garnishItems": [
+        {
+          "item": "salt",
+          "form": "rim"
+        },
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "specNote": "La sal se disuelve en el amaro antes de sumar el resto y el hielo. Las cinco pieles aportan solo sus aceites."
+    }
+  ]
+}

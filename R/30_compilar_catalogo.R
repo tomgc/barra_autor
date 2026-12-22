@@ -63,7 +63,16 @@ nombre_fuente <- vapply(catalogo$fuentes, \(f) f$name, character(1)) |> setNames
 
 # La primera spec es la que se muestra por defecto: sus campos suben al primer nivel, como espera la app.
 # "specs" viaja solo si hay más de una, para no duplicar datos.
+# Un mismo vaso se muestra siempre con el mismo nombre: los alias de vasos.json pasan al nombre del catálogo. Un texto
+# con más de una opción ("Copa coupé o flauta") queda como está.
+nombre_vaso <- function(s) {
+  v <- Find(\(x) identical(x$id, s$glassId), vasos)
+  if (s$glass %in% unlist(v$aliases)) s$glass <- v$name
+  s
+}
+
 compilar_receta <- function(r) {
+  r$specs <- lapply(r$specs, nombre_vaso)
   principal <- r$specs[[1]]
   salida <- c(
     r[setdiff(names(r), c("order", "references", "specs"))],
@@ -119,7 +128,7 @@ escribir(
   paste0("export const COLLECTIONS = ", lista_js(vocab$collections), ";"), "",
   "// Los tags \"stirred\" y \"shaken\" no se guardan: se derivan de recipe.method.",
   paste0("export const PROFILE_TAGS = ", a_json(vocab$profileTags), ";"), "",
-  paste0("export const GLASSES = ", lista_js(vasos), ";")
+  paste0("export const GLASSES = ", lista_js(lapply(vasos, \(v) v[c("id", "name")])), ";")
 )
 
 n_specs <- vapply(recetas, \(r) length(r$specs), integer(1))

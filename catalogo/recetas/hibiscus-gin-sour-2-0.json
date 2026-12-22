@@ -1,0 +1,101 @@
+{
+  "id": "hibiscus-gin-sour-2-0",
+  "name": "Hibiscus Gin Sour 2.0",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 231,
+  "collections": [
+    "sours",
+    "gin",
+    "verano"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "sour",
+    "fruity",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Receta del bar White Lyan, de Londres."
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/hibiscus-gin-sour-2-0/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 1.5,
+            "unit": "oz"
+          },
+          "note": "La fuente no pide un estilo de gin"
+        },
+        {
+          "ingredientId": "hibiscus-syrup",
+          "amount": 60,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 2,
+            "unit": "oz"
+          },
+          "note": "Para unos 300 ml de agua hirviendo: 2 cucharadas de hibisco seco y 1 cucharadita de manzanilla, 5 minutos; se cuela y se disuelve el mismo volumen de azúcar"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "aquafaba",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "texture",
+          "published": {
+            "amount": 0.25,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "peychauds",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé o cóctel",
+      "glassId": "coupe",
+      "garnish": "Sin garnish",
+      "garnishItems": [],
+      "batch": "sour",
+      "specNote": "Queda dulce: puedes partir con la mitad del jarabe y ajustar."
+    }
+  ]
+}
