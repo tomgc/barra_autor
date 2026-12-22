@@ -14,17 +14,18 @@ Un cambio es una solicitud distinguible de Tomás (un pedido, una aprobación qu
 
 | Categoría | N° | % | Descripción |
 |---|---|---|---|
-| Planificación y gobernanza | 4 | 13 | Plan, fases, pendientes registrados (p. ej. sesión de búsqueda de recetas) |
-| Catálogo de recetas | 7 | 23 | Specs, unidades, alternativas de ingredientes, correcciones contra referencia (p. ej. Negroni Pajarillo) |
-| Motores de cálculo | 2 | 7 | Lógica pura de disponibilidad, escala, ABV, compras (p. ej. motor de matching) |
-| Ajustes de spec | 1 | 3 | Reglas de intensidad y dulce/seco (p. ej. solo vermut rosso es dulce) |
-| Interfaz y experiencia | 3 | 10 | Vistas, Modo Barra, márgenes de iPhone |
-| Experimentación | 2 | 7 | Laboratorio, variantes, comparador |
-| Identidad visual e iconografía | 5 | 17 | Ilustraciones, marca, reglas de texto (p. ej. "barra de autor" en minúsculas) |
-| Publicación y repositorio | 2 | 7 | Git, GitHub Pages, descripción del repo |
-| Almanaque y fuentes | 4 | 13 | Ampliación del catálogo con recetas de fuente reconocida y criterios de qué entra (p. ej. encargo de búsqueda bibliográfica, catálogo solo con fuente) |
+| Planificación y gobernanza | 6 | 14 | Plan, fases, pendientes registrados (p. ej. sesión de búsqueda de recetas) |
+| Catálogo de recetas | 7 | 16 | Specs, unidades, alternativas de ingredientes, correcciones contra referencia (p. ej. Negroni Pajarillo) |
+| Motores de cálculo | 4 | 9 | Lógica pura de disponibilidad, escala, ABV, compras (p. ej. motor de matching) |
+| Ajustes de spec | 1 | 2 | Reglas de intensidad y dulce/seco (p. ej. solo vermut rosso es dulce) |
+| Interfaz y experiencia | 5 | 12 | Vistas, Modo Barra, márgenes de iPhone |
+| Experimentación | 2 | 5 | Laboratorio, variantes, comparador |
+| Identidad visual e iconografía | 7 | 16 | Ilustraciones, marca, reglas de texto (p. ej. "barra de autor" en minúsculas) |
+| Publicación y repositorio | 3 | 7 | Git, GitHub Pages, descripción del repo |
+| Almanaque y fuentes | 7 | 16 | Ampliación del catálogo con recetas de fuente reconocida y criterios de qué entra (p. ej. encargo de búsqueda bibliográfica, catálogo solo con fuente) |
+| Arquitectura de datos | 1 | 2 | Cómo se guardan, validan, compilan y cargan los datos de la app (p. ej. catálogo v2 con un archivo por receta) |
 
-Recuento: 30 cambios (fuente: recuento con python sobre el reparto de esta tabla, sesión 2).
+Recuento: 43 cambios (fuente: recuento con python sobre el reparto de esta tabla, sesión 3).
 
 ## Resumen estadístico por sesión
 
@@ -32,8 +33,9 @@ Recuento: 30 cambios (fuente: recuento con python sobre el reparto de esta tabla
 |---|---|---|---|---|
 | 1 | v01 | 20 | claude-opus-5-5 | App completa, iconografía, publicación |
 | 2 | v02 | 10 | no declarado | Almanaque con fuente e ilustraciones |
+| 3 | v03 | 13 | claude-opus-5-6 | Catálogo v2, 200 recetas auditadas, Noche en casa y botellas |
 | Refinamientos menores no atribuibles | | 0 | | |
-| **Total** | | **30** | | |
+| **Total** | | **43** | | |
 
 ## Detalle cronológico
 
@@ -73,8 +75,25 @@ Recuento: 30 cambios (fuente: recuento con python sobre el reparto de esta tabla
 29. Encargo autónomo de ilustraciones e íconos (resuelve #20, P2 y P6) en su expediente `20261014_ilustraciones_almanaque`: 169 SVG nuevos, 3 redibujos, WebP, íconos desde El Cardinale, caché `mba-v8`.
 30. Evaluación del log y de sus 6 dudas contra las fuentes: solo Saturn requiere redibujo (copa sling); queda registrado como ajuste pendiente.
 
+**Sesión 3 (2026-12-22)**
+
+31. Coautoría de la herramienta fuera del historial: equivalencias de hashes registradas y regla para que ningún commit nuevo la lleve.
+32. Ruta de la sesión aprobada y Saturn redibujado como copa sling (resuelve el ajuste pendiente de #30).
+33. Arquitectura de datos auditada y rehecha: catálogo con un archivo por receta y compilador en R, specs por fuente, índices en memoria y caché propia de ilustraciones (D21, D22).
+34. Funcionalidades coherentes con la meta: Modo Barra paso a paso, spec por fuente y página de ingrediente (N1 a N3).
+35. Recetario muchísimo más amplio: encargo de la primera ola en su expediente `20261222_recetario_ola_1`, con 200 recetas de doble lectura.
+36. Ilustraciones compuestas desde los datos de cada receta, con el estilo aprobado por Tomás (D23).
+37. Noche en casa: carta para una reunión, con cantidades, compras y preparación previa (N4).
+38. Estado aproximado de cada botella y lista de compras automática con lo que está por acabarse (N5, D24).
+39. Carga de las 200 recetas sin validarlas una por una, con una auditoría externa previa y sus correcciones; la que no guste se quita después (D26, D27).
+40. Un trago sin su ingrediente principal ya no se da por posible (D28).
+41. Toda duda resuelta antes de cerrar: 7 fuentes aclaradas, 126 specs anteriores releídas, 8 recetas corregidas y el agua siempre disponible (D29, D30).
+42. Guía de trabajo para aprovechar Claude Opus 5.6 en la próxima sesión, desde su documentación oficial.
+43. Aclaración de este backlog: el modelo de la sesión 2 no quedó declarado y no se puede reconstruir; las fuentes del conteo son la conversación de cada sesión y el historial de git, no solo las de la sesión 1.
+
 
 ## Delta del backlog
 
 - Sesión 1: 20 entradas nuevas; taxonomía inicial de 8 categorías; sin reclasificaciones.
 - Sesión 2: 10 entradas nuevas; 1 categoría nueva (Almanaque y fuentes); sin reclasificaciones. Lectura: La sesión se concentró en el contenido del catálogo; la categoría nueva evita que Catálogo de recetas supere el 25 %. La iconografía vuelve a crecer por el encargo de ilustraciones.
+- Sesión 3: 13 entradas nuevas; 1 categoría nueva (Arquitectura de datos); sin reclasificaciones. Lectura: La sesión duplicó el almanaque y cambió su base de datos; crecen Almanaque y fuentes, Interfaz y Motores, y nace Arquitectura de datos.
