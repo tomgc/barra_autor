@@ -1,6 +1,6 @@
 # barra de autor: plan de proyecto
 
-Versión 17 (2026-10-14). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
+Versión 18 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
 
 ## 1. Decisiones tomadas
 
@@ -25,6 +25,7 @@ Versión 17 (2026-10-14). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ]
 | D18 | Unidades `leaf` (hoja) y `sprig` (ramita) sin volumen; método `blend` (licuar) con dilución supuesta de 20 % | La unidad `unit` sumaba 30 ml por hoja de menta; Cocktails & Bars no da dilución para licuados |
 | D19 | Criterios de carga de candidatas (2026-10-14): jarabe 2:1 convertido ×1,5 y redondeado hacia abajo a múltiplos de 2,5 ml; fuente por nombre exacto cuando la primera fuente titula distinto; recetas con creador desde 1990 son `author` aunque estén en la IBA; unidades `drop` y `pinch`; bases `liqueur`, `mezcal` y `cachaca` | Decisiones de Tomás sobre las dudas del log del encargo |
 | D20 | La versión actual solo muestra recetas del almanaque con fuente: todo el catálogo es `verified` y con `references`. Las 22 recetas propias de Tomás y sus specs previas de El Cardinale, Campari & Soda, Gin Tonic y Scotch Highball se archivan en `data/recetas-propias.js`, que la app no importa. El Laboratorio sigue visible. Se elimina la colección "house" y los clásicos vuelven a su nombre sin sufijo. Reemplaza el criterio mixto de D16 | Decisión de Tomás (2026-10-14): los custom cocktails quedan para otro momento |
+| D21 | Las ilustraciones viven en una caché propia (`mba-ilustraciones`), fuera de `PRECACHE`; la app manda la lista desde el catálogo. Recetas dibuja 60 tarjetas por tanda e Inicio muestra hasta 6 en "Te falta poco" | Con 1.000 recetas, Inicio tardaba cerca de 2 s en un teléfono lento y cada versión bajaba todas las ilustraciones (`50_documentacion/activa/50_propuesta_arquitectura.md`) |
 | D8 | `validation` en cada receta: owner / verified / approved (desde D20 el catálogo solo admite verified) | Trazabilidad de cada spec: entregada por Tomás, contrastada con la referencia, o propuesta y aprobada. |
 
 ## 2. Modelo de datos (corrección clave de la spec)
@@ -107,6 +108,22 @@ Clasificación hipotética, verificar con la investigación de F1. Desde D20, la
 - Despliegue: repo `tomgc/barra_autor` (público) → Settings → Pages → rama `main`, carpeta raíz.
 
 ## 7. Próximo paso
+
+Ruta aprobada el 2026-12-22 (sesión 3):
+
+1. [x] Coautoría: el historial ya se había reescrito y publicado; equivalencias en `50_documentacion/activa/50_equivalencia_hashes.md`.
+2. [ ] P7: Saturn como copa sling (maqueta presentada; faltan los WebP con R).
+3. [ ] P8: revisión visual de El Cardinale, Gin Tonic, Scotch Highball y el ícono, uno por turno.
+4. [ ] Backlog: modelo de la sesión 2 y nota metodológica, con una entrada nueva.
+
+Pedidos de Tomás del 2026-12-22, desarrollados en `50_documentacion/activa/50_propuesta_arquitectura.md`:
+
+- [ ] P11: revisión web de recetas nuevas para un recetario muchísimo más amplio (etapa 3 de la propuesta).
+- [~] P12: auditar y mejorar la arquitectura de datos (auditoría y etapa 1 hechas; etapa 2, catálogo v2, por aprobar).
+- [ ] P13: funcionalidades nuevas coherentes con la meta del proyecto (N1 a N8 de la propuesta).
+- [ ] P4 suma los desvíos del eco de `/apertura`: 3 archivos de datos de encargos sin autorización registrada, y `index.html` y `tests.html` alcanzados por `/*.html` del `.gitignore`.
+
+### Ruta anterior
 
 Ruta acordada el 2026-10-14 (después de D20):
 
