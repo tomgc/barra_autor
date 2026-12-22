@@ -122,7 +122,7 @@ Clasificación hipotética, verificar con la investigación de F1. Desde D20, la
 Ruta de la sesión 4 (2026-12-22). Tomás postergó para el final todas las revisiones en el teléfono: Mi barra desde fotos (N9, con P5), márgenes e ícono (P3) e ilustraciones (P8). Antes de reinstalar la app para revisar el ícono se exporta un respaldo, y N9 parte de ese respaldo: "Combinar" no toca el inventario y "Reemplazar todo" borra favoritas e historial si el archivo no los trae.
 
 - [x] P17: `R/31` distingue "a mano" de "ninguna" cuando la página trae una línea sin cifra, un rango, una mezcla o un jarabe convertido, y dice qué cantidad no calza. Con las lecturas de la primera ola, las cuatro recetas que daba por malas sin serlo pasan a "a mano" y Greenpoint sigue en "ninguna".
-- [ ] P13: técnicas animadas en el Modo Barra, con una maqueta para decidir.
+- [~] P13: técnicas animadas en el Modo Barra. Maqueta con cinco técnicas; Tomás corrigió colar, exprimir una piel y revolver (§9). Falta su visto bueno al dibujo corregido.
 - [ ] P11: encargo de la segunda ola.
 
 Ruta aprobada el 2026-12-22 (sesión 3):
@@ -179,6 +179,7 @@ Ruta acordada el 2026-10-14 (después de D20):
 | 2026-10-07 | Old Fashioned (IBA) cargado con "cubo grande"; la IBA indica llenar el vaso con cubos. Detectado al revisar método, hielo, vaso y garnish de las 24 recetas verificadas | Old Fashioned: cubos. Resto de recetas verificadas coincide con su referencia |
 | 2026-10-07 | Se subió el README al documento `claude/PLAN.md` del proyecto en claude.ai (ruta de origen equivocada) | Se reescribió `claude/PLAN.md` con el contenido del plan |
 | 2026-10-07 | Repo local configurado con el correo personal como autor de los commits; GitHub rechazó el push (GH007, correo privado) | Correo de autor cambiado a la dirección noreply de GitHub (`10123542+tomgc@users.noreply.github.com`) y commits reescritos antes del primer push |
+| 2026-12-22 | La primera maqueta de técnicas animadas (P13) dibujó mal tres: colaba de lado, exprimía la piel lejos de la copa y revolvía por el centro. Se dibujaron sin contrastar la técnica | Tomás lo corrigió: se cuela desde arriba hacia abajo, la piel se exprime tocando el borde o muy cerca, y la cuchara recorre el borde del vaso mezclador |
 
 ## 10. Validación final (§49 de la spec), 2026-10-07
 
