@@ -1,0 +1,75 @@
+{
+  "id": "naked-and-famous",
+  "name": "Naked and Famous",
+  "family": "Daisy",
+  "source": "author",
+  "validation": "verified",
+  "order": 96,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "mezcal",
+  "profile": [
+    "sour",
+    "herbal",
+    "bitter",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Joaquín Simó, Death & Co., Nueva York, 2011.",
+    "year": 2011
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/naked-and-famous/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3640/naked-and-famous"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "mezcal",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "yellow-chartreuse",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "aperol",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa cóctel",
+      "glassId": "coctel",
+      "garnish": "Sin garnish",
+      "garnishItems": []
+    }
+  ]
+}

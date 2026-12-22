@@ -1,0 +1,78 @@
+[
+  {
+    "id": "old-fashioned",
+    "name": "Vaso Old Fashioned"
+  },
+  {
+    "id": "old-fashioned-doble",
+    "name": "Vaso Old Fashioned doble"
+  },
+  {
+    "id": "highball",
+    "name": "Vaso Highball"
+  },
+  {
+    "id": "collins",
+    "name": "Vaso Collins"
+  },
+  {
+    "id": "tumbler-alto",
+    "name": "Tumbler alto"
+  },
+  {
+    "id": "coctel",
+    "name": "Copa cóctel"
+  },
+  {
+    "id": "martini",
+    "name": "Copa Martini"
+  },
+  {
+    "id": "coupe",
+    "name": "Copa coupé"
+  },
+  {
+    "id": "nick-and-nora",
+    "name": "Copa Nick & Nora"
+  },
+  {
+    "id": "flauta",
+    "name": "Copa flauta"
+  },
+  {
+    "id": "copa-champana",
+    "name": "Copa de champaña"
+  },
+  {
+    "id": "vino",
+    "name": "Copa de vino"
+  },
+  {
+    "id": "goblet",
+    "name": "Copa goblet"
+  },
+  {
+    "id": "hurricane",
+    "name": "Copa Hurricane"
+  },
+  {
+    "id": "sling",
+    "name": "Copa sling"
+  },
+  {
+    "id": "julep",
+    "name": "Vaso julep"
+  },
+  {
+    "id": "mule",
+    "name": "Taza Mule"
+  },
+  {
+    "id": "tiki",
+    "name": "Vaso tiki"
+  },
+  {
+    "id": "irish-coffee",
+    "name": "Copa Irish Coffee"
+  }
+]

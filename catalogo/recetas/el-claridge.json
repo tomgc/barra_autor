@@ -1,0 +1,74 @@
+{
+  "id": "el-claridge",
+  "name": "Claridge",
+  "family": "Martini",
+  "source": "classic",
+  "validation": "verified",
+  "order": 8,
+  "collections": [
+    "martini-specs",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "spirit-forward",
+    "fruity"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Claridge's Hotel, París; publicado por Harry McElhone en 1922.",
+    "year": 1922
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/440/claridge-cocktail"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 10,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "apricot-liqueur",
+          "amount": 10,
+          "unit": "ml",
+          "role": "modifier"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Nick & Nora",
+      "glassId": "nick-and-nora",
+      "garnish": "Piel de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

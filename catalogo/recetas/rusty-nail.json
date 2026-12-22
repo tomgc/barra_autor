@@ -1,0 +1,67 @@
+{
+  "id": "rusty-nail",
+  "name": "Rusty Nail",
+  "family": "Old Fashioned",
+  "source": "classic",
+  "validation": "verified",
+  "order": 154,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "spirit-forward",
+    "sweet",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "La pareja de scotch y licor de whisky con miel aparece en los años treinta y se populariza en Nueva York en los cincuenta.",
+    "year": 1937
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/rusty-nail/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1721/rusty-nail-cocktail"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "scotch",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "drambuie",
+          "amount": 25,
+          "unit": "ml",
+          "role": "sweetener"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Se sirve directo en el vaso con hielo y se revuelve con suavidad."
+    }
+  ]
+}

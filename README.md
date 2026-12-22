@@ -25,26 +25,41 @@ Abre la dirección que muestra la consola. Las pruebas del catálogo y los motor
 3. La app queda en `https://tomgc.github.io/barra_autor/`.
 4. Cada vez que publiques cambios, sube `CACHE_VERSION` en `service-worker.js` (`mba-v1` → `mba-v2`) para que los teléfonos con la app instalada descarguen la versión nueva.
 
-## 4. Modificar recetas
+## 4. Modificar o agregar recetas
 
-El catálogo oficial está en `data/recipes.js` y es de solo lectura para la app: favoritos, ratings, estados y notas se guardan aparte (estado de usuario), así que editar una receta nunca borra tu historial.
+El catálogo se edita en `catalogo/recetas/`, un archivo JSON por receta (el nombre del archivo es el `id`). La app no lee esa carpeta: lee los módulos de `data/`, que genera un script. Favoritos, ratings, estados y notas se guardan aparte, así que editar una receta nunca borra tu historial.
 
-- Cada receta tiene un `id` estable (minúsculas, números y guiones). No lo cambies si ya tiene historial.
-- `source`: `classic` | `riff` | `author` | `personal`. No marques como clásico algo que es interpretación propia.
-- `validation`: `verified` (contrastada con la referencia en `references`), `owner` (spec entregada por Tomás) o `approved` (propuesta y aprobada).
-- Después de editar, abre `tests.html`: valida IDs, ingredientes, colecciones, cantidades y recetas obligatorias.
+1. Edita o crea `catalogo/recetas/<id>.json`. La forma más simple de empezar es copiar una parecida.
+2. Compila desde la consola de R, con el proyecto abierto:
 
-Para recetas propias no hace falta tocar archivos: usa el Laboratorio y "Guardar como receta personal".
+```r
+source(here::here("R", "30_compilar_catalogo.R"))
+```
+
+   El script revisa todo el catálogo. Si algo está mal, lista cada error y no escribe nada. Si está bien, regenera `data/recipes.js`, `data/ingredients.js` y `data/collections.js` (no los edites a mano).
+3. Sube `CACHE_VERSION` en `service-worker.js` y abre `tests.html`: todas las pruebas deben pasar.
+
+Campos de la receta: `family`, `source` (`classic`, `riff`, `author`), `validation` (siempre `verified`, D20), `parentId` (receta de la que deriva), `collections`, `profile`, `references` (al menos una) y `specs`. `order` conserva el orden histórico y una receta nueva no lo necesita.
+
+Cada receta tiene una o más **specs**, una por fuente. La primera es la que se muestra por defecto. Campos de la spec:
+
+| Campo | Qué es |
+|---|---|
+| `source` | Fuente de la que sale; debe estar en `references`. `sourceInferred: true` marca las que falta confirmar |
+| `ingredients` | Líneas con `ingredientId`, `amount`, `unit` y `role` |
+| `published` (en una línea) | Cifra tal como la publica la fuente, si se convirtió |
+| `stage` (en una línea) | Momento especial: `rinse` enjuagar el vaso, `muddle` machacar, `float` al final y encima, `side` aparte |
+| `top`, `optional`, `alternatives` (en una línea) | Completa el vaso; no se exige; reemplazos con cantidad propia (terrón por jarabe) |
+| `method`, `ice`, `glass`, `glassId` | Método, hielo, vaso como lo dice la fuente y su equivalente de `catalogo/vasos.json` |
+| `garnish`, `garnishItems` | Texto y versión en datos |
+| `strain: false` | Se vierte sin colar |
+| `batch: "sour"` | Habilita la regla de juguera para 5 o más porciones |
+
+Los valores permitidos están en `catalogo/vocabularios.json`; las fuentes, en `catalogo/fuentes.json`.
 
 ## 5. Agregar ingredientes
 
-En `data/ingredients.js`, agrega un objeto con:
-
-- `id` estable, `name`, `category` (`spirit`, `modifier`, `bitters`, `mixer`, `sweetener`, `fresh`, `other`).
-- `abv` (graduación típica, usada en el ABV estimado) y `spiritFamily` cuando aplique.
-- `substitutes`: sustituciones aceptables (`[{ id, note }]`).
-- `balanceClass` si debe moverse con el ajuste dulce/seco: `syrup`, `sweet-liqueur`, `sweet-vermouth` o `citrus`.
-- `inInitialInventory: true` si debe aparecer disponible en una instalación nueva.
+Agrega el ingrediente en `catalogo/ingredientes.json` y compila igual que una receta. Se nombra por su tipo, nunca por la marca (la marca va en `brands`). `substitutes` lista sustituciones aceptables. `kindOf` indica que es un tipo de otro más general: un ron jamaicano sirve cuando la receta pide ron, pero no al revés. `abv` es una graduación de referencia y `balanceClass` indica si lo mueve el ajuste dulce/seco.
 
 ## 6. Importar y exportar
 
@@ -66,8 +81,9 @@ Precios (opcionales): en Mi barra → Precios, anota el precio del envase y su c
 
 1. **Coincidencia exacta**: el ingrediente está (Hay o Poco).
 2. **Alternativa con cantidad propia** definida en la receta (p. ej. 1 terrón → 10 ml de jarabe de goma).
-3. **Sustitución aceptable** del ingrediente (p. ej. Rye → Bourbon).
-4. **Faltante**.
+3. **Tipo más específico** (`kindOf`): la receta pide ron y tienes ron jamaicano.
+4. **Sustitución aceptable** del ingrediente (p. ej. Rye → Bourbon).
+5. **Faltante**.
 
 Con eso calcula `requiredIngredients`, `availableIngredients`, `missingIngredients`, `missingCount` y `canMake`. Los ingredientes `optional` no bloquean. No hay etiquetas manuales de disponibilidad.
 
@@ -77,27 +93,15 @@ Otros motores: escala y regla de juguera (`scaling.js`), ajustes de intensidad y
 
 Cada receta del catálogo tiene una ilustración en lápiz de colores. El flujo es SVG → WebP:
 
-1. **Dibuja el SVG** en `assets/cocktails/src/<id-de-la-receta>.svg`. Parte de una de las plantillas aprobadas (`el-cardinale`, `pisco-sour`, `gin-tonic`): lienzo 512×512, mismos `<defs>` (filtros `paper`, `pencil`, `line` y patrones), contorno `#3B332C`, sin texto dentro de la imagen y con `role="img"` y un `aria-label` en español. Vaso, hielo y garnish salen de la receta en `data/recipes.js`.
+1. **Dibuja el SVG** en `assets/cocktails/src/<id-de-la-receta>.svg`. Parte de una de las plantillas aprobadas (`el-cardinale`, `pisco-sour`, `gin-tonic`): lienzo 512×512, mismos `<defs>` (filtros `paper`, `pencil`, `line` y patrones), contorno `#3B332C`, sin texto dentro de la imagen y con `role="img"` y un `aria-label` en español. Vaso, hielo y garnish salen de la receta en `catalogo/recetas/`.
 2. **Genera los WebP** desde la consola de R, con el proyecto abierto:
 
 ```r
 source(here::here("R", "10_ilustraciones_a_webp.R"))
 ```
 
-   El script (paquetes `here`, `rsvg`, `webp` y `magick`) escribe `assets/cocktails/<id>.webp` (512 px) y `<id>-256.webp` (256 px), la hoja de contacto `assets/cocktails/_hoja_contacto.png` para revisar la coherencia del set, y **falla con `stop()` si alguna receta de `data/recipes.js` queda sin SVG o sin WebP**. Los WebP existen porque los filtros SVG son caros de pintar en el teléfono con muchas tarjetas a la vez.
-3. **Conecta la receta** en `data/recipes.js`:
-
-```js
-image: {
-  src: "assets/cocktails/el-cardinale.webp",
-  thumb: "assets/cocktails/el-cardinale-256.webp",
-  alt: "Ilustración de El Cardinale",
-  artist: "barra de autor",
-  style: "colored-pencil"
-}
-```
-
-4. Listo: la app guarda las ilustraciones del catálogo para usarlas sin red. No van en `PRECACHE`; si cambiaste `data/recipes.js`, sube `CACHE_VERSION` en `service-worker.js`.
+   El script (paquetes `here`, `rsvg`, `webp` y `magick`) escribe `assets/cocktails/<id>.webp` (512 px) y `<id>-256.webp` (256 px), la hoja de contacto `assets/cocktails/_hoja_contacto.png` para revisar la coherencia del set, y **falla con `stop()` si alguna receta del catálogo queda sin SVG o sin WebP**. Los WebP existen porque los filtros SVG son caros de pintar en el teléfono con muchas tarjetas a la vez.
+3. **Compila el catálogo** (sección 4): el script conecta la ilustración con su receta y avisa si falta. La app las guarda para usarlas sin red; no van en `PRECACHE`.
 
 Recetas sin imagen (personales, Laboratorio) usan la genérica (`assets/cocktails/src/_generica.svg` → `_generica.webp`), igual que cualquier ilustración que no cargue. El Modo Barra no muestra ilustración. La cristalería vacía está en `assets/glassware/` (SVG, de referencia para dibujar nuevas recetas). La guía de estilo está en `PLAN.md` (§8) y la referencia visual en `assets/reference/`.
 

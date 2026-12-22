@@ -1,0 +1,68 @@
+{
+  "id": "cuba-libre",
+  "name": "Cuba Libre",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 50,
+  "collections": [
+    "highballs"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "highball",
+    "sweet",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "La Habana, hacia 1900.",
+    "year": 1900
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/cuba-libre/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "rum",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 10,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "cola",
+          "amount": 120,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Highball",
+      "glassId": "highball",
+      "garnish": "Gajo de lima",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wedge"
+        }
+      ]
+    }
+  ]
+}

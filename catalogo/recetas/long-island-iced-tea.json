@@ -1,0 +1,106 @@
+{
+  "id": "long-island-iced-tea",
+  "name": "Long Island Iced Tea",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 112,
+  "collections": [
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "vodka",
+  "profile": [
+    "highball",
+    "citrus",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Atribuido a Robert Butt, del Oak Beach Inn de Babylon (Nueva York), hacia 1972.",
+    "year": 1972
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/long-island-iced-tea/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1190/long-island-iced-tea"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "tequila",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "rum",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base",
+          "note": "Ron blanco."
+        },
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 25,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 30,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "cola",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Highball",
+      "glassId": "highball",
+      "garnish": "Rodaja de limón (opcional)",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "wheel",
+          "optional": true
+        }
+      ],
+      "specNote": "La IBA no da cantidad de cola; 60 ml como volumen nominal."
+    }
+  ]
+}

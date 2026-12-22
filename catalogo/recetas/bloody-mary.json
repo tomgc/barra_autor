@@ -1,0 +1,102 @@
+{
+  "id": "bloody-mary",
+  "name": "Bloody Mary",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 109,
+  "collections": [
+    "highballs"
+  ],
+  "baseSpirit": "vodka",
+  "profile": [
+    "citrus",
+    "spiced"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/bloody-mary/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/251/bloody-mary-modern-recipe"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "tomato-juice",
+          "amount": 90,
+          "unit": "ml",
+          "role": "mixer"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "worcestershire",
+          "amount": 2,
+          "unit": "dash",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "hot-sauce",
+          "amount": 2,
+          "unit": "dash",
+          "role": "modifier",
+          "optional": true,
+          "note": "Al gusto; la fuente no fija cantidad."
+        },
+        {
+          "ingredientId": "celery-salt",
+          "amount": 1,
+          "unit": "pinch",
+          "role": "modifier",
+          "optional": true,
+          "note": "Una pizca, al gusto."
+        },
+        {
+          "ingredientId": "black-pepper",
+          "amount": 1,
+          "unit": "unit",
+          "role": "modifier",
+          "optional": true,
+          "note": "Una molienda, al gusto."
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Highball",
+      "glassId": "highball",
+      "garnish": "Apio y gajo de limón (opcionales)",
+      "garnishItems": [
+        {
+          "item": "celery",
+          "optional": true
+        },
+        {
+          "item": "lemon",
+          "form": "wedge",
+          "optional": true
+        }
+      ],
+      "specNote": "La IBA deja Tabasco, sal de apio y pimienta al gusto; sus cantidades aquí son nominales. La IBA no indica hielo en el vaso; se sirve con cubos, como en barra."
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "id": "martinez",
+  "name": "Martinez",
+  "family": "Martini",
+  "source": "classic",
+  "validation": "verified",
+  "order": 143,
+  "collections": [
+    "martini-specs",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "spirit-forward",
+    "sweet",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Clásico estadounidense del siglo XIX, considerado antecesor del Martini."
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/martinez/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2490/martinez-with-london-dry-gin"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 45,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "maraschino",
+          "amount": 1,
+          "unit": "barspoon",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa cóctel",
+      "glassId": "coctel",
+      "garnish": "Piel de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ]
+    },
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 1.67,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "maraschino",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.25,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Nick & Nora",
+      "glassId": "nick-and-nora",
+      "garnish": "Piel de naranja exprimida",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Se omite la gota de solución salina de la fuente."
+    }
+  ]
+}

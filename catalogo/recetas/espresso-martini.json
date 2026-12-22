@@ -1,0 +1,75 @@
+{
+  "id": "espresso-martini",
+  "name": "Espresso Martini",
+  "family": "Café",
+  "source": "classic",
+  "validation": "verified",
+  "order": 74,
+  "collections": [],
+  "baseSpirit": "vodka",
+  "profile": [
+    "sweet"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Creado por Dick Bradsell en la Soho Brasserie de Londres hacia 1983.",
+    "year": 1983
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/espresso-martini/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/725/espresso-martini"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "coffee-liqueur",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "coffee",
+          "amount": 1,
+          "unit": "unit",
+          "role": "modifier",
+          "note": "un espresso fuerte"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa cóctel",
+      "glassId": "coctel",
+      "garnish": "Tres granos de café",
+      "garnishItems": [
+        {
+          "item": "coffee-beans"
+        }
+      ],
+      "specNote": "La IBA pide un espresso fuerte sin volumen; nominal 30 ml."
+    }
+  ]
+}

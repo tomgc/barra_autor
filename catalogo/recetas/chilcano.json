@@ -1,0 +1,72 @@
+{
+  "id": "chilcano",
+  "name": "Chilcano de Pisco",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 24,
+  "collections": [
+    "highballs",
+    "pisco"
+  ],
+  "baseSpirit": "pisco",
+  "profile": [
+    "highball",
+    "citrus",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3490/chilcano-de-pisco"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "pisco",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 3,
+          "unit": "dash",
+          "role": "bitters"
+        },
+        {
+          "ingredientId": "ginger-ale",
+          "amount": 105,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Collins",
+      "glassId": "collins",
+      "garnish": "Gajo de lima",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wedge"
+        }
+      ],
+      "specNote": "Difford's pide amargo peruano (Amargo Chuncho); se usa amargo aromático."
+    }
+  ]
+}

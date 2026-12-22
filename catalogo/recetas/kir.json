@@ -1,0 +1,55 @@
+{
+  "id": "kir",
+  "name": "Kir",
+  "family": "Champagne Cocktail",
+  "source": "classic",
+  "validation": "verified",
+  "order": 193,
+  "collections": [
+    "low-abv"
+  ],
+  "baseSpirit": "wine",
+  "profile": [
+    "low-abv",
+    "fruity"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Dijon; nombrado por el canónigo Félix Kir, alcalde de la ciudad."
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/kir/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "dry-white-wine",
+          "amount": 90,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "cassis",
+          "amount": 10,
+          "unit": "ml",
+          "role": "modifier"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none"
+      },
+      "glass": "Copa de vino",
+      "glassId": "vino",
+      "garnish": "Sin garnish",
+      "garnishItems": [],
+      "specNote": "La IBA no indica vaso; se sirve en copa de vino. Con espumante es el Kir Royale."
+    }
+  ]
+}

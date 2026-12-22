@@ -1,0 +1,78 @@
+{
+  "id": "cosmopolitan",
+  "name": "Cosmopolitan",
+  "family": "Daisy",
+  "source": "classic",
+  "validation": "verified",
+  "order": 90,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "vodka",
+  "profile": [
+    "sour",
+    "fruity",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Toby Cecchini, The Odeon, Nueva York, 1988.",
+    "year": 1988
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/cosmopolitan/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3387/cosmopolitan-cocktail-toby-cecchinis-recipe"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "citrus-vodka",
+          "amount": 40,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "cranberry-juice",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none"
+      },
+      "glass": "Copa cóctel grande",
+      "glassId": "coctel",
+      "garnish": "Twist de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

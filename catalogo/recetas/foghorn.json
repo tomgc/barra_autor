@@ -1,0 +1,73 @@
+{
+  "id": "foghorn",
+  "name": "Foghorn",
+  "family": "Buck",
+  "source": "classic",
+  "validation": "verified",
+  "order": 69,
+  "collections": [
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "citrus",
+    "sparkling",
+    "spiced"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Buck de gin corto, probablemente de Nueva York a comienzos del siglo XX."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/780/foghorn"
+    },
+    {
+      "source": "cocktailmag",
+      "url": "https://www.cocktailmag.fr/en/cocktail-recipe/gin/fog-horn"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "lime-cordial",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "ginger-ale",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Gajo de lima",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wedge"
+        }
+      ],
+      "specNote": "Spec de Difford's, con cordial de lima. Difford's no da volumen de ginger ale; 60 ml es el nominal para un vaso Old Fashioned."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "bijou",
+  "name": "Bijou",
+  "family": "Martini",
+  "source": "classic",
+  "validation": "verified",
+  "order": 137,
+  "collections": [
+    "martini-specs",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "spirit-forward",
+    "herbal",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Fórmula de Harry Johnson, Bartender's Manual, 1900; el nombre significa joya en francés.",
+    "year": 1900
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3269/bijou-cocktail-diffords-recipe"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/bijou/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 25,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "green-chartreuse",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Nick & Nora",
+      "glassId": "nick-and-nora",
+      "garnish": "Piel de limón exprimida y descartada; cereza marrasquino en brocheta",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        },
+        {
+          "item": "cherry"
+        }
+      ]
+    }
+  ]
+}

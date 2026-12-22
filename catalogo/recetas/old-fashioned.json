@@ -1,0 +1,75 @@
+{
+  "id": "old-fashioned",
+  "name": "Old Fashioned",
+  "family": "Old Fashioned",
+  "source": "classic",
+  "validation": "verified",
+  "order": 15,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "spirit-forward",
+    "sweet",
+    "spiced"
+  ],
+  "difficulty": 2,
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/old-fashioned/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "bourbon",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "sugar",
+          "amount": 1,
+          "unit": "cube",
+          "role": "sweetener",
+          "alternatives": [
+            {
+              "ingredientId": "simple-syrup",
+              "amount": 10,
+              "unit": "ml",
+              "note": "Difford's usa 7,5 ml de jarabe 2:1 ≈ 10 ml de jarabe 1:1"
+            }
+          ]
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 3,
+          "unit": "dash",
+          "role": "bitters"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de naranja y cereza",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        },
+        {
+          "item": "cherry"
+        }
+      ],
+      "specNote": "IBA: terrón empapado en bitters y unas gotas de agua, macerado."
+    }
+  ]
+}

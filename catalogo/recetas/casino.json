@@ -1,0 +1,83 @@
+{
+  "id": "casino",
+  "name": "Casino",
+  "family": "Daisy",
+  "source": "classic",
+  "validation": "verified",
+  "order": 89,
+  "collections": [
+    "sours",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "sour",
+    "dry",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Primera receta impresa en 1909; Hugo Ensslin la recoge en 1916.",
+    "year": 1909
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/casino/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2332/casino"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "old-tom-gin",
+          "amount": 40,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "maraschino",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 10,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de limón y cereza marrasquino",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        },
+        {
+          "item": "cherry"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "tuxedo",
+  "name": "Tuxedo",
+  "family": "Martini",
+  "source": "classic",
+  "validation": "verified",
+  "order": 144,
+  "collections": [
+    "martini-specs",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "spirit-forward",
+    "dry",
+    "herbal"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Clásico de fines del siglo XIX; recogido en el Savoy Cocktail Book (1930).",
+    "year": 1900
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/tuxedo/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/4602/tuxedo-cocktail-no2-savoy-and-duffys-recipe"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "old-tom-gin",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "maraschino",
+          "amount": 0.5,
+          "unit": "barspoon",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "absinthe",
+          "amount": 0.25,
+          "unit": "barspoon",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 3,
+          "unit": "dash",
+          "role": "bitters"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Martini",
+      "glassId": "martini",
+      "garnish": "Cereza y piel de limón",
+      "garnishItems": [
+        {
+          "item": "cherry"
+        },
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

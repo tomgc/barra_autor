@@ -1,0 +1,89 @@
+{
+  "id": "whisky-cobbler",
+  "name": "Whisky Cobbler",
+  "family": "Cobbler",
+  "source": "classic",
+  "validation": "verified",
+  "order": 83,
+  "collections": [
+    "whiskey",
+    "verano"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "fruity",
+    "sweet"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Un Whiskey Cobbler ya figura en el libro de Jerry Thomas de 1862; esta spec es una versión moderna de Difford's.",
+    "year": 1862
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2763/whisky-cobbler"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "scotch",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "note": "scotch blended"
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "note": "la fuente pide curaçao seco"
+        },
+        {
+          "ingredientId": "peach-liqueur",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "note": "crème de pêche"
+        },
+        {
+          "ingredientId": "pineapple-liqueur",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "crushed",
+        "chilledGlass": true
+      },
+      "glass": "Highball",
+      "glassId": "highball",
+      "garnish": "Ramillete de menta, rodaja de naranja deshidratada y nuez moscada rallada; con pajita",
+      "garnishItems": [
+        {
+          "item": "mint",
+          "form": "sprig"
+        },
+        {
+          "item": "orange",
+          "form": "wheel"
+        },
+        {
+          "item": "nutmeg",
+          "form": "grated"
+        },
+        {
+          "item": "straw"
+        }
+      ],
+      "specNote": "Sin cítrico ni jarabe: los licores endulzan. Se agita en churn con el crushed hasta escarchar el vaso."
+    }
+  ]
+}

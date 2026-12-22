@@ -1,0 +1,71 @@
+{
+  "id": "gennaros-sidecar",
+  "name": "Gennaro's Sidecar",
+  "family": "Sour",
+  "source": "riff",
+  "validation": "verified",
+  "parentId": "sidecar",
+  "order": 57,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "brandy",
+  "profile": [
+    "sour",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3360/gennaros-sidecar"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "cognac",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "limoncello",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Coupe",
+      "glassId": "coupe",
+      "garnish": "Piel de naranja",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Difford's agrega 10 ml de agua fría si el hielo está seco; se omite."
+    }
+  ]
+}

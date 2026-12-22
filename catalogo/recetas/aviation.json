@@ -1,0 +1,80 @@
+{
+  "id": "aviation",
+  "name": "Aviation",
+  "family": "Daisy",
+  "source": "classic",
+  "validation": "verified",
+  "order": 86,
+  "collections": [
+    "sours",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "sour",
+    "citrus",
+    "dry"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Hugo R. Ensslin la publicó en Nueva York en 1916.",
+    "year": 1916
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/aviation/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/127/aviation-cocktail-diffords-recipe"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "maraschino",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "creme-de-violette",
+          "amount": 1,
+          "unit": "barspoon",
+          "role": "modifier"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa cóctel",
+      "glassId": "coctel",
+      "garnish": "Cereza marrasquino (opcional)",
+      "garnishItems": [
+        {
+          "item": "cherry",
+          "optional": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "queens-park-swizzle",
+  "name": "Queen's Park Swizzle",
+  "family": "Tiki",
+  "source": "classic",
+  "validation": "verified",
+  "order": 187,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "sour",
+    "herbal",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Queen's Park Hotel, Port of Spain, Trinidad, poco después de su apertura en 1895.",
+    "year": 1895
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2740/queens-park-swizzle"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/queens-park-swizzle/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "mint",
+          "amount": 8,
+          "unit": "leaf",
+          "role": "modifier",
+          "stage": "muddle"
+        },
+        {
+          "ingredientId": "rum",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "note": "Ron cubano añejo 3 años"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "crushed",
+        "chilledGlass": true
+      },
+      "glass": "Collins",
+      "glassId": "collins",
+      "garnish": "Cuña de lima y ramillete de menta, con pajita",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wedge"
+        },
+        {
+          "item": "mint",
+          "form": "sprig"
+        },
+        {
+          "item": "straw"
+        }
+      ],
+      "specNote": "Difford's pide 15 ml de jarabe demerara 2:1, convertido a 22,5 ml de jarabe 1:1. Se magulla la menta, se arma con hielo picado y se mezcla con swizzle."
+    }
+  ]
+}

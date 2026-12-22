@@ -1,0 +1,57 @@
+{
+  "id": "carajillo",
+  "name": "Carajillo",
+  "family": "Café",
+  "source": "classic",
+  "validation": "verified",
+  "order": 192,
+  "collections": [],
+  "baseSpirit": "liqueur",
+  "profile": [
+    "sweet"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Se atribuye a tropas españolas en Cuba; la versión batida se popularizó en Ciudad de México."
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/carajillo/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/4848/carajillo-puesto"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "ingredients": [
+        {
+          "ingredientId": "vanilla-citrus-liqueur",
+          "amount": 2,
+          "unit": "oz",
+          "role": "base"
+        },
+        {
+          "ingredientId": "coffee",
+          "amount": 1,
+          "unit": "oz",
+          "role": "modifier",
+          "note": "Espresso recién hecho"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "large-cube"
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Sin garnish",
+      "garnishItems": [],
+      "specNote": "Spec de Punch (nombre exacto). Difford's publica una versión Puesto, con el espresso en capa sobre el licor."
+    }
+  ]
+}

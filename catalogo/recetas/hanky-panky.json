@@ -1,0 +1,126 @@
+{
+  "id": "hanky-panky",
+  "name": "Hanky Panky",
+  "family": "Martini",
+  "source": "classic",
+  "validation": "verified",
+  "order": 141,
+  "collections": [
+    "martini-specs",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "spirit-forward",
+    "bitter",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Creado por Ada Coleman en el American Bar del hotel Savoy, Londres, hacia 1921.",
+    "year": 1921
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/hanky-panky/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/930/hanky-panky"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 45,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "fernet",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "bitters"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa cóctel",
+      "glassId": "coctel",
+      "garnish": "Piel de naranja",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ]
+    },
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 1.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 45,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 1.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "fernet",
+          "amount": 5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.17,
+            "unit": "oz"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Coupe",
+      "glassId": "coupe",
+      "garnish": "Piel de naranja exprimida",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Se omiten las 2 gotas opcionales de solución salina de la fuente."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "paradise",
+  "name": "Paradise",
+  "family": "Daisy",
+  "source": "classic",
+  "validation": "verified",
+  "order": 97,
+  "collections": [
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "fruity",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Publicado por Harry McElhone en 1922 y reformulado en la Savoy en 1930.",
+    "year": 1922
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/paradise/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1466/paradise"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "apricot-liqueur",
+          "amount": 20,
+          "unit": "ml",
+          "role": "sweetener",
+          "note": "IBA lo llama apricot brandy"
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa cóctel",
+      "glassId": "coctel",
+      "garnish": "Sin garnish",
+      "garnishItems": []
+    }
+  ]
+}

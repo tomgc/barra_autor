@@ -1,0 +1,87 @@
+{
+  "id": "oaxaca-old-fashioned",
+  "name": "Oaxaca Old Fashioned",
+  "family": "Old Fashioned",
+  "source": "riff",
+  "validation": "verified",
+  "parentId": "old-fashioned",
+  "order": 153,
+  "collections": [],
+  "baseSpirit": "tequila",
+  "profile": [
+    "spirit-forward",
+    "spiced"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Philip Ward, Death & Co., Nueva York, 2007.",
+    "year": 2007
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3003/oaxaca-old-fashioned"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/oaxaca-old-fashioned/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "note": "Reposado, 100 % agave."
+        },
+        {
+          "ingredientId": "mezcal",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "agave-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "cocoa-bitters",
+          "amount": 4,
+          "unit": "drop",
+          "role": "bitters",
+          "note": "La fuente pide 4 gotas.",
+          "alternatives": [
+            {
+              "ingredientId": "angostura",
+              "amount": 1,
+              "unit": "dash",
+              "note": "Como en el original de Ward."
+            }
+          ]
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "large-cube",
+        "chilledGlass": true
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de naranja flameada",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Difford's pide 4 gotas de amargo de cacao (aquí 1 dash); el original de Ward usaba amargo aromático."
+    }
+  ]
+}

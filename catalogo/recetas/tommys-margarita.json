@@ -1,0 +1,75 @@
+{
+  "id": "tommys-margarita",
+  "name": "Tommy's Margarita",
+  "family": "Sour",
+  "source": "classic",
+  "validation": "verified",
+  "parentId": "margarita",
+  "order": 173,
+  "collections": [
+    "sours",
+    "verano"
+  ],
+  "baseSpirit": "tequila",
+  "profile": [
+    "sour",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Julio Bermejo, Tommy's, San Francisco, hacia 1988.",
+    "year": 1988
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/tommys-margarita/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1975/tommys-margarita"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "note": "100 % agave"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "agave-syrup",
+          "amount": 30,
+          "unit": "ml",
+          "role": "sweetener"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Rodaja de lima",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wheel"
+        }
+      ]
+    }
+  ]
+}

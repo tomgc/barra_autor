@@ -22,6 +22,7 @@ export function createHistoryEntry(recipe, evaluation, scaled, session = {}, dat
     date: date.toISOString(),
     recipeId: recipe.id,
     recipeName: recipe.name,
+    ...(recipe.specId ? { specId: recipe.specId } : {}),
     servings: scaled.servings,
     amounts: scaled.lines.map((l, i) => ({
       ingredientId: l.ingredientId,

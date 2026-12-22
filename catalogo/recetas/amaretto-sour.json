@@ -1,0 +1,97 @@
+{
+  "id": "amaretto-sour",
+  "name": "Amaretto Sour",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 161,
+  "collections": [
+    "sours",
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "sour",
+    "sweet",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Jeffrey Morgenthaler, Clyde Common, Portland, 2012.",
+    "year": 2012
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3263/amaretto-sour-by-jeffrey-morgenthaler"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/amaretto-sour/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "amaretto",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "bourbon",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "note": "Idealmente de azúcar rubia o demerara",
+          "published": {
+            "amount": 5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 15,
+          "unit": "ml",
+          "role": "texture"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true,
+        "dryShake": true
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Twist de limón descartado y cerezas marrasquino",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        },
+        {
+          "item": "cherry"
+        }
+      ],
+      "batch": "sour",
+      "specNote": "Difford's pide 5 ml de jarabe 2:1; se convierte a 7,5 ml de 1:1."
+    }
+  ]
+}

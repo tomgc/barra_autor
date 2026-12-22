@@ -1,0 +1,164 @@
+{
+  "id": "vieux-carre",
+  "name": "Vieux Carré",
+  "family": "Manhattan",
+  "source": "classic",
+  "validation": "verified",
+  "parentId": "manhattan",
+  "order": 131,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "spirit-forward",
+    "herbal",
+    "spiced"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Walter Bergeron, Hotel Monteleone, Nueva Orleans, 1938.",
+    "year": 1938
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/vieux-carre/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2048/vieux-carre"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "rye",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "cognac",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "benedictine",
+          "amount": 1,
+          "unit": "barspoon",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "peychauds",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa cóctel",
+      "glassId": "coctel",
+      "garnish": "Piel de naranja y cereza marrasquino",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        },
+        {
+          "item": "cherry"
+        }
+      ]
+    },
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "rye",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "base",
+          "note": "La fuente pide rye de 50 % vol.",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "cognac",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "benedictine",
+          "amount": 10,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.33,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "peychauds",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters"
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de limón exprimida",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "specNote": "La fuente lo sirve con hielo, sin decir de qué tipo; se propone en cubos."
+    }
+  ]
+}

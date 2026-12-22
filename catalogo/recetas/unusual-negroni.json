@@ -1,0 +1,76 @@
+{
+  "id": "unusual-negroni",
+  "name": "Unusual Negroni",
+  "family": "Negroni",
+  "source": "riff",
+  "validation": "verified",
+  "parentId": "negroni",
+  "order": 150,
+  "collections": [
+    "negroni-variations",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "spirit-forward",
+    "bitter",
+    "fruity"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de Charlotte Voisey, Estados Unidos.",
+    "year": 2011
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3049/unusual-negroni-cocktail"
+    },
+    {
+      "source": "kindred-cocktails",
+      "url": "https://kindredcocktails.com/cocktail/unusual-negroni"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "aperol",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "note": "Difford's indica Aperitivo Luxardo, de estilo Aperol"
+        },
+        {
+          "ingredientId": "lillet-blanc",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de naranja",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

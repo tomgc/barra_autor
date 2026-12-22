@@ -1,0 +1,92 @@
+{
+  "id": "polynesian-pearl-diver",
+  "name": "Polynesian Pearl Diver",
+  "family": "Tiki",
+  "source": "riff",
+  "validation": "verified",
+  "order": 68,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "sweet",
+    "spiced",
+    "fruity"
+  ],
+  "difficulty": 3,
+  "origin": {
+    "text": "Punch (Leslie Pariseau), 2015, sobre el Pearl Diver de Donn Beach.",
+    "year": 2015
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/polynesian-pearl-diver/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "ingredients": [
+        {
+          "ingredientId": "rum",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "note": "Dorado puertorriqueño"
+        },
+        {
+          "ingredientId": "rum-demerara",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "rum-jamaican",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "falernum",
+          "amount": 1,
+          "unit": "barspoon",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "gardenia-mix",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener"
+        }
+      ],
+      "method": "blend",
+      "ice": {
+        "serve": "crushed"
+      },
+      "glass": "Vaso tiki",
+      "glassId": "tiki",
+      "garnish": "Orquídea",
+      "garnishItems": [
+        {
+          "item": "orchid"
+        }
+      ],
+      "specNote": "Mezcla Gardenia: 1 oz de mantequilla, 1 oz de miel, 1 cucharita de jarabe simple, 1 pizca de canela, ½ cucharita de jarabe de vainilla y ½ cucharita de licor de pimienta de Jamaica. Se licúa con 6 oz de hielo picado y se sirve sin colar."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "gibson",
+  "name": "Gibson",
+  "family": "Martini",
+  "source": "classic",
+  "validation": "verified",
+  "parentId": "dry-martini",
+  "order": 140,
+  "collections": [
+    "martini-specs",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "spirit-forward",
+    "ultra-dry"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Bohemian Club de San Francisco, 1898; Martini sin amargos con cebolla encurtida.",
+    "year": 1898
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/830/gibson-dry-martini"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/gibson/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 62.5,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 12.5,
+          "unit": "ml",
+          "role": "modifier"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Dos cebollas encurtidas de cóctel en brocheta",
+      "garnishItems": [
+        {
+          "item": "cocktail-onion",
+          "form": "skewer"
+        }
+      ],
+      "specNote": "Proporción 5:1 de Difford's; Punch la sirve 2:1."
+    }
+  ]
+}

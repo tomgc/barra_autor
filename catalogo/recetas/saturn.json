@@ -1,0 +1,92 @@
+{
+  "id": "saturn",
+  "name": "Saturn",
+  "family": "Tiki",
+  "source": "classic",
+  "validation": "verified",
+  "order": 188,
+  "collections": [
+    "gin",
+    "verano"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "fruity",
+    "citrus",
+    "sweet",
+    "spiced"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "José Popo Galsini, Palms In The Jungle, Anaheim; ganó el campeonato mundial de la IBA.",
+    "year": 1969
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/4885/saturn"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/the-saturn/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 75,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "falernum",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "orgeat",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "note": "Difford's usa orgeat 2:1"
+        },
+        {
+          "ingredientId": "passion-fruit-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid"
+        }
+      ],
+      "method": "blend",
+      "ice": {
+        "serve": "crushed",
+        "chilledGlass": true
+      },
+      "glass": "Copa sling",
+      "glassId": "sling",
+      "garnish": "Aro de piel de limón con cereza marrasquino en brocheta",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        },
+        {
+          "item": "cherry"
+        }
+      ],
+      "specNote": "Se licúa sin hielo, luego con hielo picado. Se omite la goma xantana."
+    }
+  ]
+}

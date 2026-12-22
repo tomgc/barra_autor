@@ -1,0 +1,61 @@
+{
+  "id": "tennessee-mule",
+  "name": "Tennessee Mule",
+  "family": "Mule",
+  "source": "riff",
+  "validation": "verified",
+  "parentId": "moscow-mule",
+  "order": 52,
+  "collections": [
+    "highballs",
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "highball",
+    "spiced",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "jack-daniels",
+      "url": "https://jackdaniels.com/recipes/tennessee-mule"
+    }
+  ],
+  "specs": [
+    {
+      "id": "jack-daniels",
+      "source": "jack-daniels",
+      "ingredients": [
+        {
+          "ingredientId": "jack-daniels",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "ginger-beer",
+          "amount": 120,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Highball",
+      "glassId": "highball",
+      "garnish": "Gajo de lima",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wedge"
+        }
+      ],
+      "specNote": "Receta de la marca: whiskey de Tennessee y ginger beer, sin jugo de lima (la lima es garnish). Ginger beer: 120 ml como volumen nominal."
+    }
+  ]
+}

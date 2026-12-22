@@ -1,0 +1,62 @@
+{
+  "id": "fifty-fifty-martini",
+  "name": "Fifty-Fifty Martini",
+  "family": "Martini",
+  "source": "classic",
+  "validation": "verified",
+  "order": 35,
+  "collections": [
+    "martini-specs",
+    "gin",
+    "low-abv"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "spirit-forward",
+    "dry"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Hugo R. Ensslin, 1917.",
+    "year": 1917
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2162/fifty-fifty-dry-martini"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 45,
+          "unit": "ml",
+          "role": "modifier"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Coupe",
+      "glassId": "coupe",
+      "garnish": "Aceituna",
+      "garnishItems": [
+        {
+          "item": "olive"
+        }
+      ]
+    }
+  ]
+}

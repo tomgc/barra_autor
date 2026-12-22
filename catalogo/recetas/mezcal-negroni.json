@@ -1,0 +1,69 @@
+{
+  "id": "mezcal-negroni",
+  "name": "Mezcal Negroni",
+  "family": "Negroni",
+  "source": "riff",
+  "validation": "verified",
+  "parentId": "negroni",
+  "order": 148,
+  "collections": [
+    "negroni-variations"
+  ],
+  "baseSpirit": "mezcal",
+  "profile": [
+    "spirit-forward",
+    "bitter",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3382/mezcal-negroni"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "mezcal",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "campari",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de naranja; aceituna verde opcional",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        },
+        {
+          "item": "olive",
+          "optional": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "final-ward",
+  "name": "Final Ward",
+  "family": "Daisy",
+  "source": "riff",
+  "validation": "verified",
+  "parentId": "last-word",
+  "order": 91,
+  "collections": [
+    "sours",
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "sour",
+    "herbal",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Phil Ward, Death & Co., Nueva York, 2007.",
+    "year": 2007
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2406/final-ward"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/final-ward/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "rye",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "base",
+          "note": "Rye de 50 %"
+        },
+        {
+          "ingredientId": "green-chartreuse",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "maraschino",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupe",
+      "glassId": "coupe",
+      "garnish": "Twist de limón descartado y cerezas marrasquino",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        },
+        {
+          "item": "cherry"
+        }
+      ]
+    }
+  ]
+}

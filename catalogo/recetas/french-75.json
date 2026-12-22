@@ -1,0 +1,66 @@
+{
+  "id": "french-75",
+  "name": "French 75",
+  "family": "Champagne Cocktail",
+  "source": "classic",
+  "validation": "verified",
+  "order": 38,
+  "collections": [
+    "gin",
+    "low-abv"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "sparkling",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/french-75/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none"
+      },
+      "glass": "Flauta",
+      "glassId": "flauta",
+      "garnish": "Sin garnish",
+      "garnishItems": [],
+      "specNote": "Se agitan gin, limón y jarabe; se completa con espumante."
+    }
+  ]
+}

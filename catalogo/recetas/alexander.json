@@ -1,0 +1,69 @@
+{
+  "id": "alexander",
+  "name": "Alexander",
+  "family": "Digestivo",
+  "source": "classic",
+  "validation": "verified",
+  "order": 98,
+  "collections": [],
+  "baseSpirit": "brandy",
+  "profile": [
+    "sweet"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "La versión con brandy aparece en el libro de Harry MacElhone de 1923; el Alexander original llevaba gin.",
+    "year": 1923
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/alexander/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/307/brandy-alexander"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "cognac",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "creme-de-cacao-dark",
+          "amount": 30,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "cream",
+          "amount": 30,
+          "unit": "ml",
+          "role": "texture"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa cóctel",
+      "glassId": "coctel",
+      "garnish": "Nuez moscada recién rallada",
+      "garnishItems": [
+        {
+          "item": "nutmeg",
+          "form": "grated"
+        }
+      ],
+      "specNote": "Spec IBA en partes iguales, con crema de cacao oscura."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "americano",
+  "name": "Americano",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 12,
+  "collections": [
+    "negroni-variations",
+    "low-abv"
+  ],
+  "baseSpirit": "vermouth",
+  "profile": [
+    "low-abv",
+    "bitter",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/americano/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "campari",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 30,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Media rodaja de naranja y piel de limón",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "half-wheel"
+        },
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "specNote": "IBA: \"un chorro\" de soda; 30 ml como volumen nominal."
+    }
+  ]
+}

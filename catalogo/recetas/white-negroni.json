@@ -1,0 +1,129 @@
+{
+  "id": "white-negroni",
+  "name": "White Negroni",
+  "family": "Negroni",
+  "source": "riff",
+  "validation": "verified",
+  "parentId": "negroni",
+  "order": 151,
+  "collections": [
+    "negroni-variations",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "spirit-forward",
+    "bitter",
+    "herbal",
+    "dry"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Wayne Collins en VinExpo, Burdeos, para Plymouth Gin; luego lo difundió el Pegu Club de Nueva York.",
+    "year": 2001
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3420/white-negroni"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/white-negroni/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "gentian-liqueur",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "lillet-blanc",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de pomelo rosado",
+      "garnishItems": [
+        {
+          "item": "grapefruit",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Difford's admite 3 gotas opcionales de solución salina; se omiten."
+    },
+    {
+      "id": "punch",
+      "source": "punch",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 1.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "gentian-liqueur",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "lillet-blanc",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 1,
+            "unit": "oz"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Coupe",
+      "glassId": "coupe",
+      "garnish": "Piel de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "specNote": "La fuente también admite servirlo sobre hielo en vaso Old Fashioned."
+    }
+  ]
+}

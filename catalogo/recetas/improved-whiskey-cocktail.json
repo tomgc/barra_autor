@@ -1,0 +1,99 @@
+{
+  "id": "improved-whiskey-cocktail",
+  "name": "Improved Whiskey Cocktail",
+  "family": "Old Fashioned",
+  "source": "classic",
+  "validation": "verified",
+  "parentId": "old-fashioned",
+  "order": 152,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "spirit-forward",
+    "herbal",
+    "spiced"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Jerry Thomas lo publica en 1876 como versión mejorada del Whiskey Cocktail.",
+    "year": 1876
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/5083/improved-whiskey-cocktail"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/improved-whiskey-cocktail/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "rye",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "note": "La fuente pide rye de 50 % vol."
+        },
+        {
+          "ingredientId": "bourbon",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "maraschino",
+          "amount": 5,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "absinthe",
+          "amount": 2.5,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters",
+          "note": "La fuente pide amargo estilo Boker's, de cardamomo."
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "large-cube",
+        "chilledGlass": true
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "specNote": "La fuente usa 7,5 ml de jarabe 2:1; convertido a 1:1 da 11,25 ml, redondeado a 10 ml."
+    }
+  ]
+}

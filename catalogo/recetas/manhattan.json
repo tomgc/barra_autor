@@ -1,0 +1,63 @@
+{
+  "id": "manhattan",
+  "name": "Manhattan",
+  "family": "Manhattan",
+  "source": "classic",
+  "validation": "verified",
+  "order": 13,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "spirit-forward",
+    "sweet",
+    "spiced"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/manhattan/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "rye",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 20,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Coupe",
+      "glassId": "coupe",
+      "garnish": "Cereza de cóctel",
+      "garnishItems": [
+        {
+          "item": "cherry"
+        }
+      ]
+    }
+  ]
+}

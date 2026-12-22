@@ -1,0 +1,69 @@
+{
+  "id": "caipirinha",
+  "name": "Caipirinha",
+  "family": "Sour",
+  "source": "classic",
+  "validation": "verified",
+  "order": 163,
+  "collections": [
+    "sours",
+    "verano"
+  ],
+  "baseSpirit": "cachaca",
+  "profile": [
+    "sour",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Cóctel nacional de Brasil."
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/caipirinha/"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/caipirinha/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "cachaca",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 1,
+          "unit": "unit",
+          "role": "acid",
+          "note": "Una lima entera en gajos pequeños, machacada en el vaso",
+          "stage": "muddle"
+        },
+        {
+          "ingredientId": "sugar",
+          "amount": 4,
+          "unit": "barspoon",
+          "role": "sweetener",
+          "note": "Azúcar blanca de caña"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "crushed"
+      },
+      "glass": "Old Fashioned doble",
+      "glassId": "old-fashioned-doble",
+      "garnish": "Sin garnish",
+      "garnishItems": [],
+      "specNote": "IBA pide 4 cucharas de té de azúcar; se mide con cuchara de bar. Hielo quebrado según IBA."
+    }
+  ]
+}

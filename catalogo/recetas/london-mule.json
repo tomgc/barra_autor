@@ -1,0 +1,68 @@
+{
+  "id": "london-mule",
+  "name": "London Mule",
+  "family": "Mule",
+  "source": "riff",
+  "validation": "verified",
+  "parentId": "moscow-mule",
+  "order": 53,
+  "collections": [
+    "highballs",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "highball",
+    "citrus",
+    "spiced",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "fine-dining-lovers",
+      "url": "https://www.finedininglovers.com/explore/articles/london-mule-even-fresher-moscow-mule-alternative"
+    }
+  ],
+  "specs": [
+    {
+      "id": "fine-dining-lovers",
+      "source": "fine-dining-lovers",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "ginger-beer",
+          "amount": 90,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Taza Mule",
+      "glassId": "mule",
+      "garnish": "Rodaja de lima",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "Sin spec canónica: Moscow Mule con gin. La Gin Buck de Difford's usa limón y ginger ale."
+    }
+  ]
+}

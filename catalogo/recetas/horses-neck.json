@@ -1,0 +1,77 @@
+{
+  "id": "horses-neck",
+  "name": "Horse's Neck",
+  "family": "Buck",
+  "source": "classic",
+  "validation": "verified",
+  "order": 71,
+  "collections": [
+    "highballs"
+  ],
+  "baseSpirit": "brandy",
+  "profile": [
+    "highball",
+    "sparkling",
+    "spiced"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Bebida larga de comienzos del siglo XX que debe su nombre a la espiral de limón que cuelga del borde del vaso."
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/horses-neck/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/979/horses-neck-with-a-kick"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/horses-neck/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "cognac",
+          "amount": 40,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "ginger-ale",
+          "amount": 120,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters",
+          "optional": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Highball",
+      "glassId": "highball",
+      "garnish": "Espiral larga de cáscara de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Spec de la IBA, con coñac. El amargo es opcional: la IBA pide un dash en la lista y unos pocos en el método. Las versiones de Difford's y Punch usan bourbon."
+    }
+  ]
+}

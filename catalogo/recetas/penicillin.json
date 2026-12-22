@@ -1,0 +1,91 @@
+{
+  "id": "penicillin",
+  "name": "Penicillin",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "parentId": "gold-rush",
+  "order": 169,
+  "collections": [
+    "sours",
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "sour",
+    "spiced",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Sam Ross, Milk & Honey, Nueva York, 2005.",
+    "year": 2005
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/penicillin/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2539/penicillin-cocktail"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "scotch",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "note": "Blended"
+        },
+        {
+          "ingredientId": "islay-scotch",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "note": "Flotado al final",
+          "stage": "float"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "honey-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "ginger",
+          "amount": 2,
+          "unit": "unit",
+          "role": "modifier",
+          "note": "2 a 3 rodajas finas de jengibre fresco, machacadas",
+          "stage": "muddle"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Jengibre confitado",
+      "garnishItems": [
+        {
+          "item": "candied-ginger"
+        }
+      ],
+      "specNote": "IBA no indica la proporción del jarabe de miel; se usa el 3:1 del catálogo. Colado fino."
+    }
+  ]
+}

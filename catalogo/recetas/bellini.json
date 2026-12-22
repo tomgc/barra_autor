@@ -1,0 +1,59 @@
+{
+  "id": "bellini",
+  "name": "Bellini",
+  "family": "Champagne Cocktail",
+  "source": "classic",
+  "validation": "verified",
+  "order": 66,
+  "collections": [
+    "low-abv"
+  ],
+  "baseSpirit": "wine",
+  "profile": [
+    "low-abv",
+    "sparkling",
+    "fruity"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Giuseppe Cipriani, Harry's Bar, Venecia, 1945.",
+    "year": 1945
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/bellini/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "peach-puree",
+          "amount": 50,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 100,
+          "unit": "ml",
+          "role": "base",
+          "top": true
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Flauta",
+      "glassId": "flauta",
+      "garnish": "Sin garnish",
+      "garnishItems": [],
+      "specNote": "IBA: espumante tipo prosecco; se mezcla suave con el puré en vaso mezclador y se vierte en la flauta."
+    }
+  ]
+}

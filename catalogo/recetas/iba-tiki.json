@@ -1,0 +1,103 @@
+{
+  "id": "iba-tiki",
+  "name": "IBA Tiki",
+  "family": "Tiki",
+  "source": "classic",
+  "validation": "verified",
+  "order": 181,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "fruity",
+    "citrus",
+    "sweet",
+    "spiced"
+  ],
+  "difficulty": 3,
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/iba-tiki/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "rum",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "note": "30 ml de ron cubano añejo y 30 ml de ron cubano ahumado"
+        },
+        {
+          "ingredientId": "amaretto",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "hazelnut-liqueur",
+          "amount": 5,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "maraschino",
+          "amount": 5,
+          "unit": "drop",
+          "role": "modifier",
+          "note": "5 gotas"
+        },
+        {
+          "ingredientId": "passion-fruit-puree",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "pineapple",
+          "amount": 90,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "ginger",
+          "amount": 1,
+          "unit": "unit",
+          "role": "modifier",
+          "note": "Lámina fina, macerada",
+          "stage": "muddle"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "crushed",
+        "chilledGlass": true
+      },
+      "glass": "Taza tiki",
+      "glassId": "tiki",
+      "garnish": "Cítricos y rodaja de piña deshidratada",
+      "garnishItems": [
+        {
+          "item": "fruit"
+        },
+        {
+          "item": "pineapple",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "La IBA no da unidad para la piña ni para la lima; se asume ml. Se macera el jengibre en la coctelera antes de batir."
+    }
+  ]
+}

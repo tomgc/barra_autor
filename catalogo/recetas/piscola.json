@@ -1,0 +1,70 @@
+{
+  "id": "piscola",
+  "name": "Piscola",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 51,
+  "collections": [
+    "highballs",
+    "pisco"
+  ],
+  "baseSpirit": "pisco",
+  "profile": [
+    "highball",
+    "sweet",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Chile."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/en-au/cocktails/recipe/1564/piscola"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "pisco",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "cola",
+          "amount": 110,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "optional": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Highball",
+      "glassId": "highball",
+      "garnish": "Gajo de lima",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wedge"
+        }
+      ],
+      "specNote": "Wikipedia da un rango de 1:1 a 1:3."
+    }
+  ]
+}

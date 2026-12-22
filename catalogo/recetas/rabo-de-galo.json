@@ -1,0 +1,81 @@
+{
+  "id": "rabo-de-galo",
+  "name": "Rabo de Galo",
+  "family": "Negroni",
+  "source": "classic",
+  "validation": "verified",
+  "order": 149,
+  "collections": [
+    "negroni-variations"
+  ],
+  "baseSpirit": "cachaca",
+  "profile": [
+    "spirit-forward",
+    "bitter",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "São Paulo, mediados de los años cincuenta, tras la llegada de Cinzano a la ciudad (según Difford's).",
+    "year": 1955
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/rabo-de-galo/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3889/rabo-de-galo"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "cachaca",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 20,
+          "unit": "ml",
+          "role": "modifier",
+          "note": "La IBA indica Cinzano Rosso"
+        },
+        {
+          "ingredientId": "cynar",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 2,
+          "unit": "drop",
+          "role": "bitters",
+          "optional": true,
+          "note": "La IBA indica 2 gotas"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de naranja",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

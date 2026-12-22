@@ -1,0 +1,81 @@
+{
+  "id": "brooklyn",
+  "name": "Brooklyn",
+  "family": "Manhattan",
+  "source": "classic",
+  "validation": "verified",
+  "parentId": "manhattan",
+  "order": 122,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "spirit-forward",
+    "dry",
+    "bitter"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Jacob Grohusko lo publica en 1908 con vermut rojo; la versión con vermut seco aparece con Straub en 1913.",
+    "year": 1908
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2785/brooklyn"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/brooklyn/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "rye",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "note": "La fuente pide rye de 50 % vol."
+        },
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 45,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "french-amer",
+          "amount": 10,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "maraschino",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Cereza marrasquino",
+      "garnishItems": [
+        {
+          "item": "cherry"
+        }
+      ],
+      "specNote": "Difford's añade 10 ml de agua fría si el hielo está seco; con hielo húmedo se omite y aquí no se incluye."
+    }
+  ]
+}

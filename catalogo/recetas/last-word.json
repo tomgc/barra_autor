@@ -1,0 +1,140 @@
+{
+  "id": "last-word",
+  "name": "Last Word",
+  "family": "Daisy",
+  "source": "classic",
+  "validation": "verified",
+  "order": 94,
+  "collections": [
+    "sours",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "sour",
+    "herbal",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Detroit Athletic Club, 1916; recuperado en Seattle en 2003.",
+    "year": 1916
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/last-word/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1133/last-word"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "green-chartreuse",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "maraschino",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa cóctel",
+      "glassId": "coctel",
+      "garnish": "Sin garnish",
+      "garnishItems": []
+    },
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 1,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "green-chartreuse",
+          "amount": 20,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.67,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "maraschino",
+          "amount": 20,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.67,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 20,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 0.67,
+            "unit": "oz"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Coupe",
+      "glassId": "coupe",
+      "garnish": "Piel de lima exprimida y descartada; cereza marrasquino en brocheta",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "peel"
+        },
+        {
+          "item": "cherry"
+        }
+      ],
+      "specNote": "La fuente agrega un poco de agua fría si el hielo está seco; se omite."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "dons-special-daiquiri",
+  "name": "Don's Special Daiquiri",
+  "family": "Tiki",
+  "source": "classic",
+  "validation": "verified",
+  "parentId": "daiquiri",
+  "order": 178,
+  "collections": [
+    "sours",
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "sour",
+    "fruity",
+    "citrus",
+    "sweet"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Donn Beach; derivado del Mona Daiquiri de 1934, rehecho cuando dejó de existir el ron Mona.",
+    "year": 1946
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/dons-special-daiquiri/"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/dons-special-daiquiri/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "rum-jamaican",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "note": "Ron jamaicano dorado"
+        },
+        {
+          "ingredientId": "rum",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base",
+          "note": "Ron cubano"
+        },
+        {
+          "ingredientId": "passion-fruit-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "honey-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener"
+        }
+      ],
+      "method": "blend",
+      "ice": {
+        "serve": "crushed"
+      },
+      "glass": "Copa con pie (copo)",
+      "glassId": "goblet",
+      "garnish": "Media maracuyá",
+      "garnishItems": [
+        {
+          "item": "passion-fruit",
+          "form": "half"
+        }
+      ],
+      "specNote": "Se licúa un momento con hielo picado y se completa el vaso con más hielo picado. La IBA no indica la proporción del jarabe de miel."
+    }
+  ]
+}

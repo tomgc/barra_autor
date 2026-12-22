@@ -1,0 +1,89 @@
+{
+  "id": "russian-spring-punch",
+  "name": "Russian Spring Punch",
+  "family": "Champagne Cocktail",
+  "source": "classic",
+  "validation": "verified",
+  "order": 80,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "vodka",
+  "profile": [
+    "sparkling",
+    "fruity",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Creado por Dick Bradsell en Londres en los años ochenta."
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/russian-spring-punch/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1720/russian-spring-punch"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 25,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 25,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "cassis",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 75,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Highball",
+      "glassId": "highball",
+      "garnish": "Moras; rodaja de limón opcional",
+      "garnishItems": [
+        {
+          "item": "blackberry"
+        },
+        {
+          "item": "lemon",
+          "form": "wheel",
+          "optional": true
+        }
+      ],
+      "specNote": "La IBA completa con espumante sin volumen; 75 ml nominal."
+    }
+  ]
+}

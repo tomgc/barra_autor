@@ -1,0 +1,83 @@
+{
+  "id": "port-cobbler",
+  "name": "Port Cobbler",
+  "family": "Cobbler",
+  "source": "classic",
+  "validation": "verified",
+  "order": 195,
+  "collections": [
+    "low-abv"
+  ],
+  "baseSpirit": "wine",
+  "profile": [
+    "low-abv",
+    "fruity",
+    "sweet"
+  ],
+  "difficulty": 2,
+  "references": [
+    {
+      "source": "australian-bartender",
+      "url": "https://australianbartender.com.au/2017/01/18/cobbler-recipes/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "australian-bartender",
+      "source": "australian-bartender",
+      "ingredients": [
+        {
+          "ingredientId": "ruby-port",
+          "amount": 90,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "maple-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "note": "La fuente pide 30 ml de jarabe de arce diluido 1:1"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 2,
+          "unit": "unit",
+          "role": "acid",
+          "note": "Gajos, machacados",
+          "stage": "muddle"
+        },
+        {
+          "ingredientId": "pineapple-chunks",
+          "amount": 2,
+          "unit": "unit",
+          "role": "modifier",
+          "note": "Trozos, machacados",
+          "stage": "muddle"
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 1,
+          "unit": "unit",
+          "role": "acid",
+          "note": "Un gajo, machacado",
+          "stage": "muddle"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "crushed"
+      },
+      "glass": "Copa julep",
+      "glassId": "julep",
+      "garnish": "Gajos de fruta",
+      "garnishItems": [
+        {
+          "item": "fruit",
+          "form": "wedge"
+        }
+      ],
+      "specNote": "Fuente secundaria (Australian Bartender): la fruta se machaca, se agita y se cuela sobre hielo picado. La fuente no indica vaso ni garnish; se usan los del Sherry Cobbler."
+    }
+  ]
+}

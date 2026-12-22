@@ -1,0 +1,83 @@
+{
+  "id": "chartreuse-swizzle",
+  "name": "Chartreuse Swizzle",
+  "family": "Tiki",
+  "source": "author",
+  "validation": "verified",
+  "order": 177,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "liqueur",
+  "profile": [
+    "herbal",
+    "citrus",
+    "fruity",
+    "spiced"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Atribuido a Marco Dionysos, San Francisco."
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/chartreuse-swizzle/"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/chartreuse-swizzle/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "green-chartreuse",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "pineapple",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "falernum",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "crushed"
+      },
+      "glass": "Vaso alto",
+      "glassId": "highball",
+      "garnish": "Hojas de menta y nuez moscada rallada",
+      "garnishItems": [
+        {
+          "item": "mint",
+          "form": "leaf"
+        },
+        {
+          "item": "nutmeg",
+          "form": "grated"
+        }
+      ],
+      "specNote": "Se arma en el vaso con hielo picado, se bate con un palillo swizzle o una cuchara de bar y se completa con más hielo picado."
+    }
+  ]
+}

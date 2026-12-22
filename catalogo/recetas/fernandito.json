@@ -1,0 +1,61 @@
+{
+  "id": "fernandito",
+  "name": "Fernandito",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 110,
+  "collections": [
+    "highballs"
+  ],
+  "baseSpirit": "bitter",
+  "profile": [
+    "highball",
+    "bitter",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Córdoba, Argentina; Difford's lo vincula a Oscar Becerra en los años setenta."
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/fernandito/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/17620/fernet-and-coke"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "fernet",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "cola",
+          "amount": 100,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Old Fashioned doble",
+      "glassId": "old-fashioned-doble",
+      "garnish": "Sin decoración",
+      "garnishItems": [],
+      "specNote": "La IBA completa con cola sin dar volumen; 100 ml como volumen nominal."
+    }
+  ]
+}

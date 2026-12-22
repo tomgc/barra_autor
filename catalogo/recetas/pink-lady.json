@@ -1,0 +1,99 @@
+{
+  "id": "pink-lady",
+  "name": "Pink Lady",
+  "family": "Sour",
+  "source": "classic",
+  "validation": "verified",
+  "order": 170,
+  "collections": [
+    "sours",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "sour",
+    "fruity",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Primera referencia en 1913; el nombre alude al musical The Pink Lady de 1911.",
+    "year": 1913
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1548/pink-lady"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/pink-lady/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "apple-brandy",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "note": "Applejack bottled-in-bond"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 17.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 12.5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "grenadine",
+          "amount": 5,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 15,
+          "unit": "ml",
+          "role": "texture"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true,
+        "dryShake": true
+      },
+      "glass": "Copa coupe",
+      "glassId": "coupe",
+      "garnish": "Cereza marrasquino",
+      "garnishItems": [
+        {
+          "item": "cherry"
+        }
+      ],
+      "batch": "sour",
+      "specNote": "Difford's pide 12,5 ml de jarabe 2:1; se convierte a 17,5 ml de 1:1 (18,75 redondeado hacia abajo)."
+    }
+  ]
+}

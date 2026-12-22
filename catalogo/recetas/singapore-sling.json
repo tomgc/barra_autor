@@ -1,0 +1,105 @@
+{
+  "id": "singapore-sling",
+  "name": "Singapore Sling",
+  "family": "Collins",
+  "source": "classic",
+  "validation": "verified",
+  "order": 85,
+  "collections": [
+    "gin",
+    "verano"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "fruity",
+    "sweet",
+    "herbal"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Raffles Hotel, Singapur, 1915.",
+    "year": 1915
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/singapore-sling/"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/singapore-sling/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "cherry-liqueur",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "benedictine",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "pineapple",
+          "amount": 120,
+          "unit": "ml",
+          "role": "mixer"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "grenadine",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Hurricane",
+      "glassId": "hurricane",
+      "garnish": "Piña y cereza marrasquino",
+      "garnishItems": [
+        {
+          "item": "pineapple"
+        },
+        {
+          "item": "cherry"
+        }
+      ],
+      "specNote": "La IBA cuela en copa Hurricane sin indicar hielo; se sirve con cubos, como en barra."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "south-side",
+  "name": "South Side",
+  "family": "Sour",
+  "source": "classic",
+  "validation": "verified",
+  "order": 45,
+  "collections": [
+    "gin",
+    "sours"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "sour",
+    "citrus",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/south-side/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "mint",
+          "amount": 6,
+          "unit": "leaf",
+          "role": "texture"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Martini",
+      "glassId": "martini",
+      "garnish": "Ramita de menta",
+      "garnishItems": [
+        {
+          "item": "mint",
+          "form": "sprig"
+        }
+      ],
+      "specNote": "Difford's y Punch usan lima."
+    }
+  ]
+}

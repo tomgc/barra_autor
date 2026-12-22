@@ -1,0 +1,93 @@
+{
+  "id": "jungle-bird",
+  "name": "Jungle Bird",
+  "family": "Tiki",
+  "source": "classic",
+  "validation": "verified",
+  "order": 182,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "bitter",
+    "fruity",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Kuala Lumpur Hilton, fines de los años setenta."
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/jungle-bird/"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/jungle-bird/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "rum",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "note": "Ron blackstrap",
+          "alternatives": [
+            {
+              "ingredientId": "rum-jamaican",
+              "amount": 45,
+              "unit": "ml",
+              "note": "Alternativa que da Punch"
+            }
+          ]
+        },
+        {
+          "ingredientId": "campari",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "pineapple",
+          "amount": 45,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "note": "La IBA pide jarabe de azúcar demerara"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Cuña de piña",
+      "garnishItems": [
+        {
+          "item": "pineapple",
+          "form": "wedge"
+        }
+      ],
+      "specNote": "La IBA no indica la proporción del jarabe demerara; se usa 1:1 sin convertir."
+    }
+  ]
+}

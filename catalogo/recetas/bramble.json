@@ -1,0 +1,86 @@
+{
+  "id": "bramble",
+  "name": "Bramble",
+  "family": "Sour",
+  "source": "classic",
+  "validation": "verified",
+  "order": 162,
+  "collections": [
+    "sours",
+    "gin",
+    "verano"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "sour",
+    "fruity",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Dick Bradsell, Fred's Club, Soho, Londres, a mediados de los años 80."
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/bramble/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/305/bramble"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 25,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 12.5,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "blackberry-liqueur",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "note": "Se vierte al final sobre el hielo, en círculo",
+          "stage": "float"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "crushed",
+        "chilledGlass": true
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Rodaja de limón y moras (opcional)",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "wheel"
+        },
+        {
+          "item": "blackberry",
+          "optional": true
+        }
+      ],
+      "specNote": "IBA no indica la proporción del jarabe; se asume 1:1."
+    }
+  ]
+}

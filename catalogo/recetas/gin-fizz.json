@@ -1,0 +1,72 @@
+{
+  "id": "gin-fizz",
+  "name": "Gin Fizz",
+  "family": "Fizz",
+  "source": "classic",
+  "validation": "verified",
+  "order": 22,
+  "collections": [
+    "sours",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "fizz",
+    "citrus",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/gin-fizz/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 30,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none"
+      },
+      "glass": "Tumbler alto",
+      "glassId": "tumbler-alto",
+      "garnish": "Rodaja de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "IBA: se sirve sin hielo."
+    }
+  ]
+}

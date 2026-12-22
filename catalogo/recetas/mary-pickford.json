@@ -1,0 +1,74 @@
+{
+  "id": "mary-pickford",
+  "name": "Mary Pickford",
+  "family": "Daisy",
+  "source": "classic",
+  "validation": "verified",
+  "order": 95,
+  "collections": [
+    "sours",
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "fruity",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Fred Kaufman, Hotel Nacional de Cuba, La Habana, década de 1920."
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/mary-pickford/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1268/mary-pickford-cocktail"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "rum",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "note": "Ron blanco"
+        },
+        {
+          "ingredientId": "pineapple",
+          "amount": 45,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "maraschino",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "grenadine",
+          "amount": 5,
+          "unit": "ml",
+          "role": "sweetener"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa cóctel",
+      "glassId": "coctel",
+      "garnish": "Sin garnish",
+      "garnishItems": []
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "sea-breeze",
+  "name": "Sea Breeze",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 115,
+  "collections": [
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "vodka",
+  "profile": [
+    "highball",
+    "fruity",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/sea-breeze/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1763/sea-breeze"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 40,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "cranberry-juice",
+          "amount": 120,
+          "unit": "ml",
+          "role": "mixer"
+        },
+        {
+          "ingredientId": "grapefruit",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Highball",
+      "glassId": "highball",
+      "garnish": "Piel de naranja y cereza",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        },
+        {
+          "item": "cherry"
+        }
+      ]
+    }
+  ]
+}

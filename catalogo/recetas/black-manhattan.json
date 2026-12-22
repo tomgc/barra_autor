@@ -1,0 +1,79 @@
+{
+  "id": "black-manhattan",
+  "name": "Black Manhattan",
+  "family": "Manhattan",
+  "source": "author",
+  "validation": "verified",
+  "parentId": "manhattan",
+  "order": 63,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "spirit-forward",
+    "bitter",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Todd Smith, Bourbon & Branch, San Francisco, 2005.",
+    "year": 2005
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/black-manhattan/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/en-au/cocktails/recipe/4345/black-manhattan"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "rye",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "averna",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters"
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Coupe",
+      "glassId": "coupe",
+      "garnish": "Cereza de cóctel",
+      "garnishItems": [
+        {
+          "item": "cherry"
+        }
+      ]
+    }
+  ]
+}

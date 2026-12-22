@@ -1,0 +1,195 @@
+{
+  "id": "mai-tai",
+  "name": "Mai-Tai",
+  "family": "Tiki",
+  "source": "classic",
+  "validation": "verified",
+  "order": 183,
+  "collections": [
+    "sours",
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "sour",
+    "fruity",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Atribuido a Trader Vic, 1944.",
+    "year": 1944
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/mai-tai/"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/mai-tai/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "rum-jamaican",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "note": "Ron jamaicano ámbar"
+        },
+        {
+          "ingredientId": "rum",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "note": "Ron de melaza de Martinica, no agrícola"
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "note": "La IBA pide curaçao de naranja"
+        },
+        {
+          "ingredientId": "orgeat",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Old Fashioned doble o Highball",
+      "glassId": "old-fashioned-doble",
+      "garnish": "Lanza de piña, hojas de menta y piel de lima",
+      "garnishItems": [
+        {
+          "item": "pineapple",
+          "form": "wedge"
+        },
+        {
+          "item": "mint",
+          "form": "leaf"
+        },
+        {
+          "item": "lime",
+          "form": "peel"
+        }
+      ],
+      "specNote": "La IBA manda verter en el vaso sin indicar el hielo de servicio; se propone hielo en cubos."
+    },
+    {
+      "id": "punch",
+      "source": "punch",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "rhum-agricole",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base",
+          "note": "Ron agrícola blanco",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "rum-jamaican",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "note": "Mitad dorado y mitad añejo",
+          "published": {
+            "amount": 1,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "rum-demerara",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base",
+          "note": "Añejo",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "note": "La fuente pide licor de naranja de base ron o curaçao",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "orgeat",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 1,
+            "unit": "oz"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "crushed"
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Sombrilla, rodaja de lima y ramita de menta (opcional)",
+      "garnishItems": [
+        {
+          "item": "umbrella"
+        },
+        {
+          "item": "lime",
+          "form": "wheel"
+        },
+        {
+          "item": "mint",
+          "form": "sprig",
+          "optional": true
+        }
+      ],
+      "specNote": "Cuatro rones en partes iguales; los dos jamaicanos van sumados."
+    }
+  ]
+}

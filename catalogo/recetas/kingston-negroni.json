@@ -1,0 +1,75 @@
+{
+  "id": "kingston-negroni",
+  "name": "Kingston Negroni",
+  "family": "Negroni",
+  "source": "riff",
+  "validation": "verified",
+  "parentId": "negroni",
+  "order": 147,
+  "collections": [
+    "negroni-variations"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "spirit-forward",
+    "bitter",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Joaquín Simó, Pouring Ribbons, Nueva York.",
+    "year": 2013
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3475/kingston-negroni"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/kingston-negroni/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "rum-jamaican",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "note": "Ron jamaicano overproof de alambique, alto en ésteres"
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "campari",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Rodaja de naranja",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "wheel"
+        }
+      ]
+    }
+  ]
+}

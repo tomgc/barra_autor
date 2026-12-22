@@ -1,0 +1,61 @@
+{
+  "id": "scotch-highball",
+  "name": "Scotch Highball",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 27,
+  "collections": [
+    "highballs",
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "highball",
+    "dry",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/4794/scotch-whisky-highball"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "scotch",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 90,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Highball",
+      "glassId": "highball",
+      "garnish": "Rueda de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "Whisky escocés blended. Difford's pide un highball de 300 ml como máximo para no diluir la proporción 1:2."
+    }
+  ]
+}

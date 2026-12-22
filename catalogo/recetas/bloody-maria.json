@@ -1,0 +1,119 @@
+{
+  "id": "bloody-maria",
+  "name": "Bloody Maria",
+  "family": "Highball",
+  "source": "riff",
+  "validation": "verified",
+  "parentId": "bloody-mary",
+  "order": 108,
+  "collections": [
+    "highballs"
+  ],
+  "baseSpirit": "tequila",
+  "profile": [
+    "spiced",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/248/bloody-maria"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "note": "Reposado, 100 % agave."
+        },
+        {
+          "ingredientId": "tomato-juice",
+          "amount": 120,
+          "unit": "ml",
+          "role": "mixer"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "hot-sauce",
+          "amount": 8,
+          "unit": "drop",
+          "role": "modifier",
+          "note": "Ocho gotas en la fuente."
+        },
+        {
+          "ingredientId": "worcestershire",
+          "amount": 4,
+          "unit": "dash",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "horseradish",
+          "amount": 0.5,
+          "unit": "barspoon",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "tawny-port",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "celery-salt",
+          "amount": 2,
+          "unit": "pinch",
+          "role": "modifier",
+          "note": "Dos pizcas."
+        },
+        {
+          "ingredientId": "black-pepper",
+          "amount": 2,
+          "unit": "unit",
+          "role": "modifier",
+          "note": "Dos moliendas."
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Collins",
+      "glassId": "collins",
+      "garnish": "Borde de sal y pimienta, gajo de lima, cilantro y rama de apio",
+      "garnishItems": [
+        {
+          "item": "salt",
+          "form": "rim"
+        },
+        {
+          "item": "black-pepper"
+        },
+        {
+          "item": "lime",
+          "form": "wedge"
+        },
+        {
+          "item": "cilantro"
+        },
+        {
+          "item": "celery",
+          "form": "sprig"
+        }
+      ],
+      "specNote": "La fuente pide hacer rodar la coctelera con hielo en vez de agitarla. El borde se humedece con lima o naranja. Salsa picante: la fuente pide 8 gotas; aquí 2 dash."
+    }
+  ]
+}

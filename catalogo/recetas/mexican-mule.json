@@ -1,0 +1,88 @@
+{
+  "id": "mexican-mule",
+  "name": "Mexican Mule",
+  "family": "Mule",
+  "source": "riff",
+  "validation": "verified",
+  "parentId": "moscow-mule",
+  "order": 145,
+  "collections": [
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "tequila",
+  "profile": [
+    "highball",
+    "citrus",
+    "spiced",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Versión con tequila del Moscow Mule, también conocida como El Burro."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1306/mexican-mule"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "note": "Reposado, 100 % agave"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 10,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "ginger-beer",
+          "amount": 90,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Taza de cobre",
+      "glassId": "mule",
+      "garnish": "Rodaja de lima y ramillete de menta",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wheel"
+        },
+        {
+          "item": "mint",
+          "form": "sprig"
+        }
+      ],
+      "specNote": "Difford's pide 10 ml de jarabe 2:1; aquí son 15 ml de jarabe 1:1. Se llena con cubos hasta dos tercios y se corona con hielo picado. Vale también un vaso Collins."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "bamboo",
+  "name": "Bamboo",
+  "family": "Martini",
+  "source": "classic",
+  "validation": "verified",
+  "order": 136,
+  "collections": [
+    "martini-specs",
+    "low-abv"
+  ],
+  "baseSpirit": "wine",
+  "profile": [
+    "low-abv",
+    "dry"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Primera mención en prensa en 1886; se atribuye a Louis Eppinger, Grand Hotel de Yokohama. Versión del Savoy, 1930.",
+    "year": 1886
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2270/bamboo-savoys-1930-recipe"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/bamboo/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "fino-sherry",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Almendras tostadas",
+      "garnishItems": [
+        {
+          "item": "almonds"
+        }
+      ],
+      "specNote": "Versión Savoy 1930 de Difford's, sin amargos."
+    }
+  ]
+}

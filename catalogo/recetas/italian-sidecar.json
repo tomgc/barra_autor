@@ -1,0 +1,79 @@
+{
+  "id": "italian-sidecar",
+  "name": "Italian Sidecar",
+  "family": "Sour",
+  "source": "riff",
+  "validation": "verified",
+  "parentId": "sidecar",
+  "order": 58,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "brandy",
+  "profile": [
+    "sour",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Stone Barn Brandyworks, Portland (Oregón); Saveur, 2014.",
+    "year": 2014
+  },
+  "references": [
+    {
+      "source": "saveur",
+      "url": "https://www.saveur.com/article/recipes/italian-sidecar-cocktail/"
+    },
+    {
+      "source": "iannetelli",
+      "url": "https://www.iannetelli.com/pages/italian-sidecar"
+    }
+  ],
+  "specs": [
+    {
+      "id": "saveur",
+      "source": "saveur",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "cognac",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "nocino",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Rodaja de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "Existe otra versión con el mismo nombre, con limoncello en vez de nocino (marca Iannetelli)."
+    }
+  ]
+}

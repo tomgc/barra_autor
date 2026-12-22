@@ -1,0 +1,83 @@
+{
+  "id": "gin-gin-mule",
+  "name": "Gin-Gin Mule",
+  "family": "Mule",
+  "source": "author",
+  "validation": "verified",
+  "order": 47,
+  "collections": [
+    "gin",
+    "highballs"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "highball",
+    "citrus",
+    "herbal",
+    "spiced"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Audrey Saunders, Nueva York, 2000.",
+    "year": 2000
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/gin-gin-mule/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 30,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "mint",
+          "amount": 6,
+          "unit": "sprig",
+          "role": "texture"
+        },
+        {
+          "ingredientId": "ginger-beer",
+          "amount": 30,
+          "unit": "ml",
+          "role": "mixer",
+          "note": "Va en la coctelera"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Highball",
+      "glassId": "highball",
+      "garnish": "Ramita de menta",
+      "garnishItems": [
+        {
+          "item": "mint",
+          "form": "sprig"
+        }
+      ],
+      "specNote": "Difford's adapta la receta con licor de jengibre; no se usa."
+    }
+  ]
+}

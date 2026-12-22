@@ -1,0 +1,74 @@
+{
+  "id": "gin-buck",
+  "name": "Gin Buck",
+  "family": "Buck",
+  "source": "classic",
+  "validation": "verified",
+  "order": 70,
+  "collections": [
+    "highballs",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "highball",
+    "citrus",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Buck clásico de gin, también llamado London Buck o British Buck."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/330/the-buck-gin-buck"
+    },
+    {
+      "source": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Buck_(cocktail)"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "ginger-ale",
+          "amount": 90,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Collins",
+      "glassId": "collins",
+      "garnish": "Gajo de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "wedge"
+        }
+      ],
+      "specNote": "Spec de Difford's, con ginger ale y limón; no lleva ginger beer ni lima."
+    }
+  ]
+}

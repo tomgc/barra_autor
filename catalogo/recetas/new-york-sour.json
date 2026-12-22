@@ -1,0 +1,106 @@
+{
+  "id": "new-york-sour",
+  "name": "New York Sour",
+  "family": "Sour",
+  "source": "classic",
+  "validation": "verified",
+  "parentId": "whiskey-sour",
+  "order": 168,
+  "collections": [
+    "sours",
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "sour",
+    "citrus",
+    "fruity"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Nacido en Chicago en la década de 1880; con este nombre se imprime en 1934.",
+    "year": 1934
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/new-york-sour/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3398/new-york-sour"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "rye",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "alternatives": [
+            {
+              "ingredientId": "bourbon",
+              "amount": 60,
+              "unit": "ml"
+            }
+          ]
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 1,
+          "unit": "dash",
+          "role": "texture",
+          "note": "Unas gotas de clara"
+        },
+        {
+          "ingredientId": "red-wine",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "note": "Shiraz o Malbec, flotado al final",
+          "stage": "float"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de limón o naranja y cereza",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        },
+        {
+          "item": "orange",
+          "or": true,
+          "form": "peel"
+        },
+        {
+          "item": "cherry"
+        }
+      ],
+      "batch": "sour"
+    }
+  ]
+}

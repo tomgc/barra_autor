@@ -1,0 +1,71 @@
+{
+  "id": "pina-colada",
+  "name": "Piña Colada",
+  "family": "Tiki",
+  "source": "classic",
+  "validation": "verified",
+  "order": 67,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "sweet",
+    "fruity"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Caribe Hilton, San Juan (Puerto Rico), 1954.",
+    "year": 1954
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/pina-colada/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "rum",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "coconut-cream",
+          "amount": 30,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "pineapple",
+          "amount": 50,
+          "unit": "ml",
+          "role": "modifier",
+          "note": "Jugo fresco"
+        }
+      ],
+      "method": "blend",
+      "ice": {
+        "serve": "crushed"
+      },
+      "glass": "Copa grande (hurricane)",
+      "glassId": "hurricane",
+      "garnish": "Rodaja de piña y cereza",
+      "garnishItems": [
+        {
+          "item": "pineapple",
+          "form": "wheel"
+        },
+        {
+          "item": "cherry"
+        }
+      ],
+      "specNote": "Se licúa con hielo. Difford's agrega 15 ml de lima."
+    }
+  ]
+}

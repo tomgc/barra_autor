@@ -1,0 +1,82 @@
+{
+  "id": "jasmine",
+  "name": "Jasmine",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 29,
+  "collections": [
+    "gin",
+    "sours",
+    "negroni-variations"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "sour",
+    "bitter",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Paul Harrington, Townhouse Bar & Grill, Emeryville (California), años 90.",
+    "year": 1990
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/jasmine/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1058/jasmine"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "campari",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Coupe",
+      "glassId": "coupe",
+      "garnish": "Piel de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Difford's agrega 5 ml de jarabe 2:1 opcional; se omite."
+    }
+  ]
+}

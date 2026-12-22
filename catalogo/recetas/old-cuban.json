@@ -1,0 +1,93 @@
+{
+  "id": "old-cuban",
+  "name": "Old Cuban",
+  "family": "Champagne Cocktail",
+  "source": "author",
+  "validation": "verified",
+  "parentId": "mojito",
+  "order": 79,
+  "collections": [],
+  "baseSpirit": "rum",
+  "profile": [
+    "sparkling",
+    "citrus",
+    "sour"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Creado por Audrey Saunders en Nueva York a comienzos de los años 2000."
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/old-cuban/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2529/old-cuban"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "mint",
+          "amount": 6,
+          "unit": "leaf",
+          "role": "modifier",
+          "note": "6 a 8 hojas"
+        },
+        {
+          "ingredientId": "rum",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "note": "ron añejo"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 30,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters"
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "note": "champaña brut o prosecco"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa cóctel",
+      "glassId": "coctel",
+      "garnish": "Ramitas de menta",
+      "garnishItems": [
+        {
+          "item": "mint",
+          "form": "sprig"
+        }
+      ]
+    }
+  ]
+}

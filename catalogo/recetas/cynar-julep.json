@@ -1,0 +1,88 @@
+{
+  "id": "cynar-julep",
+  "name": "Cynar Julep",
+  "family": "Julep",
+  "source": "author",
+  "validation": "verified",
+  "order": 62,
+  "collections": [
+    "low-abv",
+    "verano"
+  ],
+  "baseSpirit": "bitter",
+  "profile": [
+    "low-abv",
+    "bitter",
+    "herbal",
+    "sparkling"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Tato Giovannoni, Florería Atlántico, Buenos Aires."
+  },
+  "references": [
+    {
+      "source": "saveur",
+      "url": "https://www.saveur.com/article/recipes/cynar-julep/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "saveur",
+      "source": "saveur",
+      "ingredients": [
+        {
+          "ingredientId": "cynar",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "mint",
+          "amount": 2,
+          "unit": "sprig",
+          "role": "texture",
+          "note": "Se machaca con el limón",
+          "stage": "muddle"
+        },
+        {
+          "ingredientId": "grapefruit-soda",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "crushed"
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Rodaja de pomelo y ramita de menta",
+      "garnishItems": [
+        {
+          "item": "grapefruit",
+          "form": "wheel"
+        },
+        {
+          "item": "mint",
+          "form": "sprig"
+        }
+      ],
+      "specNote": "Hay otras versiones con jugo de pomelo y soda (Punch, Dushan Zaric)."
+    }
+  ]
+}

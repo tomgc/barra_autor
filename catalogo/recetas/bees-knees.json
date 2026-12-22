@@ -1,0 +1,75 @@
+{
+  "id": "bees-knees",
+  "name": "Bee's Knees",
+  "family": "Sour",
+  "source": "classic",
+  "validation": "verified",
+  "order": 41,
+  "collections": [
+    "gin",
+    "sours"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "sour",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Impreso en Cocktails de Paris, 1929 (Frank Meier, Ritz).",
+    "year": 1929
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/bees-knees/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 52.5,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "honey-syrup",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Martini",
+      "glassId": "martini",
+      "garnish": "Piel de naranja",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ],
+      "specNote": "La IBA no fija la proporción del jarabe de miel; se usa 3:1 (Difford's)."
+    }
+  ]
+}

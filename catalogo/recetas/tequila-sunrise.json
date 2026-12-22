@@ -1,0 +1,80 @@
+{
+  "id": "tequila-sunrise",
+  "name": "Tequila Sunrise",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 118,
+  "collections": [
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "tequila",
+  "profile": [
+    "highball",
+    "fruity",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "La versión con naranja nació en el Trident de Sausalito (California) hacia 1970; la original es de Tijuana, hacia 1930.",
+    "year": 1970
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/tequila-sunrise/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1935/tequila-sunrise"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 90,
+          "unit": "ml",
+          "role": "mixer"
+        },
+        {
+          "ingredientId": "grenadine",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "note": "Se vierte al final, sin remover, para el degradé.",
+          "stage": "float"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Highball",
+      "glassId": "highball",
+      "garnish": "Media rodaja de naranja o piel de naranja",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "half-wheel"
+        },
+        {
+          "item": "orange",
+          "or": true,
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

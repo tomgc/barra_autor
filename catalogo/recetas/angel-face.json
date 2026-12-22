@@ -1,0 +1,71 @@
+{
+  "id": "angel-face",
+  "name": "Angel Face",
+  "family": "Martini",
+  "source": "classic",
+  "validation": "verified",
+  "order": 134,
+  "collections": [
+    "martini-specs",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "spirit-forward",
+    "fruity",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Publicado en The Savoy Cocktail Book de Harry Craddock, Londres, 1930.",
+    "year": 1930
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/angel-face/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/521/angel-face"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "apricot-liqueur",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "note": "La IBA lo llama apricot brandy"
+        },
+        {
+          "ingredientId": "apple-brandy",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "note": "Calvados"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa cóctel",
+      "glassId": "coctel",
+      "garnish": "Sin garnish",
+      "garnishItems": [],
+      "specNote": "Partes iguales y batido, como la IBA; Difford's lo revuelve y añade agua para compensar la dilución."
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "red-hook",
+  "name": "Red Hook",
+  "family": "Manhattan",
+  "source": "author",
+  "validation": "verified",
+  "parentId": "brooklyn",
+  "order": 127,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "spirit-forward",
+    "bitter"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Vincenzo Errico, Milk & Honey, Nueva York, entre 2003 y 2005; variación del Brooklyn con nombre de otro barrio.",
+    "year": 2003
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2892/red-hook"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/red-hook/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "rye",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base",
+          "note": "La fuente pide rye de 50 % vol."
+        },
+        {
+          "ingredientId": "vermouth-amaro",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "maraschino",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Nick & Nora",
+      "glassId": "nick-and-nora",
+      "garnish": "Cereza marrasquino",
+      "garnishItems": [
+        {
+          "item": "cherry"
+        }
+      ]
+    }
+  ]
+}

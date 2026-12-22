@@ -1,0 +1,70 @@
+{
+  "id": "negroni-sbagliato",
+  "name": "Negroni Sbagliato",
+  "family": "Negroni",
+  "source": "riff",
+  "validation": "verified",
+  "parentId": "negroni",
+  "order": 39,
+  "collections": [
+    "negroni-variations",
+    "low-abv"
+  ],
+  "baseSpirit": "bitter",
+  "profile": [
+    "low-abv",
+    "bitter",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Mirko Stocchetti, Bar Basso, Milán, fines de los 80.",
+    "year": 1987
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2515/negroni-sbagliato"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "campari",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Rodaja de naranja",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "wheel"
+        }
+      ]
+    }
+  ]
+}

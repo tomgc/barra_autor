@@ -1,0 +1,70 @@
+{
+  "id": "mamie-taylor",
+  "name": "Mamie Taylor",
+  "family": "Buck",
+  "source": "classic",
+  "validation": "verified",
+  "order": 72,
+  "collections": [
+    "highballs",
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "highball",
+    "citrus",
+    "spiced",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Rochester, Nueva York, 1899. Se le atribuye el nombre de una cantante de Broadway y se la tiene por antecesora del Moscow Mule.",
+    "year": 1899
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/mamie-taylor/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3092/mamie-taylor-highball"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "ingredients": [
+        {
+          "ingredientId": "scotch",
+          "amount": 2,
+          "unit": "oz",
+          "role": "base"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 0.75,
+          "unit": "oz",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "ginger-beer",
+          "amount": 4,
+          "unit": "oz",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Highball",
+      "glassId": "highball",
+      "garnish": "Sin garnish",
+      "garnishItems": [],
+      "specNote": "Spec de Punch, con lima y ginger beer. Difford's la publica como highball sin lima y con ginger ale."
+    }
+  ]
+}

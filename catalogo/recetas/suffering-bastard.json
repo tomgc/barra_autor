@@ -1,0 +1,98 @@
+{
+  "id": "suffering-bastard",
+  "name": "Suffering Bastard",
+  "family": "Buck",
+  "source": "classic",
+  "validation": "verified",
+  "order": 73,
+  "collections": [
+    "highballs",
+    "gin"
+  ],
+  "baseSpirit": "brandy",
+  "profile": [
+    "highball",
+    "citrus",
+    "spiced",
+    "sparkling"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Creado por Joe Scialom en el Shepheard's Hotel de El Cairo durante la Segunda Guerra Mundial, pensado como remedio para la resaca.",
+    "year": 1942
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/suffering-bastard/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2588/suffering-bastard"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/suffering-bastard/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "cognac",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "note": "Coñac o brandy"
+        },
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters"
+        },
+        {
+          "ingredientId": "ginger-beer",
+          "amount": 100,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Collins",
+      "glassId": "collins",
+      "garnish": "Ramita de menta; rodaja de naranja opcional",
+      "garnishItems": [
+        {
+          "item": "mint",
+          "form": "sprig"
+        },
+        {
+          "item": "orange",
+          "form": "wheel",
+          "optional": true
+        }
+      ],
+      "specNote": "Spec de la IBA: se agita y se vierte sin colar, luego se completa con ginger beer. La IBA no da volumen; 100 ml es el nominal, tomado de Difford's.",
+      "strain": false
+    }
+  ]
+}

@@ -306,3 +306,18 @@ body.bar-mode .bottom-nav, body.bar-mode .app-header { display: none; }
    La barra de estado es translúcida (index.html): el encabezado baja lo que mide la barra de estado
    y la barra inferior deja libre la zona del indicador de inicio. */
 .bottom-nav a { padding-top: 4px; }
+
+/* Spec por fuente, Modo Barra guiado y página de ingrediente */
+.spec-picker { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 8px; }
+a.plain { color: inherit; text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 3px; }
+a.plain:hover { text-decoration-color: var(--accent-strong); }
+.guided { min-height: 220px; }
+.guided h3 { font-size: 1.6rem; margin: 4px 0 8px; color: var(--text); }
+.guided-text { font-size: 1.15rem; margin: 0 0 12px; }
+.guided-lines { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; font-size: 1.25rem; }
+.guided-lines li { display: grid; grid-template-columns: minmax(84px, auto) 1fr; gap: 12px; align-items: baseline; }
+.guided-lines .amt { font-family: var(--mono); color: var(--accent-text); }
+.guided-nav { margin: 12px 0; }
+.guided-nav .btn { flex: 1; min-height: 56px; font-size: 1.1rem; }
+.plain-list { list-style: none; margin: 0; }
+.plain-list li + li { margin-top: 10px; }

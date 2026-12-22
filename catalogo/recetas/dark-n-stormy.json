@@ -1,0 +1,58 @@
+{
+  "id": "dark-n-stormy",
+  "name": "Dark 'n' Stormy",
+  "family": "Mule",
+  "source": "classic",
+  "validation": "verified",
+  "order": 18,
+  "collections": [
+    "highballs"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "highball",
+    "spiced",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/dark-n-stormy/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "rum",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "ginger-beer",
+          "amount": 100,
+          "unit": "ml",
+          "role": "mixer"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Highball",
+      "glassId": "highball",
+      "garnish": "Gajo de lima",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wedge"
+        }
+      ],
+      "specNote": "IBA pide ron oscuro (Goslings) flotando sobre la ginger beer."
+    }
+  ]
+}

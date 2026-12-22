@@ -1,0 +1,99 @@
+{
+  "id": "salty-dog",
+  "name": "Salty Dog",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "parentId": "greyhound",
+  "order": 114,
+  "collections": [
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "vodka",
+  "profile": [
+    "citrus",
+    "dry"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "De fines de los años 50; figura en un recetario de Ted Saucier de 1962.",
+    "year": 1962
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1735/salty-dog"
+    },
+    {
+      "source": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Salty_dog_(cocktail)"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "grapefruit",
+          "amount": 50,
+          "unit": "ml",
+          "role": "acid",
+          "note": "Pomelo rosado."
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "grapefruit-bitters",
+          "amount": 4,
+          "unit": "drop",
+          "role": "bitters",
+          "optional": true,
+          "note": "Cuatro gotas en la fuente."
+        },
+        {
+          "ingredientId": "salt",
+          "amount": 1,
+          "unit": "pinch",
+          "role": "modifier",
+          "note": "Una pizca o cuatro gotas de solución salina."
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Highball",
+      "glassId": "highball",
+      "garnish": "Borde de sal y rodaja de pomelo",
+      "garnishItems": [
+        {
+          "item": "salt",
+          "form": "rim"
+        },
+        {
+          "item": "grapefruit",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "Jarabe 2:1 de 5 ml convertido a 7,5 ml de jarabe 1:1. El borde se humedece con pomelo antes de la sal."
+    }
+  ]
+}

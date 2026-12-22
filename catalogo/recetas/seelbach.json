@@ -1,0 +1,86 @@
+{
+  "id": "seelbach",
+  "name": "Seelbach",
+  "family": "Champagne Cocktail",
+  "source": "author",
+  "validation": "verified",
+  "order": 81,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "sparkling",
+    "spirit-forward",
+    "spiced"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Creado por Adam Seger en el hotel Seelbach de Louisville en 1995; su supuesto origen anterior a la Ley Seca fue inventado.",
+    "year": 1995
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1807/seelbach"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/seelbach/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "bourbon",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "peychauds",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters"
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters"
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 90,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa flauta",
+      "glassId": "flauta",
+      "garnish": "Twist de piel de naranja",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Difford's completa con espumante sin volumen; 90 ml nominal."
+    }
+  ]
+}

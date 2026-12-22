@@ -1,0 +1,68 @@
+{
+  "id": "daiquiri",
+  "name": "Daiquiri",
+  "family": "Sour",
+  "source": "classic",
+  "validation": "verified",
+  "order": 19,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "sour",
+    "citrus",
+    "dry"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/daiquiri/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "rum",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 20,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "sugar",
+          "amount": 2,
+          "unit": "barspoon",
+          "role": "sweetener",
+          "alternatives": [
+            {
+              "ingredientId": "simple-syrup",
+              "amount": 15,
+              "unit": "ml",
+              "note": "Difford's usa 10 ml de jarabe 2:1 ≈ 15 ml de jarabe 1:1"
+            }
+          ]
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Coupe",
+      "glassId": "coupe",
+      "garnish": "Sin garnish",
+      "garnishItems": [],
+      "specNote": "IBA: azúcar flor disuelta antes de agitar."
+    }
+  ]
+}

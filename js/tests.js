@@ -17,7 +17,9 @@ import { adjustRecipe, noEffectNotes } from "./engine/adjust.js";
 import { newDraft, duplicateDraft, validateDraft, draftToRecipe, suggestVariantName, slugify } from "./lab.js";
 import { compareSpecs, cellDiff, defaultComparison } from "./engine/compare.js";
 import { estimateAbv, estimateCost, dilutionFor } from "./engine/estimates.js";
-import { similarRecipes, whatToDrink, shoppingSuggestions } from "./engine/discovery.js";
+import { similarRecipes, whatToDrink, shoppingSuggestions, ingredientReport } from "./engine/discovery.js";
+import { applySpec } from "./engine/specs.js";
+import { buildSteps } from "./engine/steps.js";
 
 // Spec v1 §4. Desde D20 (2026-10-14) el catálogo solo muestra recetas del almanaque con fuente:
 // las 9 obligatorias de la casa quedan archivadas en data/recetas-propias.js (ARCHIVED).
@@ -448,6 +450,57 @@ export function runTests() {
       const unlocks = after.filter((e) => e.canMake && !before.has(e.recipeId)).map((e) => e.recipeId);
       eq(sug.find((x) => x.ingredientId === i.id)?.unlocks ?? [], unlocks, i.id);
     }
+  });
+
+  // ── Catálogo v2: specs por fuente, pasos e ingrediente
+  const allSpecs = RECIPES.flatMap((r) => [r, ...(r.specs ?? []).map((s) => applySpec(r, s.id))]);
+  test("Specs por fuente: la primera es la de siempre y elegir otra no toca la original", () => {
+    const multi = RECIPES.filter((r) => r.specs);
+    assert(multi.length >= 1 && multi.every((r) => r.specs[0].id === r.specId && r.specs.length > 1), "specs");
+    const r = recById["el-cardinale"];
+    const before = JSON.stringify(r);
+    const d = applySpec(r, "diffords");
+    eq([d.id, d.specId, d.glassId, d.ingredients.map((l) => l.amount)], ["el-cardinale", "diffords", "old-fashioned", [30, 30, 30]], "Difford's");
+    eq(JSON.stringify(r), before, "original intacta");
+    assert(applySpec(r, "no-existe") === r && applySpec(r, undefined) === r, "id desconocido");
+  });
+  test("Pasos: cada línea de cada spec aparece una vez y solo una", () => {
+    const bad = allSpecs.filter((r) => {
+      const used = buildSteps(r).flatMap((s) => s.lines).sort((a, b) => a - b);
+      return JSON.stringify(used) !== JSON.stringify(r.ingredients.map((_, i) => i));
+    }).map((r) => `${r.id}/${r.specId}`);
+    eq(bad, [], "líneas");
+  });
+  test("Pasos: orden de casos conocidos", () => {
+    const actions = (id) => buildSteps(recById[id]).map((s) => s.action);
+    eq(actions("negroni"), ["build", "integrate", "garnish"], "negroni");
+    eq(actions("sazerac"), ["chill", "rinse", "add", "stir", "strain", "garnish"], "sazerac");
+    eq(actions("penicillin"), ["chill", "muddle", "add", "shake", "strain", "float", "garnish"], "penicillin");
+    eq(actions("suffering-bastard").includes("strain"), false, "se vierte sin colar");
+    eq(actions("ramos-fizz").slice(0, 3), ["add", "shake", "dry-shake"], "ramos: el dry shake va al final");
+    eq(actions("porn-star-martini").at(-1), "side", "espumante aparte");
+  });
+  test("Un tipo específico sirve por el genérico, no al revés", () => {
+    const line = (id) => ({ id: "x", ingredients: [{ ingredientId: id, amount: 60, unit: "ml", role: "base" }] });
+    const only = (id) => ({ [id]: { status: "available" } });
+    const a = evaluateRecipe(line("rum"), only("rhum-agricole"), ingById);
+    eq([a.canMake, a.usesSubstitutes, a.substitutions[0].to], [true, true, "rhum-agricole"], "ron");
+    eq(evaluateRecipe(line("rum-demerara"), only("rum-jamaican"), ingById).canMake, false, "demerara");
+  });
+  test("Página de ingrediente: usos, siguiente compra y sustituciones", () => {
+    const c = ingredientReport("campari", RECIPES, inv0, ingById);
+    assert(c.uses.some((u) => u.recipe.id === "negroni" && u.evaluation.canMake), "negroni");
+    const t = ingredientReport("tequila", RECIPES, inv0, ingById);
+    const sug = shoppingSuggestions(RECIPES, inv0, ingById, ["tequila"])[0];
+    assert(sug.unlocks.every((id) => t.uses.some((u) => u.recipe.id === id && u.evaluation.canMake)), "tequila");
+    assert(t.buyNext.every((b) => b.ingredientId !== "tequila" && b.unlocks.length > 0), "siguiente compra");
+    assert(ingredientReport("rum", RECIPES, inv0, ingById).replacedBy.includes("rum-jamaican"), "sustitutos");
+    eq(ingredientReport("aquafaba", RECIPES, inv0, ingById).replaces, ["egg-white"], "reemplaza");
+  });
+  test("El historial guarda con qué spec se preparó", () => {
+    const r = applySpec(recById["el-cardinale"], "diffords");
+    const h = createHistoryEntry(r, evaluateRecipe(r, inv0, ingById), scaleRecipe(r, 1), {});
+    eq(h.specId, "diffords", "specId");
   });
 
   return results;

@@ -1,0 +1,106 @@
+{
+  "id": "morning-glory-fizz",
+  "name": "Morning Glory Fizz",
+  "family": "Fizz",
+  "source": "classic",
+  "validation": "verified",
+  "order": 102,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "fizz",
+    "citrus",
+    "herbal",
+    "sparkling"
+  ],
+  "difficulty": 3,
+  "origin": {
+    "text": "Aparece en dos recetarios de 1884, como trago restaurador de la mañana.",
+    "year": 1884
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1364/morning-glory-fizz"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/morning-glory-fizz/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "scotch",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "note": "Single malt de Speyside, del congelador."
+        },
+        {
+          "ingredientId": "absinthe",
+          "amount": 2.5,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 20,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 10,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 20,
+          "unit": "ml",
+          "role": "texture"
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true,
+        "dryShake": true
+      },
+      "glass": "Highball",
+      "glassId": "highball",
+      "garnish": "Rodaja de lima",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "Jarabe 2:1 de 15 ml convertido a 22,5 ml de jarabe 1:1. La fuente no da cantidad de soda; 60 ml como volumen nominal."
+    }
+  ]
+}

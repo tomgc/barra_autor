@@ -1,0 +1,98 @@
+{
+  "id": "georgia-mint-julep",
+  "name": "Georgia Mint Julep",
+  "family": "Julep",
+  "source": "classic",
+  "validation": "verified",
+  "parentId": "mint-julep",
+  "order": 119,
+  "collections": [
+    "whiskey",
+    "verano"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "fruity",
+    "herbal",
+    "sweet"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Julep del sur de Estados Unidos; su forma antigua usaba aguardiente de durazno."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/829/georgia-mint-julep"
+    },
+    {
+      "source": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mint_julep"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "mint",
+          "amount": 12,
+          "unit": "leaf",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "bourbon",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "peach-liqueur",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters"
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 15,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "crushed",
+        "chilledGlass": true
+      },
+      "glass": "Collins",
+      "glassId": "collins",
+      "garnish": "Ramillete de menta",
+      "garnishItems": [
+        {
+          "item": "mint",
+          "form": "sprig"
+        }
+      ],
+      "specNote": "Difford's pide 5 ml de jarabe 2:1; convertido a 7,5 ml de jarabe 1:1. La soda, 15 ml, es la que publica la fuente."
+    }
+  ]
+}

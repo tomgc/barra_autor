@@ -1,0 +1,58 @@
+{
+  "id": "french-connection",
+  "name": "French Connection",
+  "family": "Digestivo",
+  "source": "classic",
+  "validation": "verified",
+  "order": 99,
+  "collections": [],
+  "baseSpirit": "brandy",
+  "profile": [
+    "spirit-forward",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Toma el nombre de la película de 1971; aparece impreso en 1976.",
+    "year": 1976
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/french-connection/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2415/french-connection"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "cognac",
+          "amount": 35,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "amaretto",
+          "amount": 35,
+          "unit": "ml",
+          "role": "modifier"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Sin garnish",
+      "garnishItems": []
+    }
+  ]
+}

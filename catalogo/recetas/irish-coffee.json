@@ -1,0 +1,75 @@
+{
+  "id": "irish-coffee",
+  "name": "Irish Coffee",
+  "family": "Café",
+  "source": "classic",
+  "validation": "verified",
+  "order": 75,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "sweet"
+  ],
+  "difficulty": 3,
+  "origin": {
+    "text": "Creado por Joe Sheridan en Foynes, Irlanda, entre fines de 1944 y comienzos de 1945.",
+    "year": 1944
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/irish-coffee/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1021/irish-coffee"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "filter-coffee",
+          "amount": 120,
+          "unit": "ml",
+          "role": "mixer",
+          "note": "café negro caliente"
+        },
+        {
+          "ingredientId": "irish-whiskey",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "sugar",
+          "amount": 1,
+          "unit": "barspoon",
+          "role": "sweetener",
+          "note": "al menos una; la fuente dice teaspoon"
+        },
+        {
+          "ingredientId": "cream",
+          "amount": 50,
+          "unit": "ml",
+          "role": "texture",
+          "note": "fría y espesa, flotada sobre el dorso de una cuchara",
+          "stage": "float"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none"
+      },
+      "glass": "Copa Irish Coffee precalentada",
+      "glassId": "irish-coffee",
+      "garnish": "Sin garnish",
+      "garnishItems": [],
+      "specNote": "La IBA admite jarabe de azúcar en lugar de azúcar, sin indicar la cantidad."
+    }
+  ]
+}

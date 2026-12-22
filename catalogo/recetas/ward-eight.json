@@ -1,0 +1,92 @@
+{
+  "id": "ward-eight",
+  "name": "Ward Eight",
+  "family": "Sour",
+  "source": "classic",
+  "validation": "verified",
+  "parentId": "whiskey-sour",
+  "order": 176,
+  "collections": [
+    "sours",
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "sour",
+    "citrus",
+    "fruity"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Boston, atribuido a 1898 sin confirmar; impreso desde 1913.",
+    "year": 1913
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2062/ward-eight"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "rye",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "note": "Rye de 50 %"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "grenadine",
+          "amount": 5,
+          "unit": "ml",
+          "role": "sweetener"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupe",
+      "glassId": "coupe",
+      "garnish": "Cuarto de rodaja de naranja y cereza marrasquino",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "quarter-wheel"
+        },
+        {
+          "item": "cherry"
+        }
+      ],
+      "specNote": "Difford's pide 7,5 ml de jarabe 2:1; se convierte a 10 ml de 1:1 (11,25 redondeado hacia abajo, como el Old Fashioned)."
+    }
+  ]
+}

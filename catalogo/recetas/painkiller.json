@@ -1,0 +1,84 @@
+{
+  "id": "painkiller",
+  "name": "Painkiller",
+  "family": "Tiki",
+  "source": "classic",
+  "validation": "verified",
+  "parentId": "pina-colada",
+  "order": 186,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "fruity",
+    "sweet",
+    "spiced"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Soggy Dollar Bar, Jost Van Dyke, Islas Vírgenes Británicas, años setenta."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1454/painkiller"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/painkiller/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "navy-rum",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "pineapple",
+          "amount": 90,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "coconut-cream",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Taza tiki o Collins",
+      "glassId": "tiki",
+      "garnish": "Nuez moscada rallada y cuña de piña",
+      "garnishItems": [
+        {
+          "item": "nutmeg",
+          "form": "grated"
+        },
+        {
+          "item": "pineapple",
+          "form": "wedge"
+        }
+      ],
+      "specNote": "Se omiten las gotas opcionales de amargo de marca propia de Difford's."
+    }
+  ]
+}

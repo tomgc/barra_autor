@@ -1,0 +1,74 @@
+{
+  "id": "kentucky-mule",
+  "name": "Kentucky Mule",
+  "family": "Mule",
+  "source": "riff",
+  "validation": "verified",
+  "parentId": "moscow-mule",
+  "order": 194,
+  "collections": [
+    "highballs",
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "highball",
+    "spiced",
+    "citrus",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "vinepair",
+      "url": "https://vinepair.com/cocktail-recipe/kentucky-mule-recipe/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/13404/bourbon-mule",
+      "label": "Difford's Guide (Bourbon Mule)"
+    }
+  ],
+  "specs": [
+    {
+      "id": "vinepair",
+      "source": "vinepair",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "bourbon",
+          "amount": 2,
+          "unit": "oz",
+          "role": "base"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 0.5,
+          "unit": "oz",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "ginger-beer",
+          "amount": 3,
+          "unit": "oz",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Taza Mule",
+      "glassId": "mule",
+      "garnish": "Rueda de lima",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "Fuente secundaria (VinePair): ginger beer de 3 a 4 oz; 3 oz como volumen nominal. Difford's publica la misma idea como Bourbon Mule."
+    }
+  ]
+}

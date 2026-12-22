@@ -1,0 +1,62 @@
+{
+  "id": "gin-tonic",
+  "name": "Gin Tonic",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 26,
+  "collections": [
+    "highballs",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "highball",
+    "bitter",
+    "sparkling",
+    "dry"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/835/gin-and-tonic"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "tonic",
+          "amount": 120,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Collins",
+      "glassId": "collins",
+      "garnish": "Gajo de lima",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wedge"
+        }
+      ],
+      "specNote": "Difford's vierte gin y tónica en el vaso frío y luego completa con hielo."
+    }
+  ]
+}

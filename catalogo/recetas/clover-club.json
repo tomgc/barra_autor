@@ -1,0 +1,81 @@
+{
+  "id": "clover-club",
+  "name": "Clover Club",
+  "family": "Sour",
+  "source": "classic",
+  "validation": "verified",
+  "order": 164,
+  "collections": [
+    "sours",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "sour",
+    "fruity",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Ligado al Clover Club de Filadelfia; primera referencia impresa en 1901.",
+    "year": 1901
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/clover-club/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2344/clover-club"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "raspberry-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 1,
+          "unit": "dash",
+          "role": "texture",
+          "note": "Unas gotas de clara, según IBA"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa cóctel",
+      "glassId": "coctel",
+      "garnish": "Frambuesas frescas",
+      "garnishItems": [
+        {
+          "item": "raspberry"
+        }
+      ],
+      "batch": "sour"
+    }
+  ]
+}

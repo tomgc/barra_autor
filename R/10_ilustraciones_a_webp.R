@@ -24,14 +24,10 @@ calidad <- 90
 dir_svg <- here("assets", "cocktails", "src")
 dir_out <- here("assets", "cocktails")
 
-# ids del catálogo: líneas "id: "..., name: ..." de data/recipes.js (una por receta)
-ids_catalogo <- here("data", "recipes.js") |>
-  readLines(encoding = "UTF-8") |>
-  (\(x) regmatches(x, regexec('^\\s*id: "([a-z0-9-]+)", name:', x)))() |>
-  lapply(\(m) if (length(m) == 2) m[2] else NA_character_) |>
-  unlist() |>
-  na.omit() |>
-  as.character()
+# ids del catálogo: un archivo por receta en catalogo/recetas/
+ids_catalogo <- here("catalogo", "recetas") |>
+  list.files(pattern = "\\.json$") |>
+  tools::file_path_sans_ext()
 
 stopifnot(length(ids_catalogo) > 0, !anyDuplicated(ids_catalogo))
 
@@ -56,11 +52,14 @@ for (id in ids_a_convertir) {
 }
 message("Convertidas ", length(ids_a_convertir), " ilustraciones (", paste(tamanos, collapse = " y "), " px).")
 
-# hoja de contacto 6 x 6 con los WebP de 256 px, en el orden del catálogo
+# hoja de contacto 6 x 6 con los WebP de 256 px, en orden alfabético por id
 n_col <- 6
+papel <- "#F3EBDD"           # fondo de las ilustraciones: rellena los huecos de la última fila
 ids_hoja <- ids_catalogo[file.exists(nombre_salida(ids_catalogo, 256))]
 if (length(ids_hoja) > 0) {
   mosaicos <- lapply(ids_hoja, \(id) image_read(nombre_salida(id, 256)))
+  huecos <- (n_col - length(mosaicos) %% n_col) %% n_col
+  mosaicos <- c(mosaicos, rep(list(image_blank(256, 256, color = papel)), huecos))
   filas <- split(mosaicos, ceiling(seq_along(mosaicos) / n_col)) |>
     lapply(\(fila) do.call(c, fila) |> image_append())
   do.call(c, filas) |>

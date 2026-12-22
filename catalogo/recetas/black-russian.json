@@ -1,0 +1,55 @@
+{
+  "id": "black-russian",
+  "name": "Black Russian",
+  "family": "Old Fashioned",
+  "source": "classic",
+  "validation": "verified",
+  "order": 55,
+  "collections": [
+    "low-abv"
+  ],
+  "baseSpirit": "vodka",
+  "profile": [
+    "spirit-forward",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Gustave Tops, Hotel Metropole, Bruselas, 1949.",
+    "year": 1949
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/black-russian/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "coffee-liqueur",
+          "amount": 20,
+          "unit": "ml",
+          "role": "modifier"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Sin garnish",
+      "garnishItems": []
+    }
+  ]
+}

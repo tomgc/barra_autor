@@ -1,0 +1,63 @@
+{
+  "id": "milano-torino",
+  "name": "Milano-Torino",
+  "family": "Negroni",
+  "source": "classic",
+  "validation": "verified",
+  "order": 33,
+  "collections": [
+    "negroni-variations",
+    "low-abv"
+  ],
+  "baseSpirit": "bitter",
+  "profile": [
+    "low-abv",
+    "bitter",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Caffè Campari, Milán, años 1860.",
+    "year": 1860
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3495/milano-torino-mi-to"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "campari",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "large-cube"
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Rodaja de naranja",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "Antecesor del Americano y del Negroni."
+    }
+  ]
+}

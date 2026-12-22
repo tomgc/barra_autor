@@ -1,0 +1,222 @@
+{
+  "collections": [
+    {
+      "id": "martini-specs",
+      "name": "Martini Specs"
+    },
+    {
+      "id": "negroni-variations",
+      "name": "Variaciones de Negroni"
+    },
+    {
+      "id": "sours",
+      "name": "Sours & Emulsionados"
+    },
+    {
+      "id": "low-abv",
+      "name": "Low ABV & Spritz"
+    },
+    {
+      "id": "highballs",
+      "name": "Highballs & Mules"
+    },
+    {
+      "id": "whiskey",
+      "name": "Whiskey"
+    },
+    {
+      "id": "gin",
+      "name": "Gin"
+    },
+    {
+      "id": "pisco",
+      "name": "Pisco"
+    },
+    {
+      "id": "verano",
+      "name": "Verano & Bubbles"
+    }
+  ],
+  "profileTags": {
+    "structure": [
+      {
+        "id": "spirit-forward",
+        "name": "Spirit Forward"
+      },
+      {
+        "id": "sour",
+        "name": "Sour"
+      },
+      {
+        "id": "highball",
+        "name": "Highball"
+      },
+      {
+        "id": "fizz",
+        "name": "Fizz"
+      },
+      {
+        "id": "low-abv",
+        "name": "Low ABV"
+      }
+    ],
+    "flavor": [
+      {
+        "id": "ultra-dry",
+        "name": "Ultra Seco"
+      },
+      {
+        "id": "dry",
+        "name": "Seco"
+      },
+      {
+        "id": "bitter",
+        "name": "Amargo"
+      },
+      {
+        "id": "herbal",
+        "name": "Herbal"
+      },
+      {
+        "id": "citrus",
+        "name": "Cítrico"
+      },
+      {
+        "id": "sweet",
+        "name": "Dulce"
+      },
+      {
+        "id": "fruity",
+        "name": "Frutal"
+      },
+      {
+        "id": "spiced",
+        "name": "Especiado"
+      },
+      {
+        "id": "sparkling",
+        "name": "Efervescente"
+      }
+    ]
+  },
+  "ingredientCategories": [
+    {
+      "id": "spirit",
+      "name": "Destilados"
+    },
+    {
+      "id": "modifier",
+      "name": "Modificadores"
+    },
+    {
+      "id": "bitters",
+      "name": "Bitters"
+    },
+    {
+      "id": "mixer",
+      "name": "Mixers"
+    },
+    {
+      "id": "sweetener",
+      "name": "Endulzantes"
+    },
+    {
+      "id": "fresh",
+      "name": "Frescos"
+    },
+    {
+      "id": "other",
+      "name": "Otros"
+    }
+  ],
+  "sources": [
+    "classic",
+    "riff",
+    "author"
+  ],
+  "methods": [
+    "stir",
+    "shake",
+    "build",
+    "blend"
+  ],
+  "iceServes": [
+    "none",
+    "cubes",
+    "large-cube",
+    "crushed"
+  ],
+  "units": [
+    "ml",
+    "oz",
+    "dash",
+    "barspoon",
+    "cube",
+    "unit",
+    "leaf",
+    "sprig",
+    "drop",
+    "pinch"
+  ],
+  "roles": [
+    "base",
+    "modifier",
+    "sweetener",
+    "acid",
+    "bitters",
+    "mixer",
+    "texture"
+  ],
+  "stages": [
+    "muddle",
+    "rinse",
+    "float",
+    "side"
+  ],
+  "garnishForms": [
+    "peel",
+    "half-wheel",
+    "quarter-wheel",
+    "wheel",
+    "wedge",
+    "rim",
+    "sprig",
+    "leaf",
+    "grated",
+    "half",
+    "skewer"
+  ],
+  "garnishItems": [
+    "lemon",
+    "lime",
+    "orange",
+    "grapefruit",
+    "pineapple",
+    "mint",
+    "cherry",
+    "olive",
+    "cocktail-onion",
+    "nutmeg",
+    "coffee-beans",
+    "raspberry",
+    "blackberry",
+    "passion-fruit",
+    "salt",
+    "sugar",
+    "almonds",
+    "celery",
+    "red-chili",
+    "cilantro",
+    "candied-ginger",
+    "grapes",
+    "orchid",
+    "berries",
+    "angostura",
+    "black-pepper",
+    "straw",
+    "flag",
+    "ice-cone",
+    "fruit",
+    "umbrella"
+  ]
+}

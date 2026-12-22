@@ -11,6 +11,17 @@ export function isAvailable(inventory, ingredientId) {
   return status === "available" || status === "low";
 }
 
+/** Índice { id: [ingredientes que son un tipo de ese] } (kindOf). Se calcula una vez por catálogo. */
+const kindsCache = new WeakMap();
+export function kindsOf(ingredientsById) {
+  if (!kindsCache.has(ingredientsById)) {
+    const kinds = {};
+    for (const i of Object.values(ingredientsById)) if (i.kindOf) (kinds[i.kindOf] ??= []).push(i.id);
+    kindsCache.set(ingredientsById, kinds);
+  }
+  return kindsCache.get(ingredientsById);
+}
+
 /** Resuelve un ingrediente de receta contra el inventario. */
 export function resolveIngredient(line, inventory, ingredientsById) {
   const id = line.ingredientId;
@@ -21,6 +32,11 @@ export function resolveIngredient(line, inventory, ingredientsById) {
   const alt = (line.alternatives ?? []).find((a) => isAvailable(inventory, a.ingredientId));
   if (alt) {
     return { ...line, match: MATCH.SUBSTITUTE, usedId: alt.ingredientId, alternative: alt, substituteNote: alt.note ?? "", low: inventory[alt.ingredientId].status === "low" };
+  }
+  // Un tipo más específico sirve cuando la receta pide el genérico (ron jamaicano por ron), no al revés.
+  const kind = (kindsOf(ingredientsById)[id] ?? []).find((k) => isAvailable(inventory, k));
+  if (kind) {
+    return { ...line, match: MATCH.SUBSTITUTE, usedId: kind, substituteNote: `Es un tipo de ${ingredientsById[id].name}`, low: inventory[kind].status === "low" };
   }
   const subs = ingredientsById[id]?.substitutes ?? [];
   const sub = subs.find((s) => isAvailable(inventory, s.id));

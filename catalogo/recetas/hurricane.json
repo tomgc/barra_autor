@@ -1,0 +1,112 @@
+{
+  "id": "hurricane",
+  "name": "Hurricane",
+  "family": "Tiki",
+  "source": "classic",
+  "validation": "verified",
+  "order": 180,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "fruity",
+    "sweet",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Se cree nacido en The Hurricane Bar de Nueva York; famoso en Pat O'Brien's, Nueva Orleans.",
+    "year": 1939
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/993/hurricane"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/hurricane/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "rum",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "note": "Ron cubano añejo 3 años"
+        },
+        {
+          "ingredientId": "navy-rum",
+          "amount": 25,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "pineapple",
+          "amount": 25,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "lime-cordial",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "passion-fruit-syrup",
+          "amount": 5,
+          "unit": "ml",
+          "role": "sweetener"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "crushed",
+        "chilledGlass": true
+      },
+      "glass": "Copa Hurricane",
+      "glassId": "hurricane",
+      "garnish": "Cuña de piña y cereza marrasquino",
+      "garnishItems": [
+        {
+          "item": "pineapple",
+          "form": "wedge"
+        },
+        {
+          "item": "cherry"
+        }
+      ],
+      "specNote": "Difford's pide 7,5 ml de jarabe 2:1, convertido a 10 ml de jarabe 1:1 (11,25 redondeado hacia abajo)."
+    }
+  ]
+}

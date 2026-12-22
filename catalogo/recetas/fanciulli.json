@@ -1,0 +1,85 @@
+{
+  "id": "fanciulli",
+  "name": "Fanciulli",
+  "family": "Manhattan",
+  "source": "classic",
+  "validation": "verified",
+  "parentId": "manhattan",
+  "order": 124,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "spirit-forward",
+    "bitter",
+    "herbal"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Albert Stevens Crockett lo recoge en 1931 entre las bebidas del antiguo bar del Waldorf, en Nueva York.",
+    "year": 1931
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/25114/fanciulli"
+    },
+    {
+      "source": "kindred-cocktails",
+      "url": "https://kindredcocktails.com/cocktail/fanciulli-manhattan"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "rye",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "base",
+          "note": "La fuente pide rye de 50 % vol."
+        },
+        {
+          "ingredientId": "bourbon",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "fernet",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Nick & Nora",
+      "glassId": "nick-and-nora",
+      "garnish": "Piel de naranja exprimida y descartada; cereza marrasquino",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        },
+        {
+          "item": "cherry"
+        }
+      ],
+      "specNote": "Difford's añade 3 gotas de solución salina o una pizca de sal; aquí no se incluye. Difford's pide copa Nick & Nora helada y a la vez colar sobre hielo; se sirve sin hielo."
+    }
+  ]
+}

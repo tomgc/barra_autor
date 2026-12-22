@@ -1,0 +1,61 @@
+{
+  "id": "garibaldi",
+  "name": "Garibaldi",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 30,
+  "collections": [
+    "low-abv",
+    "highballs",
+    "negroni-variations"
+  ],
+  "baseSpirit": "bitter",
+  "profile": [
+    "highball",
+    "low-abv",
+    "bitter",
+    "citrus",
+    "fruity"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/garibaldi/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "campari",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 120,
+          "unit": "ml",
+          "role": "acid"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Highball",
+      "glassId": "highball",
+      "garnish": "Gajo de naranja",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "wedge"
+        }
+      ]
+    }
+  ]
+}

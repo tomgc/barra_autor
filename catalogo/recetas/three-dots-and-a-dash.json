@@ -1,0 +1,107 @@
+{
+  "id": "three-dots-and-a-dash",
+  "name": "Three Dots and a Dash",
+  "family": "Tiki",
+  "source": "classic",
+  "validation": "verified",
+  "order": 189,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "spiced",
+    "citrus",
+    "fruity"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Don the Beachcomber, años cuarenta."
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/three-dots-and-a-dash/"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/three-dots-and-a-dash/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "rhum-agricole",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "note": "Ron agrícola de Martinica"
+        },
+        {
+          "ingredientId": "rum",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base",
+          "note": "Ron añejo de mezcla"
+        },
+        {
+          "ingredientId": "falernum",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "allspice-dram",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "honey-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters"
+        }
+      ],
+      "method": "blend",
+      "ice": {
+        "serve": "crushed"
+      },
+      "glass": "Copa con pie (copo)",
+      "glassId": "goblet",
+      "garnish": "Tres cerezas y un trozo rectangular de piña",
+      "garnishItems": [
+        {
+          "item": "cherry"
+        },
+        {
+          "item": "pineapple",
+          "form": "wedge"
+        }
+      ],
+      "specNote": "Licuado rápido con 12 oz de hielo picado; se completa el vaso con más hielo picado. La IBA no indica la proporción del jarabe de miel."
+    }
+  ]
+}

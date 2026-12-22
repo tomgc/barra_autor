@@ -1,0 +1,84 @@
+{
+  "id": "airmail",
+  "name": "Airmail",
+  "family": "Champagne Cocktail",
+  "source": "classic",
+  "validation": "verified",
+  "order": 77,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "sparkling",
+    "citrus",
+    "sour"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Primera referencia en un folleto de Bacardi de los años treinta; luego en el manual de Esquire de 1949."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/27/airmail"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/airmail/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "rum",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "note": "ron dorado ligero, de 1 a 3 años"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "honey-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 50,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Highball",
+      "glassId": "highball",
+      "garnish": "Twist de lima o punta de ramita de menta",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "peel"
+        },
+        {
+          "item": "mint",
+          "or": true,
+          "form": "sprig"
+        }
+      ]
+    }
+  ]
+}

@@ -16,7 +16,7 @@ export const KEYS = {
   schemaVersion: "mba_schema_version"
 };
 
-export const DEFAULT_PREFERENCES = { unit: "ml", servings: 1, availabilityFilter: "all", profileFilter: [] };
+export const DEFAULT_PREFERENCES = { unit: "ml", servings: 1, availabilityFilter: "all", profileFilter: [], barView: "list" };
 
 /** Estado vacío y válido. */
 export function emptyState() {

@@ -1,0 +1,95 @@
+{
+  "id": "champagne-cocktail",
+  "name": "Champagne Cocktail",
+  "family": "Champagne Cocktail",
+  "source": "classic",
+  "validation": "verified",
+  "order": 78,
+  "collections": [],
+  "baseSpirit": "wine",
+  "profile": [
+    "sparkling",
+    "dry"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Primera mención escrita en 1855; la versión con coñac se fija en el siglo XX.",
+    "year": 1855
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/champagne-cocktail/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/393/champagne-cocktail"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "sugar",
+          "amount": 1,
+          "unit": "cube",
+          "role": "sweetener",
+          "alternatives": [
+            {
+              "ingredientId": "simple-syrup",
+              "amount": 10,
+              "unit": "ml"
+            }
+          ]
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "note": "sobre el terrón"
+        },
+        {
+          "ingredientId": "cognac",
+          "amount": 10,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 1,
+          "unit": "dash",
+          "role": "modifier",
+          "optional": true,
+          "note": "unas gotas; la fuente pide curaçao de naranja (Grand Marnier)"
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 90,
+          "unit": "ml",
+          "role": "base",
+          "note": "champaña bien fría, vertida despacio"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none"
+      },
+      "glass": "Copa de champaña grande",
+      "glassId": "copa-champana",
+      "garnish": "Piel de naranja y cereza marrasquino",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        },
+        {
+          "item": "cherry"
+        }
+      ]
+    }
+  ]
+}

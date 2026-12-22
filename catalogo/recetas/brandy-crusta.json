@@ -1,0 +1,101 @@
+{
+  "id": "brandy-crusta",
+  "name": "Brandy Crusta",
+  "family": "Daisy",
+  "source": "classic",
+  "validation": "verified",
+  "order": 88,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "brandy",
+  "profile": [
+    "sour",
+    "citrus",
+    "spiced"
+  ],
+  "difficulty": 3,
+  "origin": {
+    "text": "Joseph Santini, Nueva Orleans, década de 1850; impresa por Jerry Thomas en 1862.",
+    "year": 1862
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/brandy-crusta/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/310/brandy-crusta"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "cognac",
+          "amount": 52.5,
+          "unit": "ml",
+          "role": "base",
+          "note": "IBA pide brandy"
+        },
+        {
+          "ingredientId": "maraschino",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 1,
+          "unit": "barspoon",
+          "role": "modifier",
+          "note": "IBA pide curaçao"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 1,
+          "unit": "barspoon",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none"
+      },
+      "glass": "Copa cóctel delgada",
+      "glassId": "coctel",
+      "garnish": "Borde de azúcar blanca y piel de naranja o limón enroscada dentro de la copa",
+      "garnishItems": [
+        {
+          "item": "sugar",
+          "form": "rim"
+        },
+        {
+          "item": "orange",
+          "form": "peel"
+        },
+        {
+          "item": "lemon",
+          "or": true,
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": "fog-cutter",
+  "name": "Fog Cutter",
+  "family": "Tiki",
+  "source": "classic",
+  "validation": "verified",
+  "order": 179,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "spirit-forward",
+    "fruity",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Trader Vic; publicado en su libro de 1946, sin pisco en esa versión.",
+    "year": 1946
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/778/fog-cutter-1"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/fog-cutter/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "rum",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "note": "Ron blanco filtrado"
+        },
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "cognac",
+          "amount": 12.5,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "pisco",
+          "amount": 10,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 45,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "orgeat",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "note": "Difford's usa orgeat 2:1"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "oloroso-sherry",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "note": "Flotado al final",
+          "stage": "float"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "crushed",
+        "chilledGlass": true
+      },
+      "glass": "Collins",
+      "glassId": "collins",
+      "garnish": "Ramillete de menta",
+      "garnishItems": [
+        {
+          "item": "mint",
+          "form": "sprig"
+        }
+      ],
+      "specNote": "Se baten los siete primeros, se cuela sobre hielo picado y se flota el jerez."
+    }
+  ]
+}

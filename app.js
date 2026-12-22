@@ -10,10 +10,12 @@ import { formatAmount } from "./js/units.js";
 import { evaluateAll, evaluateRecipe, filterByAvailability, initialInventory, MATCH, applyAlternatives } from "./js/engine/matching.js";
 import { compareSpecs, defaultComparison, FACT_LABELS } from "./js/engine/compare.js";
 import { estimateAbv, estimateCost, dilutionLevel, DILUTION_SOURCE } from "./js/engine/estimates.js";
-import { similarRecipes, whatToDrink, shoppingSuggestions, daySeed } from "./js/engine/discovery.js";
+import { similarRecipes, whatToDrink, shoppingSuggestions, ingredientReport, daySeed } from "./js/engine/discovery.js";
 import { newDraft, duplicateDraft, validateDraft, draftToRecipe, suggestVariantName, UNITS, ROLES, METHODS, ICE_SERVES } from "./js/lab.js";
 import { scaleRecipe, SERVING_OPTIONS } from "./js/engine/scaling.js";
 import { searchRecipes, filterByProfile } from "./js/engine/search.js";
+import { applySpec } from "./js/engine/specs.js";
+import { buildSteps } from "./js/engine/steps.js";
 import { emptyState, loadState, saveState, resetState } from "./js/storage.js";
 import { exportBackup, backupFileName, validateBackup, applyImport } from "./js/backup.js";
 import { createHistoryEntry, historyForRecipe, recentHistory, sessionRatingAverage } from "./js/history.js";
@@ -69,6 +71,17 @@ function adjusted(recipe, evaluation) {
   return adjustRecipe(applyAlternatives(recipe, evaluation), ingredientsById(), adjustmentsFor(recipe.id));
 }
 
+// Specs publicadas de la misma receta (N2). La elegida se recuerda y manda en toda la app.
+function specPicker(recipe) {
+  if (!(recipe.specs?.length > 1)) return "";
+  return `<div class="spec-picker">
+      <span class="muted small" id="spec-label">Spec según</span>
+      <div class="segmented" role="group" aria-labelledby="spec-label">
+        ${recipe.specs.map((s) => `<button data-action="spec" data-id="${esc(recipe.id)}" data-value="${esc(s.id)}" aria-pressed="${s.id === recipe.specId}">${esc(s.label)}</button>`).join("")}
+      </div>
+    </div>`;
+}
+
 function adjustControls(recipe, result) {
   const a = result.adjustments;
   const seg = (levels, kind, current, label) => `
@@ -87,7 +100,7 @@ function adjustControls(recipe, result) {
 
 // Estado efímero del Modo Barra (no se persiste): receta, checklist y sesión en curso.
 function barSession(recipeId) {
-  if (app.ui.bar?.recipeId !== recipeId) app.ui.bar = { recipeId, checked: [], rating: 0, notes: "" };
+  if (app.ui.bar?.recipeId !== recipeId) app.ui.bar = { recipeId, checked: [], step: 0, rating: 0, notes: "" };
   return app.ui.bar;
 }
 
@@ -138,15 +151,15 @@ function defaults() {
 }
 
 // Catálogo más lo que creó el usuario, con sus índices. Se rearma solo si cambian las listas del usuario
-// (otra lista u otro largo): rearmarlo por cada nombre de ingrediente frenaba la app con catálogos grandes.
+// (otra lista u otro largo) o al elegir otra spec: rearmarlo por cada nombre de ingrediente frenaba la app con catálogos grandes.
 // Las listas son de solo lectura: quien quiera ordenarlas, que las copie.
 let indexCache = null;
 function catalogIndex() {
-  const { customIngredients = [], recipes = [] } = app.state;
-  const key = [customIngredients, customIngredients.length, recipes, recipes.length];
+  const { customIngredients = [], recipes = [], userState } = app.state;
+  const key = [customIngredients, customIngredients.length, recipes, recipes.length, userState];
   if (!indexCache || key.some((v, i) => v !== indexCache.key[i])) {
     const allIng = [...INGREDIENTS, ...customIngredients];
-    const allRec = [...RECIPES, ...recipes];
+    const allRec = [...RECIPES.map((r) => applySpec(r, userState[r.id]?.specId)), ...recipes];
     indexCache = { key, ingredients: allIng, ingredientsById: indexById(allIng), recipes: allRec, recipesById: indexById(allRec) };
   }
   return indexCache;
@@ -368,13 +381,13 @@ function viewRecipe(id) {
     ].filter(Boolean);
     return `<li${l.originalAmount != null ? ' class="changed"' : ""}>
       <span class="amt">${l.scaled.approx ? "≈ " : ""}${esc(formatAmount(l.scaled))}</span>
-      <span>${esc(ingredientName(l.ingredientId))}</span>
+      <a class="plain" href="#/ingrediente/${esc(l.ingredientId)}">${esc(ingredientName(l.ingredientId))}</a>
       ${statusIcon(m)}
       ${notes.length ? `<span class="note">${esc(notes.join(" · "))}</span>` : ""}
     </li>`;
   }).join("");
   const ice = recipe.ice ?? {};
-  const iceText = [ICE_LABELS[ice.serve] ?? ice.serve, ice.chilledGlass ? "copa helada" : "", ice.dryShake ? "dry shake previo" : ""].filter(Boolean).join(", ");
+  const iceText = [ICE_LABELS[ice.serve] ?? ice.serve, ice.chilledGlass ? "copa helada" : "", ice.dryShake ? (ice.dryShakeLast ? "dry shake al final" : "dry shake previo") : ""].filter(Boolean).join(", ");
   const parent = recipe.parentId ? recipesById()[recipe.parentId] : null;
 
   return `
@@ -395,6 +408,7 @@ function viewRecipe(id) {
     <p class="small">${availabilityText(ev)}</p>
 
     <h3>Ingredientes</h3>
+    ${specPicker(recipe)}
     <div class="toolbar-row" style="margin-bottom:8px">
       <div class="segmented" role="group" aria-label="Unidad">
         ${["ml", "oz"].map((un) => `<button data-action="unit" data-value="${un}" aria-pressed="${prefs.unit === un}">${un}</button>`).join("")}
@@ -490,18 +504,19 @@ function viewBar(id) {
   const scaled = scaleRecipe(adj.recipe, prefs.servings, prefs.unit);
   const isAdjusted = adj.changes.length > 0;
   const ice = recipe.ice ?? {};
-  const iceText = [ICE_LABELS[ice.serve] ?? ice.serve, ice.chilledGlass ? "copa helada" : "", ice.dryShake ? "dry shake previo" : ""].filter(Boolean).join(", ");
-  const rows = scaled.lines.map((l, i) => {
+  const iceText = [ICE_LABELS[ice.serve] ?? ice.serve, ice.chilledGlass ? "copa helada" : "", ice.dryShake ? (ice.dryShakeLast ? "dry shake al final" : "dry shake previo") : ""].filter(Boolean).join(", ");
+  const lineView = (i) => {
+    const l = scaled.lines[i];
     const m = ev.lines[i];
-    const done = session.checked.includes(i);
     const name = l.replacedFrom
       ? `${ingredientName(l.ingredientId)} (por ${ingredientName(l.replacedFrom.ingredientId)})`
       : m.match === MATCH.SUBSTITUTE ? `${ingredientName(m.usedId)} (por ${ingredientName(l.ingredientId)})` : ingredientName(l.ingredientId);
-    return `<li><button class="bar-step" data-action="bar-check" data-value="${i}" aria-pressed="${done}">
-      <span class="amt">${esc(formatAmount(l.scaled))}</span>
-      <span class="name">${esc(name)}${m.match === MATCH.MISSING ? ` <span class="st-miss">(no hay)</span>` : ""}${l.top ? ` <span class="muted">· completar</span>` : ""}</span>
-    </button></li>`;
-  }).join("");
+    return `<span class="amt">${esc(formatAmount(l.scaled))}</span>
+      <span class="name">${esc(name)}${m.match === MATCH.MISSING ? ` <span class="st-miss">(no hay)</span>` : ""}${l.top ? ` <span class="muted">· completar</span>` : ""}${l.optional ? ` <span class="muted">(opcional)</span>` : ""}</span>`;
+  };
+  const rows = scaled.lines.map((_, i) => `<li><button class="bar-step" data-action="bar-check" data-value="${i}" aria-pressed="${session.checked.includes(i)}">
+      ${lineView(i)}
+    </button></li>`).join("");
   const snap = timer.snapshot();
   return `
     <div class="bar-top">
@@ -516,7 +531,10 @@ function viewBar(id) {
     </div>
     <h2 class="bar-title">${esc(recipe.name)}</h2>
     ${isAdjusted ? `<p class="st-low small">Spec ajustado: ${esc([adj.effect.intensity ? INTENSITY_LEVELS.find((x) => x.id === adj.adjustments.intensity).label : "", adj.effect.balance ? BALANCE_LEVELS.find((x) => x.id === adj.adjustments.balance).label : ""].filter(Boolean).join(" · "))}</p>` : ""}
-    <ul class="bar-steps">${rows}</ul>
+    <div class="segmented adj" role="group" aria-label="Vista del Modo Barra" style="grid-template-columns:1fr 1fr;margin-bottom:12px">
+      ${[["list", "Lista"], ["guided", "Paso a paso"]].map(([v, label]) => `<button data-action="bar-view" data-value="${v}" aria-pressed="${prefs.barView === v}">${label}</button>`).join("")}
+    </div>
+    ${prefs.barView === "guided" ? guidedSteps(recipe, session, lineView) : `<ul class="bar-steps">${rows}</ul>`}
     ${scaled.preparation.text ? `<p class="banner">${esc(scaled.preparation.text)}</p>` : ""}
     <dl class="bar-facts">
       <div><dt>Método</dt><dd>${esc(METHOD_LABELS[recipe.method] ?? recipe.method)}</dd></div>
@@ -551,6 +569,62 @@ function viewBar(id) {
   `;
 }
 
+// Modo Barra guiado (N1): un paso por pantalla, para leer de lejos y avanzar con un toque.
+function guidedSteps(recipe, session, lineView) {
+  const steps = buildSteps(recipe);
+  const n = Math.min(session.step, steps.length - 1);
+  const s = steps[n];
+  const last = n === steps.length - 1;
+  return `
+    <section class="card guided" aria-live="polite">
+      <p class="muted small">Paso ${n + 1} de ${steps.length}</p>
+      <h3>${esc(s.title)}</h3>
+      ${s.text ? `<p class="guided-text">${esc(s.text)}</p>` : ""}
+      ${s.lines.length ? `<ul class="guided-lines">${s.lines.map((i) => `<li>${lineView(i)}</li>`).join("")}</ul>` : ""}
+    </section>
+    <div class="btn-row guided-nav">
+      <button class="btn" data-action="bar-prev"${n === 0 ? " disabled" : ""}>Atrás</button>
+      <button class="btn primary" data-action="bar-next"${last ? " disabled" : ""}>${last ? "Listo, salud" : "Siguiente"}</button>
+    </div>
+    ${recipe.specNote ? `<p class="muted small">Nota de la spec: ${esc(recipe.specNote)}</p>` : ""}`;
+}
+
+// ¿Qué hago con esta botella? (N3)
+function viewIngredient(id) {
+  const ing = ingredientsById()[id];
+  if (!ing) return `<p class="empty">No existe el ingrediente “${esc(id)}”. <a href="#/inventario">Volver a Mi barra</a></p>`;
+  const status = app.state.inventory[id]?.status ?? "out";
+  const { uses, buyNext, replacedBy, replaces } = ingredientReport(id, allRecipes(), app.state.inventory, ingredientsById());
+  const ready = uses.filter((u) => u.evaluation.canMake);
+  const rest = uses.filter((u) => !u.evaluation.canMake);
+  const links = (ids) => ids.map((x) => `<a href="#/ingrediente/${esc(x)}">${esc(ingredientName(x))}</a>`).join(", ");
+  const cards = (list) => `<div class="recipe-grid">${list.map((u) => recipeCard(u.recipe, u.evaluation)).join("")}</div>`;
+  const cond = status === "out" ? "Si lo tuvieras, podrías preparar" : "Puedes preparar";
+  return `
+    ${storageBanner()}
+    <p><a href="#/inventario">← Mi barra</a></p>
+    <h2>${esc(ing.name)}</h2>
+    ${ing.brands?.length ? `<p class="muted small">Ej.: ${esc(ing.brands.join(", "))}</p>` : ""}
+    <div class="segmented" role="group" aria-label="Estado de ${esc(ing.name)}">
+      ${INV_STATUSES.map((s) => `<button data-action="inv" data-id="${esc(id)}" data-status="${s.id}" aria-pressed="${status === s.id}">${s.label}</button>`).join("")}
+    </div>
+    ${uses.length ? `
+    <h3>${cond} (${ready.length})</h3>
+    ${ready.length ? cards(ready) : `<p class="muted">Todavía nada: a todas las recetas que lo usan les falta algo más.</p>`}
+    ${buyNext.length ? `
+    <h3>Para aprovecharlo más</h3>
+    <ul class="card plain-list">${buyNext.slice(0, 5).map((b) => `<li><a href="#/ingrediente/${esc(b.ingredientId)}">${esc(ingredientName(b.ingredientId))}</a> <span class="muted small">suma ${b.unlocks.length}: ${esc(b.unlocks.map((r) => recipesById()[r]?.name ?? r).join(", "))}</span></li>`).join("")}</ul>` : ""}
+    ${rest.length ? `<h3>Otras recetas que lo usan (${rest.length})</h3>${cards(rest)}` : ""}`
+    : `<p class="muted">Ninguna receta del almanaque lo usa todavía.</p>`}
+    ${replacedBy.length || replaces.length ? `
+    <h3>Sustituciones</h3>
+    <div class="card small">
+      ${replacedBy.length ? `<p>Si no hay, sirve: ${links(replacedBy)}.</p>` : ""}
+      ${replaces.length ? `<p>Puede reemplazar a: ${links(replaces)}.</p>` : ""}
+    </div>` : ""}
+  `;
+}
+
 function viewInventory() {
   const inv = app.state.inventory;
   const groups = INGREDIENT_CATEGORIES.map((cat) => {
@@ -560,7 +634,7 @@ function viewInventory() {
       const status = inv[i.id]?.status ?? "out";
       const it = inv[i.id] ?? {};
       return `<div class="inv-row">
-        <span class="name">${esc(i.name)}${i.inInitialInventory ? "" : ` <span class="badge">catálogo</span>`}${i.brands?.length ? ` <span class="muted small">Ej.: ${esc(i.brands.join(", "))}</span>` : ""}</span>
+        <span class="name"><a class="plain" href="#/ingrediente/${esc(i.id)}">${esc(i.name)}</a>${i.inInitialInventory ? "" : ` <span class="badge">catálogo</span>`}${i.brands?.length ? ` <span class="muted small">Ej.: ${esc(i.brands.join(", "))}</span>` : ""}</span>
         <div class="segmented" role="group" aria-label="Estado de ${esc(i.name)}">
           ${INV_STATUSES.map((s) => `<button data-action="inv" data-id="${esc(i.id)}" data-status="${s.id}" aria-pressed="${status === s.id}">${s.label}</button>`).join("")}
         </div>
@@ -897,6 +971,11 @@ function render({ focus = false } = {}) {
   else if (parts[0] === "lab" && parts[1]) { html = viewLabEditor(decodeURIComponent(parts[1])); nav = "lab"; title = "Borrador · " + title; }
   else if (parts[0] === "lab") { html = viewLab(); nav = "lab"; title = "Laboratorio · " + title; }
   else if (parts[0] === "comprar") { html = viewShopping(); nav = "inventory"; title = "Compras · " + title; }
+  else if (parts[0] === "ingrediente") {
+    const id = decodeURIComponent(parts[1] ?? "");
+    html = viewIngredient(id); nav = "inventory";
+    title = (ingredientsById()[id]?.name ?? "Ingrediente") + " · barra de autor";
+  }
   else if (parts[0] === "inventario") { html = viewInventory(); nav = "inventory"; title = "Mi barra · " + title; }
   else if (parts[0] === "ajustes") { html = viewSettings(); nav = "settings"; title = "Respaldo · " + title; }
   else { html = viewHome(); nav = "home"; }
@@ -1070,6 +1149,25 @@ function onClick(e) {
     case "toggle-prices":
       app.ui.showPrices = !app.ui.showPrices;
       render();
+      break;
+    case "spec":
+      updateUser(id, { specId: value });
+      indexCache = null;
+      app.ui.adjust[id] = undefined;
+      app.ui.bar = null;
+      render();
+      break;
+    case "bar-view":
+      prefs.barView = value;
+      persist();
+      render();
+      break;
+    case "bar-prev":
+    case "bar-next":
+      app.ui.bar.step = Math.max(0, app.ui.bar.step + (action === "bar-next" ? 1 : -1));
+      render();
+      // El botón pulsado se vuelve a dibujar: se recupera el foco para seguir avanzando con el teclado.
+      (document.querySelector(`[data-action="${action}"]:not([disabled])`) ?? document.querySelector(".guided-nav .btn:not([disabled])"))?.focus({ preventScroll: true });
       break;
     case "adjust":
       app.ui.adjust[id] = { ...adjustmentsFor(id), [el.dataset.kind]: value };

@@ -1,0 +1,72 @@
+{
+  "id": "grasshopper",
+  "name": "Grasshopper",
+  "family": "Digestivo",
+  "source": "classic",
+  "validation": "verified",
+  "order": 191,
+  "collections": [],
+  "baseSpirit": "liqueur",
+  "profile": [
+    "sweet",
+    "herbal"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Boothby publica en 1908 una versión en capas; la versión batida con crema es de fines de los años cuarenta.",
+    "year": 1908
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/grasshopper/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2674/grasshopper"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "creme-de-cacao-white",
+          "amount": 20,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "creme-de-menthe-green",
+          "amount": 20,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "cream",
+          "amount": 20,
+          "unit": "ml",
+          "role": "texture"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa cóctel",
+      "glassId": "coctel",
+      "garnish": "Sin garnish; hoja de menta opcional",
+      "garnishItems": [
+        {
+          "item": "mint",
+          "form": "leaf",
+          "optional": true
+        }
+      ],
+      "specNote": "Difford's usa 35 ml de cada ingrediente."
+    }
+  ]
+}

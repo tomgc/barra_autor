@@ -5,7 +5,7 @@
 // - IMG_CACHE: ilustraciones (.webp). Sobrevive a los cambios de versión. La app manda la lista tras instalar
 //   y se guardan de a pocas; si una falla, se reintenta en la próxima visita.
 
-const CACHE_VERSION = "mba-v9";
+const CACHE_VERSION = "mba-v10";
 const APP_CACHE = CACHE_VERSION;
 const IMG_CACHE = "mba-ilustraciones";
 const IMG_BATCH = 6;
@@ -29,6 +29,8 @@ const PRECACHE = [
   "./js/engine/matching.js",
   "./js/engine/scaling.js",
   "./js/engine/search.js",
+  "./js/engine/specs.js",
+  "./js/engine/steps.js",
   "./js/history.js",
   "./js/lab.js",
   "./js/storage.js",
@@ -42,7 +44,9 @@ const PRECACHE = [
 const isIllustration = (url) => /\/assets\/cocktails\/[^/]+\.webp$/.test(new URL(url, self.location.href).pathname);
 
 self.addEventListener("install", (event) => {
-  event.waitUntil(caches.open(APP_CACHE).then((cache) => cache.addAll(PRECACHE)).then(() => self.skipWaiting()));
+  // cache: "reload" salta la caché HTTP del navegador: sin eso, una versión nueva podía instalarse con archivos viejos.
+  const fresh = PRECACHE.map((url) => new Request(url, { cache: "reload" }));
+  event.waitUntil(caches.open(APP_CACHE).then((cache) => cache.addAll(fresh)).then(() => self.skipWaiting()));
 });
 
 self.addEventListener("activate", (event) => {

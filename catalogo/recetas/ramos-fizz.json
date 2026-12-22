@@ -1,0 +1,110 @@
+{
+  "id": "ramos-fizz",
+  "name": "Ramos Fizz",
+  "family": "Fizz",
+  "source": "classic",
+  "validation": "verified",
+  "parentId": "gin-fizz",
+  "order": 103,
+  "collections": [
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "fizz",
+    "citrus",
+    "sparkling",
+    "sweet"
+  ],
+  "difficulty": 3,
+  "origin": {
+    "text": "Henry Ramos, Nueva Orleans, 1888.",
+    "year": 1888
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/ramos-fizz/"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/ramos-gin-fizz/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 30,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "cream",
+          "amount": 60,
+          "unit": "ml",
+          "role": "texture"
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 30,
+          "unit": "ml",
+          "role": "texture"
+        },
+        {
+          "ingredientId": "orange-flower-water",
+          "amount": 3,
+          "unit": "dash",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "vanilla-extract",
+          "amount": 2,
+          "unit": "drop",
+          "role": "modifier",
+          "note": "Dos gotas en la fuente."
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "dryShake": true,
+        "dryShakeLast": true
+      },
+      "glass": "Highball",
+      "glassId": "highball",
+      "garnish": "Sin garnish",
+      "garnishItems": [],
+      "specNote": "Se agita con hielo dos minutos, se cuela y se agita en seco un minuto más. La IBA no da cantidad de soda; 60 ml como volumen nominal."
+    }
+  ]
+}

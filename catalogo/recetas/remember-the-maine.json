@@ -1,0 +1,82 @@
+{
+  "id": "remember-the-maine",
+  "name": "Remember the Maine",
+  "family": "Manhattan",
+  "source": "classic",
+  "validation": "verified",
+  "parentId": "manhattan",
+  "order": 128,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "spirit-forward",
+    "herbal",
+    "fruity"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Charles H. Baker la recoge en 1939; el nombre recuerda el hundimiento del acorazado Maine en La Habana en 1898.",
+    "year": 1939
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/remember-the-maine/"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/remember-the-maine/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "rye",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "cherry-liqueur",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "absinthe",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "note": "Para enjuagar la copa; se descarta el exceso.",
+          "stage": "rinse"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none"
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "specNote": "La absenta se usa para enjuagar la copa y luego se descarta."
+    }
+  ]
+}

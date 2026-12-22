@@ -1,0 +1,60 @@
+{
+  "id": "mimosa",
+  "name": "Mimosa",
+  "family": "Champagne Cocktail",
+  "source": "classic",
+  "validation": "verified",
+  "order": 40,
+  "collections": [
+    "low-abv"
+  ],
+  "baseSpirit": "wine",
+  "profile": [
+    "low-abv",
+    "sparkling",
+    "citrus",
+    "fruity"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/mimosa/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "orange",
+          "amount": 75,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 75,
+          "unit": "ml",
+          "role": "base",
+          "top": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none"
+      },
+      "glass": "Flauta",
+      "glassId": "flauta",
+      "garnish": "Piel de naranja (opcional)",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel",
+          "optional": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "marguerite",
+  "name": "Marguerite",
+  "family": "Martini",
+  "source": "classic",
+  "validation": "verified",
+  "order": 142,
+  "collections": [
+    "martini-specs",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "spirit-forward",
+    "dry"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Primera receta conocida en Cocktails... How To Make Them, 1898; antecesor del Dry Martini.",
+    "year": 1898
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1258/marguerite"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/plymouth-gin-marguerite/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 45,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 1.25,
+          "unit": "ml",
+          "role": "sweetener",
+          "note": "La fuente pide curaçao seco"
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Nick & Nora",
+      "glassId": "nick-and-nora",
+      "garnish": "Piel de naranja o de limón exprimida",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        },
+        {
+          "item": "lemon",
+          "or": true,
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

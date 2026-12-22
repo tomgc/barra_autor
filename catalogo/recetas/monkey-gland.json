@@ -1,0 +1,75 @@
+{
+  "id": "monkey-gland",
+  "name": "Monkey Gland",
+  "family": "Sour",
+  "source": "classic",
+  "validation": "verified",
+  "order": 167,
+  "collections": [
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "fruity",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Harry MacElhone, Harry's New York Bar, París; publicado en 1922.",
+    "year": 1922
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/monkey-gland/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1349/monkey-gland"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 45,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "absinthe",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "note": "IBA: 1 cucharada"
+        },
+        {
+          "ingredientId": "grenadine",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "note": "IBA: 1 cucharada"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa cóctel",
+      "glassId": "coctel",
+      "garnish": "Sin garnish",
+      "garnishItems": [],
+      "specNote": "La IBA mide absenta y granadina en cucharadas (15 ml cada una); Difford's usa solo 3 dashes de absenta."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "astoria",
+  "name": "Astoria",
+  "family": "Martini",
+  "source": "classic",
+  "validation": "verified",
+  "order": 135,
+  "collections": [
+    "martini-specs",
+    "gin",
+    "low-abv"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "dry",
+    "low-abv",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Del bar del Waldorf-Astoria de Nueva York; recogido por Crockett en 1931. Martini de proporción invertida.",
+    "year": 1931
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2260/astoria"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/astoria/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "old-tom-gin",
+          "amount": 37.5,
+          "unit": "ml",
+          "role": "base",
+          "note": "Del congelador"
+        },
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 75,
+          "unit": "ml",
+          "role": "base",
+          "note": "Frío"
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Martini",
+      "glassId": "martini",
+      "garnish": "Piel de limón exprimida",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

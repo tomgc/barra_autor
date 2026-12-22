@@ -1,0 +1,71 @@
+{
+  "id": "gin-rickey",
+  "name": "Gin Rickey",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 37,
+  "collections": [
+    "gin",
+    "highballs"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "highball",
+    "dry",
+    "citrus",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Washington D. C., hacia 1880.",
+    "year": 1880
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/gin-rickey/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 90,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Highball",
+      "glassId": "highball",
+      "garnish": "Rodaja de lima",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "Sin azúcar, como el original; Difford's agrega jarabe. Soda: 90 ml como volumen nominal."
+    }
+  ]
+}

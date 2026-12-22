@@ -1,0 +1,130 @@
+{
+  "id": "el-cardinale",
+  "name": "El Cardinale",
+  "family": "Negroni",
+  "source": "classic",
+  "validation": "verified",
+  "order": 1,
+  "collections": [
+    "martini-specs",
+    "negroni-variations",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "spirit-forward",
+    "ultra-dry",
+    "bitter"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Giovanni Raimondo, Hotel Excelsior de Roma, años 50, para el cardenal Spellman. El original llevaba Riesling en lugar de vermut seco."
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/cardinale/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/572/cardinale"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 40,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 20,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "campari",
+          "amount": 10,
+          "unit": "ml",
+          "role": "modifier"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa cóctel",
+      "glassId": "coctel",
+      "garnish": "Piel de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Spec IBA (adoptada en 2024). Difford's lo sirve en partes iguales (30/30/30 ml) sobre un cubo grande en vaso Old Fashioned, con rodaja de naranja."
+    },
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 1,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "campari",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 1,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 1,
+            "unit": "oz"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "large-cube"
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Rodaja o gajo de naranja",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "wheel"
+        },
+        {
+          "or": true,
+          "item": "orange",
+          "form": "wedge"
+        }
+      ],
+      "specNote": "Partes iguales. Vale también con cubos."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "alaska",
+  "name": "Alaska",
+  "family": "Martini",
+  "source": "classic",
+  "validation": "verified",
+  "order": 133,
+  "collections": [
+    "martini-specs",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "spirit-forward",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Aparece en el manual de Jacques Straub (1914); después en The Savoy Cocktail Book (1930).",
+    "year": 1914
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/33/alaska-savoy-recipe"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/alaska/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "yellow-chartreuse",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "alternatives": [
+            {
+              "ingredientId": "genepy",
+              "amount": 15,
+              "unit": "ml",
+              "note": "Difford's acepta génépy"
+            }
+          ]
+        },
+        {
+          "ingredientId": "water",
+          "amount": 10,
+          "unit": "ml",
+          "role": "mixer",
+          "optional": true,
+          "note": "Se omite si el hielo está húmedo"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Nick & Nora",
+      "glassId": "nick-and-nora",
+      "garnish": "Piel de naranja exprimida",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

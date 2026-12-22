@@ -1,0 +1,92 @@
+{
+  "id": "illegal",
+  "name": "Illegal",
+  "family": "Sour",
+  "source": "classic",
+  "validation": "verified",
+  "order": 165,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "mezcal",
+  "profile": [
+    "sour",
+    "spiced",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/illegal/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/17623/illegal-margarita"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "mezcal",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "note": "Mezcal espadín"
+        },
+        {
+          "ingredientId": "rum-jamaican",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base",
+          "note": "Ron blanco jamaicano overproof"
+        },
+        {
+          "ingredientId": "falernum",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "maraschino",
+          "amount": 1,
+          "unit": "barspoon",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 1,
+          "unit": "dash",
+          "role": "texture",
+          "optional": true,
+          "note": "Unas gotas de clara"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa cóctel",
+      "glassId": "coctel",
+      "garnish": "Sin garnish",
+      "garnishItems": [],
+      "specNote": "IBA permite servirlo sobre hielo en jarro de greda o terracota."
+    }
+  ]
+}

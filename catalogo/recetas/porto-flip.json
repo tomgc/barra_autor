@@ -1,0 +1,70 @@
+{
+  "id": "porto-flip",
+  "name": "Porto Flip",
+  "family": "Flip",
+  "source": "classic",
+  "validation": "verified",
+  "order": 105,
+  "collections": [],
+  "baseSpirit": "wine",
+  "profile": [
+    "sweet"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "El Port Wine Flip figura en la guía de Jerry Thomas de 1887.",
+    "year": 1887
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/porto-flip/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2546/porto-flip"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "cognac",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "note": "la fuente pide brandy"
+        },
+        {
+          "ingredientId": "tawny-port",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "egg-yolk",
+          "amount": 10,
+          "unit": "ml",
+          "role": "texture"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa cóctel",
+      "glassId": "coctel",
+      "garnish": "Nuez moscada recién rallada",
+      "garnishItems": [
+        {
+          "item": "nutmeg",
+          "form": "grated"
+        }
+      ]
+    }
+  ]
+}

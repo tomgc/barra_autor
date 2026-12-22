@@ -1,0 +1,88 @@
+{
+  "id": "greenpoint",
+  "name": "Greenpoint",
+  "family": "Manhattan",
+  "source": "author",
+  "validation": "verified",
+  "parentId": "brooklyn",
+  "order": 125,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "spirit-forward",
+    "herbal",
+    "spiced"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Michael McIlroy, Milk & Honey, Nueva York, 2006; pariente del Brooklyn.",
+    "year": 2006
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3635/greenpoint"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/greenpoint/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "rye",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base",
+          "note": "La fuente pide rye de 50 % vol."
+        },
+        {
+          "ingredientId": "yellow-chartreuse",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters"
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de naranja",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ],
+      "specNote": "El original de McIlroy usa piel de limón; Difford's prefiere naranja."
+    }
+  ]
+}

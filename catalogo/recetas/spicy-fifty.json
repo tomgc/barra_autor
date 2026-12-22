@@ -1,0 +1,87 @@
+{
+  "id": "spicy-fifty",
+  "name": "Spicy Fifty",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 172,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "vodka",
+  "profile": [
+    "sour",
+    "spiced",
+    "sweet"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Salvatore Calabrese, bar Fifty, Londres, 2005.",
+    "year": 2005
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/spicy-fifty/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3611/spicy-fifty"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "vanilla-vodka",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "elderflower-cordial",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "honey-syrup",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener",
+          "note": "IBA pide jarabe de miel comercial (Monin)"
+        },
+        {
+          "ingredientId": "red-chili",
+          "amount": 2,
+          "unit": "unit",
+          "role": "modifier",
+          "note": "Rodajas finas"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa cóctel",
+      "glassId": "coctel",
+      "garnish": "Ají rojo",
+      "garnishItems": [
+        {
+          "item": "red-chili"
+        }
+      ],
+      "specNote": "Doble colado."
+    }
+  ]
+}

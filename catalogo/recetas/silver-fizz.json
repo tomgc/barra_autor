@@ -1,0 +1,100 @@
+{
+  "id": "silver-fizz",
+  "name": "Silver Fizz",
+  "family": "Fizz",
+  "source": "classic",
+  "validation": "verified",
+  "parentId": "gin-fizz",
+  "order": 104,
+  "collections": [
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "fizz",
+    "citrus",
+    "sparkling"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Clásico de mediados del siglo XIX."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1823/silver-fizz"
+    },
+    {
+      "source": "art-of-drink",
+      "url": "https://www.artofdrink.com/cocktail/silver-fizz"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid",
+          "alternatives": [
+            {
+              "ingredientId": "lime",
+              "amount": 30,
+              "unit": "ml",
+              "note": "La fuente admite limón o lima."
+            }
+          ]
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 30,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 20,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 20,
+          "unit": "ml",
+          "role": "texture"
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true,
+        "dryShake": true
+      },
+      "glass": "Highball",
+      "glassId": "highball",
+      "garnish": "Cuarto de rodaja de limón en el borde",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "quarter-wheel"
+        }
+      ],
+      "specNote": "Jarabe 2:1 de 20 ml convertido a 30 ml de jarabe 1:1. Se omite el bitter de ginseng opcional de la fuente. El vaso va un minuto al congelador antes de la soda."
+    }
+  ]
+}

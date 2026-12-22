@@ -1,0 +1,85 @@
+{
+  "id": "de-la-louisiane",
+  "name": "De La Louisiane",
+  "family": "Manhattan",
+  "source": "classic",
+  "validation": "verified",
+  "parentId": "manhattan",
+  "order": 123,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "spirit-forward",
+    "herbal",
+    "sweet"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Cóctel de la casa del Restaurant de la Louisiane, Nueva Orleans; Stanley Clisby Arthur lo recoge en 1937.",
+    "year": 1937
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/de-la-louisiane/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2985/la-louisiane"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "rye",
+          "amount": 2,
+          "unit": "oz",
+          "role": "base"
+        },
+        {
+          "ingredientId": "benedictine",
+          "amount": 0.75,
+          "unit": "oz",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 0.75,
+          "unit": "oz",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "absinthe",
+          "amount": 3,
+          "unit": "dash",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "peychauds",
+          "amount": 3,
+          "unit": "dash",
+          "role": "bitters"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Tres cerezas al brandy",
+      "garnishItems": [
+        {
+          "item": "cherry"
+        }
+      ]
+    }
+  ]
+}

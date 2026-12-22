@@ -1,0 +1,86 @@
+{
+  "id": "greyhound",
+  "name": "Greyhound",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 111,
+  "collections": [
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "vodka",
+  "profile": [
+    "citrus",
+    "dry"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Aparece en recetarios estadounidenses de 1976 y 1977; es un Salty Dog sin sal.",
+    "year": 1976
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/en-au/cocktails/recipe/919/greyhound"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/greyhound/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "grapefruit",
+          "amount": 45,
+          "unit": "ml",
+          "role": "acid",
+          "note": "Pomelo rosado."
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "grapefruit-bitters",
+          "amount": 4,
+          "unit": "drop",
+          "role": "bitters",
+          "note": "Cuatro gotas en la fuente."
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Rodaja de pomelo",
+      "garnishItems": [
+        {
+          "item": "grapefruit",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "Jarabe 2:1 de 5 ml convertido a 7,5 ml de jarabe 1:1."
+    }
+  ]
+}

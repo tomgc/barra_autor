@@ -1,0 +1,92 @@
+{
+  "id": "mojito",
+  "name": "Mojito",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 44,
+  "collections": [
+    "highballs"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "highball",
+    "citrus",
+    "herbal",
+    "sparkling"
+  ],
+  "difficulty": 2,
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/mojito/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "rum",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 20,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "sugar",
+          "amount": 2,
+          "unit": "barspoon",
+          "role": "sweetener",
+          "alternatives": [
+            {
+              "ingredientId": "simple-syrup",
+              "amount": 15,
+              "unit": "ml",
+              "note": "Misma equivalencia que el Daiquiri: 2 cucharas de bar ≈ 15 ml de jarabe 1:1"
+            }
+          ]
+        },
+        {
+          "ingredientId": "mint",
+          "amount": 6,
+          "unit": "sprig",
+          "role": "texture",
+          "note": "Se machaca con el azúcar y la lima",
+          "stage": "muddle"
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Collins",
+      "glassId": "collins",
+      "garnish": "Ramita de menta y rodaja de lima",
+      "garnishItems": [
+        {
+          "item": "mint",
+          "form": "sprig"
+        },
+        {
+          "item": "lime",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "La IBA no fija el tipo de hielo; Difford's usa picado. Soda: 60 ml como volumen nominal."
+    }
+  ]
+}

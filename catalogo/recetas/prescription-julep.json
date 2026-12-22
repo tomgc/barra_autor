@@ -1,0 +1,99 @@
+{
+  "id": "prescription-julep",
+  "name": "Prescription Julep",
+  "family": "Julep",
+  "source": "classic",
+  "validation": "verified",
+  "parentId": "mint-julep",
+  "order": 120,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "brandy",
+  "profile": [
+    "spirit-forward",
+    "herbal"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Publicado en Harper's Monthly en 1857 como guiño a los orígenes medicinales del julep.",
+    "year": 1857
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/4629/prescription-julep"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/prescription-julep/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "mint",
+          "amount": 7,
+          "unit": "leaf",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "cognac",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "rye",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base",
+          "note": "rye de 50 % (100 proof)"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener",
+          "note": "la fuente pide jarabe de azúcar morena o demerara",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "crushed",
+        "chilledGlass": true
+      },
+      "glass": "Vaso julep",
+      "glassId": "julep",
+      "garnish": "Piel de naranja exprimida y descartada; ramillete de menta con azúcar flor",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        },
+        {
+          "item": "mint",
+          "form": "sprig"
+        },
+        {
+          "item": "sugar"
+        }
+      ],
+      "specNote": "Difford's pide 7,5 ml de jarabe 2:1 de azúcar morena; convertido a 10 ml de jarabe 1:1 (11,25 redondeado)."
+    }
+  ]
+}

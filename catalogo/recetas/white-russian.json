@@ -1,0 +1,72 @@
+{
+  "id": "white-russian",
+  "name": "White Russian",
+  "family": "Café",
+  "source": "classic",
+  "validation": "verified",
+  "parentId": "black-russian",
+  "order": 76,
+  "collections": [],
+  "baseSpirit": "vodka",
+  "profile": [
+    "sweet"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Primera mención impresa en un aviso de licor de café de 1965.",
+    "year": 1965
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2093/white-russian"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/white-russian/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "coffee-liqueur",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "cream",
+          "amount": 30,
+          "unit": "ml",
+          "role": "texture",
+          "note": "batida ligeramente y flotada encima",
+          "stage": "float"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Nuez moscada recién rallada",
+      "garnishItems": [
+        {
+          "item": "nutmeg",
+          "form": "grated"
+        }
+      ]
+    }
+  ]
+}

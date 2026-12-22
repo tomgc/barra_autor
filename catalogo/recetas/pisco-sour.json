@@ -1,0 +1,79 @@
+{
+  "id": "pisco-sour",
+  "name": "Pisco Sour",
+  "family": "Sour",
+  "source": "classic",
+  "validation": "verified",
+  "order": 7,
+  "collections": [
+    "sours",
+    "pisco"
+  ],
+  "baseSpirit": "pisco",
+  "profile": [
+    "sour",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/pisco-sour"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "pisco",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 20,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 1,
+          "unit": "unit",
+          "role": "texture"
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 3,
+          "unit": "dash",
+          "role": "bitters",
+          "note": "Sobre la espuma",
+          "stage": "float"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "dryShake": true
+      },
+      "glass": "Copa (goblet)",
+      "glassId": "goblet",
+      "garnish": "Gotas de amargo sobre la espuma",
+      "garnishItems": [
+        {
+          "item": "angostura"
+        }
+      ],
+      "batch": "sour",
+      "specNote": "IBA indica amargo peruano (Amargo Chuncho); se usa amargo aromático."
+    }
+  ]
+}

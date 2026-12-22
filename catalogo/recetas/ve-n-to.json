@@ -1,0 +1,92 @@
+{
+  "id": "ve-n-to",
+  "name": "Ve.N.To",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 175,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "brandy",
+  "profile": [
+    "sour",
+    "herbal",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Samuele Ambrosi y Leonardo Varesi, Italia, 2021.",
+    "year": 2021
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/ve-n-to/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/16591/vento"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "grappa",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "note": "Grappa blanca suave"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "honey-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "note": "El agua de la mezcla de miel puede ser infusión de manzanilla"
+        },
+        {
+          "ingredientId": "chamomile-cordial",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 1,
+          "unit": "dash",
+          "role": "texture",
+          "optional": true,
+          "note": "Unas gotas de clara"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Vaso bajo pequeño",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de limón y uvas blancas",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        },
+        {
+          "item": "grapes"
+        }
+      ],
+      "specNote": "IBA no da la proporción de la mezcla de miel; se usa el jarabe 3:1 del catálogo."
+    }
+  ]
+}

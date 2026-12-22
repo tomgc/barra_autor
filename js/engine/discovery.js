@@ -1,6 +1,6 @@
 // RECOMMENDATION ENGINE + SHOPPING ENGINE (§23, §24, §25). Funciones puras.
 
-import { evaluateAll, evaluateRecipe } from "./matching.js";
+import { evaluateAll, evaluateRecipe, kindsOf } from "./matching.js";
 import { effectiveProfile } from "./search.js";
 
 // ───────── Similitud (§23) ─────────
@@ -126,6 +126,7 @@ export function shoppingSuggestions(recipes, inventory, ingredientsById, allIngr
     const ids = r.ingredients.flatMap((l) => [
       l.ingredientId,
       ...(l.alternatives ?? []).map((a) => a.ingredientId),
+      ...(kindsOf(ingredientsById)[l.ingredientId] ?? []),
       ...(ingredientsById[l.ingredientId]?.substitutes ?? []).map((s) => s.id)
     ]);
     for (const id of new Set(ids)) touches.has(id) ? touches.get(id).push(r) : touches.set(id, [r]);
@@ -145,4 +146,34 @@ export function shoppingSuggestions(recipes, inventory, ingredientsById, allIngr
     if (a.ratio != null && b.ratio != null && a.ratio !== b.ratio) return b.ratio - a.ratio;
     return b.unlocks.length - a.unlocks.length || b.upgrades.length - a.upgrades.length || a.ingredientId.localeCompare(b.ingredientId);
   });
+}
+
+// ───────── ¿Qué hago con esta botella? (N3) ─────────
+
+/**
+ * Todo lo que da un ingrediente, suponiendo que lo tienes.
+ * - uses: recetas donde entra (exacto, como alternativa o como sustituto), con su evaluación; primero las que salen hoy.
+ * - buyNext: qué otro ingrediente suelto desbloquea más de esas recetas.
+ * - replacedBy / replaces: sustituciones en ambos sentidos.
+ */
+export function ingredientReport(id, recipes, inventory, ingredientsById) {
+  const inv = { ...inventory, [id]: { ...(inventory[id] ?? {}), status: inventory[id]?.status === "low" ? "low" : "available" } };
+  const uses = recipes
+    .map((recipe) => ({ recipe, evaluation: evaluateRecipe(recipe, inv, ingredientsById) }))
+    .filter(({ evaluation }) => evaluation.lines.some((l) => l.ingredientId === id || l.usedId === id))
+    .sort((a, b) => a.evaluation.missingCount - b.evaluation.missingCount || a.recipe.name.localeCompare(b.recipe.name, "es"));
+  const unlocks = {};
+  for (const { recipe, evaluation } of uses) {
+    if (evaluation.missingCount === 1) (unlocks[evaluation.missingIngredients[0]] ??= []).push(recipe.id);
+  }
+  const buyNext = Object.entries(unlocks)
+    .map(([ingredientId, ids]) => ({ ingredientId, unlocks: ids }))
+    .sort((a, b) => b.unlocks.length - a.unlocks.length || a.ingredientId.localeCompare(b.ingredientId));
+  const kinds = kindsOf(ingredientsById)[id] ?? [];
+  return {
+    uses,
+    buyNext,
+    replacedBy: [...new Set([...kinds, ...(ingredientsById[id]?.substitutes ?? []).map((s) => s.id)])],
+    replaces: Object.values(ingredientsById).filter((i) => ingredientsById[id]?.kindOf === i.id || (i.substitutes ?? []).some((s) => s.id === id)).map((i) => i.id)
+  };
 }

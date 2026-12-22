@@ -1,0 +1,74 @@
+{
+  "id": "whiskey-sour",
+  "name": "Whiskey Sour",
+  "family": "Sour",
+  "source": "classic",
+  "validation": "verified",
+  "order": 16,
+  "collections": [
+    "sours",
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "sour",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/whiskey-sour/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "bourbon",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 25,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 20,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 1,
+          "unit": "unit",
+          "role": "texture",
+          "optional": true
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Media rodaja de naranja y cereza",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "half-wheel"
+        },
+        {
+          "item": "cherry"
+        }
+      ],
+      "batch": "sour"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "kir-royale",
+  "name": "Kir Royale",
+  "family": "Champagne Cocktail",
+  "source": "classic",
+  "validation": "verified",
+  "order": 64,
+  "collections": [
+    "low-abv"
+  ],
+  "baseSpirit": "wine",
+  "profile": [
+    "low-abv",
+    "sparkling",
+    "fruity"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Dijon; nombrado por el canónigo Félix Kir."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/en-au/cocktails/recipe/1109/kir-royale"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "cassis",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 120,
+          "unit": "ml",
+          "role": "base",
+          "top": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Flauta",
+      "glassId": "flauta",
+      "garnish": "Sin garnish",
+      "garnishItems": [],
+      "specNote": "La IBA lo lista como variación del Kir (vino blanco 90 ml y cassis 10 ml)."
+    }
+  ]
+}

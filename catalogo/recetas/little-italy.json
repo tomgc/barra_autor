@@ -1,0 +1,74 @@
+{
+  "id": "little-italy",
+  "name": "Little Italy",
+  "family": "Manhattan",
+  "source": "author",
+  "validation": "verified",
+  "parentId": "manhattan",
+  "order": 61,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "spirit-forward",
+    "bitter",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Audrey Saunders, Pegu Club, Nueva York, 2005.",
+    "year": 2005
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/little-italy/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2819/little-italy"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "rye",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "cynar",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Coupe",
+      "glassId": "coupe",
+      "garnish": "Cereza de cóctel",
+      "garnishItems": [
+        {
+          "item": "cherry"
+        }
+      ],
+      "specNote": "Difford's usa 52,5 ml de rye."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "vesper",
+  "name": "Vesper Martini",
+  "family": "Martini",
+  "source": "classic",
+  "validation": "verified",
+  "order": 6,
+  "collections": [
+    "martini-specs",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "spirit-forward",
+    "dry"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Ian Fleming, Casino Royale.",
+    "year": 1953
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/vesper/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "vodka",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "lillet-blanc",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Martini",
+      "glassId": "martini",
+      "garnish": "Piel de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

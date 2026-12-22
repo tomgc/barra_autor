@@ -1,0 +1,74 @@
+{
+  "id": "trinidad-sour",
+  "name": "Trinidad Sour",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 174,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "bitter",
+  "profile": [
+    "sour",
+    "bitter",
+    "spiced"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Giuseppe González, Clover Club, Brooklyn, 2009.",
+    "year": 2009
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/trinidad-sour/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3328/trinidad-sour"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "angostura",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "orgeat",
+          "amount": 30,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "rye",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa cóctel",
+      "glassId": "coctel",
+      "garnish": "Sin garnish",
+      "garnishItems": []
+    }
+  ]
+}

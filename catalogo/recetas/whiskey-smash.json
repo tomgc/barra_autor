@@ -1,0 +1,90 @@
+{
+  "id": "whiskey-smash",
+  "name": "Whiskey Smash",
+  "family": "Smash",
+  "source": "classic",
+  "validation": "verified",
+  "order": 160,
+  "collections": [
+    "whiskey",
+    "sours",
+    "verano"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "sour",
+    "citrus",
+    "herbal"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Ya figura en el libro de Jerry Thomas de 1862; Dale DeGroff lo revivió en 2005.",
+    "year": 1862
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3347/whiskey-smash"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/whiskey-smash/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "mint",
+          "amount": 8,
+          "unit": "leaf",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "bourbon",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Rodaja de limón y ramillete de menta",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "wheel"
+        },
+        {
+          "item": "mint",
+          "form": "sprig"
+        }
+      ],
+      "specNote": "Difford's pide 15 ml de jarabe 2:1; convertido a 22,5 ml de jarabe 1:1. Se cuela fino sobre cubos."
+    }
+  ]
+}

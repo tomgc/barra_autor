@@ -1,0 +1,70 @@
+{
+  "id": "paper-plane",
+  "name": "Paper Plane",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 25,
+  "collections": [
+    "whiskey",
+    "sours"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "sour",
+    "bitter",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Sam Ross, 2008; servido por primera vez en The Violet Hour, Chicago.",
+    "year": 2008
+  },
+  "references": [
+    {
+      "source": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Paper_plane_(cocktail)"
+    }
+  ],
+  "specs": [
+    {
+      "id": "wikipedia",
+      "source": "wikipedia",
+      "ingredients": [
+        {
+          "ingredientId": "bourbon",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "amaro-nonino",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "aperol",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Coupe",
+      "glassId": "coupe",
+      "garnish": "Sin garnish",
+      "garnishItems": []
+    }
+  ]
+}

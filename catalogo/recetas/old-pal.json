@@ -1,0 +1,75 @@
+{
+  "id": "old-pal",
+  "name": "Old Pal",
+  "family": "Negroni",
+  "source": "classic",
+  "validation": "verified",
+  "order": 54,
+  "collections": [
+    "negroni-variations",
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "spirit-forward",
+    "bitter",
+    "dry"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Harry MacElhone, Barflies and Cocktails, París, 1927.",
+    "year": 1927
+  },
+  "references": [
+    {
+      "source": "campari-academy",
+      "url": "https://www.campariacademy.com/en-us/training/recipes/old-pal/"
+    },
+    {
+      "source": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Old_pal"
+    }
+  ],
+  "specs": [
+    {
+      "id": "campari-academy",
+      "source": "campari-academy",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "rye",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "campari",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Martini",
+      "glassId": "martini",
+      "garnish": "Piel de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Difford's lo sirve sobre cubo grande, con vermut dry y bianco. Pariente directo del Boulevardier Seco."
+    }
+  ]
+}

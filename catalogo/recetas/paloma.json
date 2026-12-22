@@ -1,0 +1,79 @@
+{
+  "id": "paloma",
+  "name": "Paloma",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 113,
+  "collections": [
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "tequila",
+  "profile": [
+    "highball",
+    "citrus",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/paloma/"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/paloma/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base",
+          "note": "100 % agave."
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 5,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "salt",
+          "amount": 1,
+          "unit": "pinch",
+          "role": "modifier",
+          "note": "Una pizca."
+        },
+        {
+          "ingredientId": "grapefruit-soda",
+          "amount": 100,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "note": "Soda de pomelo rosado."
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Highball",
+      "glassId": "highball",
+      "garnish": "Rodaja de lima",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wheel"
+        }
+      ]
+    }
+  ]
+}

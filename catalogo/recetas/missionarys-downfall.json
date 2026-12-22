@@ -1,0 +1,99 @@
+{
+  "id": "missionarys-downfall",
+  "name": "Missionary's Downfall",
+  "family": "Tiki",
+  "source": "classic",
+  "validation": "verified",
+  "order": 184,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "fruity",
+    "herbal",
+    "citrus",
+    "sweet"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Donn Beach, Don the Beachcomber, Hollywood, fines de los años treinta."
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/missionarys-downfall/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1334/missionarys-downfall"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "rum",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "note": "Ron blanco"
+        },
+        {
+          "ingredientId": "peach-liqueur",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "note": "La IBA pide peach brandy"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "honey-syrup",
+          "amount": 20,
+          "unit": "ml",
+          "role": "sweetener",
+          "note": "La IBA pide 30 ml de honey mix (1:1); equivale a 20 ml de jarabe de miel 3:1"
+        },
+        {
+          "ingredientId": "mint",
+          "amount": 10,
+          "unit": "leaf",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "pineapple-chunks",
+          "amount": 4,
+          "unit": "unit",
+          "role": "modifier",
+          "note": "3 a 4 trozos"
+        }
+      ],
+      "method": "blend",
+      "ice": {
+        "serve": "crushed"
+      },
+      "glass": "Copa grande",
+      "glassId": "goblet",
+      "garnish": "Ramita de menta y rodaja de piña",
+      "garnishItems": [
+        {
+          "item": "mint",
+          "form": "sprig"
+        },
+        {
+          "item": "pineapple",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "Se licúa todo con media taza de hielo picado."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "adonis",
+  "name": "Adonis",
+  "family": "Martini",
+  "source": "classic",
+  "validation": "verified",
+  "order": 132,
+  "collections": [
+    "martini-specs",
+    "low-abv"
+  ],
+  "baseSpirit": "wine",
+  "profile": [
+    "low-abv",
+    "bitter"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Waldorf-Astoria, Nueva York; nombrado por el musical Adonis de 1884."
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/adonis/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/18/adonis"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "ingredients": [
+        {
+          "ingredientId": "fino-sherry",
+          "amount": 2,
+          "unit": "oz",
+          "role": "base"
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 1,
+          "unit": "oz",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Coupe",
+      "glassId": "coupe",
+      "garnish": "Piel de naranja",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Spec de Punch, con fino y vermut rosso. Difford's usa palo cortado, amontillado y un toque de bitter rojo."
+    }
+  ]
+}

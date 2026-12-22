@@ -1,0 +1,87 @@
+{
+  "id": "sazerac",
+  "name": "Sazerac",
+  "family": "Old Fashioned",
+  "source": "classic",
+  "validation": "verified",
+  "parentId": "old-fashioned",
+  "order": 155,
+  "collections": [],
+  "baseSpirit": "brandy",
+  "profile": [
+    "spirit-forward",
+    "herbal",
+    "spiced"
+  ],
+  "difficulty": 3,
+  "origin": {
+    "text": "Nueva Orleans, siglo XIX. Tras la Guerra Civil el rye reemplazó al coñac, que escaseaba."
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/sazerac/"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/sazerac/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "cognac",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "absinthe",
+          "amount": 10,
+          "unit": "ml",
+          "role": "modifier",
+          "note": "Para enjuagar el vaso; se descarta el exceso.",
+          "stage": "rinse"
+        },
+        {
+          "ingredientId": "sugar",
+          "amount": 1,
+          "unit": "cube",
+          "role": "sweetener",
+          "alternatives": [
+            {
+              "ingredientId": "simple-syrup",
+              "amount": 10,
+              "unit": "ml"
+            }
+          ]
+        },
+        {
+          "ingredientId": "peychauds",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "specNote": "El vaso se enfría con hielo picado y se enjuaga con absenta; se descarta todo antes de colar la mezcla."
+    }
+  ]
+}

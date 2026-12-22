@@ -1,0 +1,78 @@
+{
+  "id": "tipperary",
+  "name": "Tipperary",
+  "family": "Manhattan",
+  "source": "classic",
+  "validation": "verified",
+  "order": 129,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "spirit-forward",
+    "herbal"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Aparece impreso en 1916 en el recetario de Hugo Ensslin, a partes iguales; las versiones modernas suben el whiskey.",
+    "year": 1916
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/tipperary/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1958/tipperary-no1"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "irish-whiskey",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 25,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "green-chartreuse",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa cóctel",
+      "glassId": "coctel",
+      "garnish": "Rodaja de naranja",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "wheel"
+        }
+      ]
+    }
+  ]
+}

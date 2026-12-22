@@ -1,0 +1,83 @@
+{
+  "id": "toronto",
+  "name": "Toronto",
+  "family": "Manhattan",
+  "source": "classic",
+  "validation": "verified",
+  "order": 130,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "spirit-forward",
+    "bitter",
+    "herbal"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Aparece como Fernet Cocktail en el libro de Robert Vermeire de 1922; Embury lo recoge en 1948.",
+    "year": 1922
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3442/toronto-cocktail"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/toronto/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "canadian-whisky",
+          "amount": 52.5,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "fernet",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "maple-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de naranja exprimida y descartada; cereza marrasquino",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        },
+        {
+          "item": "cherry"
+        }
+      ],
+      "specNote": "Difford's añade 10 ml de agua fría si el hielo está seco; aquí no se incluye. Punch usa rye y jarabe demerara."
+    }
+  ]
+}

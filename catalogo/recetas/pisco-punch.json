@@ -1,0 +1,88 @@
+{
+  "id": "pisco-punch",
+  "name": "Pisco Punch",
+  "family": "Punch",
+  "source": "classic",
+  "validation": "verified",
+  "order": 156,
+  "collections": [
+    "pisco"
+  ],
+  "baseSpirit": "pisco",
+  "profile": [
+    "fruity",
+    "citrus",
+    "spiced"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Bank Exchange Saloon de San Francisco, fines del siglo XIX; asociado a Duncan Nicol."
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/pisco-punch/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1557/pisco-punch-diffords-recipe"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "pisco",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "pineapple",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "clove",
+          "amount": 3,
+          "unit": "unit",
+          "role": "modifier",
+          "note": "Se maceran con el jarabe",
+          "stage": "muddle"
+        },
+        {
+          "ingredientId": "dry-white-wine",
+          "amount": 30,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none"
+      },
+      "glass": "Copa grande (goblet)",
+      "glassId": "goblet",
+      "garnish": "Sin garnish",
+      "garnishItems": [],
+      "specNote": "Se maceran los clavos con el jarabe, se bate todo salvo el vino, se cuela doble y se completa con el vino revolviendo suave. La IBA no indica hielo de servicio."
+    }
+  ]
+}

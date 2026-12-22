@@ -1,0 +1,122 @@
+{
+  "id": "zombie",
+  "name": "Zombie",
+  "family": "Tiki",
+  "source": "classic",
+  "validation": "verified",
+  "order": 190,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "spirit-forward",
+    "spiced",
+    "fruity",
+    "citrus"
+  ],
+  "difficulty": 3,
+  "origin": {
+    "text": "Donn Beach, Don the Beachcomber, Hollywood.",
+    "year": 1934
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/zombie/"
+    },
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/zombie/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "rum-jamaican",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "note": "Ron jamaicano oscuro"
+        },
+        {
+          "ingredientId": "rum",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "note": "Ron dorado de Puerto Rico"
+        },
+        {
+          "ingredientId": "rum-demerara",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 20,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "falernum",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "grapefruit",
+          "amount": 10,
+          "unit": "ml",
+          "role": "acid",
+          "note": "Parte de la mezcla de Donn"
+        },
+        {
+          "ingredientId": "cinnamon-syrup",
+          "amount": 5,
+          "unit": "ml",
+          "role": "sweetener",
+          "note": "Parte de la mezcla de Donn"
+        },
+        {
+          "ingredientId": "grenadine",
+          "amount": 1,
+          "unit": "barspoon",
+          "role": "sweetener",
+          "note": "1 cucharadita"
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters"
+        },
+        {
+          "ingredientId": "absinthe",
+          "amount": 6,
+          "unit": "drop",
+          "role": "modifier",
+          "note": "6 gotas"
+        }
+      ],
+      "method": "blend",
+      "ice": {
+        "serve": "crushed"
+      },
+      "glass": "Vaso alto",
+      "glassId": "highball",
+      "garnish": "Hojas de menta",
+      "garnishItems": [
+        {
+          "item": "mint",
+          "form": "leaf"
+        }
+      ],
+      "specNote": "La mezcla de Donn (15 ml) son dos partes de jugo de pomelo y una de jarabe de canela; aquí va separada. Se licúa con 170 g de hielo partido."
+    }
+  ]
+}

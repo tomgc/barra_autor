@@ -1,0 +1,70 @@
+{
+  "id": "planters-punch",
+  "name": "Planters Punch",
+  "family": "Punch",
+  "source": "classic",
+  "validation": "verified",
+  "order": 157,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "sour",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Jamaica, fines del siglo XIX; Difford's lo atribuye a Fred L. Myers."
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/planters-punch/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1566/planters-punch"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "ingredients": [
+        {
+          "ingredientId": "rum-jamaican",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "sugarcane-juice",
+          "amount": 30,
+          "unit": "ml",
+          "role": "sweetener"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso corto o vaso de terracota",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de naranja",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ],
+      "specNote": "La IBA lo arma directo en el vaso y deja diluir al gusto con agua, hielo o jugos frescos; el hielo en cubos es la opción propuesta."
+    }
+  ]
+}

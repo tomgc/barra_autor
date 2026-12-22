@@ -1,0 +1,92 @@
+{
+  "id": "porn-star-martini",
+  "name": "Porn Star Martini",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 171,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "vodka",
+  "profile": [
+    "fruity",
+    "sweet",
+    "sparkling"
+  ],
+  "difficulty": 3,
+  "origin": {
+    "text": "Douglas Ankrah, The Townhouse, Londres, 2002.",
+    "year": 2002
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/porn-star-martini/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2883/porn-star-martini"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "vanilla-vodka",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "passion-fruit-liqueur",
+          "amount": 20,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "passion-fruit-puree",
+          "amount": 50,
+          "unit": "ml",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "sugar",
+          "amount": 2,
+          "unit": "barspoon",
+          "role": "sweetener",
+          "note": "Azúcar avainillada"
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 50,
+          "unit": "ml",
+          "role": "mixer",
+          "note": "Champagne servido aparte, en un caballito",
+          "stage": "side"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa cóctel grande",
+      "glassId": "coctel",
+      "garnish": "Media maracuyá con azúcar",
+      "garnishItems": [
+        {
+          "item": "passion-fruit",
+          "form": "half"
+        },
+        {
+          "item": "sugar"
+        }
+      ],
+      "specNote": "Doble colado. El espumante no se mezcla: acompaña el cóctel."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "campari-soda",
+  "name": "Campari & Soda",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 28,
+  "collections": [
+    "low-abv",
+    "highballs",
+    "negroni-variations"
+  ],
+  "baseSpirit": "bitter",
+  "profile": [
+    "highball",
+    "low-abv",
+    "bitter",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/campari-and-soda/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "ingredients": [
+        {
+          "ingredientId": "campari",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 180,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Highball",
+      "glassId": "highball",
+      "garnish": "Rodaja de naranja (opcional)",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "wheel",
+          "optional": true
+        }
+      ],
+      "specNote": "Punch enfría el bitter y el vaso en el congelador y deja el hielo como opción; aquí se sirve con cubos."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "el-alfonso",
+  "name": "Alfonso",
+  "family": "Champagne Cocktail",
+  "source": "classic",
+  "validation": "verified",
+  "order": 9,
+  "collections": [
+    "low-abv"
+  ],
+  "baseSpirit": "wine",
+  "profile": [
+    "low-abv",
+    "sparkling",
+    "bitter"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Nombrado por Alfonso XIII, exiliado en Francia."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/40/alfonso"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "sugar",
+          "amount": 1,
+          "unit": "cube",
+          "role": "sweetener",
+          "alternatives": [
+            {
+              "ingredientId": "simple-syrup",
+              "amount": 10,
+              "unit": "ml",
+              "note": "Misma equivalencia que el Old Fashioned: 1 terrón ≈ 10 ml de jarabe 1:1"
+            }
+          ]
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 4,
+          "unit": "dash",
+          "role": "bitters"
+        },
+        {
+          "ingredientId": "dubonnet",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 100,
+          "unit": "ml",
+          "role": "base",
+          "top": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Flauta",
+      "glassId": "flauta",
+      "garnish": "Piel de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

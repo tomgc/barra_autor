@@ -1,0 +1,107 @@
+{
+  "id": "sherry-cobbler",
+  "name": "Sherry Cobbler",
+  "family": "Cobbler",
+  "source": "classic",
+  "validation": "verified",
+  "order": 82,
+  "collections": [
+    "low-abv",
+    "verano"
+  ],
+  "baseSpirit": "wine",
+  "profile": [
+    "low-abv",
+    "fruity",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Estados Unidos, década de 1830; la primera mención conocida es de 1838. Popularizó la pajita.",
+    "year": 1838
+  },
+  "references": [
+    {
+      "source": "iba",
+      "url": "https://iba-world.com/iba-cocktail/sherry-cobbler/"
+    },
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2895/sherry-cobbler"
+    }
+  ],
+  "specs": [
+    {
+      "id": "iba",
+      "source": "iba",
+      "sourceInferred": true,
+      "ingredients": [
+        {
+          "ingredientId": "amontillado-sherry",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "palo-cortado-sherry",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "sugar",
+          "amount": 1,
+          "unit": "barspoon",
+          "role": "sweetener",
+          "note": "azúcar extrafina; la fuente indica 1 cucharadita",
+          "alternatives": [
+            {
+              "ingredientId": "simple-syrup",
+              "amount": 7.5,
+              "unit": "ml",
+              "note": "1 cuchara de bar ≈ 7, 5 ml de jarabe 1:1"
+            }
+          ]
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 0.5,
+          "unit": "unit",
+          "role": "acid",
+          "note": "media rodaja, en dos cuartos que se agitan"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 0.5,
+          "unit": "unit",
+          "role": "acid",
+          "note": "media rodaja, en dos cuartos que se agitan"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "crushed"
+      },
+      "glass": "Copa julep",
+      "glassId": "julep",
+      "garnish": "Frutos rojos frescos y un cuarto de rodaja de naranja y de limón; con pajita",
+      "garnishItems": [
+        {
+          "item": "berries"
+        },
+        {
+          "item": "orange",
+          "form": "quarter-wheel"
+        },
+        {
+          "item": "lemon",
+          "form": "quarter-wheel"
+        },
+        {
+          "item": "straw"
+        }
+      ],
+      "specNote": "Los cuartos de rodaja se agitan con el jerez y el azúcar; los otros dos cuartos van de garnish."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "rosita",
+  "name": "Rosita",
+  "family": "Negroni",
+  "source": "classic",
+  "validation": "verified",
+  "order": 49,
+  "collections": [
+    "negroni-variations"
+  ],
+  "baseSpirit": "tequila",
+  "profile": [
+    "spirit-forward",
+    "bitter"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Mr. Boston Official Bartender's Guide, 1974.",
+    "year": 1974
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/en-au/cocktails/recipe/1696/rosita"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "note": "Reposado"
+        },
+        {
+          "ingredientId": "campari",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de pomelo",
+      "garnishItems": [
+        {
+          "item": "grapefruit",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Punch usa 30 ml de bitter rojo."
+    }
+  ]
+}
