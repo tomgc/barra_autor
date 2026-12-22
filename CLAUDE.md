@@ -42,6 +42,7 @@ Cocktail manager personal (PWA sin servidor): inventario de barra, recetas dispo
 
 ## Últimos cambios
 
+- 2026-12-22: primera ola cargada (396 recetas y 175 ingredientes) tras una auditoría externa; el gas va siempre al final, el agitado en seco está en los pasos, un vaso tiene un solo nombre y un sustituto no puede ser algo que la receta ya lleva (D26, D27); 117 pruebas; caché `mba-v14`.
 - 2026-12-22: primera ola del recetario evaluada y lista para validar (200 candidatas); 70 specs con la fuente confirmada; unidades rodaja y gajo, media unidad se muestra como media y las piezas sin jugo dejan de sumar 30 ml; `R/34_cargar_candidatas.R`; 113 pruebas; caché `mba-v13`.
 - 2026-12-22: Noche en casa (N4), estado de las botellas y lista de compras (N5, D24), esquema de datos 2 con migración; ilustraciones compuestas desde los datos (D23); 110 pruebas de la app y 23 del compositor; caché `mba-v12`.
 - 2026-12-22: catálogo v2 (D22): fuente en `catalogo/`, compilador en R, 7 recetas con dos specs; Modo Barra paso a paso, spec por fuente y página de ingrediente; Saturn como copa sling; 94 pruebas; caché `mba-v10`.
