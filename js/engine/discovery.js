@@ -1,6 +1,6 @@
 // RECOMMENDATION ENGINE + SHOPPING ENGINE (§23, §24, §25). Funciones puras.
 
-import { evaluateAll, evaluateRecipe, kindsOf } from "./matching.js";
+import { evaluateAll, evaluateRecipe, isAvailable, kindsOf } from "./matching.js";
 import { effectiveProfile } from "./search.js";
 
 // ───────── Similitud (§23) ─────────
@@ -119,7 +119,7 @@ export function shoppingSuggestions(recipes, inventory, ingredientsById, allIngr
   const evBefore = evaluateAll(recipes, inventory, ingredientsById);
   const before = new Set(evBefore.filter((e) => e.canMake).map((e) => e.recipeId));
   const withSubs = new Set(evBefore.filter((e) => e.canMake && e.usesSubstitutes).map((e) => e.recipeId));
-  const candidates = allIngredientIds.filter((id) => !["available", "low"].includes(inventory[id]?.status));
+  const candidates = allIngredientIds.filter((id) => !isAvailable(inventory, id));
   // Recetas que cada ingrediente puede afectar (directo, como alternativa o como sustituto): solo esas se reevalúan.
   const touches = new Map();
   for (const r of recipes) {

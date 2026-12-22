@@ -3,7 +3,7 @@
 
 import { clone } from "./util.js";
 
-export const SCHEMA_VERSION = 1;
+export const SCHEMA_VERSION = 2;
 
 export const KEYS = {
   inventory: "mba_inventory",
@@ -13,6 +13,8 @@ export const KEYS = {
   preferences: "mba_preferences",
   history: "mba_history",
   lab: "mba_lab",
+  shopping: "mba_shopping",      // lista de compras: lo agregado a mano y lo que no se quiere reponer
+  nights: "mba_nights",          // noches planificadas
   schemaVersion: "mba_schema_version"
 };
 
@@ -28,7 +30,9 @@ export function emptyState() {
     userState: {},
     preferences: { ...DEFAULT_PREFERENCES },
     history: [],
-    lab: []
+    lab: [],
+    shopping: { items: [], skip: [] },
+    nights: []
   };
 }
 
@@ -78,7 +82,9 @@ export function loadState(defaults = emptyState()) {
     userState: readJson(store, KEYS.userState, {}),
     preferences: readJson(store, KEYS.preferences, {}),
     history: readJson(store, KEYS.history, []),
-    lab: readJson(store, KEYS.lab, [])
+    lab: readJson(store, KEYS.lab, []),
+    shopping: readJson(store, KEYS.shopping, undefined),
+    nights: readJson(store, KEYS.nights, undefined)
   };
   const { state, warnings } = migrateState(raw);
   // Ingredientes nuevos del catálogo que no estaban en el inventario guardado.
@@ -97,6 +103,8 @@ export function saveState(state) {
     store.set(KEYS.preferences, JSON.stringify(state.preferences));
     store.set(KEYS.history, JSON.stringify(state.history));
     store.set(KEYS.lab, JSON.stringify(state.lab));
+    store.set(KEYS.shopping, JSON.stringify(state.shopping));
+    store.set(KEYS.nights, JSON.stringify(state.nights));
     store.set(KEYS.schemaVersion, JSON.stringify(SCHEMA_VERSION));
     return { ok: true, mode: store.mode };
   } catch (error) {
@@ -114,7 +122,9 @@ export function resetState() {
 // Cada entrada transforma un estado de la versión N a N+1. Para agregar una versión:
 // 1) subir SCHEMA_VERSION, 2) agregar MIGRATIONS[N] = (s) => ({ ...s, ...cambios }).
 export const MIGRATIONS = {
-  // 1: (state) => ({ ...state, schemaVersion: 2, nuevoCampo: [] })
+  // 2: estados "half" y "empty" en el inventario, lista de compras y noches. Lo guardado sigue valiendo igual: un
+  // ingrediente en "No" queda como fuera de la barra, porque no se sabe si se acabó o nunca se tuvo.
+  1: (state) => ({ ...state, schemaVersion: 2, shopping: { items: [], skip: [] }, nights: [] })
 };
 
 /**
@@ -133,9 +143,9 @@ export function migrateState(input) {
     const step = MIGRATIONS[version];
     if (!step) throw new Error(`Falta la migración desde schema ${version}.`);
     state = step(state);
-    warnings.push(`Migrado de schema ${version} a ${version + 1}.`);
     version += 1;
   }
+  if (Number(input.schemaVersion) < SCHEMA_VERSION) warnings.push("Tus datos se pasaron a la versión nueva de la app.");
   const base = emptyState();
   for (const key of Object.keys(base)) {
     if (state[key] === undefined) state[key] = base[key];

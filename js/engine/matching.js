@@ -1,14 +1,14 @@
 // MATCHING ENGINE + SUBSTITUTION ENGINE (§7, §8, §26).
 // Funciones puras: reciben receta, inventario e índice de ingredientes; no leen estado global.
 //
-// Inventario: { [ingredientId]: { status: "available" | "low" | "out", price?: number } }
-// Un ingrediente "low" cuenta como disponible (§26) pero se informa con aviso.
+// Inventario: { [ingredientId]: { status: "available" | "half" | "low" | "empty" | "out", price?: number } }
+// (qué significa cada estado: stock.js). "low" cuenta como disponible (§26) pero se informa con aviso; "empty" no.
 
 export const MATCH = { EXACT: "exact", SUBSTITUTE: "substitute", MISSING: "missing" };
 
 export function isAvailable(inventory, ingredientId) {
   const status = inventory?.[ingredientId]?.status;
-  return status === "available" || status === "low";
+  return status === "available" || status === "half" || status === "low";
 }
 
 /** Índice { id: [ingredientes que son un tipo de ese] } (kindOf). Se calcula una vez por catálogo. */

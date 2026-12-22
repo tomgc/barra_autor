@@ -4,7 +4,7 @@
 import { SCHEMA_VERSION, migrateState } from "./storage.js";
 import { clone, isoDate } from "./util.js";
 
-const STATE_FIELDS = ["schemaVersion", "inventory", "recipes", "customIngredients", "userState", "preferences", "history", "lab"];
+const STATE_FIELDS = ["schemaVersion", "inventory", "recipes", "customIngredients", "userState", "preferences", "history", "lab", "shopping", "nights"];
 const RECIPE_REQUIRED = ["id", "name", "ingredients", "method"];
 const RECIPE_KNOWN = new Set([
   "id", "name", "family", "category", "collections", "baseSpirit", "ingredients", "method", "ice", "glass", "garnish",
@@ -30,7 +30,9 @@ export function exportBackup(state, meta = {}) {
     userState: clone(state.userState),
     preferences: clone(state.preferences),
     history: clone(state.history),
-    lab: clone(state.lab)
+    lab: clone(state.lab),
+    shopping: clone(state.shopping),
+    nights: clone(state.nights)
   };
 }
 
@@ -128,6 +130,7 @@ export function validateBackup(input, current, catalog) {
     userStateConflicts,
     historyNew,
     labNew,
+    nightsNew: (incoming.nights ?? []).filter((n) => !(current.nights ?? []).some((c) => c.id === n.id)).length,
     inventoryEntries: Object.keys(incoming.inventory ?? {}).length
   };
   return { ok: errors.length === 0, errors, warnings, incoming, summary };
@@ -136,7 +139,7 @@ export function validateBackup(input, current, catalog) {
 /**
  * Aplica un respaldo ya validado y confirmado.
  * strategy "merge": agrega lo nuevo; ante conflicto conserva lo actual y guarda la receta entrante como copia "-importada".
- *                   El inventario y las preferencias actuales se mantienen.
+ *                   El inventario, la lista de compras y las preferencias actuales se mantienen.
  * strategy "replace": reemplaza todo el estado por el respaldo.
  * Devuelve { state, report }.
  */
@@ -175,8 +178,11 @@ export function applyImport(current, validation, strategy = "merge", catalog) {
   state.lab.push(...(incoming.lab ?? []).filter((l) => !labIds.has(l.id)).map(clone));
   const ingIds = new Set(state.customIngredients.map((i) => i.id));
   state.customIngredients.push(...(incoming.customIngredients ?? []).filter((i) => !ingIds.has(i.id)).map(clone));
+  const nightIds = new Set(state.nights.map((n) => n.id));
+  state.nights.push(...(incoming.nights ?? []).filter((n) => !nightIds.has(n.id)).map(clone));
+  if (validation.summary.nightsNew) report.push(`${validation.summary.nightsNew} noches agregadas.`);
   if (validation.summary.historyNew) report.push(`${validation.summary.historyNew} preparaciones agregadas al historial.`);
   if (validation.summary.labNew) report.push(`${validation.summary.labNew} experimentos agregados al laboratorio.`);
-  report.push("Inventario y preferencias actuales sin cambios.");
+  report.push("Inventario, compras y preferencias actuales sin cambios.");
   return { state, report };
 }

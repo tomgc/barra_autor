@@ -17,6 +17,8 @@ import { adjustRecipe, noEffectNotes } from "./engine/adjust.js";
 import { newDraft, duplicateDraft, validateDraft, draftToRecipe, suggestVariantName, slugify } from "./lab.js";
 import { compareSpecs, cellDiff, defaultComparison } from "./engine/compare.js";
 import { estimateAbv, estimateCost, dilutionFor } from "./engine/estimates.js";
+import { levelsFor, needsRestock, safeMl, shoppingList } from "./engine/stock.js";
+import { batchAmounts, batchPlan, nightMoment, nightNeeds, nightShopping, planMenu, sortMenu, splitServings } from "./engine/night.js";
 import { similarRecipes, whatToDrink, shoppingSuggestions, ingredientReport } from "./engine/discovery.js";
 import { applySpec } from "./engine/specs.js";
 import { buildSteps } from "./engine/steps.js";
@@ -501,6 +503,105 @@ export function runTests() {
     const r = applySpec(recById["el-cardinale"], "diffords");
     const h = createHistoryEntry(r, evaluateRecipe(r, inv0, ingById), scaleRecipe(r, 1), {});
     eq(h.specId, "diffords", "specId");
+  });
+
+  // ── N5: cuánto queda y lista de compras
+  const withStatus = (patch) => ({ ...inv0, ...Object.fromEntries(Object.entries(patch).map(([id, status]) => [id, { status }])) });
+  test("Botella a la mitad cuenta como disponible; la que se acabó, no", () => {
+    const ev = (status) => evaluateRecipe(recById.negroni, withStatus({ campari: status }), ingById);
+    assert(ev("half").canMake && ev("low").canMake, "mitad y poco");
+    eq(ev("half").lowStock.includes("campari"), false, "la mitad no avisa");
+    assert(!ev("empty").availableIngredients.includes("campari"), "se acabó");
+  });
+  test("Compras: entra lo que está por acabarse o se acabó, nunca lo que no es de la barra", () => {
+    const rows = shoppingList(withStatus({ campari: "low", vodka: "empty", "sweet-vermouth": "half" }), { items: [], skip: [] });
+    eq(rows.map((r) => r.ingredientId), ["vodka", "campari"], "lista");
+    eq(needsRestock(inv0, "absinthe"), false, "lo que no tienes");
+  });
+  test("Compras: quitar de la lista se respeta y lo agregado a mano se junta con lo automático", () => {
+    const inv = withStatus({ campari: "low", vodka: "empty" });
+    eq(shoppingList(inv, { items: [], skip: ["campari"] }).map((r) => r.ingredientId), ["vodka"], "quitado");
+    const rows = shoppingList(inv, { items: [{ id: "a", ingredientId: "campari", qty: "1", reason: "Noche" }, { id: "b", text: "Hielo" }], skip: [] });
+    eq(rows.length, 3, "sin duplicar");
+    eq([rows[1].qty, rows[1].reasons[0]], ["1", "Noche"], "motivo");
+  });
+  test("Lo fresco no se mide en mitades", () => {
+    eq(levelsFor(ingById.lemon).map((l) => l.id), ["available", "low", "empty"], "limón");
+    eq(levelsFor(ingById.campari).length, 4, "botella");
+    assert(safeMl(withStatus({ vodka: "available" }), "vodka") > safeMl(withStatus({ vodka: "half" }), "vodka"), "orden");
+  });
+  test("Migración desde el esquema 1: la barra queda igual y aparecen compras y noches", () => {
+    const { state, warnings } = migrateState({ schemaVersion: 1, inventory: { campari: { status: "low", price: 9990 }, vodka: { status: "out" } }, recipes: [] });
+    eq(state.inventory, { campari: { status: "low", price: 9990 }, vodka: { status: "out" } }, "inventario");
+    eq([state.shopping, state.nights, warnings.length], [{ items: [], skip: [] }, [], 1], "campos nuevos");
+  });
+
+  // ── N4: noche en casa
+  const night = (options, extra = {}) => planMenu({ recipes: RECIPES, inventory: inv0, ingredientsById: ingById, options, seed: 7, ...extra });
+  const missingOf = (menu) => new Set(menu.flatMap((m) => evaluateRecipe(recById[m.recipeId], inv0, ingById).missingIngredients));
+  test("Noche: la carta sale con la barra, sin repetir y del tamaño pedido", () => {
+    for (let seed = 1; seed <= 12; seed++) {
+      const menu = night({ size: 5 }, { seed });
+      eq(menu.length, 5, "tamaño");
+      eq(new Set(menu.map((m) => m.recipeId)).size, 5, "repetidas");
+      eq(missingOf(menu).size, 0, "faltan ingredientes");
+    }
+  });
+  test("Noche: respeta cuántos ingredientes se aceptan comprar", () => {
+    for (let seed = 1; seed <= 12; seed++) assert(missingOf(night({ size: 6, maxBuy: 2 }, { seed })).size <= 2, `semilla ${seed}`);
+  });
+  test("Noche: hay variedad de bases y algo liviano para empezar", () => {
+    const menu = night({ size: 4 });
+    assert(new Set(menu.map((m) => recById[m.recipeId].baseSpirit)).size >= 3, "bases");
+    eq(nightMoment(recById[menu[0].recipeId], ingById), "start", "primero");
+  });
+  test("Noche: lo mal calificado no se propone; lo que se deja, se queda", () => {
+    const first = night({ size: 4 })[0].recipeId;
+    assert(!night({ size: 4 }, { userState: { [first]: { rating: 1 } } }).some((m) => m.recipeId === first), "1 estrella");
+    const menu = night({ size: 4 }, { keep: ["negroni"], exclude: [first] });
+    assert(menu.some((m) => m.recipeId === "negroni") && !menu.some((m) => m.recipeId === first), "dejar y cambiar");
+  });
+  test("Noche: con la barra vacía no hay carta y no se cae", () => eq(planMenu({ recipes: RECIPES, inventory: {}, ingredientsById: ingById, options: {} }), [], "vacía"));
+  test("Noche: el orden va de liviano a fuerte y el postre al final", () => {
+    const ids = ["espresso-martini", "dry-martini", "campari-soda"].map((recipeId) => ({ recipeId }));
+    eq(sortMenu(ids, recById, ingById).map((m) => m.recipeId), ["campari-soda", "dry-martini", "espresso-martini"], "orden");
+  });
+  test("Noche: los tragos se reparten completos", () => {
+    eq(splitServings(4, 14), [4, 4, 3, 3], "14 entre 4");
+    eq(splitServings(3, 2), [1, 1, 1], "al menos uno de cada uno");
+  });
+  test("Embotellar: solo lo revuelto sin frescos ni burbujas, con el agua de la dilución", () => {
+    const b = batchAmounts(recById["el-cardinale"], 10, ingById);
+    eq([b.kind, b.lines.map((l) => l.ml), b.water, b.totalMl, b.perServingMl], ["bottle", [400, 200, 100], 300, 1000, 100], "10 Cardinale");
+    eq(batchPlan(recById.daiquiri, ingById).kind, "premix", "Daiquiri");
+    assert(batchPlan(recById.daiquiri, ingById).lines.every((l) => ingById[l.ingredientId].category !== "fresh"), "sin limón en la premezcla");
+    eq(batchPlan(recById["gin-tonic"], ingById).kind, "none", "Gin Tonic");
+  });
+  test("Noche: suma bien las cantidades y separa lo que falta", () => {
+    const menu = [{ recipeId: "negroni", servings: 6 }, { recipeId: "daiquiri", servings: 6 }];
+    const needs = nightNeeds({ menu, recipesById: recById, inventory: withStatus({ campari: "low", "sweet-vermouth": "empty" }), ingredientsById: ingById });
+    const of = (id) => needs.ingredients.find((x) => x.ingredientId === id);
+    eq(needs.drinks, 12, "tragos");
+    eq(of("campari").need.ml, 6 * recById.negroni.ingredients.find((l) => l.ingredientId === "campari").amount, "Campari");
+    eq(of("campari").state, "buy", "queda poco y no alcanza");
+    eq(of("rum").state, "ok", "ron");
+    const limes = 6 * recById.daiquiri.ingredients.find((l) => l.ingredientId === "lime").amount;
+    assert(Number.parseInt(of("lime").label) >= Math.ceil(limes / 30), "limas");
+    assert(needs.iceKg > 0 && needs.prep.some((p) => p.id === "botella-negroni" || p.id === "premezcla-negroni"), "preparación");
+  });
+  test("Noche: a compras pasa lo que falta y lo que hay que revisar, no lo que alcanza", () => {
+    const needs = nightNeeds({ menu: [{ recipeId: "daiquiri", servings: 4 }], recipesById: recById, inventory: inv0, ingredientsById: ingById });
+    const items = nightShopping(needs, "Prueba");
+    assert(items.some((x) => x.ingredientId === "lime") && !items.some((x) => x.ingredientId === "rum") && items.some((x) => x.text === "Hielo"), "artículos");
+  });
+  test("El respaldo lleva compras y noches, y al combinar no las duplica", () => {
+    const n = { id: "n-1", name: "Prueba", options: {}, menu: [], rejected: [], done: [], createdAt: "" };
+    const full = { ...emptyState(), inventory: inv0, nights: [n], shopping: { items: [{ id: "s", text: "Hielo" }], skip: [] } };
+    const v = validateBackup(JSON.stringify(exportBackup(full)), current, catalog);
+    eq([v.ok, v.summary.nightsNew], [true, 1], "resumen");
+    const merged = applyImport(current, v, "merge", catalog).state;
+    eq(applyImport(merged, validateBackup(JSON.stringify(exportBackup(full)), merged, catalog), "merge", catalog).state.nights.length, 1, "una sola");
+    eq(applyImport(current, v, "replace", catalog).state.shopping.items.length, 1, "reemplazar");
   });
 
   return results;

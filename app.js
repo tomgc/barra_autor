@@ -5,9 +5,9 @@ import { INGREDIENTS, INGREDIENT_CATEGORIES } from "./data/ingredients.js";
 import { RECIPES } from "./data/recipes.js";
 import { COLLECTIONS, PROFILE_TAGS } from "./data/collections.js";
 import { DEMO_USER_STATE } from "./data/demo-user-state.js";
-import { indexById, clone } from "./js/util.js";
+import { indexById, clone, normalizeText } from "./js/util.js";
 import { formatAmount } from "./js/units.js";
-import { evaluateAll, evaluateRecipe, filterByAvailability, initialInventory, MATCH, applyAlternatives } from "./js/engine/matching.js";
+import { evaluateAll, evaluateRecipe, filterByAvailability, initialInventory, MATCH, applyAlternatives, isAvailable } from "./js/engine/matching.js";
 import { compareSpecs, defaultComparison, FACT_LABELS } from "./js/engine/compare.js";
 import { estimateAbv, estimateCost, dilutionLevel, DILUTION_SOURCE } from "./js/engine/estimates.js";
 import { similarRecipes, whatToDrink, shoppingSuggestions, ingredientReport, daySeed } from "./js/engine/discovery.js";
@@ -16,9 +16,11 @@ import { scaleRecipe, SERVING_OPTIONS } from "./js/engine/scaling.js";
 import { searchRecipes, filterByProfile } from "./js/engine/search.js";
 import { applySpec } from "./js/engine/specs.js";
 import { buildSteps } from "./js/engine/steps.js";
+import { levelsFor, levelLabel, isMine, shoppingList } from "./js/engine/stock.js";
+import { planMenu, sortMenu, splitServings, nightNeeds, nightShopping, nightMoment, MOMENT_LABELS, NIGHT_DEFAULTS, NIGHT_LIMITS } from "./js/engine/night.js";
 import { emptyState, loadState, saveState, resetState } from "./js/storage.js";
 import { exportBackup, backupFileName, validateBackup, applyImport } from "./js/backup.js";
-import { createHistoryEntry, historyForRecipe, recentHistory, sessionRatingAverage } from "./js/history.js";
+import { createHistoryEntry, historyForRecipe, newId, recentHistory, sessionRatingAverage } from "./js/history.js";
 import { Timer } from "./js/timer.js";
 import { adjustRecipe, noEffectNotes, INTENSITY_LEVELS, BALANCE_LEVELS } from "./js/engine/adjust.js";
 import { practicalAmount } from "./js/units.js";
@@ -43,12 +45,6 @@ const AVAIL_FILTERS = [
   { id: "missing2", label: "Me faltan 2" },
   { id: "all", label: "Todo" }
 ];
-const INV_STATUSES = [
-  { id: "available", label: "Hay" },
-  { id: "low", label: "Poco" },
-  { id: "out", label: "No" }
-];
-
 // Tarjetas por tanda en Recetas y tope en Inicio: dibujar cientos de tarjetas en cada tecla frena el teléfono.
 const PAGE_SIZE = 60;
 const HOME_LIMIT = 6;
@@ -59,7 +55,7 @@ const collectionsById = indexById(COLLECTIONS);
 const app = {
   state: null,
   storageMode: "local",
-  ui: { query: "", pendingImport: null, confirmReset: false, bar: null, adjust: {}, confirmDelete: null, labErrors: [], todayProfile: [], todayOffset: 0, todaySeen: [], showPrices: false, recipeLimit: PAGE_SIZE }
+  ui: { query: "", pendingImport: null, confirmReset: false, bar: null, adjust: {}, confirmDelete: null, labErrors: [], todayProfile: [], todayOffset: 0, todaySeen: [], showPrices: false, recipeLimit: PAGE_SIZE, invQuery: "", night: null }
 };
 
 // Ajustes de intensidad y dulce/seco por receta (efímeros: la spec original nunca cambia).
@@ -198,6 +194,24 @@ function toast(message) {
   toastTimer = setTimeout(() => { el.textContent = ""; }, 3500);
 }
 
+// Cuánto queda, como una botella que se llena (N5). Lo fresco y las latas usan palabras: no hay media lima.
+const BOTTLE_FILL = { available: 13, half: 7, low: 2.6, empty: 0 };
+function bottleIcon(level) {
+  const h = BOTTLE_FILL[level];
+  return `<svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M8 ${21 - h}h8v${h}H8z"/><path class="line" d="M10 2.5h4V7l2.5 2.6V20a1.5 1.5 0 0 1-1.5 1.5H9A1.5 1.5 0 0 1 7.5 20V9.6L10 7z"/>${level === "empty" ? `<path class="line" d="M4 20.5 20 5"/>` : ""}</svg>`;
+}
+function levelControl(id) {
+  const ing = ingredientsById()[id];
+  const status = app.state.inventory[id]?.status ?? "out";
+  const levels = levelsFor(ing);
+  const bottle = levels.length === 4;
+  return `<div class="${bottle ? "levels" : "segmented levels-text"}" role="group" aria-label="Cuánto queda de ${esc(ing?.name ?? id)}">
+    ${levels.map((l) => `<button data-action="inv" data-id="${esc(id)}" data-status="${l.id}" aria-pressed="${status === l.id}"${bottle ? ` aria-label="${l.label}" title="${l.label}"` : ""}>${bottle ? bottleIcon(l.id) : l.label}</button>`).join("")}
+  </div>`;
+}
+const addButton = (id, label = "Agregar a mi barra") => `<button class="btn small-btn" data-action="inv" data-id="${esc(id)}" data-status="available">${label}</button>`;
+const statusClass = (status) => (status === "low" ? "st-low" : status === "empty" ? "st-miss" : "muted");
+
 const STAR_ICON = (filled) => `<svg viewBox="0 0 24 24" fill="${filled ? "currentColor" : "none"}" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9z"/></svg>`;
 
 function availabilityText(ev) {
@@ -256,7 +270,7 @@ function viewHome() {
   const one = filterByAvailability(evs, "missing1");
   const favs = allRecipes().filter((r) => userEntry(r.id).favorite);
   const pending = allRecipes().filter((r) => userEntry(r.id).status !== "tested");
-  const availableIngredients = Object.values(app.state.inventory).filter((i) => i.status !== "out").length;
+  const availableIngredients = Object.keys(app.state.inventory).filter((id) => isAvailable(app.state.inventory, id)).length;
   const evById = Object.fromEntries(evs.map((e) => [e.recipeId, e]));
   const today = whatToDrink({
     recipes: allRecipes(), inventory: app.state.inventory, ingredientsById: ingredientsById(),
@@ -291,6 +305,11 @@ function viewHome() {
       <div class="stat"><div class="n">${pending.length}</div><div class="l">Por probar</div></div>
       <div class="stat"><div class="n">${favs.length}</div><div class="l">Favoritos</div></div>
     </div>
+
+    <a class="card night-entry" href="#/noche">
+      <span class="title">Noche en casa</span>
+      <span class="muted small">${nextNight() ? `Próxima: ${esc(nextNight().name)}${nextNight().date ? `, ${esc(fmtDay(nextNight().date).toLowerCase())}` : ""}` : "Arma una carta corta para tus invitados, con compras y preparación previa."}</span>
+    </a>
 
     <h3>Tus favoritos</h3>
     ${favs.length ? `<div class="recipe-grid">${favs.map((r) => recipeCard(r, evById[r.id])).join("")}</div>` : `<p class="muted">Marca recetas con ★ para verlas aquí.</p>`}
@@ -564,6 +583,9 @@ function viewBar(id) {
       </div>
       <label class="visually-hidden" for="session-notes">Notas de esta preparación</label>
       <textarea id="session-notes" data-action="session-notes" placeholder="Notas de esta preparación (opcional)">${esc(session.notes)}</textarea>
+      <details id="bar-levels"><summary>¿Quedó poco de algo?</summary>
+        ${[...new Set(ev.lines.map((l) => l.usedId).filter((x) => x && isMine(app.state.inventory, x)))].map((x) => `<div class="inv-row"><span class="name">${esc(ingredientName(x))}</span>${levelControl(x)}</div>`).join("")}
+      </details>
       <button class="btn primary" data-action="log" data-id="${esc(recipe.id)}" style="width:100%;margin-top:8px">Registrar preparación</button>
     </section>
   `;
@@ -599,15 +621,15 @@ function viewIngredient(id) {
   const rest = uses.filter((u) => !u.evaluation.canMake);
   const links = (ids) => ids.map((x) => `<a href="#/ingrediente/${esc(x)}">${esc(ingredientName(x))}</a>`).join(", ");
   const cards = (list) => `<div class="recipe-grid">${list.map((u) => recipeCard(u.recipe, u.evaluation)).join("")}</div>`;
-  const cond = status === "out" ? "Si lo tuvieras, podrías preparar" : "Puedes preparar";
+  const cond = !isAvailable(app.state.inventory, id) ? "Si lo tuvieras, podrías preparar" : "Puedes preparar";
   return `
     ${storageBanner()}
     <p><a href="#/inventario">← Mi barra</a></p>
     <h2>${esc(ing.name)}</h2>
     ${ing.brands?.length ? `<p class="muted small">Ej.: ${esc(ing.brands.join(", "))}</p>` : ""}
-    <div class="segmented" role="group" aria-label="Estado de ${esc(ing.name)}">
-      ${INV_STATUSES.map((s) => `<button data-action="inv" data-id="${esc(id)}" data-status="${s.id}" aria-pressed="${status === s.id}">${s.label}</button>`).join("")}
-    </div>
+    ${status === "out" ? `<p>${addButton(id)}</p>` : `
+    <p class="${statusClass(status)}">${esc(levelLabel(ing, status))}</p>
+    <div class="toolbar-row">${levelControl(id)}<button class="btn" data-action="inv" data-id="${esc(id)}" data-status="out">Quitar de mi barra</button></div>`}
     ${uses.length ? `
     <h3>${cond} (${ready.length})</h3>
     ${ready.length ? cards(ready) : `<p class="muted">Todavía nada: a todas las recetas que lo usan les falta algo más.</p>`}
@@ -627,36 +649,43 @@ function viewIngredient(id) {
 
 function viewInventory() {
   const inv = app.state.inventory;
-  const groups = INGREDIENT_CATEGORIES.map((cat) => {
-    const items = allIngredients().filter((i) => i.category === cat.id);
-    if (!items.length) return "";
-    const rows = items.map((i) => {
-      const status = inv[i.id]?.status ?? "out";
-      const it = inv[i.id] ?? {};
-      return `<div class="inv-row">
-        <span class="name"><a class="plain" href="#/ingrediente/${esc(i.id)}">${esc(i.name)}</a>${i.inInitialInventory ? "" : ` <span class="badge">catálogo</span>`}${i.brands?.length ? ` <span class="muted small">Ej.: ${esc(i.brands.join(", "))}</span>` : ""}</span>
-        <div class="segmented" role="group" aria-label="Estado de ${esc(i.name)}">
-          ${INV_STATUSES.map((s) => `<button data-action="inv" data-id="${esc(i.id)}" data-status="${s.id}" aria-pressed="${status === s.id}">${s.label}</button>`).join("")}
-        </div>
+  const q = normalizeText(app.ui.invQuery);
+  const found = (i) => !q || normalizeText([i.name, ...(i.brands ?? []), ...(i.aliases ?? [])].join(" ")).includes(q);
+  const label = (i) => `<a class="plain" href="#/ingrediente/${esc(i.id)}">${esc(i.name)}</a>${i.brands?.length ? ` <span class="muted small">Ej.: ${esc(i.brands.join(", "))}</span>` : ""}`;
+  const row = (i) => {
+    const it = inv[i.id] ?? {};
+    return `<div class="inv-row">
+        <span class="name">${label(i)}<br><span class="small ${statusClass(it.status)}">${esc(levelLabel(i, it.status))}</span></span>
+        ${levelControl(i.id)}
         ${app.ui.showPrices ? `<div class="inv-price">
           <label>Precio $ <input type="text" inputmode="numeric" value="${it.price ?? ""}" data-action="inv-price" data-id="${esc(i.id)}" data-field="price" aria-label="Precio de ${esc(i.name)} en pesos"></label>
           <label>Contenido ml <input type="text" inputmode="numeric" value="${it.sizeMl ?? ""}" data-action="inv-price" data-id="${esc(i.id)}" data-field="sizeMl" aria-label="Contenido de ${esc(i.name)} en ml"></label>
         </div>` : ""}
       </div>`;
-    }).join("");
-    return `<h3>${esc(cat.name)}</h3><div class="card">${rows}</div>`;
+  };
+  const byCategory = (list, draw) => INGREDIENT_CATEGORIES.map((cat) => {
+    const items = list.filter((i) => i.category === cat.id);
+    return items.length ? `<h3>${esc(cat.name)}</h3><div class="card">${items.map(draw).join("")}</div>` : "";
   }).join("");
-  const count = Object.values(inv).filter((i) => i.status !== "out").length;
+  const mine = allIngredients().filter((i) => isMine(inv, i.id) && found(i));
+  const others = allIngredients().filter((i) => !isMine(inv, i.id) && found(i));
+  const restock = shoppingList(inv, app.state.shopping).length;
+  const count = allIngredients().filter((i) => isAvailable(inv, i.id)).length;
   return `
     ${storageBanner()}
     <h2>Mi barra</h2>
     <div class="btn-row" style="margin-bottom:8px">
-      <a class="btn primary" href="#/comprar">¿Qué debería comprar?</a>
+      <a class="btn primary" href="#/comprar">Lista de compras${restock ? ` (${restock})` : ""}</a>
       <button class="btn" data-action="toggle-prices" aria-pressed="${app.ui.showPrices}">${app.ui.showPrices ? "Ocultar precios" : "Precios (opcional)"}</button>
     </div>
-    ${app.ui.showPrices ? `<p class="small muted">Precio del envase y su contenido en ml. Para frescos, anota cuánto jugo rinde lo que compras (p. ej. 1 kg de limones ≈ su rendimiento en ml). Se usa para el costo por cóctel y para ordenar las compras.</p>` : ""}
-    <p class="muted small">${count} ingredientes disponibles. “Poco” cuenta como disponible y se avisa en la receta. Los marcados <span class="badge">catálogo</span> aparecen en recetas pero no estaban en tu inventario inicial.</p>
-    ${groups}
+    ${app.ui.showPrices ? `<p class="small muted">Precio del envase y su contenido en ml. Para frescos, anota cuánto jugo rinde lo que compras (por ejemplo, el rendimiento en ml de 1 kg de limones). Se usa para el costo por cóctel y para ordenar las compras.</p>` : ""}
+    <input id="q" class="search" type="search" placeholder="Buscar un ingrediente" value="${esc(app.ui.invQuery)}" data-action="inv-search" aria-label="Buscar un ingrediente" autocomplete="off">
+    <p class="muted small">${count} disponibles. Marca a ojo cuánto queda: lo que está por acabarse o se acabó entra solo a la lista de compras.</p>
+    ${mine.length ? byCategory(mine, row) : `<p class="muted">${q ? "Nada de tu barra coincide." : "Tu barra está vacía. Agrega lo que tienes desde la lista de abajo."}</p>`}
+    <details id="inv-more" class="card inv-more"${q || !mine.length ? " open" : ""}>
+      <summary>Agregar algo que no está en tu barra (${others.length})</summary>
+      ${byCategory(others, (i) => `<div class="inv-row"><span class="name">${label(i)}</span>${addButton(i.id, "Agregar")}</div>`) || `<p class="muted">Ningún otro ingrediente coincide.</p>`}
+    </details>
   `;
 }
 
@@ -915,15 +944,230 @@ function viewCompare(params) {
 
 // ───────── COMPRAS ─────────
 
+const shopName = (row) => (row.ingredientId ? ingredientName(row.ingredientId) : row.text);
+
+function shoppingBlock() {
+  const rows = shoppingList(app.state.inventory, app.state.shopping);
+  return `
+    ${rows.length ? `<ul class="card plain-list shop-list">${rows.map((r) => {
+      const why = [r.auto ? levelLabel(ingredientsById()[r.ingredientId], r.status).toLowerCase() : "", ...new Set(r.reasons)].filter(Boolean).join(", ");
+      return `<li>
+        <button class="btn shop-got" data-action="shop-got" data-key="${esc(r.key)}" aria-label="Compré ${esc(shopName(r))}">Listo</button>
+        <span class="name">${esc(shopName(r))}${r.qty ? ` <strong>${esc(r.qty)}</strong>` : ""}${why ? `<br><span class="small muted">${esc(why)}</span>` : ""}</span>
+        <button class="btn plain-btn" data-action="shop-remove" data-key="${esc(r.key)}" aria-label="Quitar ${esc(shopName(r))} de la lista">Quitar</button>
+      </li>`;
+    }).join("")}</ul>
+    <p class="small muted">“Listo” deja el ingrediente en tu barra con la botella llena.</p>` : `<p class="muted">Nada por reponer. Lo que marques como “por acabarse” o “se acabó” aparece aquí.</p>`}
+    <div class="shop-add">
+      <input id="shop-text" type="text" class="search" placeholder="Agregar otra cosa (hielo, servilletas)" aria-label="Agregar otra cosa a la lista" autocomplete="off" data-action="shop-text">
+      <button class="btn" data-action="shop-add">Agregar</button>
+    </div>
+    ${rows.length ? `<div class="btn-row"><button class="btn" data-action="shop-share">Compartir la lista</button></div>` : ""}`;
+}
+
+function shoppingText() {
+  return shoppingList(app.state.inventory, app.state.shopping).map((r) => `- ${shopName(r)}${r.qty ? `, ${r.qty}` : ""}`).join("\n");
+}
+
+async function share(title, text) {
+  try {
+    if (navigator.share) { await navigator.share({ title, text }); return; }
+    await navigator.clipboard.writeText(text);
+    toast("Copiado: ya puedes pegarlo donde quieras.");
+  } catch (e) {
+    if (e?.name !== "AbortError") toast("No se pudo compartir en este navegador.");
+  }
+}
+
+// ───────── NOCHE EN CASA (N4) ─────────
+
+const nightById = (id) => app.state.nights.find((n) => n.id === id);
+const nightRecipes = (night) => night.menu.filter((m) => recipesById()[m.recipeId]);
+function todayIso() {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+}
+function fmtDay(iso) {
+  const [y, m, d] = iso.split("-").map(Number);
+  const text = new Date(y, m - 1, d).toLocaleDateString("es-CL", { weekday: "long", day: "numeric", month: "long" });
+  return text[0].toUpperCase() + text.slice(1);
+}
+/** La próxima noche con fecha de hoy en adelante; si ninguna tiene fecha, la última creada sin fecha. */
+function nextNight() {
+  const dated = app.state.nights.filter((n) => n.date && n.date >= todayIso()).sort((a, b) => a.date.localeCompare(b.date));
+  return dated[0] ?? app.state.nights.filter((n) => !n.date).at(-1) ?? null;
+}
+const nightDraft = () => (app.ui.night ??= { ...NIGHT_DEFAULTS, name: "", date: "" });
+const nightContext = () => ({ recipes: allRecipes(), inventory: app.state.inventory, ingredientsById: ingredientsById(), userState: app.state.userState, history: app.state.history });
+
+function stepper(label, value, action, data = "", unit = "") {
+  return `<div class="stepper" role="group" aria-label="${esc(label)}">
+      <button data-action="${action}" data-value="-1" ${data} aria-label="Menos, ${esc(label)}">−</button>
+      <span><strong>${value}</strong>${unit ? ` ${unit}` : ""}</span>
+      <button data-action="${action}" data-value="1" ${data} aria-label="Más, ${esc(label)}">+</button>
+    </div>`;
+}
+
+const NIGHT_TAGS = ["sour", "spirit-forward", "bitter", "highball", "low-abv", "citrus", "sweet", "fruity"];
+
+function viewNights() {
+  const d = nightDraft();
+  const nights = [...app.state.nights].sort((a, b) => (b.date || b.createdAt).localeCompare(a.date || a.createdAt));
+  return `
+    ${storageBanner()}
+    <p><a href="#/">← Inicio</a></p>
+    <h2>Noche en casa</h2>
+    ${nights.length ? `<div class="card plain-list">${nights.map((n) => `<p class="night-row"><a href="#/noche/${esc(n.id)}">${esc(n.name)}</a> <span class="muted small">${n.date ? `${esc(fmtDay(n.date))}, ` : ""}${n.options.guests} personas, ${n.menu.length} cócteles</span></p>`).join("")}</div>
+    <h3>Armar otra</h3>` : `<p class="muted">Dime cuántos son y te propongo una carta corta con lo que hay en tu barra. Después la ajustas a gusto.</p>`}
+    <div class="card night-form">
+      <label for="night-name">Nombre</label>
+      <input id="night-name" class="search" type="text" value="${esc(d.name)}" placeholder="Noche con amigos" data-action="night-draft" data-field="name" autocomplete="off">
+      <label for="night-date">Fecha (opcional)</label>
+      <input id="night-date" class="search" type="date" value="${esc(d.date)}" data-action="night-draft" data-field="date">
+      <div class="night-steps">
+        <span>Personas</span>${stepper("Personas", d.guests, "night-set", `data-field="guests"`)}
+        <span>Tragos por persona</span>${stepper("Tragos por persona", d.perGuest, "night-set", `data-field="perGuest"`)}
+        <span>Cócteles en la carta</span>${stepper("Cócteles en la carta", d.size, "night-set", `data-field="size"`)}
+        <span>Ingredientes que comprarías</span>${stepper("Ingredientes que comprarías", d.maxBuy, "night-set", `data-field="maxBuy"`)}
+      </div>
+      <p class="muted small" id="night-tags">Qué les gusta (opcional)</p>
+      <div class="chips" role="group" aria-labelledby="night-tags">
+        ${NIGHT_TAGS.map((t) => `<button class="chip" data-action="night-tag" data-value="${t}" aria-pressed="${d.profile.includes(t)}">${esc(TAG_NAMES[t])}</button>`).join("")}
+      </div>
+      <button class="btn primary wide" data-action="night-create">Proponer una carta</button>
+    </div>`;
+}
+
+// Con lo que se va a servir de verdad: si la barra usa un sustituto, la carta nombra el sustituto.
+function describe(recipe) {
+  const lines = evaluateRecipe(recipe, app.state.inventory, ingredientsById()).lines;
+  const names = [...new Set(lines.filter((l) => !l.optional).map((l) => ingredientName(l.usedId ?? l.ingredientId)))];
+  return names.length > 1 ? `${names.slice(0, -1).join(", ")} y ${names.at(-1)}` : names[0] ?? "";
+}
+
+function viewNight(id) {
+  const night = nightById(id);
+  if (!night) return `<p class="empty">No existe esa noche. <a href="#/noche">Volver</a></p>`;
+  const byId = recipesById();
+  const menu = nightRecipes(night);
+  const needs = nightNeeds({ menu, recipesById: byId, inventory: app.state.inventory, ingredientsById: ingredientsById() });
+  const o = night.options;
+  const inMenu = new Set(menu.map((m) => m.recipeId));
+  const evs = evaluateAll(allRecipes(), app.state.inventory, ingredientsById());
+  const addable = evs.filter((e) => e.canMake && !inMenu.has(e.recipeId)).map((e) => byId[e.recipeId]).sort((a, b) => a.name.localeCompare(b.name, "es"));
+  const ingRow = (x) => `<li><span class="name"><a class="plain" href="#/ingrediente/${esc(x.ingredientId)}">${esc(ingredientName(x.ingredientId))}</a></span> <strong>${esc(x.label)}</strong></li>`;
+  const group = (state, title) => {
+    const list = needs.ingredients.filter((x) => x.state === state);
+    return list.length ? `<h4>${title}</h4><ul class="plain-list need-list">${list.map(ingRow).join("")}</ul>` : "";
+  };
+  const ok = needs.ingredients.filter((x) => x.state === "ok");
+  const pendingBuy = needs.ingredients.some((x) => x.state !== "ok");
+  const prepGroup = (when, title) => {
+    const list = needs.prep.filter((p) => p.when === when);
+    return list.length ? `<h4>${title}</h4>${list.map((p) => {
+      const done = night.done.includes(p.id);
+      return `<div class="prep${done ? " done" : ""}">
+        <button class="check" data-action="night-done" data-id="${esc(id)}" data-value="${esc(p.id)}" aria-pressed="${done}" aria-label="${esc(p.title)}">${done ? "✓" : ""}</button>
+        <div><p class="prep-title">${esc(p.title)}</p>
+          ${p.lines ? `<ul class="prep-lines">${p.lines.map((l) => `<li><span class="amt">${esc(l.amount)}</span> ${esc(l.name)}</li>`).join("")}</ul>` : ""}
+          <p class="small muted">${esc(p.detail)}</p></div>
+      </div>`;
+    }).join("")}` : "";
+  };
+  return `
+    ${storageBanner()}
+    <p><a href="#/noche">← Noche en casa</a></p>
+    <h2>${esc(night.name)}</h2>
+    <p class="muted">${night.date ? `${esc(fmtDay(night.date))}. ` : ""}${needs.drinks} tragos para ${o.guests} personas.</p>
+    <div class="night-steps">
+      <span>Personas</span>${stepper("Personas", o.guests, "night-resize", `data-id="${esc(id)}" data-field="guests"`)}
+      <span>Tragos por persona</span>${stepper("Tragos por persona", o.perGuest, "night-resize", `data-id="${esc(id)}" data-field="perGuest"`)}
+    </div>
+
+    <h3>La carta</h3>
+    ${menu.length ? menu.map((m) => {
+      const r = byId[m.recipeId];
+      const ev = evs.find((e) => e.recipeId === r.id);
+      const at = `data-id="${esc(id)}" data-recipe="${esc(r.id)}"`;
+      return `<article class="card night-item">
+        ${thumbHtml(r)}
+        <div class="body">
+          <p class="small muted">${MOMENT_LABELS[nightMoment(r, ingredientsById())]}</p>
+          <p class="title"><a href="#/receta/${esc(r.id)}">${esc(r.name)}</a></p>
+          <p class="small muted">${esc(describe(r))}</p>
+          ${m.reasons?.length ? `<p class="small">${esc(m.reasons[0][0].toUpperCase() + m.reasons.join(", ").slice(1))}.</p>` : ""}
+          ${ev && !ev.canMake ? `<p class="small st-miss">Falta ${esc(ev.missingIngredients.map(ingredientName).join(", "))}</p>` : ""}
+        </div>
+        <div class="night-actions">
+          ${stepper(`Tragos de ${r.name}`, m.servings, "night-servings", at)}
+          <button class="btn" data-action="night-swap" ${at}>Cambiar</button>
+          <button class="btn" data-action="night-drop" ${at} aria-label="Quitar ${esc(r.name)} de la carta">Quitar</button>
+        </div>
+      </article>`;
+    }).join("") : `<p class="muted">La carta está vacía.</p>`}
+    <div class="night-add">
+      ${menu.length < NIGHT_LIMITS.size[1] ? `<button class="btn" data-action="night-more" data-id="${esc(id)}">Proponer uno más</button>
+      <select data-action="night-pick" data-id="${esc(id)}" aria-label="Agregar un cóctel que elijas"><option value="">Agregar uno que elijas</option>${addable.map((r) => `<option value="${esc(r.id)}">${esc(r.name)}</option>`).join("")}</select>` : ""}
+      ${menu.length ? `<a class="btn primary" href="#/noche/${esc(id)}/carta">Ver la carta para mostrar</a>` : ""}
+    </div>
+
+    ${menu.length ? `
+    <h3>Compras</h3>
+    <div class="card">
+      ${group("buy", "Falta o no alcanza")}
+      ${group("check", "Revisa que tengas")}
+      ${pendingBuy ? "" : `<p>Con lo que hay en tu barra alcanza.</p>`}
+      ${ok.length ? `<details id="need-ok"><summary>Alcanza (${ok.length})</summary><ul class="plain-list need-list">${ok.map(ingRow).join("")}</ul></details>` : ""}
+      <p class="small muted">Calculado a ojo: según cómo marcaste tus botellas, y contando 30 ml de jugo por lima, 45 por limón y 75 por naranja.</p>
+      <button class="btn" data-action="night-shop" data-id="${esc(id)}">Pasar a la lista de compras</button>
+    </div>
+
+    <h3>Preparación previa</h3>
+    <div class="card">
+      ${prepGroup("before", "El día antes")}
+      ${prepGroup("sameDay", "Ese día")}
+    </div>
+
+    <h3>Durante la noche</h3>
+    <div class="card">
+      <p class="small muted">Copas y vasos: ${esc(Object.entries(needs.glasses).map(([g, n]) => `${g}, ${n}`).join("; "))}. Si no hay tantos, se lavan entre rondas.</p>
+      <div class="btn-row">${menu.map((m) => `<a class="btn" href="#/barra/${esc(m.recipeId)}">${esc(byId[m.recipeId].name)}</a>`).join("")}</div>
+    </div>` : ""}
+
+    <p class="section-gap">${app.ui.confirmDelete === id
+      ? `¿Borrar esta noche? <button class="btn danger" data-action="night-delete-confirm" data-id="${esc(id)}">Sí, borrar</button> <button class="btn" data-action="cancel-delete">Cancelar</button>`
+      : `<button class="btn" data-action="lab-delete" data-id="${esc(id)}">Borrar esta noche</button>`}</p>
+  `;
+}
+
+/** Carta para mostrar a los invitados: papel claro, ilustraciones grandes y sin controles de la app. */
+function viewNightMenu(id) {
+  const night = nightById(id);
+  if (!night) return `<p class="empty">No existe esa noche. <a href="#/noche">Volver</a></p>`;
+  const byId = recipesById();
+  return `
+    <div class="menu-paper">
+      <h2>${esc(night.name)}</h2>
+      ${night.date ? `<p class="when">${esc(fmtDay(night.date))}</p>` : ""}
+      <ul>${nightRecipes(night).map((m) => {
+        const r = byId[m.recipeId];
+        return `<li><img src="${esc(imageOf(r).src)}" width="512" height="512" alt="" decoding="async" data-fallback="${GENERIC_IMAGE.src}"><div><h3>${esc(r.name)}</h3><p>${esc(describe(r))}</p></div></li>`;
+      }).join("")}</ul>
+      <div class="menu-tools"><a href="#/noche/${esc(id)}">Volver</a><button data-action="night-share" data-id="${esc(id)}">Compartir</button></div>
+    </div>`;
+}
+
 function viewShopping() {
   const byId = recipesById();
   const sug = shoppingSuggestions(allRecipes(), app.state.inventory, ingredientsById(), allIngredients().map((i) => i.id));
   const names = (ids) => ids.map((id) => `<a href="#/receta/${esc(id)}">${esc(byId[id]?.name ?? id)}</a>`).join(", ");
+  const listed = new Set(shoppingList(app.state.inventory, app.state.shopping).map((x) => x.ingredientId));
   const items = sug.map((x) => `
     <div class="card">
       <div class="toolbar-row"><strong style="flex:1">${esc(ingredientName(x.ingredientId))}</strong>
         ${x.unlocks.length ? `<span class="badge house">+${x.unlocks.length} ${x.unlocks.length === 1 ? "receta" : "recetas"}</span>` : ""}
         ${x.price ? `<span class="badge">$${x.price.toLocaleString("es-CL")}</span>` : ""}
+        ${listed.has(x.ingredientId) ? `<span class="muted small">En la lista</span>` : `<button class="btn small-btn" data-action="shop-suggest" data-id="${esc(x.ingredientId)}" data-value="${x.unlocks.length}" aria-label="Agregar ${esc(ingredientName(x.ingredientId))} a la lista">A la lista</button>`}
       </div>
       ${x.unlocks.length ? `<p class="small">Desbloquea: ${names(x.unlocks)}</p>` : ""}
       ${x.upgrades.length ? `<p class="small muted">Hoy con sustituto, pasarían al original: ${names(x.upgrades)}</p>` : ""}
@@ -933,7 +1177,9 @@ function viewShopping() {
   return `
     ${storageBanner()}
     <p><a href="#/inventario">← Mi barra</a></p>
-    <h2>¿Qué debería comprar?</h2>
+    <h2>Lista de compras</h2>
+    ${shoppingBlock()}
+    <h2 class="section-gap">¿Qué más conviene comprar?</h2>
     <p class="muted small">Ordenado por recetas nuevas que desbloquea${sug.some((x) => x.price) ? " por peso gastado (si anotaste precio)" : ""}. Anota precios en Mi barra para ordenar por costo.</p>
     ${items || `<p class="muted">Ningún ingrediente suelto desbloquea recetas nuevas.</p>`}
     <h3>A dos ingredientes</h3>
@@ -970,6 +1216,9 @@ function render({ focus = false } = {}) {
   else if (parts[0] === "comparar") { html = viewCompare(params); nav = "recipes"; title = "Comparar specs · " + title; }
   else if (parts[0] === "lab" && parts[1]) { html = viewLabEditor(decodeURIComponent(parts[1])); nav = "lab"; title = "Borrador · " + title; }
   else if (parts[0] === "lab") { html = viewLab(); nav = "lab"; title = "Laboratorio · " + title; }
+  else if (parts[0] === "noche" && parts[2] === "carta") { const id = decodeURIComponent(parts[1]); html = viewNightMenu(id); nav = "home"; title = nightById(id)?.name ?? "Carta"; }
+  else if (parts[0] === "noche" && parts[1]) { const id = decodeURIComponent(parts[1]); html = viewNight(id); nav = "home"; title = `${nightById(id)?.name ?? "Noche en casa"}, ${title}`; }
+  else if (parts[0] === "noche") { html = viewNights(); nav = "home"; title = "Noche en casa, " + title; }
   else if (parts[0] === "comprar") { html = viewShopping(); nav = "inventory"; title = "Compras · " + title; }
   else if (parts[0] === "ingrediente") {
     const id = decodeURIComponent(parts[1] ?? "");
@@ -981,8 +1230,12 @@ function render({ focus = false } = {}) {
   else { html = viewHome(); nav = "home"; }
   const inBar = parts[0] === "barra";
   document.body.classList.toggle("bar-mode", inBar);
+  document.body.classList.toggle("menu-mode", parts[0] === "noche" && parts[2] === "carta");
   setWakeLock(inBar);
+  // Al redibujar la misma vista, los bloques que estaban abiertos siguen abiertos.
+  const open = focus ? [] : [...main.querySelectorAll("details[id][open]")].map((d) => d.id);
   main.innerHTML = html;
+  for (const id of open) document.getElementById(id)?.setAttribute("open", "");
   document.title = title;
   document.querySelectorAll("[data-nav]").forEach((a) => {
     if (a.dataset.nav === nav) a.setAttribute("aria-current", "page");
@@ -998,6 +1251,34 @@ function rerenderKeepingSearch() {
   render();
   const next = document.getElementById("q");
   if (input && next) { next.focus(); next.setSelectionRange(pos, pos); }
+}
+
+// Re-render conservando el foco en el mismo control: los botones de más y menos se pulsan varias veces seguidas.
+function rerenderKeepingFocus(el) {
+  const key = Object.entries(el.dataset).map(([k, v]) => `[data-${k}="${CSS.escape(v)}"]`).join("");
+  const y = window.scrollY;
+  render();
+  document.querySelector(key)?.focus({ preventScroll: true });
+  window.scrollTo(0, y);
+}
+
+function respread(night) {
+  const servings = splitServings(night.menu.length, night.options.guests * night.options.perGuest);
+  night.menu.forEach((m, i) => { m.servings = servings[i]; });
+  persist();
+}
+
+function addShoppingText() {
+  const input = document.getElementById("shop-text");
+  const text = input?.value.trim();
+  if (!text) return;
+  // Si escribe el nombre de un ingrediente conocido, se agrega como tal: al comprarlo pasa a la barra.
+  const known = allIngredients().find((i) => normalizeText(i.name) === normalizeText(text));
+  app.state.shopping.items.push(known ? { id: newId("s"), ingredientId: known.id } : { id: newId("s"), text });
+  if (known) app.state.shopping.skip = app.state.shopping.skip.filter((x) => x !== known.id);
+  persist();
+  render();
+  document.getElementById("shop-text")?.focus();
 }
 
 // ───────── EVENT HANDLERS ─────────
@@ -1040,10 +1321,144 @@ function onClick(e) {
       persist();
       render();
       break;
-    case "inv":
+    case "inv": {
       app.state.inventory[id] = { ...(app.state.inventory[id] ?? {}), status: el.dataset.status };
+      // Si cambió, vuelve a contar para las compras aunque antes se haya quitado de la lista.
+      app.state.shopping.skip = app.state.shopping.skip.filter((x) => x !== id);
+      persist();
+      if (["low", "empty"].includes(el.dataset.status)) toast(`${ingredientName(id)} quedó en la lista de compras.`);
+      render();
+      document.querySelector(`[data-action="inv"][data-id="${CSS.escape(id)}"][data-status="${el.dataset.status}"]`)?.focus({ preventScroll: true });
+      break;
+    }
+    case "shop-got": {
+      const row = shoppingList(app.state.inventory, app.state.shopping).find((r) => r.key === el.dataset.key);
+      if (!row) break;
+      if (row.ingredientId) app.state.inventory[row.ingredientId] = { ...(app.state.inventory[row.ingredientId] ?? {}), status: "available" };
+      app.state.shopping.items = app.state.shopping.items.filter((x) => (x.ingredientId ?? x.id) !== row.key);
+      persist();
+      toast(row.ingredientId ? `${shopName(row)} está en tu barra.` : `${shopName(row)}: listo.`);
+      render();
+      break;
+    }
+    case "shop-remove": {
+      const key = el.dataset.key;
+      app.state.shopping.items = app.state.shopping.items.filter((x) => (x.ingredientId ?? x.id) !== key);
+      if (app.state.inventory[key]) app.state.shopping.skip = [...new Set([...app.state.shopping.skip, key])];
       persist();
       render();
+      break;
+    }
+    case "shop-suggest":
+      app.state.shopping.items.push({ id: newId("s"), ingredientId: id, reason: Number(value) ? `suma ${value} ${value === "1" ? "receta" : "recetas"}` : "mejora recetas que hoy salen con sustituto" });
+      app.state.shopping.skip = app.state.shopping.skip.filter((x) => x !== id);
+      persist();
+      render();
+      break;
+    case "shop-add":
+      addShoppingText();
+      break;
+    case "shop-share":
+      share("Lista de compras", shoppingText());
+      break;
+    case "night-set": {
+      const d = nightDraft();
+      const [min, max] = { ...NIGHT_LIMITS, maxBuy: [0, 4] }[el.dataset.field];
+      d[el.dataset.field] = Math.min(max, Math.max(min, d[el.dataset.field] + Number(value)));
+      rerenderKeepingFocus(el);
+      break;
+    }
+    case "night-tag": {
+      const d = nightDraft();
+      d.profile = d.profile.includes(value) ? d.profile.filter((t) => t !== value) : [...d.profile, value];
+      rerenderKeepingFocus(el);
+      break;
+    }
+    case "night-create": {
+      const { name, date, ...options } = nightDraft();
+      const chosen = planMenu({ ...nightContext(), options, seed: Date.now() % 100000 });
+      if (!chosen.length) { toast("Con lo que hay en tu barra no sale ninguna receta. Prueba aceptando comprar algo."); break; }
+      const servings = splitServings(chosen.length, options.guests * options.perGuest);
+      const night = { id: newId("n"), name: name.trim() || "Noche en casa", date, options, menu: chosen.map((m, i) => ({ recipeId: m.recipeId, servings: servings[i], reasons: m.reasons })), rejected: [], done: [], createdAt: new Date().toISOString() };
+      app.state.nights.push(night);
+      app.ui.night = null;
+      persist();
+      if (chosen.length < options.size) toast(`Solo salieron ${chosen.length} que combinen con tu barra.`);
+      location.hash = `#/noche/${night.id}`;
+      break;
+    }
+    case "night-resize": {
+      const n = nightById(id);
+      const [min, max] = NIGHT_LIMITS[el.dataset.field];
+      n.options[el.dataset.field] = Math.min(max, Math.max(min, n.options[el.dataset.field] + Number(value)));
+      respread(n);
+      rerenderKeepingFocus(el);
+      break;
+    }
+    case "night-servings": {
+      const m = nightById(id).menu.find((x) => x.recipeId === el.dataset.recipe);
+      m.servings = Math.min(60, Math.max(1, m.servings + Number(value)));
+      persist();
+      rerenderKeepingFocus(el);
+      break;
+    }
+    case "night-swap":
+    case "night-more": {
+      const n = nightById(id);
+      const out = action === "night-swap" ? el.dataset.recipe : null;
+      const keep = n.menu.map((m) => m.recipeId).filter((r) => r !== out);
+      const rejected = out ? [...new Set([...n.rejected, out])] : n.rejected;
+      const next = planMenu({ ...nightContext(), options: { ...n.options, size: keep.length + 1 }, keep, exclude: rejected, seed: Date.now() % 100000 });
+      const added = next.find((m) => !keep.includes(m.recipeId));
+      if (!added) { toast("No queda otra que combine con esta carta."); break; }
+      n.rejected = rejected;
+      const spot = n.menu.find((m) => m.recipeId === out);
+      n.menu = n.menu.filter((m) => m.recipeId !== out).concat({ recipeId: added.recipeId, servings: spot?.servings ?? 1, reasons: added.reasons });
+      n.menu = sortMenu(n.menu, recipesById(), ingredientsById());
+      if (!spot) respread(n);
+      persist();
+      toast(`${recipesById()[added.recipeId].name} entra a la carta.`);
+      render();
+      break;
+    }
+    case "night-drop": {
+      const n = nightById(id);
+      n.menu = n.menu.filter((m) => m.recipeId !== el.dataset.recipe);
+      n.rejected = [...new Set([...n.rejected, el.dataset.recipe])];
+      respread(n);
+      render();
+      break;
+    }
+    case "night-done": {
+      const n = nightById(id);
+      n.done = n.done.includes(value) ? n.done.filter((x) => x !== value) : [...n.done, value];
+      persist();
+      rerenderKeepingFocus(el);
+      break;
+    }
+    case "night-shop": {
+      const n = nightById(id);
+      const needs = nightNeeds({ menu: nightRecipes(n), recipesById: recipesById(), inventory: app.state.inventory, ingredientsById: ingredientsById() });
+      // Se reemplaza lo que esta noche haya puesto antes: así no se duplica si la carta cambió.
+      app.state.shopping.items = app.state.shopping.items.filter((x) => x.nightId !== id).concat(nightShopping(needs, n.name).map((x) => ({ id: newId("s"), nightId: id, ...x })));
+      app.state.shopping.skip = app.state.shopping.skip.filter((x) => !needs.ingredients.some((i) => i.ingredientId === x && i.state !== "ok"));
+      persist();
+      toast("Agregado a la lista de compras.");
+      location.hash = "#/comprar";
+      break;
+    }
+    case "night-share": {
+      const n = nightById(id);
+      share(n.name, `${n.name}\n\n${nightRecipes(n).map((m) => `${recipesById()[m.recipeId].name}\n${describe(recipesById()[m.recipeId])}`).join("\n\n")}`);
+      break;
+    }
+    case "night-delete-confirm":
+      app.state.nights = app.state.nights.filter((n) => n.id !== id);
+      app.state.shopping.items = app.state.shopping.items.filter((x) => x.nightId !== id);
+      app.ui.confirmDelete = null;
+      persist();
+      toast("Noche borrada.");
+      location.hash = "#/noche";
       break;
     case "variant-create": {
       const parent = recipesById()[id];
@@ -1262,6 +1677,11 @@ function onInput(e) {
     app.ui.query = el.value;
     app.ui.recipeLimit = PAGE_SIZE;
     rerenderKeepingSearch();
+  } else if (el.dataset.action === "inv-search") {
+    app.ui.invQuery = el.value;
+    rerenderKeepingSearch();
+  } else if (el.dataset.action === "night-draft") {
+    nightDraft()[el.dataset.field] = el.value;
   } else if (el.dataset.action === "lab-field" && el.tagName !== "SELECT") {
     const d = currentDraft();
     if (d) { d[el.dataset.field] = el.value; touchDraft(d); }
@@ -1315,6 +1735,13 @@ function onChange(e) {
     if (raw) item[el.dataset.field] = Number(raw); else delete item[el.dataset.field];
     app.state.inventory[id] = item;
     persist();
+    return;
+  }
+  if (action === "night-pick" && el.value) {
+    const n = nightById(id);
+    n.menu = sortMenu([...n.menu, { recipeId: el.value, servings: 1, reasons: [] }], recipesById(), ingredientsById());
+    respread(n);
+    render();
     return;
   }
   if (action === "servings") {
@@ -1377,6 +1804,7 @@ function init() {
   document.addEventListener("click", onClick);
   document.addEventListener("input", onInput);
   document.addEventListener("change", onChange);
+  document.addEventListener("keydown", (e) => { if (e.key === "Enter" && e.target.id === "shop-text") addShoppingText(); });
   // Si una ilustración no carga, se cae a la genérica. Los eventos error no burbujean: se captura.
   document.addEventListener("error", (e) => {
     const el = e.target;
