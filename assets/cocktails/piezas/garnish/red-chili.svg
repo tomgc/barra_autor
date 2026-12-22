@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-256 -256 512 512" role="img" aria-label="Pieza: red-chili">
+<g id="tinta" transform="translate(-348 -176)" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(340 150) rotate(-24)"><path d="M0 0 C9 -3 16 4 16 16 C16 38 9 60 -2 78 C-6 82 -9 80 -8 75 C-3 58 -4 34 -9 16 C-11 6 -7 1 0 0 Z" fill="#D3281C"></path><path d="M-3 10 C1 26 2 46 -2 64" fill="none" stroke="#F58A6E" stroke-width="3" stroke-linecap="round"></path><path d="M-9 2 C-6 -6 8 -8 14 1 C8 4 -2 6 -9 2 Z" fill="#5E9B4A"></path><path d="M3 -4 C4 -12 10 -18 18 -20" fill="none" stroke="#4E7F3A" stroke-width="3" stroke-linecap="round"></path></g>
+</g>
+<g id="linea" transform="translate(-348 -176)" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(340 150) rotate(-24)"><path d="M0 0 C9 -3 16 4 16 16 C16 38 9 60 -2 78 C-6 82 -9 80 -8 75 C-3 58 -4 34 -9 16 C-11 6 -7 1 0 0 Z" fill="none" stroke="#7A1410" stroke-width="1.8" stroke-linejoin="round"></path><path d="M-9 2 C-6 -6 8 -8 14 1 C8 4 -2 6 -9 2 Z" fill="none" stroke="#2F5A26" stroke-width="1.5" stroke-linejoin="round"></path></g>
+</g>
+</svg>

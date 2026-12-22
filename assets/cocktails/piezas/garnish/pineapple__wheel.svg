@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-256 -256 512 512" role="img" aria-label="Pieza: pineapple__wheel">
+<g id="tinta" transform="translate(-308 -168)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M276 160 A30 30 0 1 1 336 160 A30 30 0 1 1 276 160 Z" fill="#B88A2E"></path>
+<circle cx="306" cy="160" r="24" fill="#F7D65A"></circle>
+<circle cx="306" cy="160" r="7.2" fill="#FBEDB4"></circle>
+<path d="M315 160 L328 160 M314.1 163.9 L325.8 169.5 M311.6 167 L319.7 177.2 M308 168.8 L310.9 181.4 M304 168.8 L301.1 181.4 M300.4 167 L292.3 177.2 M297.9 163.9 L286.2 169.5 M297 160 L284 160 M297.9 156.1 L286.2 150.5 M300.4 153 L292.3 142.8 M304 151.2 L301.1 138.6 M308 151.2 L310.9 138.6 M311.6 153 L319.7 142.8 M314.1 156.1 L325.8 150.5" fill="none" stroke="#E9B83C" stroke-width="1.5" stroke-linecap="round"></path>
+<path d="M331 158.8 L335 161.4 M329.9 167.4 L332.7 171.3 M325.9 175.1 L327.3 179.7 M319.6 181 L319.2 185.8 M311.6 184.4 L309.6 188.8 M302.9 184.8 L299.5 188.3 M294.6 182.2 L290.3 184.4 M287.7 177 L282.9 177.5 M283 169.7 L278.3 168.5 M281 161.2 L277 158.6 M282.1 152.6 L279.3 148.7 M286.1 144.9 L284.7 140.3 M292.4 139 L292.8 134.2 M300.4 135.6 L302.4 131.2 M309.1 135.2 L312.5 131.7 M317.4 137.8 L321.7 135.6 M324.3 143 L329.1 142.5 M329 150.3 L333.7 151.5" fill="none" stroke="#7E8A2A" stroke-width="1.8" stroke-linecap="round"></path>
+</g>
+<g id="linea" transform="translate(-308 -168)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M276 160 A30 30 0 1 1 336 160 A30 30 0 1 1 276 160 Z" fill="none" stroke="#8A6414" stroke-width="1.8" stroke-linejoin="round"></path>
+<circle cx="306" cy="160" r="7.2" fill="none" stroke="#8A6414" stroke-width="0.9" stroke-opacity="0.5"></circle>
+</g>
+</svg>

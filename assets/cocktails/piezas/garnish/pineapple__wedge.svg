@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-256 -256 512 512" role="img" aria-label="Pieza: pineapple__wedge">
+<g id="tinta" transform="translate(-330 -252)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M352 192 C346 174 348 160 356 150 C360 166 360 180 358 192 Z" fill="#5E8E3A"></path>
+<path d="M360 194 C368 180 378 172 392 170 C386 184 376 194 364 198 Z" fill="#6E9E44"></path>
+<path d="M294 262 L326 196 Q364 200 382 236 Z" fill="#F6D34E"></path>
+<path d="M300 256 L330 204 M306 258 L346 206 M314 258 L362 214 M322 256 L374 228" fill="none" stroke="#FBEA9A" stroke-width="2" stroke-linecap="round"></path>
+<path d="M300 258 Q330 214 372 226" fill="none" stroke="#FFF3BE" stroke-width="3" stroke-opacity="0.7"></path>
+<path d="M326 196 Q364 200 382 236 L390 232 Q372 190 328 186 Z" fill="#B9822E"></path>
+<path d="M334 188 L336 198 M344 189 L344 199 M354 191 L352 201 M364 196 L360 205 M372 203 L367 211 M380 212 L374 219 M386 222 L379 228" fill="none" stroke="#6E4A16" stroke-width="1.6" stroke-linecap="round"></path>
+</g>
+<g id="linea" transform="translate(-330 -252)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M294 262 L328 186 Q372 190 390 232 Z" fill="none" stroke="#7A5418" stroke-width="1.8" stroke-linejoin="round"></path>
+<path d="M352 192 C346 174 348 160 356 150 C360 166 360 180 358 192 M360 194 C368 180 378 172 392 170 C386 184 376 194 364 198" fill="none" stroke="#3E6420" stroke-width="1.6" stroke-linejoin="round"></path>
+</g>
+</svg>

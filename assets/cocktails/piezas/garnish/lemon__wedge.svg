@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-256 -256 512 512" role="img" aria-label="Pieza: lemon__wedge">
+<g id="tinta" transform="translate(-300 -128)" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(20 296 128)"><path d="M296 128 L271 128 A25 25 0 0 1 321 128 Z" fill="#E9C22A"></path><path d="M296 128 L275 128 A21 21 0 0 1 317 128 Z" fill="#FBF3C6"></path><path d="M296 128 L279 128 A17 17 0 0 1 313 128 Z" fill="#F5DB5A"></path><path d="M293.3 126.7 L281.6 121.1 M294.1 125.7 L286 115.5 M295.3 125.1 L292.4 112.4 M296.7 125.1 L299.6 112.4 M297.9 125.7 L306 115.5 M298.7 126.7 L310.4 121.1" fill="none" stroke="#FBF3C6" stroke-width="2.2" stroke-linecap="round"></path></g>
+</g>
+<g id="linea" transform="translate(-300 -128)" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(20 296 128)"><path d="M296 128 L271 128 A25 25 0 0 1 321 128 Z" fill="none" stroke="#9A7C10" stroke-width="1.8" stroke-linejoin="round"></path><path d="M279 128 A17 17 0 0 1 313 128" fill="none" stroke="#9A7C10" stroke-width="0.9" stroke-opacity="0.55"></path></g>
+</g>
+</svg>

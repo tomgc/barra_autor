@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-256 -256 512 512" role="img" aria-label="Pieza: cucumber">
+<g id="tinta" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="-12" cy="2" rx="11" ry="7" transform="rotate(-14 -12 2)" fill="#CFE4A0"></ellipse><ellipse cx="8" cy="-2" rx="11" ry="7" transform="rotate(10 8 -2)" fill="#DCEBB4"></ellipse><ellipse cx="24" cy="2" rx="11" ry="7" transform="rotate(-6 24 2)" fill="#CFE4A0"></ellipse>
+</g>
+<g id="linea" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="-12" cy="2" rx="11" ry="7" transform="rotate(-14 -12 2)" stroke="#4F6E14" stroke-width="1.4"></ellipse><path d="M-18 2 L-6 2" transform="rotate(-14 -12 2)" stroke="#4F6E14" stroke-width="1"></path><ellipse cx="8" cy="-2" rx="11" ry="7" transform="rotate(10 8 -2)" stroke="#4F6E14" stroke-width="1.4"></ellipse><path d="M2 -2 L14 -2" transform="rotate(10 8 -2)" stroke="#4F6E14" stroke-width="1"></path><ellipse cx="24" cy="2" rx="11" ry="7" transform="rotate(-6 24 2)" stroke="#4F6E14" stroke-width="1.4"></ellipse><path d="M18 2 L30 2" transform="rotate(-6 24 2)" stroke="#4F6E14" stroke-width="1"></path>
+</g>
+</svg>

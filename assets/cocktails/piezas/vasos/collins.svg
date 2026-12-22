@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Pieza: Vaso Collins">
+<g id="fondo">
+<g transform="translate(0 8)"><path d="M146 256 C138 158 228 100 304 116 C384 134 404 236 374 306 C344 372 258 400 192 366 C148 342 150 300 146 256 Z" fill="url(#hatch)"></path>
+<path d="M168 244 C174 172 250 134 314 154 C364 170 376 254 346 310 C318 358 240 366 202 338 C176 316 166 280 168 244 Z" fill="url(#hatch2)"></path></g>
+<ellipse cx="256" cy="418" rx="62" ry="12" fill="url(#shadow)"></ellipse>
+</g>
+<g id="liquido">
+<path d="M212.3 146 Q256 146 299.7 146 L296 404 Q256 404 216 404 L212.3 146 Z" fill="url(#liq)"></path>
+</g>
+<g id="contorno" fill="none" stroke="#3B332C" stroke-linecap="round" stroke-linejoin="round">
+<path d="M212 128 L216 406 Q256 414 296 406 L300 128" stroke-width="2.4"></path>
+<ellipse cx="256" cy="128" rx="44" ry="7" stroke-width="2.2"></ellipse>
+<path d="M212.3 146 Q256 154 299.7 146" stroke="{{borde}}" stroke-width="1.6" stroke-opacity="0.8"></path>
+</g>
+<g id="brillo" fill="none" stroke-linecap="round">
+<path d="M226.2 140L229.8 390" stroke="#FFFFFF" stroke-width="3" stroke-opacity="0.9"></path>
+<path d="M285.9 138L284.8 212" stroke="#FFFFFF" stroke-width="2.4" stroke-opacity="0.8"></path>
+</g>
+</svg>

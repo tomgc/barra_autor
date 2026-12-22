@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-256 -256 512 512" role="img" aria-label="Pieza: coffee-beans">
+<g id="tinta" transform="translate(-256 -176)" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(-20 236 189)"><ellipse cx="236" cy="189" rx="8" ry="5.4" fill="#4A2814"></ellipse><ellipse cx="234" cy="187" rx="3" ry="1.4" fill="#8A5A36"></ellipse></g>
+<g transform="rotate(10 256 194)"><ellipse cx="256" cy="194" rx="8" ry="5.4" fill="#4A2814"></ellipse><ellipse cx="254" cy="192" rx="3" ry="1.4" fill="#8A5A36"></ellipse></g>
+<g transform="rotate(35 276 188)"><ellipse cx="276" cy="188" rx="8" ry="5.4" fill="#4A2814"></ellipse><ellipse cx="274" cy="186" rx="3" ry="1.4" fill="#8A5A36"></ellipse></g>
+</g>
+<g id="linea" transform="translate(-256 -176)" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(-20 236 189)"><ellipse cx="236" cy="189" rx="8" ry="5.4" fill="none" stroke="#24120A" stroke-width="1.4"></ellipse><path d="M229 189 Q236 191.4 243 189" fill="none" stroke="#24120A" stroke-width="1.4"></path></g>
+<g transform="rotate(10 256 194)"><ellipse cx="256" cy="194" rx="8" ry="5.4" fill="none" stroke="#24120A" stroke-width="1.4"></ellipse><path d="M249 194 Q256 196.4 263 194" fill="none" stroke="#24120A" stroke-width="1.4"></path></g>
+<g transform="rotate(35 276 188)"><ellipse cx="276" cy="188" rx="8" ry="5.4" fill="none" stroke="#24120A" stroke-width="1.4"></ellipse><path d="M269 188 Q276 190.4 283 188" fill="none" stroke="#24120A" stroke-width="1.4"></path></g>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-256 -256 512 512" role="img" aria-label="Pieza: umbrella">
+<g id="tinta" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-4 24 L22 -52" stroke="#9A7644" stroke-width="3" fill="none"></path><path d="M-30 -36 Q14 -92 66 -10 L58 -13 L50 -21 L38 -21 L30 -29 L16 -27 L6 -35 L-8 -32 L-18 -38 Z" fill="#E2703A"></path><path d="M20 -58 L6 -35 M20 -58 L30 -29 M20 -58 L50 -21" stroke="#F8D9B2" stroke-width="2" fill="none"></path>
+</g>
+<g id="linea" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-30 -36 Q14 -92 66 -10 L58 -13 L50 -21 L38 -21 L30 -29 L16 -27 L6 -35 L-8 -32 L-18 -38 Z" stroke="#7A3414" stroke-width="1.8"></path>
+</g>
+</svg>

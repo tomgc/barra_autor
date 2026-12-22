@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-256 -256 512 512" role="img" aria-label="Pieza: flag">
+<g id="tinta" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 8 L40 -66" stroke="#9A7644" stroke-width="3" fill="none"></path><path d="M40 -66 L72 -56 L36 -46 Z" fill="#C8402E"></path>
+</g>
+<g id="linea" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 -66 L72 -56 L36 -46 Z" stroke="#7A2418" stroke-width="1.6"></path>
+</g>
+</svg>

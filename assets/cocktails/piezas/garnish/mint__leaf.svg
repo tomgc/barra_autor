@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-256 -256 512 512" role="img" aria-label="Pieza: mint__leaf">
+<g id="tinta" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="0" cy="2" rx="8" ry="14" transform="rotate(68 0 2)" fill="#4E9A3E"></ellipse><path d="M0 14 L0 -10" transform="rotate(68 0 2)" fill="none" stroke="#A9D98C" stroke-width="1.2"></path>
+</g>
+<g id="linea" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="0" cy="2" rx="8" ry="14" transform="rotate(68 0 2)" stroke="#2F6B26" stroke-width="1.4"></ellipse>
+</g>
+</svg>

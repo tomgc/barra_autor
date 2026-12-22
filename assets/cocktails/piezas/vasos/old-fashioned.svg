@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Pieza: Vaso Old Fashioned">
+<g id="fondo">
+<g transform="translate(0 46)"><path d="M150 250 C140 150 230 104 300 120 C380 138 400 230 372 300 C346 366 262 392 196 360 C150 338 156 300 150 250 Z" fill="url(#hatch)"></path>
+<path d="M170 240 C176 170 250 136 312 156 C360 172 372 250 344 304 C318 352 244 362 206 334 C178 312 168 276 170 240 Z" fill="url(#hatch2)"></path></g>
+<ellipse cx="256" cy="418" rx="86" ry="12" fill="url(#shadow)"></ellipse>
+</g>
+<g id="liquido">
+<path d="M190.1 376 Q256 376 321.9 376 L320.1 404 Q256 404 191.9 404 L190.1 376 Z" fill="#FFFFFF" fill-opacity="0.34"></path>
+<path d="M183.2 270 Q256 270 328.8 270 L321.9 376 Q256 376 190.1 376 L183.2 270 Z" fill="url(#liq)"></path>
+</g>
+<g id="contorno" fill="none" stroke="#3B332C" stroke-linecap="round" stroke-linejoin="round">
+<path d="M182 252 L192 406 Q256 414 320 406 L330 252" stroke-width="2.4"></path>
+<ellipse cx="256" cy="252" rx="74" ry="10.7" stroke-width="2.2"></ellipse>
+<path d="M190.1 376 Q256 385 321.9 376" stroke-width="1.6" stroke-opacity="0.7"></path>
+<path d="M183.2 270 Q256 278 328.8 270" stroke="{{borde}}" stroke-width="1.6" stroke-opacity="0.8"></path>
+</g>
+<g id="brillo" fill="none" stroke-linecap="round">
+<path d="M196.8 264L203.1 362" stroke="#FFFFFF" stroke-width="3" stroke-opacity="0.9"></path>
+<path d="M315.4 262L310.5 336" stroke="#FFFFFF" stroke-width="2.4" stroke-opacity="0.8"></path>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-256 -256 512 512" role="img" aria-label="Pieza: lime__wedge">
+<g id="tinta" transform="translate(-300 -128)" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(-28 292 126)"><path d="M267 126 A25 25 0 0 1 317 126 Z" fill="#7FB43A"></path><path d="M271 126 A21 21 0 0 1 313 126 Z" fill="#E8F3C0"></path><path d="M275 126 A17 17 0 0 1 309 126 Z" fill="#A9D34F"></path><path d="M289.9 123.9 L280 114 M292 123 L292 109 M294.1 123.9 L304 114 " fill="none" stroke="#E8F3C0" stroke-width="2.2" stroke-linecap="round"></path></g>
+</g>
+<g id="linea" transform="translate(-300 -128)" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(-28 292 126)"><path d="M267 126 A25 25 0 0 1 317 126 Z" fill="none" stroke="#4F6E14" stroke-width="1.8" stroke-linejoin="round"></path></g>
+</g>
+</svg>

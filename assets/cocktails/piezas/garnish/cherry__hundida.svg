@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-256 -256 512 512" role="img" aria-label="Pieza: cherry__hundida">
+<g id="tinta" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="0" cy="0" r="10.5" fill="#C8102E"></circle><ellipse cx="-4.0" cy="-3.8" rx="3.1" ry="2.1" transform="rotate(-35 -4.0 -3.8)" fill="#F7B8C0" fill-opacity="0.9"></ellipse>
+</g>
+<g id="linea" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="0" cy="0" r="10.5" stroke="#6E0A16" stroke-width="1.6"></circle><path d="M0 -9 Q3 -24 14 -34" stroke="#5B3A1E" stroke-width="2.2"></path>
+</g>
+</svg>

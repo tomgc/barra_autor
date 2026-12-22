@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-256 -256 512 512" role="img" aria-label="Pieza: cherry">
+<g id="tinta" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-44 8 L48 -21" stroke="#9A7644" stroke-width="3" fill="none"></path><circle cx="-6" cy="-5" r="10" fill="#C8102E"></circle><ellipse cx="-9.8" cy="-8.6" rx="3.0" ry="2.0" transform="rotate(-35 -9.8 -8.6)" fill="#F7B8C0" fill-opacity="0.9"></ellipse><circle cx="14" cy="-11" r="10" fill="#C8102E"></circle><ellipse cx="10.2" cy="-14.6" rx="3.0" ry="2.0" transform="rotate(-35 10.2 -14.6)" fill="#F7B8C0" fill-opacity="0.9"></ellipse>
+</g>
+<g id="linea" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="-6" cy="-5" r="10" stroke="#6E0A16" stroke-width="1.6"></circle><circle cx="14" cy="-11" r="10" stroke="#6E0A16" stroke-width="1.6"></circle>
+</g>
+</svg>

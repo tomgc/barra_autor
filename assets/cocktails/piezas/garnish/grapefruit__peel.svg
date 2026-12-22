@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-256 -256 512 512" role="img" aria-label="Pieza: grapefruit__peel">
+<g id="tinta" transform="translate(-330 -252)" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(22 92)"><path d="M296 176 C304 150 324 138 344 140 C336 154 322 170 300 184 Z" fill="#F08F6A"></path><path d="M302 176 C312 160 326 150 338 146" fill="none" stroke="#FFC9AE" stroke-width="3" stroke-linecap="round"></path></g>
+</g>
+<g id="linea" transform="translate(-330 -252)" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(22 92)"><path d="M296 176 C304 150 324 138 344 140 C336 154 322 170 300 184 Z" fill="none" stroke="#A04A2A" stroke-width="1.8" stroke-linejoin="round"></path></g>
+</g>
+</svg>

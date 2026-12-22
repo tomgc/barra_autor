@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-256 -256 512 512" role="img" aria-label="Pieza: cinnamon__stick">
+<g id="tinta" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 52 L30 -58 L42 -56 L22 52 Z" fill="#A8602E"></path><path d="M17 44 L36 -50" stroke="#D99A5E" stroke-width="3" fill="none"></path>
+</g>
+<g id="linea" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 52 L30 -58 L42 -56 L22 52 M36 -57 L16 52" stroke="#5E3014" stroke-width="1.8"></path>
+</g>
+</svg>

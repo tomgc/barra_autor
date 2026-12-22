@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-256 -256 512 512" role="img" aria-label="Pieza: celery">
+<g id="tinta" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-22 50 L-30 -76 L-14 -80 L-6 50 Z" fill="#B9D77E"></path><path d="M-20 44 L-25 -70 M-13 44 L-19 -72" stroke="#DDEBB4" stroke-width="2" fill="none"></path><path d="M-24 -76 C-44 -86 -38 -104 -26 -98 C-24 -112 -8 -110 -10 -96 C4 -98 4 -82 -14 -78 Z" fill="#6FA83A"></path>
+</g>
+<g id="linea" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-22 50 L-30 -76 L-14 -80 L-6 50 M-24 -76 C-44 -86 -38 -104 -26 -98 C-24 -112 -8 -110 -10 -96 C4 -98 4 -82 -14 -78" stroke="#4F6E14" stroke-width="1.8"></path>
+</g>
+</svg>

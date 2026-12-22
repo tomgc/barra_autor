@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-256 -256 512 512" role="img" aria-label="Pieza: straw">
+<g id="tinta" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 60 L20 -84 L28 -83 L16 60 Z" fill="#EFE6D6"></path><path d="M12 34 L19 24 M14 10 L21 0 M16 -14 L23 -24 M18 -38 L25 -48 M20 -62 L27 -72" stroke="#C8402E" stroke-width="3" fill="none"></path>
+</g>
+<g id="linea" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 60 L20 -84 L28 -83 L16 60" stroke="#3B332C" stroke-width="1.8"></path><ellipse cx="24" cy="-83.5" rx="4" ry="1.4" stroke="#3B332C" stroke-width="1.4"></ellipse>
+</g>
+</svg>

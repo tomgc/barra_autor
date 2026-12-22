@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Pieza: Copa goblet">
+<g id="fondo">
+<g transform="translate(0 0)"><path d="M140 252 C134 156 226 100 304 116 C384 134 404 236 374 306 C344 372 258 396 192 362 C146 338 144 296 140 252 Z" fill="url(#hatch)"></path>
+<path d="M164 242 C170 170 248 132 314 152 C364 168 376 252 346 308 C318 356 240 364 202 336 C174 314 162 278 164 242 Z" fill="url(#hatch2)"></path></g>
+<ellipse cx="256" cy="416" rx="80" ry="12" fill="url(#shadow)"></ellipse>
+</g>
+<g id="liquido">
+<path d="M186.9 190 Q194.7 302.2 256 305 Q317.3 302.2 325.1 190 Z" fill="url(#liq)"></path>
+<path d="M204 196 Q210 266 236 292" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-opacity="0.45"></path>
+</g>
+<g id="contorno" fill="none" stroke="#3B332C" stroke-linecap="round" stroke-linejoin="round">
+<path d="M182 172 Q186 306 256 309 Q326 306 330 172" stroke-width="2.4"></path>
+<ellipse cx="256" cy="172" rx="74" ry="10" stroke-width="2.2"></ellipse>
+<path d="M251 309 Q248 350 249 398 M261 309 Q264 350 263 398" stroke-width="2.2"></path>
+<path d="M202 404 Q256 391 310 404 Q256 419 202 404 Z" stroke-width="2.2"></path>
+<path d="M186.9 190 Q256 199 325.1 190" stroke="{{borde}}" stroke-width="1.6" stroke-opacity="0.8"></path>
+</g>
+<g id="brillo" fill="none" stroke-linecap="round">
+<path d="M193 186 Q197 256 222 290" stroke="#FFFFFF" stroke-width="3" stroke-opacity="0.9"></path>
+<path d="M316 184 Q316 212 309 236" stroke="#FFFFFF" stroke-width="2.4" stroke-opacity="0.8"></path>
+</g>
+</svg>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-256 -256 512 512" role="img" aria-label="Pieza: mint__sprig">
+<g id="tinta" transform="translate(-256 -160)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M256 172 C256 150 257 132 258 108" fill="none" stroke="#3E6E2A" stroke-width="2.2" stroke-linecap="round"></path>
+<ellipse cx="234" cy="146" rx="8" ry="14" transform="rotate(-40 234 146)" fill="#4E9A3E"></ellipse>
+<path d="M234 158 L234 134" transform="rotate(-40 234 146)" fill="none" stroke="#A9D98C" stroke-width="1.2"></path>
+<ellipse cx="250" cy="132" rx="8" ry="14" transform="rotate(-10 250 132)" fill="#4E9A3E"></ellipse>
+<path d="M250 144 L250 120" transform="rotate(-10 250 132)" fill="none" stroke="#A9D98C" stroke-width="1.2"></path>
+<ellipse cx="270" cy="128" rx="8" ry="14" transform="rotate(22 270 128)" fill="#4E9A3E"></ellipse>
+<path d="M270 140 L270 116" transform="rotate(22 270 128)" fill="none" stroke="#A9D98C" stroke-width="1.2"></path>
+<ellipse cx="284" cy="142" rx="8" ry="14" transform="rotate(48 284 142)" fill="#4E9A3E"></ellipse>
+<path d="M284 154 L284 130" transform="rotate(48 284 142)" fill="none" stroke="#A9D98C" stroke-width="1.2"></path>
+<ellipse cx="258" cy="112" rx="8" ry="14" transform="rotate(4 258 112)" fill="#4E9A3E"></ellipse>
+<path d="M258 124 L258 100" transform="rotate(4 258 112)" fill="none" stroke="#A9D98C" stroke-width="1.2"></path>
+</g>
+<g id="linea" transform="translate(-256 -160)" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="234" cy="146" rx="8" ry="14" transform="rotate(-40 234 146)" fill="none" stroke="#2F6B26" stroke-width="1.4"></ellipse>
+<ellipse cx="250" cy="132" rx="8" ry="14" transform="rotate(-10 250 132)" fill="none" stroke="#2F6B26" stroke-width="1.4"></ellipse>
+<ellipse cx="270" cy="128" rx="8" ry="14" transform="rotate(22 270 128)" fill="none" stroke="#2F6B26" stroke-width="1.4"></ellipse>
+<ellipse cx="284" cy="142" rx="8" ry="14" transform="rotate(48 284 142)" fill="none" stroke="#2F6B26" stroke-width="1.4"></ellipse>
+<ellipse cx="258" cy="112" rx="8" ry="14" transform="rotate(4 258 112)" fill="none" stroke="#2F6B26" stroke-width="1.4"></ellipse>
+</g>
+</svg>

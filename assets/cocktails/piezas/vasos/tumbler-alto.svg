@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Pieza: Tumbler alto">
+<g id="fondo">
+<g transform="translate(0 22)"><path d="M150 250 C140 150 230 104 300 120 C380 138 400 230 372 300 C346 366 262 392 196 360 C150 338 156 300 150 250 Z" fill="url(#hatch)"></path>
+<path d="M170 240 C176 170 250 136 312 156 C360 172 372 250 344 304 C318 352 244 362 206 334 C178 312 168 276 170 240 Z" fill="url(#hatch2)"></path></g>
+<ellipse cx="256" cy="418" rx="76" ry="12" fill="url(#shadow)"></ellipse>
+</g>
+<g id="liquido">
+<path d="M198.5 212 Q256 212 313.5 212 L308.1 404 Q256 404 203.9 404 L198.5 212 Z" fill="url(#liq)"></path>
+<path d="M218.7 220L222.8 365.6" fill="none" stroke="{{claro}}" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"></path>
+</g>
+<g id="contorno" fill="none" stroke="#3B332C" stroke-linecap="round" stroke-linejoin="round">
+<path d="M198 196 L204 406 Q256 414 308 406 L314 196" stroke-width="2.4"></path>
+<ellipse cx="256" cy="196" rx="58" ry="8.4" stroke-width="2.2"></ellipse>
+<path d="M198.5 212 Q256 220 313.5 212" stroke="{{borde}}" stroke-width="1.6" stroke-opacity="0.8"></path>
+</g>
+<g id="brillo" fill="none" stroke-linecap="round">
+<path d="M212.3 208L217.5 390" stroke="#FFFFFF" stroke-width="3" stroke-opacity="0.9"></path>
+<path d="M299.7 206L297.6 280" stroke="#FFFFFF" stroke-width="2.4" stroke-opacity="0.8"></path>
+</g>
+</svg>

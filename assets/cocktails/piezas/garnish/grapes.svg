@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-256 -256 512 512" role="img" aria-label="Pieza: grapes">
+<g id="tinta" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-44 8 L54 -24" stroke="#9A7644" stroke-width="3" fill="none"></path><circle cx="-16" cy="-2" r="9.5" fill="#7A3A6A"></circle><ellipse cx="-19.6" cy="-5.4" rx="2.9" ry="1.9" transform="rotate(-35 -19.6 -5.4)" fill="#D9B0D0" fill-opacity="0.9"></ellipse><circle cx="4" cy="-8" r="9.5" fill="#7A3A6A"></circle><ellipse cx="0.4" cy="-11.4" rx="2.9" ry="1.9" transform="rotate(-35 0.4 -11.4)" fill="#D9B0D0" fill-opacity="0.9"></ellipse><circle cx="24" cy="-14" r="9.5" fill="#7A3A6A"></circle><ellipse cx="20.4" cy="-17.4" rx="2.9" ry="1.9" transform="rotate(-35 20.4 -17.4)" fill="#D9B0D0" fill-opacity="0.9"></ellipse>
+</g>
+<g id="linea" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="-16" cy="-2" r="9.5" stroke="#3E1634" stroke-width="1.6"></circle><circle cx="4" cy="-8" r="9.5" stroke="#3E1634" stroke-width="1.6"></circle><circle cx="24" cy="-14" r="9.5" stroke="#3E1634" stroke-width="1.6"></circle>
+</g>
+</svg>

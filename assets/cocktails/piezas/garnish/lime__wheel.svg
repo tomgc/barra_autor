@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-256 -256 512 512" role="img" aria-label="Pieza: lime__wheel">
+<g id="tinta" transform="translate(-308 -160)" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="306" cy="156" r="27" fill="#6FA83A"></circle>
+<circle cx="306" cy="156" r="23" fill="#E8F3C0"></circle>
+<circle cx="306" cy="156" r="19" fill="#A9D34F"></circle>
+<path d="M308.9 156.6 L320.7 159.1 M307.8 158.4 L315.2 167.8 M305.9 159 L305.5 171 M304 158.2 L296 167.1 M303 156.4 L291.1 158.1 M303.5 154.4 L293.3 148.1 M305.1 153.1 L301.4 141.7 M307.1 153.2 L311.6 142.1 M308.6 154.6 L319.2 149 " fill="none" stroke="#E8F3C0" stroke-width="2.2" stroke-linecap="round"></path>
+</g>
+<g id="linea" transform="translate(-308 -160)" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="306" cy="156" r="27" fill="none" stroke="#4F6E14" stroke-width="1.8"></circle>
+<circle cx="306" cy="156" r="19" fill="none" stroke="#4F6E14" stroke-width="0.9" stroke-opacity="0.55"></circle>
+</g>
+</svg>

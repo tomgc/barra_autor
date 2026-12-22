@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-256 -256 512 512" role="img" aria-label="Pieza: olive">
+<g id="tinta" transform="translate(-256 -176)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M352 140 L222 262" stroke="#C49A5A" stroke-width="3.4" stroke-linecap="round" fill="none"></path>
+<ellipse cx="268" cy="218" rx="13" ry="10" transform="rotate(-43 268 218)" fill="#8FA33A"></ellipse>
+<ellipse cx="264" cy="214" rx="4" ry="2.2" transform="rotate(-43 264 214)" fill="#D6E08A"></ellipse>
+<ellipse cx="246" cy="239" rx="13" ry="10" transform="rotate(-43 246 239)" fill="#8FA33A"></ellipse>
+<ellipse cx="242" cy="235" rx="4" ry="2.2" transform="rotate(-43 242 235)" fill="#D6E08A"></ellipse>
+</g>
+<g id="linea" transform="translate(-256 -176)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M352 140 L222 262" stroke="#3B332C" stroke-width="1" stroke-opacity="0.6" stroke-linecap="round" fill="none"></path>
+<ellipse cx="268" cy="218" rx="13" ry="10" transform="rotate(-43 268 218)" fill="none" stroke="#3F4E14" stroke-width="1.6"></ellipse>
+<ellipse cx="246" cy="239" rx="13" ry="10" transform="rotate(-43 246 239)" fill="none" stroke="#3F4E14" stroke-width="1.6"></ellipse>
+</g>
+</svg>

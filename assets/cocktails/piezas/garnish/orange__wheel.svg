@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-256 -256 512 512" role="img" aria-label="Pieza: orange__wheel">
+<g id="tinta" transform="translate(-330 -172)" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(0 322 163)"><circle cx="322" cy="163" r="27" fill="#F08A1C"></circle><circle cx="322" cy="163" r="23" fill="#FBE7B5"></circle><circle cx="322" cy="163" r="19" fill="#F7A63C"></circle><path d="M324.9 163.6 L339.6 166.7 M323.8 165.4 L333.1 177.2 M321.9 166 L321.4 181 M320 165.2 L310 176.4 M319 163.4 L304.2 165.5 M319.5 161.4 L306.7 153.5 M321.1 160.1 L316.4 145.9 M323.1 160.2 L328.7 146.3 M324.6 161.6 L337.9 154.5 " fill="none" stroke="#FBE7B5" stroke-width="2.2" stroke-linecap="round"></path></g>
+</g>
+<g id="linea" transform="translate(-330 -172)" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(0 322 163)"><circle cx="322" cy="163" r="27" fill="none" stroke="#9A4E10" stroke-width="1.8"></circle><circle cx="322" cy="163" r="19" fill="none" stroke="#9A4E10" stroke-width="0.9" stroke-opacity="0.55"></circle></g>
+</g>
+</svg>

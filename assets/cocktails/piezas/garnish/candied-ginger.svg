@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-256 -256 512 512" role="img" aria-label="Pieza: candied-ginger">
+<g id="tinta" transform="translate(-256 -252)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M206 262 L340 200" fill="none" stroke="#C9A26A" stroke-width="3" stroke-linecap="round"></path>
+<rect x="242" y="215" width="28" height="26" rx="5" transform="rotate(-24 256 228)" fill="#E2BC6A"></rect>
+<g transform="rotate(-24 256 228)"><circle cx="251" cy="224" r="1.4" fill="#FFFFFF"></circle><circle cx="260" cy="223" r="1.2" fill="#FFFFFF"></circle><circle cx="256" cy="231" r="1.4" fill="#FFFFFF"></circle><circle cx="262" cy="233" r="1.1" fill="#FFFFFF"></circle><circle cx="250" cy="233" r="1.1" fill="#FFFFFF"></circle></g>
+<rect x="280" y="197" width="28" height="26" rx="5" transform="rotate(18 294 210)" fill="#E2BC6A"></rect>
+<g transform="rotate(18 294 210)"><circle cx="289" cy="206" r="1.4" fill="#FFFFFF"></circle><circle cx="298" cy="205" r="1.2" fill="#FFFFFF"></circle><circle cx="294" cy="213" r="1.4" fill="#FFFFFF"></circle><circle cx="300" cy="215" r="1.1" fill="#FFFFFF"></circle><circle cx="288" cy="215" r="1.1" fill="#FFFFFF"></circle></g>
+</g>
+<g id="linea" transform="translate(-256 -252)" stroke-linecap="round" stroke-linejoin="round">
+<rect x="242" y="215" width="28" height="26" rx="5" transform="rotate(-24 256 228)" fill="none" stroke="#8A6420" stroke-width="1.8"></rect>
+<rect x="280" y="197" width="28" height="26" rx="5" transform="rotate(18 294 210)" fill="none" stroke="#8A6420" stroke-width="1.8"></rect>
+<path d="M206 262 L340 200" fill="none" stroke="#7A5A30" stroke-width="1.2" stroke-opacity="0.8"></path>
+</g>
+</svg>

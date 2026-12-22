@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-256 -256 512 512" role="img" aria-label="Pieza: grapefruit__wheel">
+<g id="tinta" transform="translate(-330 -252)" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(12 320 238)"><circle cx="320" cy="238" r="32" fill="#EE9A3E"></circle><circle cx="320" cy="238" r="28.5" fill="#FBE2C8"></circle><circle cx="320" cy="238" r="25.5" fill="#EE7466"></circle><path d="M323 238 L345 238 M322.4 239.8 L340.2 252.7 M320.9 240.9 L327.7 261.8 M319.1 240.9 L312.3 261.8 M317.6 239.8 L299.8 252.7 M317 238 L295 238 M317.6 236.2 L299.8 223.3 M319.1 235.1 L312.3 214.2 M320.9 235.1 L327.7 214.2 M322.4 236.2 L340.2 223.3 " fill="none" stroke="#FBE2C8" stroke-width="2" stroke-linecap="round"></path></g>
+</g>
+<g id="linea" transform="translate(-330 -252)" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(12 320 238)"><circle cx="320" cy="238" r="32" fill="none" stroke="#9A4A26" stroke-width="1.8"></circle></g>
+</g>
+</svg>
