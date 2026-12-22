@@ -1,9 +1,10 @@
 # Revisa las recetas candidatas de un encargo antes de que alguien las valide. No toca catalogo/ ni data/.
 #
 # Uso, desde la raíz del proyecto:
-#   Rscript R/31_revisar_candidatas.R --modo=<modo> --dir=<carpeta de trabajo> [--fuentes=<id>,<id>]
+#   Rscript R/31_revisar_candidatas.R --modo=<modo> --dir=<carpeta de trabajo> [--fuentes=<id>,<id>] [--catalogo=<carpeta>]
 #
 # Con --fuentes, solo se admiten recetas de esas fuentes. Sin la opción, valen todas las de catalogo/fuentes.json.
+# Con --catalogo, se compara con esa carpeta en vez de catalogo/ (lo usa la prueba).
 #
 # Modos, en orden:
 #   preparar    escribe 50_excluidos.txt, 50_vocabulario.md y 50_pedido_f_v<n>.json (specs con fuente por confirmar)
@@ -70,7 +71,8 @@ escribir_json <- function(x, ...) {
   escribir(as.character(toJSON(x, auto_unbox = TRUE, digits = NA, null = "null", pretty = 2)), ...)
 }
 
-catalogo <- leer_catalogo(here("catalogo"))
+dir_catalogo <- opcion("catalogo")
+catalogo <- leer_catalogo(here(if (is.na(dir_catalogo)) "catalogo" else dir_catalogo))
 if (anyNA(fuentes_admitidas)) fuentes_admitidas <- ids_de(catalogo$fuentes)
 if (!all(fuentes_admitidas %in% ids_de(catalogo$fuentes))) terminar("--fuentes trae un id que no está en catalogo/fuentes.json", codigo = 2)
 
@@ -193,6 +195,50 @@ emparejar <- function(a, b, tolerancia) {
     if (is.null(hallada)) sin_a <- c(sin_a, i) else libres <- setdiff(libres, hallada)
   }
   list(a = sin_a, b = libres)
+}
+
+# Líneas de la spec que no calzan con la página por un motivo conocido, que una comparación de cifras no puede juzgar.
+# faltan: líneas de la spec sin pareja; libres: líneas de la página sin pareja. Devuelve list(motivos, sin_motivo), con
+# los índices de faltan que siguen sin explicación. Cada línea de la página explica una sola diferencia.
+explicar_diferencias <- function(faltan, libres) {
+  es_ml <- \(l) clave(l$amount, l$unit)$unidad == "ml"
+  ml_de <- \(l) clave(l$amount, l$unit)$valor
+  motivos <- character()
+  pendientes <- seq_along(faltan)
+  usar <- function(lineas, j, motivo) {
+    motivos <<- c(motivos, motivo)
+    pendientes <<- setdiff(pendientes, lineas)
+    libres <<- libres[-j]
+  }
+  nombrar <- \(i) paste(vapply(faltan[i], \(l) paste(l$ingredientId, textual(l$amount, l$unit)), ""), collapse = " y ")
+
+  # Un rango: la nota dice "3 a 4" y la lectura trae uno de los dos extremos.
+  for (i in pendientes) {
+    rango <- regmatches(faltan[[i]]$note %||% "", regexec("([0-9]+) a ([0-9]+)", faltan[[i]]$note %||% ""))[[1]]
+    if (length(rango) != 3) next
+    j <- Position(\(x) identical(x$unit, faltan[[i]]$unit) && x$amount >= as.numeric(rango[2]) && x$amount <= as.numeric(rango[3]), libres)
+    if (!is.na(j)) usar(i, j, paste0(nombrar(i), " está en el rango de la nota"))
+  }
+  # Un jarabe o una miel con otra concentración: la página nombra un jarabe y los ml no son los mismos.
+  for (i in pendientes) {
+    if (!es_ml(faltan[[i]]) || !(faltan[[i]]$ingredientId %in% ids_jarabe)) next
+    j <- Position(\(x) es_ml(x) && grepl("honey|miel|syrup|jarabe", x$text, ignore.case = TRUE), libres)
+    if (!is.na(j)) usar(i, j, paste0(nombrar(i), " puede ser la conversión de ", textual(libres[[j]]$amount, libres[[j]]$unit), " ", una_linea(libres[[j]]$text)))
+  }
+  # Una mezcla: dos o más líneas de la spec suman una de la página.
+  en_ml <- Filter(\(i) es_ml(faltan[[i]]), pendientes)
+  if (length(en_ml) >= 2) {
+    suma <- list(unidad = "ml", valor = sum(vapply(faltan[en_ml], ml_de, 0)))
+    j <- Position(\(x) es_ml(x) && misma_cantidad(suma, clave(x$amount, x$unit), tolerancia_ml), libres)
+    if (!is.na(j)) usar(en_ml, j, paste0(nombrar(en_ml), " suman ", textual(libres[[j]]$amount, libres[[j]]$unit), " ", una_linea(libres[[j]]$text)))
+  }
+  # Una línea sin cifra ("unas gotas"): la página la nombra y la spec le puso una cantidad. Van
+  # primero las que no están en ml: son las que suelen venir como "unas gotas".
+  for (i in pendientes[order(vapply(faltan[pendientes], es_ml, logical(1)))]) {
+    j <- Position(\(x) is.null(x$amount), libres)
+    if (!is.na(j)) usar(i, j, paste0(nombrar(i), " puede ser \"", una_linea(libres[[j]]$text), "\", sin cifra en la página"))
+  }
+  list(motivos = motivos, sin_motivo = pendientes)
 }
 
 # ¿La cantidad cargada sale de la publicada? Devuelve el problema, o NULL.
@@ -463,6 +509,7 @@ if (modo == "fuentes") {
   lecturas <- Filter(\(x) id_o_nada(x) != "(sin id)" && lista_de(es_objeto)(x$readings), do.call(c, unname(unidades)) %||% list())
   lecturas <- setNames(lecturas, vapply(lecturas, id_o_nada, ""))
   por_confirmar <- Filter(\(r) isTRUE(r$specs[[1]]$sourceInferred), catalogo$recetas)
+  ids_jarabe <- ids_de(Filter(\(i) identical(i$balanceClass, "syrup"), catalogo$ingredientes))
   filas <- lapply(por_confirmar, \(r) {
     s <- r$specs[[1]]
     propias <- lapply(s$ingredients, \(l) list(clave(l$amount, l$unit), clave(l$published$amount, l$published$unit)))
@@ -473,7 +520,15 @@ if (modo == "fuentes") {
       sobra <- emparejar(propias, lapply(ajenas, \(l) list(clave(l$amount, l$unit))), tolerancia_ml)
       calza <- length(ajenas) > 0 && !any(exigibles[sobra$a])
       de_mas <- if (calza) vapply(ajenas[sobra$b], \(l) paste(textual(l$amount, l$unit), una_linea(l$text)), "")
-      list(fuente = x$source, calza = calza && length(de_mas) == 0, parcial = length(de_mas) > 0, detalle = c(
+      faltan <- s$ingredients[sobra$a[exigibles[sobra$a]]]
+      dif <- if (calza || length(ajenas) == 0) list(motivos = character(), sin_motivo = seq_along(faltan)) else
+        explicar_diferencias(faltan, c(ajenas[sobra$b], Filter(\(l) is.null(l$amount), x$lines)))
+      a_mano <- !calza && length(dif$sin_motivo) == 0
+      sueltas <- vapply(faltan[dif$sin_motivo], \(l) paste(l$ingredientId, textual(l$amount, l$unit)), "")
+      list(fuente = x$source, calza = calza && length(de_mas) == 0, parcial = length(de_mas) > 0, a_mano = a_mano, por_que = c(
+        if (a_mano) paste0(x$source, ": ", paste(dif$motivos, collapse = "; ")),
+        if (length(sueltas) > 0) paste0(x$source, " no trae ", paste(sueltas, collapse = "; "))
+      ), detalle = c(
         if (length(de_mas) > 0) paste0(x$source, " trae además ", paste(de_mas, collapse = "; ")),
         if (calza && !identical(x$method, s$method)) paste0(x$source, " usa ", x$method %||% "un método sin decir", " y el catálogo ", s$method)
       ))
@@ -481,17 +536,17 @@ if (modo == "fuentes") {
     con <- \(campo) vapply(Filter(\(j) j[[campo]], juicio), \(j) j$fuente, "")
     # Sin leer la fuente atribuida no se puede decir que la spec no sale de ella.
     sin_leer <- setdiff(vapply(r$references, \(x) x$source, ""), vapply(leidas, \(x) x$source, ""))
-    estado <- if (length(leidas) == 0) "sin lectura" else if (s$source %in% con("calza")) "confirmada" else if (length(con("calza")) > 0) "otra" else if (length(con("parcial")) > 0) "parcial" else if (s$source %in% sin_leer) "sin lectura" else "ninguna"
-    list(id = r$id, atribuida = s$source, calzan = paste(con("calza"), collapse = ", "), estado = estado, detalle = paste(c(unlist(lapply(juicio, \(j) j$detalle)), if (length(sin_leer) > 0) paste(paste(sin_leer, collapse = ", "), "sin leer")), collapse = ". "))
+    estado <- if (length(leidas) == 0) "sin lectura" else if (s$source %in% con("calza")) "confirmada" else if (length(con("calza")) > 0) "otra" else if (length(con("parcial")) > 0) "parcial" else if (s$source %in% sin_leer) "sin lectura" else if (length(con("a_mano")) > 0) "a mano" else "ninguna"
+    list(id = r$id, atribuida = s$source, calzan = paste(con("calza"), collapse = ", "), estado = estado, detalle = paste(c(if (estado %in% c("a mano", "ninguna", "sin lectura")) unlist(lapply(juicio, \(j) j$por_que)), unlist(lapply(juicio, \(j) j$detalle)), if (length(sin_leer) > 0) paste(paste(sin_leer, collapse = ", "), "sin leer")), collapse = ". "))
   })
   estados <- vapply(filas, \(f) f$estado, character(1))
   escribir(c(
     "# Fuente de las specs por confirmar", "",
-    "Confirmada: las cantidades de la fuente atribuida calzan con el catálogo. Otra: calzan las de otra fuente citada. Parcial: calzan, pero la página trae líneas que el catálogo no tiene. Ninguna: no calza ninguna.", "",
+    "Confirmada: las cantidades de la fuente atribuida calzan con el catálogo. Otra: calzan las de otra fuente citada. Parcial: calzan, pero la página trae líneas que el catálogo no tiene. A mano: lo que no calza puede ser una línea sin cifra, un rango, una mezcla separada en sus partes o un jarabe convertido; hay que leer la página. Ninguna: no calza ninguna, y el detalle dice qué falta.", "",
     "| receta | atribuida | calzan | estado | detalle |", "|---|---|---|---|---|",
     vapply(filas, \(f) paste0("| ", f$id, " | ", f$atribuida, " | ", if (nzchar(f$calzan)) f$calzan else "ninguna", " | ", f$estado, " | ", gsub("|", "/", f$detalle, fixed = TRUE), " |"), character(1))
   ), "50_fuentes.md")
-  posibles <- c("confirmada", "otra", "parcial", "ninguna", "sin lectura")
+  posibles <- c("confirmada", "otra", "parcial", "a mano", "ninguna", "sin lectura")
   terminar("recetas ", length(filas), paste0(" | ", posibles, " ", vapply(posibles, \(e) sum(estados == e), integer(1)), collapse = ""))
 }
 

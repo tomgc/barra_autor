@@ -107,29 +107,63 @@ probar("consolidar: una fila por candidata", sum(grepl("^\\| [0-9]+ \\|", tabla)
 probar("consolidar: los nombres se pueden contrastar", sum(grepl("^- leído: ", readLines(file.path(trabajo, "50_nombres.md")))) == 3)
 probar("consolidar: las dudas quedan escritas", sum(grepl("^- u", readLines(file.path(trabajo, "50_dudas.md")))) == 8)
 
-# Fuentes: tres recetas del catálogo con lecturas armadas desde su propia spec.
-por_confirmar <- list.files(here("catalogo", "recetas"), full.names = TRUE) |>
-  lapply(read_json) |>
-  Filter(f = \(r) isTRUE(r$specs[[1]]$sourceInferred) && length(r$references) >= 2)
-if (length(por_confirmar) >= 3) {
-  como_lectura <- \(r, factor = 1) lapply(r$specs[[1]]$ingredients, \(l) { p <- l$published %||% l; list(text = "x", amount = p$amount * factor, unit = p$unit) })
-  armar <- function(r, factores) list(id = r$id, readings = Map(\(x, f) list(source = x$source, method = "stir", lines = como_lectura(r, f)), r$references[1:2], factores) |> unname())
-  orden <- \(r) if (identical(r$references[[1]]$source, r$specs[[1]]$source)) 1:2 else 2:1
-  guardar(list(armar(por_confirmar[[1]], c(1, 3)[orden(por_confirmar[[1]])]), armar(por_confirmar[[2]], c(3, 1)[orden(por_confirmar[[2]])]), armar(por_confirmar[[3]], c(3, 3))), "50_f_v1.json")
-  f <- correr("fuentes")
-  probar("fuentes: confirmada, otra, ninguna y sin lectura", grepl("| confirmada 1 | otra 1 | parcial 0 | ninguna 1 | sin lectura ", f$resumen, fixed = TRUE))
-  una <- armar(por_confirmar[[1]], c(3, 3))
-  una$readings <- Filter(\(x) !identical(x$source, por_confirmar[[1]]$specs[[1]]$source), una$readings)
-  guardar(list(una), "50_f_v1.json")
-  f <- correr("fuentes")
-  probar("fuentes: sin leer la atribuida no se dice ninguna", grepl("| ninguna 0 |", f$resumen, fixed = TRUE) && any(grepl("sin leer", readLines(file.path(trabajo, "50_fuentes.md")), fixed = TRUE)))
-} else {
-  cat("omitidas 2 pruebas del modo fuentes: el catálogo no tiene tres specs con la fuente por confirmar\n")
+# Fuentes: en una copia del catálogo se marcan recetas como por confirmar y se les arma una lectura desde su propia spec.
+copia <- file.path(trabajo, "catalogo")
+file.copy(here("catalogo"), trabajo, recursive = TRUE) |> invisible()
+marcar <- function(archivo) {
+  r <- read_json(archivo)
+  r$specs[[1]]$sourceInferred <- TRUE
+  write_json(r, archivo, auto_unbox = TRUE, digits = NA, null = "null")
+  r
 }
+especiales <- c("clover-club", "zombie", "missionarys-downfall", "greenpoint")
+con_dos_fuentes <- list.files(file.path(copia, "recetas"), full.names = TRUE) |>
+  Filter(f = \(a) !(sub("\\.json$", "", basename(a)) %in% especiales) && length(read_json(a)$references) >= 2)
+por_confirmar <- lapply(con_dos_fuentes[1:3], marcar)
+especial <- setNames(lapply(file.path(copia, "recetas", paste0(especiales, ".json")), marcar), especiales)
+con_copia <- paste0("--catalogo=", copia)
+
+como_lectura <- \(r, factor = 1) lapply(r$specs[[1]]$ingredients, \(l) { p <- l$published %||% l; list(text = "x", amount = p$amount * factor, unit = p$unit) })
+armar <- function(r, factores) list(id = r$id, readings = Map(\(x, f) list(source = x$source, method = "stir", lines = como_lectura(r, f)), r$references[1:2], factores) |> unname())
+orden <- \(r) if (identical(r$references[[1]]$source, r$specs[[1]]$source)) 1:2 else 2:1
+guardar(list(armar(por_confirmar[[1]], c(1, 3)[orden(por_confirmar[[1]])]), armar(por_confirmar[[2]], c(3, 1)[orden(por_confirmar[[2]])]), armar(por_confirmar[[3]], c(3, 3))), "50_f_v1.json")
+f <- correr("fuentes", con_copia)
+probar("fuentes: confirmada, otra, ninguna y sin lectura", grepl("| confirmada 1 | otra 1 | parcial 0 | a mano 0 | ninguna 1 | sin lectura 4", f$resumen, fixed = TRUE))
+una <- armar(por_confirmar[[1]], c(3, 3))
+una$readings <- Filter(\(x) !identical(x$source, por_confirmar[[1]]$specs[[1]]$source), una$readings)
+guardar(list(una), "50_f_v1.json")
+f <- correr("fuentes", con_copia)
+fuentes_md <- \() readLines(file.path(trabajo, "50_fuentes.md"))
+probar("fuentes: sin leer la atribuida no se dice ninguna", grepl("| ninguna 0 |", f$resumen, fixed = TRUE) && any(grepl("sin leer", fuentes_md(), fixed = TRUE)))
+
+# Las diferencias que una comparación de cifras no puede juzgar: así se leyeron estas páginas en la primera ola.
+leida <- function(id, ...) {
+  r <- especial[[id]]
+  cambios <- list(...)
+  lineas <- Map(\(l, x) modifyList(x, list(id = l$ingredientId)), r$specs[[1]]$ingredients, como_lectura(r))
+  lineas <- Filter(\(l) !(l$id %in% names(cambios)), lineas) |> lapply(\(l) l[setdiff(names(l), "id")]) |> unname()
+  list(id = id, readings = list(list(source = r$specs[[1]]$source, method = r$specs[[1]]$method, lines = c(lineas, unname(Filter(is.list, cambios))))))
+}
+dice <- \(text, amount = NULL, unit = NULL) list(text = text, amount = amount, unit = unit)
+fila_de <- \(id, texto) any(grepl(paste0("| ", id, " |"), fuentes_md(), fixed = TRUE) & grepl(texto, fuentes_md(), fixed = TRUE))
+guardar(list(
+  leida("clover-club", `egg-white` = dice("Few Drops of Egg White")),
+  leida("zombie", grapefruit = dice("Donn's Mix", 15, "ml"), `cinnamon-syrup` = NA),
+  leida("missionarys-downfall", `honey-syrup` = dice("Honey Mix", 30, "ml"), `pineapple-chunks` = dice("Pineapple Chunks", 3, "unit")),
+  leida("greenpoint", rye = dice("Straight rye whiskey", 50, "ml"))
+), "50_f_v1.json")
+f <- correr("fuentes", con_copia)
+probar("fuentes: una línea sin cifra se lee a mano", fila_de("clover-club", "| a mano |") && fila_de("clover-club", "sin cifra en la página"))
+probar("fuentes: una mezcla separada en partes se lee a mano", fila_de("zombie", "| a mano |") && fila_de("zombie", "suman 15 ml Donn's Mix"))
+probar("fuentes: una miel convertida y un rango se leen a mano", fila_de("missionarys-downfall", "| a mano |") && fila_de("missionarys-downfall", "conversión de 30 ml") && fila_de("missionarys-downfall", "rango"))
+probar("fuentes: una cantidad distinta sigue en ninguna y dice cuál", fila_de("greenpoint", "| ninguna |") && fila_de("greenpoint", "no trae rye 60 ml"))
+guardar(list(leida("clover-club", `egg-white` = dice("Few Drops of Egg White"), lemon = dice("Fresh Lemon Juice", 30, "ml"))), "50_f_v1.json")
+f <- correr("fuentes", con_copia)
+probar("fuentes: un motivo conocido no tapa otra diferencia", fila_de("clover-club", "| ninguna |") && fila_de("clover-club", "no trae lemon 15 ml"))
 
 # ---- Registros mal formados y casos límite: otra tanda, con las lecturas anteriores retiradas ----
 
-unlink(list.files(trabajo, full.names = TRUE))
+unlink(list.files(trabajo, full.names = TRUE), recursive = TRUE)
 cambiar <- function(r, ...) { cambios <- list(...); for (k in names(cambios)) r[k] <- cambios[k]; r }
 en_spec <- function(r, ...) { r$specs[[1]] <- cambiar(r$specs[[1]], ...); r }
 con_linea <- function(id, name, l, ...) receta(id, name, c(base, list(l)), ...)

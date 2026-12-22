@@ -1,6 +1,6 @@
 # barra de autor: plan de proyecto
 
-Versión 25 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
+Versión 26 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
 
 ## 1. Decisiones tomadas
 
@@ -118,6 +118,12 @@ Clasificación hipotética, verificar con la investigación de F1. Desde D20, la
 - Despliegue: repo `tomgc/barra_autor` (público) → Settings → Pages → rama `main`, carpeta raíz.
 
 ## 7. Próximo paso
+
+Ruta de la sesión 4 (2026-12-22). Tomás postergó para el final todas las revisiones en el teléfono: Mi barra desde fotos (N9, con P5), márgenes e ícono (P3) e ilustraciones (P8). Antes de reinstalar la app para revisar el ícono se exporta un respaldo, y N9 parte de ese respaldo: "Combinar" no toca el inventario y "Reemplazar todo" borra favoritas e historial si el archivo no los trae.
+
+- [x] P17: `R/31` distingue "a mano" de "ninguna" cuando la página trae una línea sin cifra, un rango, una mezcla o un jarabe convertido, y dice qué cantidad no calza. Con las lecturas de la primera ola, las cuatro recetas que daba por malas sin serlo pasan a "a mano" y Greenpoint sigue en "ninguna".
+- [ ] P13: técnicas animadas en el Modo Barra, con una maqueta para decidir.
+- [ ] P11: encargo de la segunda ola.
 
 Ruta aprobada el 2026-12-22 (sesión 3):
 
