@@ -1,6 +1,6 @@
 # barra de autor: plan de proyecto
 
-Versión 27 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
+Versión 28 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
 
 ## 1. Decisiones tomadas
 
@@ -124,7 +124,7 @@ Ruta de la sesión 4 (2026-12-22). Tomás postergó para el final todas las revi
 
 - [x] P17: `R/31` distingue "a mano" de "ninguna" cuando la página trae una línea sin cifra, un rango, una mezcla o un jarabe convertido, y dice qué cantidad no calza. Con las lecturas de la primera ola, las cuatro recetas que daba por malas sin serlo pasan a "a mano" y Greenpoint sigue en "ninguna".
 - [x] P13, primera parte: técnicas animadas en el Modo Barra (D31, caché `mba-v17`). Siguen pendientes N6 a N8.
-- [ ] P11: encargo de la segunda ola.
+- [~] P11: encargo de la segunda ola redactado y auditado, listo para lanzar (`50_documentacion/encargos/202612/20261222_recetario_ola_2/`): unas 200 recetas de punch, flip, cobbler, tiki, café, sin alcohol, vodka, ron, fizz, licor y cachaça, con tres lecturas por receta y sus pasos revisados. La carga y las ilustraciones las hace la sesión redactora después de evaluarlo. Fuera: vaso de shot y tragos en capas (la app no sabe armar sus pasos) y calafate (ninguna fuente admitida tiene recetas).
 
 Ruta aprobada el 2026-12-22 (sesión 3):
 
