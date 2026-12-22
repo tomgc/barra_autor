@@ -50,11 +50,17 @@
           "amount": 20,
           "unit": "ml",
           "role": "sweetener"
+        },
+        {
+          "ingredientId": "water",
+          "amount": 50,
+          "unit": "ml",
+          "role": "mixer"
         }
       ],
-      "method": "shake",
+      "method": "build",
       "ice": {
-        "serve": "cubes"
+        "serve": "crushed"
       },
       "glass": "Old Fashioned",
       "glassId": "old-fashioned",
@@ -65,7 +71,7 @@
           "form": "wedge"
         }
       ],
-      "specNote": "La IBA pide aguardiente cubano, miel cruda y 50 ml de agua, construido en el vaso con hielo partido."
+      "specNote": "La IBA pide aguardiente cubano y miel cruda. La miel se mezcla con el agua y la lima, se cubre con eso el interior del vaso, y después van el hielo y el ron."
     }
   ]
 }

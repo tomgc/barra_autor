@@ -53,6 +53,18 @@
           "amount": 10,
           "unit": "ml",
           "role": "modifier"
+        },
+        {
+          "ingredientId": "salt",
+          "amount": 1,
+          "unit": "pinch",
+          "role": "modifier",
+          "published": {
+            "amount": 3,
+            "unit": "drop"
+          },
+          "note": "La fuente usa 3 gotas de solución salina al 20 %; una pizca pequeña cumple lo mismo",
+          "optional": true
         }
       ],
       "method": "stir",

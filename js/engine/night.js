@@ -3,7 +3,7 @@
 // Todo lo que no sale de la receta es una estimación gruesa y se muestra como tal: cuánto rinde una fruta, cuánto
 // hielo se va por trago y cuánto queda en una botella.
 
-import { evaluateRecipe, applyAlternatives } from "./matching.js";
+import { evaluateRecipe, applyAlternatives, ALWAYS_THERE } from "./matching.js";
 import { similarity, seededRandom } from "./discovery.js";
 import { effectiveProfile } from "./search.js";
 import { estimateAbv, dilutionFor } from "./estimates.js";
@@ -227,6 +227,7 @@ export function nightNeeds({ menu, recipesById, inventory, ingredientsById }) {
   const ingredients = Object.entries(needs).map(([id, need]) => {
     const ing = ingredientsById[id];
     const status = inventory[id]?.status;
+    if (ALWAYS_THERE.has(id)) return { ingredientId: id, need: { ...need, forRecipes: [...need.forRecipes] }, label: buyLabel(id, need), state: "ok", fresh: false };
     const have = ["available", "half", "low"].includes(status);
     const fresh = ["fresh", "mixer"].includes(ing?.category);
     const enough = safeMl(inventory, id) >= need.ml;

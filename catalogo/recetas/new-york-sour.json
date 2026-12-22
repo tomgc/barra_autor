@@ -35,7 +35,6 @@
     {
       "id": "iba",
       "source": "iba",
-      "sourceInferred": true,
       "ingredients": [
         {
           "ingredientId": "rye",

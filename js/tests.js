@@ -283,7 +283,7 @@ export function runTests() {
     eq(amounts(adjustRecipe(recById["perfect-negroni"], ingById, { balance: "dry" })), [30, 30, 10.05, 15], "cantidades");
   });
   test("Tom Collins suave: gin −25 %, soda (top) igual", () => {
-    eq(amounts(adjustRecipe(recById["tom-collins"], ingById, { intensity: "soft" })), [45, 25, 20, 50], "cantidades");
+    eq(amounts(adjustRecipe(recById["tom-collins"], ingById, { intensity: "soft" })), [39.375, 22.5, 22.5, 52.5], "cantidades");
   });
   test("Sidecar dulce: triple sec +25 %", () => {
     eq(amounts(adjustRecipe(recById["sidecar"], ingById, { balance: "sweet" })), [50, 25, 20], "cantidades");
@@ -410,6 +410,14 @@ export function runTests() {
   test("Si la nota pide agitar sin hielo, los pasos también", () => {
     const bad = RECIPES.filter((r) => /agita[^.;]*(sin hielo|en seco)/i.test(r.specNote ?? "") && !r.ice?.dryShake).map((r) => r.id);
     eq(bad, [], "sin paso");
+  });
+  test("El agua nunca falta ni se compra", () => {
+    const inv = { ...inv0, water: { status: "out" } };
+    const needs = RECIPES.filter((r) => r.ingredients.some((l) => l.ingredientId === "water"));
+    assert(needs.length > 0, "hay recetas con agua");
+    eq(needs.filter((r) => evaluateRecipe(r, inv, ingById).missingIngredients.includes("water")).map((r) => r.id), [], "faltantes");
+    const night = nightNeeds({ menu: [{ recipeId: "canchanchara", servings: 4 }], recipesById: recById, inventory: inv, ingredientsById: ingById });
+    assert(!nightShopping(night, "Prueba").some((x) => x.ingredientId === "water"), "compras");
   });
   test("Sin su ingrediente principal, un trago no se puede preparar", () => {
     const inv = { ...inv0, tequila: { status: "available" }, mezcal: { status: "out" }, bourbon: { status: "available" }, rye: { status: "out" } };

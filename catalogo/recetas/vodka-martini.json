@@ -27,13 +27,13 @@
       "ingredients": [
         {
           "ingredientId": "vodka",
-          "amount": 75,
+          "amount": 62.5,
           "unit": "ml",
           "role": "base"
         },
         {
           "ingredientId": "dry-vermouth",
-          "amount": 15,
+          "amount": 12.5,
           "unit": "ml",
           "role": "modifier"
         }

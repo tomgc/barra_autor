@@ -47,9 +47,10 @@
         {
           "ingredientId": "egg-white",
           "amount": 1,
-          "unit": "unit",
+          "unit": "dash",
           "role": "texture",
-          "optional": true
+          "optional": true,
+          "note": "Unas gotas de clara, según la IBA; para más espuma, una clara entera"
         }
       ],
       "method": "shake",

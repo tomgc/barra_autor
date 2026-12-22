@@ -34,11 +34,10 @@
     {
       "id": "diffords",
       "source": "diffords",
-      "sourceInferred": true,
       "ingredients": [
         {
           "ingredientId": "rye",
-          "amount": 50,
+          "amount": 60,
           "unit": "ml",
           "role": "base",
           "note": "La fuente pide rye de 50 % vol."
@@ -57,7 +56,7 @@
         },
         {
           "ingredientId": "angostura",
-          "amount": 1,
+          "amount": 2,
           "unit": "dash",
           "role": "bitters"
         },

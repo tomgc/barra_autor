@@ -123,6 +123,8 @@ if (length(por_confirmar) >= 3) {
   guardar(list(una), "50_f_v1.json")
   f <- correr("fuentes")
   probar("fuentes: sin leer la atribuida no se dice ninguna", grepl("| ninguna 0 |", f$resumen, fixed = TRUE) && any(grepl("sin leer", readLines(file.path(trabajo, "50_fuentes.md")), fixed = TRUE)))
+} else {
+  cat("omitidas 2 pruebas del modo fuentes: el catálogo no tiene tres specs con la fuente por confirmar\n")
 }
 
 # ---- Registros mal formados y casos límite: otra tanda, con las lecturas anteriores retiradas ----

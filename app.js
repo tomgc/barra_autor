@@ -7,7 +7,7 @@ import { COLLECTIONS, PROFILE_TAGS } from "./data/collections.js";
 import { DEMO_USER_STATE } from "./data/demo-user-state.js";
 import { indexById, clone, normalizeText } from "./js/util.js";
 import { formatAmount } from "./js/units.js";
-import { evaluateAll, evaluateRecipe, filterByAvailability, initialInventory, MATCH, applyAlternatives, isAvailable } from "./js/engine/matching.js";
+import { evaluateAll, evaluateRecipe, filterByAvailability, initialInventory, MATCH, applyAlternatives, isAvailable, ALWAYS_THERE } from "./js/engine/matching.js";
 import { compareSpecs, defaultComparison, FACT_LABELS } from "./js/engine/compare.js";
 import { estimateAbv, estimateCost, dilutionLevel, DILUTION_SOURCE } from "./js/engine/estimates.js";
 import { similarRecipes, whatToDrink, shoppingSuggestions, ingredientReport, daySeed } from "./js/engine/discovery.js";
@@ -270,7 +270,7 @@ function viewHome() {
   const one = filterByAvailability(evs, "missing1");
   const favs = allRecipes().filter((r) => userEntry(r.id).favorite);
   const pending = allRecipes().filter((r) => userEntry(r.id).status !== "tested");
-  const availableIngredients = Object.keys(app.state.inventory).filter((id) => isAvailable(app.state.inventory, id)).length;
+  const availableIngredients = Object.keys(app.state.inventory).filter((id) => !ALWAYS_THERE.has(id) && isAvailable(app.state.inventory, id)).length;
   const evById = Object.fromEntries(evs.map((e) => [e.recipeId, e]));
   const today = whatToDrink({
     recipes: allRecipes(), inventory: app.state.inventory, ingredientsById: ingredientsById(),
@@ -668,10 +668,11 @@ function viewInventory() {
     const items = list.filter((i) => i.category === cat.id);
     return items.length ? `<h3>${esc(cat.name)}</h3><div class="card">${items.map(draw).join("")}</div>` : "";
   }).join("");
-  const mine = allIngredients().filter((i) => isMine(inv, i.id) && found(i));
-  const others = allIngredients().filter((i) => !isMine(inv, i.id) && found(i));
+  const listed = allIngredients().filter((i) => !ALWAYS_THERE.has(i.id));
+  const mine = listed.filter((i) => isMine(inv, i.id) && found(i));
+  const others = listed.filter((i) => !isMine(inv, i.id) && found(i));
   const restock = shoppingList(inv, app.state.shopping).length;
-  const count = allIngredients().filter((i) => isAvailable(inv, i.id)).length;
+  const count = listed.filter((i) => isAvailable(inv, i.id)).length;
   return `
     ${storageBanner()}
     <h2>Mi barra</h2>

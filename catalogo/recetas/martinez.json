@@ -57,6 +57,18 @@
           "amount": 2,
           "unit": "dash",
           "role": "bitters"
+        },
+        {
+          "ingredientId": "salt",
+          "amount": 1,
+          "unit": "pinch",
+          "role": "modifier",
+          "published": {
+            "amount": 1,
+            "unit": "drop"
+          },
+          "note": "La fuente usa 1 gota de solución salina al 20 %; una pizca pequeña cumple lo mismo",
+          "optional": true
         }
       ],
       "method": "stir",

@@ -6,7 +6,11 @@
 
 export const MATCH = { EXACT: "exact", SUBSTITUTE: "substitute", MISSING: "missing" };
 
+/** Lo que hay en cualquier casa: siempre disponible, y no se lleva en Mi barra. */
+export const ALWAYS_THERE = new Set(["water"]);
+
 export function isAvailable(inventory, ingredientId) {
+  if (ALWAYS_THERE.has(ingredientId)) return true;
   const status = inventory?.[ingredientId]?.status;
   return status === "available" || status === "half" || status === "low";
 }
@@ -32,7 +36,7 @@ export function kindsOf(ingredientsById) {
 export function resolveIngredient(line, inventory, ingredientsById, taken = new Set()) {
   const id = line.ingredientId;
   if (isAvailable(inventory, id)) {
-    return { ...line, match: MATCH.EXACT, usedId: id, low: inventory[id].status === "low" };
+    return { ...line, match: MATCH.EXACT, usedId: id, low: inventory?.[id]?.status === "low" };
   }
   // Alternativas con cantidad propia definidas en la receta (p. ej. terrón → jarabe en ml).
   const alt = (line.alternatives ?? []).find((a) => isAvailable(inventory, a.ingredientId));

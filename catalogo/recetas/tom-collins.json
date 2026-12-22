@@ -30,19 +30,19 @@
       "ingredients": [
         {
           "ingredientId": "gin-london-dry",
-          "amount": 60,
+          "amount": 52.5,
           "unit": "ml",
           "role": "base"
         },
         {
           "ingredientId": "lemon",
-          "amount": 25,
+          "amount": 22.5,
           "unit": "ml",
           "role": "acid"
         },
         {
           "ingredientId": "simple-syrup",
-          "amount": 20,
+          "amount": 22.5,
           "unit": "ml",
           "role": "sweetener",
           "published": {
@@ -53,7 +53,7 @@
         },
         {
           "ingredientId": "soda",
-          "amount": 50,
+          "amount": 52.5,
           "unit": "ml",
           "role": "mixer",
           "top": true
@@ -75,7 +75,7 @@
           "item": "cherry"
         }
       ],
-      "specNote": "Difford's usa Old Tom gin y 15 ml de jarabe 2:1; normalizado a London Dry y 20 ml de jarabe 1:1."
+      "specNote": "Difford's usa Old Tom gin y 15 ml de jarabe 2:1; aquí va London Dry y 22,5 ml de jarabe 1:1."
     }
   ]
 }
