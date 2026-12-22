@@ -1,26 +1,43 @@
 # POLITICA_PROYECTO.md
 
-> **Versión 6.1 — vigente.** Documento maestro único de arquitectura y
-> gobernanza. Se copia a `50_documentacion/activa/` de cada proyecto y
-> vive en la knowledge base del Project. Aplica a Claude, Claude Code y
-> cualquier agente que trabaje sobre el proyecto.
+> **Versión 6.9 — vigente.** Documento maestro único de arquitectura y
+> gobernanza. Su fuente es `gobernanza/` del kit; se copia a
+> `50_documentacion/activa/` de cada proyecto y no vive en la
+> knowledge base de los Projects (SETTINGS, «Dónde vive cada normativo»).
+> Aplica a Claude, Claude Code y cualquier agente que trabaje sobre el
+> proyecto.
 >
-> **Cambios respecto a v6.0:** dos reglas, emitidas el 2026-10-08 con SETTINGS
-> v41, `CLAUDE.md` versión 6 y `encargo_autonomo_claude_code_v1.md` v1.9
-> (sesión BIBLIOTECA del 2026-10-08). (a) **§6.4, Agencia de Calidad:** la
-> regla «no identificar establecimientos por nombre en ningún output» era más
-> amplia que su fuente. Las Condiciones de Uso de Bases de Datos de la Agencia
-> rigen las bases no públicas, con información desagregada a nivel de
-> alumno, que la Agencia entrega por solicitud, mientras que los resultados por
-> establecimiento la Agencia los publica con su RBD (bases públicas) y con su
-> nombre (buscador de resultados). La regla pasa a tres regímenes según cómo
-> llegó el dato, y todo lo no público queda en el más estricto. Fuente: el
-> texto de las Condiciones publicado por la Agencia (enlace en §6.4),
-> consultado el 2026-10-08 en la sesión redactora. (b) **§5.5,
-> publicadores:** la compuerta de sesión de una herramienta de despliegue se
-> mide con su salida estructurada y se calibra con el caso sin sesión
-> (`wrangler whoami` sin `--json` sale con código 0 sin sesión; traspaso v02
-> de `slep_area_monitoreo`, §6). Nada más cambia.
+> **Cambios respecto a v6.8:** emitida con SETTINGS v55 (encargo
+> `20261217_nada_fuera_del_repositorio` de `herramientas_dev`; la fecha es la
+> de su entrada del `changelog.md`). **Nada necesario para continuar vive
+> fuera del repositorio** (pendiente M18 del titular; decisiones D-88 a
+> D-104, en los anexos de ese expediente): §0.7, nueva, lleva el principio
+> C0 de §3.1 del proyecto al trabajo de las sesiones, dice qué cuenta como
+> «fuera» (la base de conocimiento, la memoria y las instrucciones de un
+> Project, la conversación, el temporal de una sesión y lo que una estación
+> no publicó) y remite su comprobación a SETTINGS (§1.2.2 punto 4quinquies,
+> §1.5 y §2.2.18); y §0.5, el registro de un error se deposita en el
+> repositorio aunque la sesión no cierre, y ya no queda «provisional» en el
+> historial de la conversación. Nada más cambia.
+>
+> **Registro de v6.8 (una línea):** el criterio único de versionado entra a la política: §3 (principio C0, precedencia, lo que se versiona siempre y lo que nunca, los casos de borde, las dos declaraciones por repositorio, `activa/` y la regla de fuente o salida), §6.3 con el `.gitignore` común de la cartera, y los ajustes de §1.1, §1.3, §1.5, §6.2, §7.2, §7.4, §8.2, §8.3 y §10 (2026-12-08, con SETTINGS v53).
+>
+> **Registro de v6.7 (una línea):** los normativos dejan la knowledge base: el encabezado, el failsafe de §0.2, la excepción de nombre de §2 y el checklist de §8.4 dejan de citarla; el orden de lectura es el de SETTINGS (2026-11-25, con SETTINGS v52).
+>
+> **Registro de v6.6 (una línea):** §1.3.2, la sesión redactora escribe su evaluación del log en `50_evaluacion.md` del expediente y la commitea con `docs(evaluacion): <tema>` (2026-11-23, con SETTINGS v51).
+>
+> **Registro de v6.5 (una línea):** §5.2bis, la zona horaria va en el `env:` de cada paso que corre R en un flujo de GitHub Actions (2026-11-20, con SETTINGS v49).
+>
+> **Registro de v6.4 (una línea):** §9, el kit llama al motor de migración `99_reorganizar_estructura_plantilla.R` (nombres de archivo del kit en minúsculas; 2026-11-16, con SETTINGS v47).
+>
+> **Registro de v6.3 (una línea):** §1.3.2, las herramientas de encargos viven en `herramientas_dev/encargos_autonomos/`; §6.3, el bloque ignora `Claude outputs/`, igual que el scaffold v5 (2026-11-16, con SETTINGS v46).
+>
+> **Registro de v6.2 (una línea):** §6.3, la excepción de `ejemplos/` tiene efecto (reabre las carpetas y pone `!20_insumos/publico/ejemplos/**` después de las extensiones), igual que el scaffold v4 (2026-11-11, con SETTINGS v45).
+>
+> **Registro de v6.1 (una línea):** §6.4, datos de la Agencia de Calidad en
+> tres regímenes según cómo llegó el dato; §5.5, la compuerta de sesión de
+> un publicador se mide con su salida estructurada y se calibra con el caso
+> sin sesión (2026-10-08, con SETTINGS v41).
 >
 > **Registro de v6.0 (una línea):** §1.3.2 punto 0, el expediente vive en el
 > repositorio dueño del ALCANCE (los del kit y los de varios repositorios, en
@@ -89,8 +106,9 @@ continuar. No deducir ni inventar rutas.
 
 Failsafe de gobernanza documental: si una sesión va a apoyarse en esta
 política o en `SETTINGS_Y_PROMPTS_OPERACIONALES.md` y el asistente no
-los encuentra (knowledge base del Project, `50_documentacion/activa/`,
-o adjuntos en chat suelto), debe declararlo explícitamente y pedirlos
+los encuentra en el orden de SETTINGS, «Dónde vive cada normativo»
+(`gobernanza/` del kit, `50_documentacion/activa/` del proyecto o, sin
+carpeta conectada, adjuntos), debe declararlo explícitamente y pedirlos
 antes de proceder, en lugar de operar desde su memoria o improvisar el
 protocolo.
 
@@ -143,11 +161,12 @@ asistente reconoce (aunque sea implícitamente, ajustando su respuesta)
 que una acción previa no siguió la regla vigente.
 
 **Cuándo se registra:** en el momento en que el error se identifica
-(no se difiere "para el cierre"), como una entrada provisional que se
-consolida en la sección de errores del traspaso al cerrar la sesión. Si
-la sesión termina sin cierre formal, el registro provisional igual debe
-quedar visible en el historial de la conversación para que una sesión
-futura pueda reconstruirlo.
+(no se difiere "para el cierre"), como una entrada en el archivo de
+registro de la sesión, que se consolida en la sección de errores del
+traspaso al cerrar. Si la sesión termina sin cierre formal, ese archivo se
+deposita igual en el repositorio (regla 0.7; v6.9): un registro que queda
+solo en el historial de la conversación no existe para la sesión
+siguiente.
 
 **Por qué existe esta regla:** las salvaguardas existentes (este
 documento, SETTINGS, `CLAUDE.md`, `userPreferences`) no han sido
@@ -173,6 +192,45 @@ desviaciones registradas de la cartera. El contrato completo, con el alcance
 de cada tipo y el fundamento de por qué es slot y no recordatorio, vive en
 `SETTINGS_Y_PROMPTS_OPERACIONALES.md` §1.2.6.
 
+### 0.7 Nada necesario para continuar vive fuera del repositorio
+
+Todo lo que haga falta para continuar un trabajo (decisiones, acuerdos,
+pendientes, diseños, mediciones, instrucciones heredadas y los artefactos
+mismos) queda en el repositorio, versionado y publicado, antes de cerrar la
+sesión que lo produjo. Es el principio C0 de §3.1 llevado del proyecto al
+trabajo de las sesiones.
+
+**Qué es «fuera».** La base de conocimiento de un Project, la memoria de una
+cuenta o de un Project, las instrucciones de un Project, el texto de una
+conversación, el contenedor o el temporal de una sesión, y un archivo sin
+seguimiento o un commit sin publicar en una estación. Ninguno es fuente:
+pueden guardar una copia o una comodidad, y lo que una sesión lea ahí es
+hipótesis hasta verificarlo contra el repositorio (regla 0.6).
+
+**Sin excepciones de necesidad.** Lo que §3 no versiona nunca sigue fuera
+por gobernanza. De los datos, las credenciales y el entorno (N1 a N3), el
+repositorio lleva su declaración: de dónde se obtiene y cómo se comprueba
+(`ventana_insumos`, `.Renviron.example`, `renv.lock`). Los temporales (N4)
+no hacen falta, y las salidas reproducibles (N5) se vuelven a obtener con
+el código versionado. Las instrucciones
+personalizadas de la cuenta tienen su fuente en `gobernanza/` del kit, y la
+cuenta carga una copia.
+
+**Por qué.** El repositorio es el único lugar que ven todas las cuentas,
+todas las estaciones, las sesiones de chat y Claude Code, y el único con
+historia y con verificadores. Una base de conocimiento o una memoria
+pertenece a una cuenta, Claude Code no la lee, no guarda historia y envejece
+sin aviso.
+
+**Cómo se comprueba.** Al cerrar, la sesión declara lo que quedó fuera y por
+qué no hace falta (`SETTINGS_Y_PROMPTS_OPERACIONALES.md` §2.2.18 y §1.5), y
+en el cierre de un proyecto el instrumento de cierre verifica que esa
+declaración existe (SETTINGS §2.1). Al abrir, una
+sesión que encuentra en su Project material del trabajo que el repositorio
+no tiene lo declara y propone depositarlo (SETTINGS §1.2.2, punto
+4quinquies). Dejar fuera algo necesario es una desviación registrable
+(regla 0.5).
+
 ---
 
 ## 1. Estructura de carpetas y nomenclatura
@@ -196,14 +254,14 @@ proyecto/                               ← repo Git
 │   └── ...
 ├── 40_salidas/                         ← outputs generados — ver sección 6
 ├── 50_documentacion/
-│   ├── activa/                         ← documentación vigente (incluye esta política; sin encargos)
+│   ├── activa/                         ← documentación vigente en texto (incluye esta política; sin encargos; §3.6)
 │   │   └── decisiones/                 ← YYYYMMDD_decision_<tema>.md
 │   ├── traspasos/                      ← SOLO el traspaso vigente (ultima sesion cerrada)
 │   │   └── archivo/                    ← traspasos superados (se agregan, nunca se borran)
 │   ├── encargos/                       ← expedientes de encargo (regla 1.3.2)
 │   │   ├── 50_indice_encargos.md      ← derivado por script, nunca a mano
 │   │   ├── AAAAMM/                     ← mes de depósito
-│   │   │   └── AAAAMMDD_<tema>/        ← expediente: 50_encargo.md, 50_log.md, anexos/
+│   │   │   └── AAAAMMDD_<tema>/        ← expediente: 50_encargo.md, 50_log.md, 50_evaluacion.md, anexos/
 │   │   └── historico/                  ← legado migrado una sola vez (congelado)
 │   ├── andamios/                       ← scripts de refactor ejecutados (congelados)
 │   │   └── logs/                       ← cierres_log.md y auditorias_log.md (solo se anexan)
@@ -246,8 +304,10 @@ repo no las contiene.
 6. **Simetría input/output.** La raíz de datos replica `20_insumos/` y
    `40_salidas/` con las mismas subcarpetas (incluido `publico/privado/`
    si se usa granularidad interna).
-7. **Documentación bifurcada.** `activa/` se actualiza in place y no
-   contiene encargos ni logs de encargo; `traspasos/` mantiene **un solo
+7. **Documentación bifurcada.** `activa/` se actualiza in place, guarda
+   solo documentación vigente en texto (`.md`, y `.qmd` si se renderiza,
+   más `decisiones/`; lo demás va donde dice §3.6) y no contiene encargos
+   ni logs de encargo; `traspasos/` mantiene **un solo
    archivo a la vista, el vigente**, y manda todo lo superado a
    `traspasos/archivo/` (regla 1.3.1); `encargos/` guarda un expediente por
    encargo en una ruta que no cambia (regla 1.3.2); `andamios/` se congelan
@@ -289,6 +349,7 @@ Todo encargo autónomo a Claude Code y su log viven, desde que nacen, en un
 │   └── AAAAMMDD_<tema>/                ← el expediente
 │       ├── 50_encargo.md               ← el encargo, con su anexo de auditoría de redacción
 │       ├── 50_log.md                   ← el log, con su ficha YAML
+│       ├── 50_evaluacion.md            ← la evaluación del redactor (v6.6)
 │       └── anexos/                     ← sondas del encargo y salidas largas
 └── historico/                          ← legado migrado una sola vez (congelado)
     ├── 50_migracion_rutas.md           ← puente ruta original → ruta nueva
@@ -301,7 +362,8 @@ Todo encargo autónomo a Claude Code y su log viven, desde que nacen, en un
    toca el kit, o varios repositorios a la vez (encargo de cartera), vive
    en `herramientas_dev/50_documentacion/encargos/`. En el kit, ningún
    encargo ni log de encargo vive en `gobernanza/`, `prompts/`,
-   `plantillas/`, `suitedoc/` ni en la raíz: lo que ya está ahí es legado y
+   `plantillas/`, `encargos_autonomos/`, `suitedoc/` ni en la raíz: lo que
+   ya está ahí es legado y
    va a `encargos/historico/` como en cualquier repositorio (punto 8).
 1. **Una ruta desde el nacimiento.** El redactor declara la ruta en el
    encargo (`EXPEDIENTE:`, `encargo_autonomo_claude_code_v1.md` §2.1) y el
@@ -326,10 +388,12 @@ Todo encargo autónomo a Claude Code y su log viven, desde que nacen, en un
    es `docs(encargo): <tema>`, con `50_encargo.md` solo (salvo que un
    cierre anterior ya lo haya versionado y no tenga cambios), y su md5
    queda en la ficha del log; el log se commitea al final, en `docs(log): <tema>`,
-   junto con `anexos/` y el índice.
+   junto con `anexos/` y el índice. Después, la sesión redactora lee el log
+   completo y commitea su evaluación, `50_evaluacion.md`, con
+   `docs(evaluacion): <tema>` (v6.6; protocolo de encargos §1.2 paso 5).
 5. **Estado derivado, no declarado.** `depositado`, `interrumpido`,
    `ejecutado`, `auditado` o `cerrado`, calculado por
-   `plantillas/98_indexar_encargos.R` del kit solo sobre contenido
+   `encargos_autonomos/98_indexar_encargos.R` del kit solo sobre contenido
    versionado o en staging (expediente y traspasos), nunca sobre archivos
    sin seguimiento, para que dos estaciones con el mismo
    `HEAD` den el mismo índice (tabla en el protocolo, §4.5). El índice es
@@ -378,7 +442,8 @@ Todo encargo autónomo a Claude Code y su log viven, desde que nacen, en un
    `encargo_fuera`), con el mismo criterio de nombre, en cada `/apertura` y
    en el cierre liviano de una sesión BIBLIOTECA (SETTINGS v40 §1.2.2 4bis
    y §1.5); en el kit excluye los instrumentos de `prompts/` y `plantillas/`
-   que hablan de encargos sin serlo, y en todo repositorio excluye los
+   que hablan de encargos sin serlo (los de `encargos_autonomos/`, por sus
+   filas en `50_excepciones_estructura.md`), y en todo repositorio excluye los
    scripts `.R`.
 8. **Excepción única: migración del legado.** La regla 7 de §1.3, §1.6 y
    §9 regla 5 prohíben reescribir rutas en `andamios/`. La migración del
@@ -389,7 +454,7 @@ Todo encargo autónomo a Claude Code y su log viven, desde que nacen, en un
      (`historico/<AAAAMM>/<ruta original desde la raíz>`) y una fila por
      archivo en la misma tabla puente; la herramienta no lo ve, porque su
      predicado mira solo `50_documentacion/`.
-   - La ejecuta `plantillas/98_migrar_encargos.R` del kit, con `git mv`
+   - La ejecuta `encargos_autonomos/98_migrar_encargos.R` del kit, con `git mv`
      (nunca `cp` + `rm`, para que `git log --follow` siga cada archivo),
      sobre los archivos que define el predicado del punto 7.
    - Destino: `encargos/historico/<AAAAMM>/<ruta relativa original desde
@@ -434,11 +499,14 @@ otra estación vea lo mismo. Los archivos de datos no entran nunca: las
 extensiones de §6.3 los ignoran también dentro de `_archivo/`, y el gancho
 `pre-push` los rechaza. Un snapshot local con datos (una copia de un
 `.parquet` antes de un refactor) se queda sin versionar por esas mismas
-reglas, sin excepción que declarar. Un formato que §6.3 no ignora (un `.html`,
-un `.pdf`, un `.sav`) y que hoy vive en `_archivo/` sin versionar se resuelve
+reglas, sin excepción que declarar. Un formato que §6.3 no ignora fuera de la
+raíz (un `.html`, un `.pdf`) y que hoy vive en `_archivo/` sin versionar se resuelve
 en la ordenación, antes de retirar la línea `_archivo/` del `.gitignore`
-(SETTINGS §4.7.2, bloque 5): se versiona, sale a la raíz de datos o recibe un
-ignore puntual.
+(SETTINGS §4.7.2, bloques 5 y 6), con los destinos del bloque 6: se versiona,
+sale a la raíz de datos, recibe una regla N1 a N5 en el bloque local o se
+declara en `50_excepciones_versionado.md` (un `.pdf` es B14: sale a la raíz
+de datos, o se versiona declarado con destino `versionar` si el código lo
+necesita, §3).
 
 ### 1.6 Anti-patrones
 
@@ -502,7 +570,7 @@ cobertura inicial de tests.
   | `ESTADO.md` | `SETTINGS_Y_PROMPTS_OPERACIONALES.md` §2.1bis (monitoreo de cartera) |
   | `gobernanza_datos.md` | esta política, sección 10 |
   | `backlog_acumulativo.md` | esta política, sección 10 |
-  | `POLITICA_PROYECTO.md` | su nombre es su identificador en la knowledge base |
+  | `POLITICA_PROYECTO.md` | `/apertura` y `97_sincronizar_normativos.R`, que copian la versión del kit a `activa/` por su nombre |
   | `SETTINGS_Y_PROMPTS_OPERACIONALES.md` | ídem |
   | `documentacion_tecnica_vN.md` | esta política, §2 (viñeta "Documentos") y §10; `SETTINGS_Y_PROMPTS_OPERACIONALES.md` §2.2 (puntos 9 y 13) |
 
@@ -519,7 +587,10 @@ cobertura inicial de tests.
 ## 3. Versionado
 
 Dos sistemas complementarios: **Git** (historial granular) y
-**`_archivo/YYYYMMDD/`** (snapshots de hitos).
+**`_archivo/YYYYMMDD/`** (snapshots de hitos). Qué entra a Git lo decide
+el **criterio único de versionado** de esta sección (v6.8; decisiones
+D-26 a D-34, D-37, D-38 y D-42 a D-45 del titular), el mismo para todos
+los repositorios de la cartera, el kit incluido.
 
 - Git desde el primer commit. `.gitignore` según sección 6.3. Commits
   frecuentes, mensajes descriptivos en español. Rama principal `main`;
@@ -530,6 +601,141 @@ Dos sistemas complementarios: **Git** (historial granular) y
 - Snapshot obligatorio antes de refactor mayor o cambio irreversible;
   commit limpio obligatorio antes de cualquier migración estructural
   en modo real.
+
+### 3.1 Principio y precedencia
+
+**C0. Lo que está en git es todo lo necesario para entender, reproducir y
+auditar el proyecto, y nada que sea dato, credencial, entorno o salida
+reproducible.** El criterio se evalúa con lo que el repositorio ignora por
+sí mismo (su `.gitignore` y nada más): una regla que solo existe en el
+ignore global de una estación no vale en la otra ni en GitHub Actions. Un
+proyecto no cambia el criterio: solo **declara** casos (datos autorizados,
+publicaciones, excepciones) en las dos tablas de §3.5, con motivo.
+
+**Precedencia.** Se aplica la primera regla que calza, en este orden: B9
+(fuera de alcance), N2, N3, N4, B12 y N1, excepción declarada, código
+fuente (sus casos de borde B2, B3, B5, B7, B8, B13 y B17, y V1), lo
+generado o compilado en la evidencia (B18), `.gitkeep` (V3), N5, B16, los
+casos de borde de texto (B1, B4, B2, B3, B18, B5, B6, B7 y B13), lo web
+(B17 y V1), V2, V3, V4, B14 y B15. Es el orden de `aplicar_criterio()` en
+`plantillas/95_inventariar_versionado.R` del kit: la política y el
+instrumento no pueden divergir.
+
+### 3.2 Se versiona siempre
+
+| Id | Qué | Fundamento |
+|---|---|---|
+| V1 | Todo código fuente, en cualquier carpeta y lenguaje: R, Quarto y RMarkdown, Python, SQL, bash, PowerShell, YAML, Swift, Power BI en texto (`.tmdl`, `.pbir`, `.pbism`), y JavaScript, TypeScript, HTML y CSS escritos a mano | El auditor solo lee lo publicado (D-26). El código no contiene datos personales por diseño (§6.1); si los contiene, es un defecto que se corrige, no un motivo para ignorarlo |
+| V2 | Toda documentación en texto (`.md`, `.qmd`, `.txt`, `.tex`, `.typ`, `.bib`, `.patch`, `.diff`) | D-26; pasa por R3 (patrón de RUT) en cada push |
+| V3 | Configuración del proyecto: `.gitignore`, `.Rproj`, `renv.lock`, `DESCRIPTION`, `package.json` y su lock, `_quarto.yml`, `.Renviron.example`, `.claude/settings.json`, `.claude/commands/`, `CLAUDE.md`, `.gitkeep` | Sin ella el código no se reproduce en otra máquina; `CLAUDE.md` y `.claude/` del proyecto son el contrato con el asistente |
+| V4 | Recursos que el código necesita para correr y que no se regeneran (imágenes, íconos, fuentes libres) | Opcional; las fuentes con licencia comercial y el arte fuente pesado no se versionan (B-L) |
+
+### 3.3 No se versiona nunca
+
+| Id | Qué | Fundamento |
+|---|---|---|
+| N1 | Datos: `csv`, `tsv`, `xlsx`, `xls`, `xlsm`, `xlsb`, `ods`, `parquet`, `rds`, `RData`, `rda`, `sav`, `dta`, `sqlite`, `sqlite3`, `db`, `duckdb`, `feather`, `arrow`, `pbix`, `ndjson`, `jsonl`, `json` y `geojson` que no son configuración, y todo `20_insumos/` salvo `publico/ejemplos/` (la lista de R1 del gancho `pre-push` e I8 del cierre); además, para el inventario y la I10, los formatos geográficos y de intercambio (`dbf`, `shp`, `shx`, `prj`, `gpkg`, `kml`, `kmz`, `topojson`, `xml` de datos) y los comprimidos (`zip`, `gz`, `tgz`, `tar`, `7z`, `rar`, `bz2`, `xz`, `bundle`): la lista completa es la de `plantillas/95_inventariar_versionado.R`, y la política no la repite | Ley 19.628 y Ley 21.719 (§6); R1 del gancho `pre-push`. Excepción única: B12. Datos de la Agencia de Calidad del segundo o tercer régimen (§6.4): nunca, ni agregados por establecimiento |
+| N2 | Credenciales: `.env` y sus variantes (salvo sus plantillas, `.env.example`, `.env.sample`, `.env.template` y `.env.plantilla`, que se versionan), `.Renviron`, `.dev.vars`, `.netrc`, `*.pem`, `*.key`, `*.p12` (y, para el inventario, `*.pfx`, `*.keystore`, `*.jks`, `*.mobileprovision`, `id_rsa*`, `.npmrc` y `.pgpass`), y todo nombre con `credentials`, `secret`, `token` o `password` | Seguridad (Ley 21.663); R2 del gancho. Un script con esos fragmentos en el nombre se renombra |
+| N3 | Entorno, dependencias y herramientas: `node_modules/`, `renv/library/`, `.venv/`, `.Rproj.user/`, `.quarto/`, `.wrangler/`, `.astro/`, `.vscode/`, `.positron/`, `.claude/settings.local.json`, `Claude outputs/` | Se reconstruyen con el lock o son de la estación |
+| N4 | Temporales: `.DS_Store`, `.Rhistory`, `.RData`, `*.log`, `*.bak`, `~$*` | Ruido; un `.log` puede traer datos |
+| N5 | Salidas generadas reproducibles: `40_salidas/`, `_freeze/`, `_site/`, el render `.html`, `.pdf` o `.docx` de un `.qmd` o `.Rmd` hermano, y todo html con marca de generador | Se reproducen con el código (V1); una salida puede traer datos personales agregados |
+
+### 3.4 Casos de borde
+
+| Id | Caso | Regla |
+|---|---|---|
+| B1 | Copias de `POLITICA_PROYECTO.md` y `SETTINGS_Y_PROMPTS_OPERACIONALES.md` en `activa/` | Se versionan en todos los repositorios (D-31): el commit fija la versión de la política vigente cuando se escribió el código |
+| B2 | `_archivo/` | Se versiona (§1.5); los datos dentro siguen ignorados por extensión |
+| B3 | `50_documentacion/andamios/` | Se versiona completo (scripts ejecutados, evidencia, logs) |
+| B4 | `50_documentacion/estructura/` | Se versionan `estructura_actual.md` y `.txt` y los dos sellados, generados por el escáner v6 o posterior (§7.2), que no puede nombrar archivos ignorados |
+| B5 | Scripts de diagnóstico (`verificar_*.R`, `listar_*.R`, `diagnostico_*.md`) | Se versionan: en `50_documentacion/andamios/` si se ejecutaron una vez, en `tests/` si se repiten |
+| B6 | Maquetas y *handoffs* de diseño | Se versionan en `50_documentacion/andamios/diseno/<tema>/`; sus imágenes, como V4 |
+| B7 | Código en `20_insumos/` (incluida `exploracion/`) | Sale a `30_procesamiento/` (si se usa) o a `andamios/exploracion/` (si fue exploración cerrada) y se versiona |
+| B8 | Código fuente dentro de `40_salidas/` | Sale a `30_procesamiento/` o a la carpeta de la app y se versiona. Si un script del repositorio lo produce, es salida (N5); si se edita a mano, es fuente |
+| B9 | Carpetas de la carpeta de proyectos sin git | Repositorio privado en GitHub o fuera de la carpeta de proyectos; las que empiezan por `_` o `.` son auxiliares y quedan fuera del alcance |
+| B10 | Commits sin publicar | Al cerrar toda sesión: 0 commits fuera del remoto en cualquier rama (I3 del cierre) |
+| B11 | Trabajo sin commitear y stash | Al cerrar toda sesión: árbol limpio y stash vacío (I1 e I2 del cierre) |
+| B12 | Datos publicables | Se versionan solo con fila en `50_datos_versionados_autorizados.md`, con la medición que la respalda (régimen de la fuente y grep de R3) |
+| B13 | `_local/` | No es una zona válida para código ni documentación: lo que es dato va a la raíz de datos y lo demás se versiona |
+| B14 | Documentos binarios (`pdf`, `docx`, `pptx`) | No se versionan; un binario público que el código necesita se declara en `50_excepciones_versionado.md` |
+| B15 | Archivo sin clase conocida | Decisión del titular, con su fila en `50_excepciones_versionado.md` |
+| B16 | JavaScript y CSS minificados o empaquetados fuera de una zona generada (librerías de terceros) | Opcional: se versionan si la página publicada los necesita sin red |
+| B17 | `50_documentacion/activa/` | Ver §3.6 |
+| B18 | Expedientes de encargo y traspasos | Se versionan completos; un render guardado ahí como evidencia no se persigue |
+| B-P | Privacidad de lo que entra | Todo código o documentación que pasa de ignorado a versionado pasa antes el grep de RUT de R3 y una lectura de nombres de personas; lo que tenga datos personales va a la raíz de datos, **nunca** a una regla de ignore dentro del repositorio (§6.4: no se identifica a apoderados ni a docentes) |
+| B-L | Licencias | No se versiona material con licencia que prohíbe redistribuir (fuentes comerciales, PDF de editoriales): un repositorio privado sigue siendo una distribución a GitHub |
+
+### 3.5 Declaraciones por repositorio (las únicas permitidas)
+
+- `50_documentacion/activa/50_datos_versionados_autorizados.md` (R1 del
+  gancho e I8 del cierre): un glob por línea, en el primer bloque cercado,
+  con su justificación.
+- `50_documentacion/activa/50_excepciones_versionado.md`: tabla
+  `| ruta | destino | motivo |` (ruta exacta, prefijo terminado en `/` o
+  glob; destino `versionar` o `no_versionar`; motivo obligatorio: una fila
+  sin motivo no cuenta). Una excepción no versiona datos ni credenciales:
+  eso solo lo hace B12, y N2 no tiene excepción. El scaffold la crea vacía.
+
+### 3.6 `50_documentacion/activa/` (B17)
+
+Solo documentación vigente en texto: `.md` (y `.qmd` si el documento se
+renderiza), más `decisiones/`; diagramas como Mermaid dentro del `.md`.
+Nada más. Lo que hoy esté ahí sin serlo va a su destino:
+
+| Material | Destino |
+|---|---|
+| Referencias externas (PDF, DOCX de terceros) | Raíz de datos (`.../referencias/`), con una ficha `.md` en `activa/` que cita la fuente y la URL |
+| Capturas de pantalla | Si documentan una decisión, `50_documentacion/andamios/capturas/AAAAMMDD_<tema>/`, comprimidas; si no, fuera del repositorio |
+| Maquetas y activos de diseño | `50_documentacion/andamios/diseno/<tema>/` (B6); las fuentes con licencia, fuera (B-L) |
+| Mediciones (`.json`, `.tsv`) | Expediente del encargo que las produjo (`encargos/AAAAMM/.../anexos/`) con su fila en autorizados, o raíz de datos |
+| Código (`.R`, `.sql`, `.js`, `.jsx`) | `30_procesamiento/`, `10_utils/` o `andamios/`, según si se ejecuta, se reutiliza o se ejecutó una vez |
+| HTML de diseño o de presentación | `andamios/` si es maqueta; N5 si es render |
+
+El largo de los textos no se regula (D-37).
+
+### 3.7 Fuente o salida (regla para el auditor)
+
+Un archivo es **fuente** si ningún proceso del repositorio lo produce.
+Regla operativa, en este orden: (1) los lenguajes de V1 distintos de la
+web son siempre fuente; (2) html, js y css en zona generada, con hermano
+`.qmd` o `.Rmd`, con marca de generador o minificados son salida o
+compilado; (3) el resto de la web es fuente salvo que el repositorio lo
+ignore (N5) o lo declare (§3.5).
+
+### 3.8 Instrumentos y verificación continua
+
+- **Instrumentos del kit:** `plantillas/gitignore_cartera.txt` (el
+  `.gitignore` común, §6.3); `plantillas/95_inventariar_versionado.R` (el
+  inventario de solo lectura: estado en git de cada archivo, destino según
+  este criterio y desvío, con el ignore global de la estación anulado);
+  `plantillas/98_alinear_gitignore.R` (lo mecánico en la cartera, salvo el
+  kit: el bloque común, las copias de los normativos, la copia del escáner
+  al día con el kit y `estructura/` con la marca de su v6, §6.3); el
+  gancho `githooks/pre-push` (R1, R2 y R3 con las listas de N1 y N2 y el
+  patrón de RUT con límite de dígito, sobre lo que viaja); y el bloque 6
+  de la ordenación (SETTINGS §4.7.2), para lo que exige leer contenido.
+- **En la sesión:** `/apertura` imprime la línea `Versionado:` (el
+  inventario del repositorio) y, con desvíos, SETTINGS §1.2.2 punto 4bis
+  propone el bloque 6; el cierre corre la I10 de
+  `plantillas/95_verificar_cierre.R` («versionado conforme»), que falla
+  con cualquier desvío no declarado que no ve otro invariante (I1, I2, I3
+  o I8). Mientras el
+  repositorio no registre su bloque 6 en
+  `50_documentacion/activa/50_ordenacion_repositorio.md`, la I10 se
+  declara no exigible: falla igual, pero un fallo solo de ella no bloquea
+  el cierre (D-43 y D-52; SETTINGS §2.1).
+- **En la cartera:** una corrida mensual del inventario completo, con su
+  reporte agregado en `_archivo/AAAAMMDD/` del kit. La aplicación inicial
+  sigue el plan por olas (0 a 4) de §4.2 del criterio aprobado, archivado
+  con él en `_archivo/` del kit (su ruta, en la entrada del
+  `changelog.md` de la 6.8): ola 0, publicar, commitear y vaciar el stash
+  de lo pendiente en cada repositorio (B10 y B11); ola 1, la privacidad
+  (los archivos con forma de RUT y los datos versionados sin autorización);
+  ola 2, `98_alinear_gitignore.R`; ola 3, el bloque 6 de cada repositorio;
+  ola 4, la línea base de la cartera.
+- **Por qué no en el pre-push:** el gancho ve lo que viaja; lo ignorado
+  nunca viaja, así que no puede ver el desvío principal (código ignorado).
+  El gancho sigue siendo la barrera de lo que sí viaja (R1 a R5).
 
 ---
 
@@ -632,6 +838,14 @@ defecto no es que la locale esté mal: es que nadie se entera.
   configura nada.
 - Los entornos de integración continua arrancan en locale POSIX por defecto:
   `LANG` explícito en el workflow, en todo job que ejecute R.
+- **Zona horaria en GitHub Actions (v6.5).** En un flujo que corre R, `TZ`
+  va en el `env:` de **cada paso** que corre R, no solo en el del trabajo:
+  `r-lib/actions/setup-r` exporta `TZ=UTC` a `GITHUB_ENV`
+  (`setREnvironmentVariables()` de `setup-r/src/installer.ts`, en la v2.14.0,
+  SHA `f9a764fe`), y en el flujo `auditar` de `claude_api_audit` la hora de
+  los pasos que siguen a ese salió en UTC aunque el `env:` del trabajo decía
+  `America/Santiago`. El `env:` de cada paso es la corrección que ese flujo
+  adoptó (encargo TZ-FLUJO de ese repositorio, 2026-11-18).
 - Un bootstrap de locale dentro de un script **sí** protege los literales de
   ese archivo, pero no protege ningún **uso** del literal anterior a él
   (comparación, `enc2utf8()`, escritura). Por eso el punto de instalación es
@@ -764,64 +978,62 @@ La separación es física, no solo de `.gitignore`.
 - **`.Renviron.example`** en la raíz del repo documenta la variable con
   ejemplos por sistema operativo (macOS/Windows).
 - Proyectos 100% públicos usan **raíz unificada**: `20_insumos/` y
-  `40_salidas/` viven en el repo y se versionan si el tamaño lo permite
-  (sección 8.2).
+  `40_salidas/` viven en el repo, ignoradas como en todo repositorio (§3,
+  N1 y N5, y §6.3); lo publicable se versiona solo con su fila en
+  `50_datos_versionados_autorizados.md` (§3, B12; sección 8.2).
 
-### 6.3 `.gitignore` blindado (proyectos con datos sensibles)
+### 6.3 `.gitignore` de la cartera (todos los repositorios)
 
-```
-# Datos (defensa en profundidad: las carpetas viven fuera del repo,
-# pero se blindan igual por si alguien las recrea localmente)
-20_insumos/
-40_salidas/
-*.csv
-*.xlsx
-*.parquet
-*.rds
-*.sqlite
-*.db
-*.feather
+Desde la v6.8, todo repositorio de la cartera, el kit incluido, lleva el
+mismo `.gitignore` (decisiones D-27 y D-32): el **bloque común** de
+`herramientas_dev/plantillas/gitignore_cartera.txt`, idéntico byte a byte
+hasta su última línea,
+`# ===== Local del proyecto (solo N1 a N5; una línea de motivo por regla) =====`,
+y debajo el **bloque local** del proyecto, que solo admite reglas de las
+clases N1 a N5 de §3, cada una precedida de una línea de motivo, las
+reaperturas `!` de lo publicable autorizado (§3, B12) y, hasta el bloque 6
+de la ordenación, las reglas del `.gitignore` anterior heredadas bajo un
+encabezado que empieza por `# Heredadas del .gitignore anterior` (el que
+escribe `98_alinear_gitignore.R` en la primera alineación, o el que el kit
+escribió al alinear el suyo). La
+plantilla es la fuente: esta sección no la copia, para que no diverjan.
 
-# Excepciones para datos sintéticos y de ejemplo
-!20_insumos/publico/ejemplos/
-
-# Credenciales
-.env
-.Renviron
-*credentials*
-*secret*
-*token*
-*password*
-
-# Sistema
-.Rproj.user/
-.Rhistory
-.RData
-.vscode/
-.idea/
-.DS_Store
-Thumbs.db
-# Nota: *.Rproj SÍ se versiona (es el ancla del proyecto; sin él,
-# here::here() no resuelve en otra máquina). Solo .Rproj.user/ se ignora.
-
-# Backups locales (_archivo/ se versiona desde v6.0, §1.5: no va aquí;
-# los datos que caigan en él siguen ignorados por las extensiones de arriba)
-*.bak
-
-# Outputs accidentales en raíz y scripts de diagnóstico
-/*.docx
-/*.pdf
-/*.html
-/diagnostico_*.md
-/verificar_*.R
-/listar_*.R
-
-# Outputs temporales
-*_freeze/
-.quarto/
-```
-
-Para proyectos públicos, omitir el bloque de datos y conservar el resto.
+- **Cómo llega.** El scaffold (v7) la escribe en las dos ramas de §8.
+  `plantillas/98_alinear_gitignore.R` la pone en los repositorios
+  existentes de la cartera (modos `simular` y `aplicar --confirmar`; el kit
+  no, que alinea su `.gitignore` en un cambio propio del kit): reemplaza
+  el bloque común por el de la plantilla vigente y conserva el bloque
+  local. En la primera alineación (un `.gitignore` sin el marcador), el
+  bloque local hereda, bajo el encabezado de arriba y en su orden, cada
+  regla del archivo anterior que no está en el bloque común; las retira
+  solo cuando lo único que dejan de ignorar es lo mecánico que §3 versiona
+  (las copias de los normativos, la copia del escáner al día con el kit y
+  `estructura/` con la marca de su v6), que entra al mismo commit. Nunca
+  deja de ignorar otra cosa: si la alineación lo haría, el repositorio
+  queda para revisar y no se escribe. Las reglas heredadas que ocultan
+  código o documentación las resuelve el bloque 6 de la ordenación
+  (SETTINGS §4.7.2).
+- **Qué no va en un `.gitignore`.** Nada que §3 versiona (código,
+  documentación, `CLAUDE.md`, `.claude/` del proyecto, `_archivo/`,
+  `andamios/`, `estructura/`, las copias de los normativos, los scripts de
+  diagnóstico). Lo que no debe publicarse y no es N1 a N5 sale a la raíz
+  de datos (§3, B-P): un dato personal nunca se protege con una regla de
+  ignore dentro del repositorio. La tabla
+  `50_documentacion/activa/50_excepciones_versionado.md` solo declara lo que
+  se versiona (un B14 o un B15 que el código necesita) o lo que una regla
+  N1 a N5 ya ignora; declarado `no_versionar`, lo sin rastrear sin regla
+  sigue siendo `sin_regla` en el inventario.
+- **Datos publicables.** La carpeta `20_insumos/publico/ejemplos/` admite
+  solo datos sintéticos o publicados tal cual por su fuente (§6.4); nada
+  que §6.1 clasifique como sensible entra ahí, y toda ruta de datos
+  versionada sigue exigiendo su fila en
+  `50_datos_versionados_autorizados.md` (regla R1 del gancho `pre-push`).
+  Lo publicable fuera de esa carpeta que una regla ignora se reabre con
+  una línea `!` en el bloque local, con su fila de autorización (§3, B12);
+  lo autorizado que ninguna regla ignora no lleva línea `!`.
+- **Cambiar la plantilla** es un cambio del kit, con su entrada del
+  `changelog.md` y una corrida de `98_alinear_gitignore.R` en la cartera:
+  un proyecto no edita su bloque común.
 
 ### 6.4 Marco normativo
 
@@ -887,7 +1099,17 @@ asistente pierde referencia (regla 0.2).
 
 ### 7.2 Alcance y exclusiones
 
-- Escanea SOLO la raíz de código (basado en `here` + `fs`).
+- Escanea SOLO la raíz de código y, desde la v6 del escáner, lista solo
+  lo que git da por versionable, `git ls-files -c -o --exclude-standard`
+  (lo versionado y lo sin rastrear no ignorado), presente en el disco y,
+  como la v5, sin las rutas con un componente que empieza por `.`: un
+  archivo ignorado nunca aparece en el snapshot, que se versiona (§3,
+  B4). A diferencia del inventario, aplica también el ignore global
+  de la estación: una regla que solo está ahí deja un archivo fuera del
+  snapshot (por eso C0 manda a poner toda regla en el `.gitignore` del
+  repositorio). Cada snapshot lleva la línea `Fuente:` con la marca
+  `(escaner v6)`. Fuera de un repositorio git, el escáner se detiene sin
+  escribir.
 - Excluye carpetas ocultas y de sistema: `.git/`, `.Rproj.user/`,
   `renv/`, `.quarto/`.
 - **Excluye árboles de dependencias de terceros:** `node_modules/`,
@@ -924,8 +1146,10 @@ este orden:
 2. Actualizar los aliases `estructura_actual.*` copiando el nuevo.
 3. Solo si 1 y 2 terminaron sin error: listar los archivos que calzan
    con `^\d{8}_\d{6}_estructura\.(txt|md)$`, ordenar por timestamp
-   descendente, conservar los 2 timestamps más recientes y eliminar
-   todo lo anterior.
+   descendente, conservar los 2 timestamps más recientes entre los
+   sellados que traen la marca de la v6 (§7.2; los dos archivos del sello
+   deben traerla) y eliminar todo lo demás, también un sellado sin la
+   marca aunque sea más reciente (v6.8).
 4. Los aliases nunca se podan. Cualquier archivo que no calce con el
    patrón no se toca.
 
@@ -955,7 +1179,9 @@ Raíz unificada en el repo:
 
 1. Crear la estructura canónica completa (sección 1.1), incluidas
    `20_insumos/` y `40_salidas/` dentro del repo.
-2. `.gitignore` estándar sin el bloque de datos (sección 6.3).
+2. `.gitignore` de la cartera (sección 6.3), el mismo de la rama B:
+   `20_insumos/` y `40_salidas/` viven en el repo e ignoradas, y lo
+   publicable se versiona con su autorización (§3, B12).
 3. `10_utils/10_configuracion.R` con rutas vía `here::here()`
    exclusivamente; sin variable de entorno ni data root externo.
 4. Resto del checklist común (8.4).
@@ -973,7 +1199,7 @@ Estructura bifurcada obligatoria:
 3. **Variable de entorno** `<NOMBRE_PROYECTO_MAYUS>_DATA_ROOT` agregada
    a `~/.Renviron` apuntando a la raíz de datos (regla de nombres de
    6.2).
-4. **`.gitignore` blindado** completo (6.3) desde el primer commit.
+4. **`.gitignore` de la cartera** (6.3) desde el primer commit.
 5. **`10_utils/10_resolver_rutas.R`** copiado idéntico desde
    `herramientas_dev/` y **`10_utils/10_configuracion.R`** con
    `PROYECTO_ID`, `obtener_data_root_proyecto()` (con caché),
@@ -997,7 +1223,9 @@ Estructura bifurcada obligatoria:
 
 El script `scaffold_proyecto.R` de `herramientas_dev/` automatiza ambas
 ramas mediante el parámetro `maneja_datos_sensibles` y deja instalado el
-escáner, el `.gitignore` correspondiente y los stubs de configuración.
+escáner, el `.gitignore` de la cartera, la tabla
+`50_documentacion/activa/50_excepciones_versionado.md` y los stubs de
+configuración.
 
 ### 8.4 Checklist común de inicio (ambas ramas)
 
@@ -1011,8 +1239,8 @@ escáner, el `.gitignore` correspondiente y los stubs de configuración.
 - [ ] `README.md` mínimo.
 - [ ] `POLITICA_PROYECTO.md` (este documento) y
       `SETTINGS_Y_PROMPTS_OPERACIONALES.md` copiados a
-      `50_documentacion/activa/` (o disponibles en la knowledge base
-      del Project).
+      `50_documentacion/activa/` (los deja `/apertura` en la primera
+      sesión; no van a la knowledge base del Project).
 - [ ] `CLAUDE.md` copiado a la raíz del repo.
 - [ ] Primer escaneo ejecutado.
 - [ ] Rama B: validación del punto 8.3.7 ejecutada y en verde.
@@ -1023,7 +1251,7 @@ escáner, el `.gitignore` correspondiente y los stubs de configuración.
 
 No improvisar: protocolos detallados en
 `SETTINGS_Y_PROMPTS_OPERACIONALES.md` (secciones 4.2 y 4.3) con el
-motor `99_reorganizar_estructura_PLANTILLA.R`. Reglas no negociables,
+motor `99_reorganizar_estructura_plantilla.R`. Reglas no negociables,
 independiente de quién ejecute:
 
 1. Diagnóstico de referencias literales en código ANTES del mapeo (no
@@ -1071,6 +1299,10 @@ a medias es peor que no migrar.
   código, con cláusula explícita de que no aplica a los datos.
 - **`50_documentacion/activa/decisiones/`:** una decisión por archivo,
   autocontenida, con alternativas y justificación.
+- **`50_documentacion/activa/50_excepciones_versionado.md`** y
+  **`50_documentacion/activa/50_datos_versionados_autorizados.md`:** las
+  dos únicas declaraciones de versionado del proyecto (§3.5), cada fila
+  con su motivo.
 - **`50_documentacion/traspasos/`:** cierres de sesión
   `traspaso_cierre_vNN.md`.
 - **`50_documentacion/activa/backlog_acumulativo.md`** (obligatorio a
