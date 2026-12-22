@@ -1,6 +1,6 @@
 # barra de autor: plan de proyecto
 
-Versión 19 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
+Versión 20 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
 
 ## 1. Decisiones tomadas
 
@@ -120,10 +120,10 @@ Ruta aprobada el 2026-12-22 (sesión 3):
 
 Pedidos de Tomás del 2026-12-22, desarrollados en `50_documentacion/activa/50_propuesta_arquitectura.md`:
 
-- [ ] P11 (sigue): revisión web de recetas nuevas para un recetario muchísimo más amplio (etapa 3 de la propuesta).
+- [~] P11: revisión web de recetas nuevas para un recetario muchísimo más amplio (etapa 3 de la propuesta). Primera ola: encargo listo para correr en `50_documentacion/encargos/202612/20261222_recetario_ola_1/`; sus candidatas esperan después la validación de Tomás.
 - [x] P12: arquitectura de datos auditada y mejorada (etapas 1 y 2 de la propuesta; caché `mba-v10`).
 - [~] P13: funcionalidades nuevas. Hechas: N1 Modo Barra paso a paso, N2 spec por fuente, N3 página de ingrediente. Siguen N4 a N8.
-- [ ] P14: confirmar la fuente de las 77 specs con `sourceInferred` (junto con P11).
+- [~] P14: confirmar la fuente de las 77 specs con `sourceInferred` (tarea T3 del encargo de P11).
 - [ ] P4 suma los desvíos del eco de `/apertura`: 3 archivos de datos de encargos sin autorización registrada, y `index.html` y `tests.html` alcanzados por `/*.html` del `.gitignore`.
 
 ### Ruta anterior
