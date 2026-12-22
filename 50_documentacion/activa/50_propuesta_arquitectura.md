@@ -1,6 +1,6 @@
 # Propuesta de arquitectura, recetario y funcionalidades
 
-Fecha: 2026-12-22 (sesión 3). Estado: etapa 1 aplicada; etapas 2 a 6 propuestas, a la espera de la decisión de Tomás.
+Fecha: 2026-12-22 (sesión 3). Estado: propuesta aprobada por Tomás el 2026-12-22 (opción "una receta, varias specs"). Etapas 1 y 2 aplicadas, con N1, N2 y N3; siguen las etapas 3 a 6.
 Las cifras salen de recuentos con node sobre `data/*.js` y de mediciones en Chrome con pantalla de 390 px y procesador frenado 4 veces, hechas en esta sesión sobre el commit `508a14d`.
 
 ## 1. Conclusión
@@ -19,7 +19,7 @@ La tecnología de la app no es el problema y no conviene migrarla. El límite es
 | H6 | Una receta guarda una sola spec aunque cite varias fuentes | 127 de 196 citan dos o más fuentes | No se sabe de cuál sale la spec; la otra versión se pierde o queda en una nota | Etapa 2 |
 | H7 | Las conversiones no guardan el valor publicado | El jarabe 2:1 convertido a 1:1 (D19) queda, cuando queda, en una nota | No se puede auditar ni rehacer la conversión | Etapa 2 |
 | H8 | Los ingredientes no tienen jerarquía | 72 de 141 tienen sustitutos, todos escritos a mano y de un solo nivel | "Tengo un ron" no sirve de forma pareja para todas las recetas con ron | Etapa 2 |
-| H9 | Hay botellas de la barra sin ninguna receta | 7 de 29: gin botánico, licor de coco, licor de flor de saúco, licor de calafate, jarabe de calafate, mandarina y aquafaba | Consecuencia de D20: sus recetas quedaron archivadas | Etapa 3 |
+| H9 | Hay botellas de la barra que ninguna receta pide | 7 de 29. Cuatro no entran en ninguna: licor de coco, licor de calafate, jarabe de calafate y mandarina. Tres solo entran como sustituto: gin botánico (52 recetas), aquafaba (11) y licor de flor de saúco (1) | Consecuencia de D20: sus recetas quedaron archivadas | Etapa 3 |
 | H10 | El catálogo se edita a mano en un archivo de 3.052 líneas | `data/recipes.js` | Un error de una receta puede romper la app entera | Etapa 2 |
 | H11 | El estado del usuario vive en un solo navegador | `localStorage` | El teléfono y el computador no comparten barra ni historial; perder el teléfono sin respaldo es perder todo | Etapa 6 |
 
@@ -70,8 +70,8 @@ Decisiones incluidas:
 
 - **Una receta, varias specs.** El Negroni es uno; la IBA y Difford's son dos specs suyas. Hoy serían dos fichas o una nota.
 - **Se guarda lo publicado y lo convertido.** `published` conserva la cifra de la fuente.
-- **Pasos como datos, no como texto copiado.** Acciones de un vocabulario cerrado; la app arma la frase. Evita copiar redacción ajena.
-- **Jerarquía de ingredientes.** La sustitución informa tres niveles: exacta, mismo tipo, misma familia.
+- **Pasos como datos, no como texto copiado.** La app arma los pasos desde el método, el hielo, el vaso y el momento de cada línea (`stage`). Evita copiar redacción ajena.
+- **Jerarquía de ingredientes.** Con `kindOf`, un tipo específico sirve cuando la receta pide el genérico (ron jamaicano por ron), no al revés. Se descartó el nivel "misma familia": daría por bueno un scotch donde va bourbon.
 - **Los id de receta no cambian.** Favoritos, notas e historial siguen valiendo sin migración; el historial suma, desde ahora, qué spec se usó.
 - **D20 se mantiene:** toda spec del catálogo lleva fuente.
 
@@ -79,7 +79,7 @@ Decisiones incluidas:
 
 Meta propuesta: cerca de 1.000 recetas, en olas de unas 200, cada una por encargo a Claude Code en su expediente.
 
-1. **Primera ola, por la barra real:** recetas para las 7 botellas sin uso (H9) y para las bases con menos fichas: vermut (1), cachaça (2), mezcal (3), licor (3) y pisco (4).
+1. **Primera ola, por la barra real:** recetas para las 7 botellas que ninguna pide (H9) y para las bases con menos fichas: vermut (1), cachaça (2), mezcal (3), licor (3) y pisco (4).
 2. **Siguientes olas, por familia:** punch, flip, cobbler, tiki, café y sin alcohol, que hoy tienen poco o nada.
 3. **Fuentes:** las tres principales de hoy (Difford's, IBA y Punch) más libros históricos y bares con spec publicada. Cada spec cita su página.
 4. **Control:** dos lecturas independientes de cada spec y comparación automática; lo que no coincide va a una lista de dudas y no al catálogo.
@@ -110,7 +110,7 @@ Orden sugerido: N1, N2 y N3 con la etapa 2; N4 y N5 después; N6 a N8 al final.
 | Etapa | Contenido | Criterio de éxito |
 |---|---|---|
 | 1. Cimientos (aplicada) | Índices en memoria, tarjetas por tandas, caché de ilustraciones separada | 88 pruebas sin fallas; mismas vistas que antes; sin red funciona |
-| 2. Catálogo v2 | Archivos por receta, vocabularios, specs múltiples, pasos, script R | Las 196 recetas sin cambios de cantidades, comprobado receta por receta |
+| 2. Catálogo v2 (aplicada) | Archivos por receta, vocabularios, specs múltiples, pasos, script R | Las 196 recetas sin cambios de cantidades, comprobado receta por receta |
 | 3. Recetario | Olas de unas 200 recetas | Cada spec con fuente y doble lectura |
 | 4. Ilustraciones compuestas | Generador en R | Hoja de contacto aprobada |
 | 5. Funcionalidades | N1 a N8, en ese orden | Una prueba por motor nuevo |
@@ -127,3 +127,13 @@ Tiempo máximo por tecla en el buscador y tiempo de apertura de Inicio, en milis
 | 2.000 | 1.795 | 242 | 3.311 | 321 |
 
 Al pasar de `mba-v8` a `mba-v9` se descargaron 0 ilustraciones: las 394 guardadas se conservaron.
+
+## 10. Resultado de la etapa 2
+
+- 196 recetas en `catalogo/recetas/`, compiladas por `R/30_compilar_catalogo.R`. Comparadas campo a campo con el catálogo anterior: 0 diferencias en cantidades, textos y orden (solo hay campos nuevos).
+- 203 specs: 7 recetas traen una segunda, leída dos veces de su página el 2026-12-22 (El Cardinale, Martinez, Hanky Panky, Vieux Carré y Last Word según Difford's; White Negroni y Mai Tai según Punch). Difford's publicó esas medidas en onzas; se convierten a 30 ml por onza, como en el resto del catálogo.
+- 77 recetas citan dos o más fuentes sin que conste de cuál sale su spec: llevan `sourceInferred: true` y se confirman en la etapa 3.
+- 38 textos de cristalería quedan en 19 vasos (`glassId`); el texto original se conserva. Los 103 textos de garnish tienen su versión en datos (`garnishItems`).
+- Las conversiones de jarabe 2:1 que estaban solo en notas guardan ahora la cifra publicada (`published`).
+- El Ramos Fizz mostraba "dry shake previo" y su fuente lo indica al final: corregido con `dryShakeLast`.
+- La instalación de una versión nueva podía tomar archivos viejos de la caché del navegador. Ahora la precarga la salta (`cache: "reload"`).

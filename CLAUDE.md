@@ -15,7 +15,8 @@ Cocktail manager personal (PWA sin servidor): inventario de barra, recetas dispo
 ## Estructura de archivos relevantes
 
 - `index.html`, `app.js`, `styles.css`: interfaz y rutas.
-- `data/recipes.js`: catálogo, el almanaque único de la app (196 recetas, todas con fuente); `data/ingredients.js`, `data/collections.js`.
+- `catalogo/`: fuente del catálogo (un archivo por receta en `catalogo/recetas/`, más ingredientes, vasos, fuentes y vocabularios). Se edita aquí.
+- `R/30_compilar_catalogo.R`: valida `catalogo/` y genera `data/recipes.js`, `data/ingredients.js` y `data/collections.js`. Esos tres no se editan a mano.
 - `js/engine/`: motores puros (disponibilidad, escalado, ajuste, búsqueda, comparación, descubrimiento).
 - `js/tests.js`: pruebas (se ven en `tests.html`).
 - `assets/cocktails/src/`: SVG fuente de cada ilustración (plantilla de estilo aprobada: `pisco-sour`; El Cardinale y Gin Tonic se redibujaron el 2026-10-14 y esperan la revisión de Tomás).
@@ -38,6 +39,7 @@ Cocktail manager personal (PWA sin servidor): inventario de barra, recetas dispo
 
 ## Últimos cambios
 
+- 2026-12-22: catálogo v2 (D22): fuente en `catalogo/`, compilador en R, 7 recetas con dos specs; Modo Barra paso a paso, spec por fuente y página de ingrediente; Saturn como copa sling; 94 pruebas; caché `mba-v10`.
 - 2026-12-22: auditoría de arquitectura y propuesta (`50_documentacion/activa/50_propuesta_arquitectura.md`); etapa 1 aplicada: índices en memoria, tarjetas por tandas y caché de ilustraciones separada; 88 pruebas; caché `mba-v9`.
 - 2026-10-14: las 196 recetas con ilustración propia (SVG y WebP), íconos de la PWA derivados de El Cardinale con `R/20_iconos_pwa.R` y caché `mba-v8` (encargo `20261014_ilustraciones_almanaque`). Pendiente: redibujar Saturn como copa sling.
 - 2026-10-14: catálogo solo con recetas del almanaque con fuente (D20): 196 recetas `verified` con referencia; recetas propias archivadas en `data/recetas-propias.js` (la app no lo importa); sin colección "house"; caché `mba-v7`. 169 recetas sin ilustración propia (P2).

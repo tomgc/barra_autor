@@ -1,6 +1,6 @@
 # barra de autor: plan de proyecto
 
-Versión 18 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
+Versión 19 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
 
 ## 1. Decisiones tomadas
 
@@ -26,6 +26,7 @@ Versión 18 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ]
 | D19 | Criterios de carga de candidatas (2026-10-14): jarabe 2:1 convertido ×1,5 y redondeado hacia abajo a múltiplos de 2,5 ml; fuente por nombre exacto cuando la primera fuente titula distinto; recetas con creador desde 1990 son `author` aunque estén en la IBA; unidades `drop` y `pinch`; bases `liqueur`, `mezcal` y `cachaca` | Decisiones de Tomás sobre las dudas del log del encargo |
 | D20 | La versión actual solo muestra recetas del almanaque con fuente: todo el catálogo es `verified` y con `references`. Las 22 recetas propias de Tomás y sus specs previas de El Cardinale, Campari & Soda, Gin Tonic y Scotch Highball se archivan en `data/recetas-propias.js`, que la app no importa. El Laboratorio sigue visible. Se elimina la colección "house" y los clásicos vuelven a su nombre sin sufijo. Reemplaza el criterio mixto de D16 | Decisión de Tomás (2026-10-14): los custom cocktails quedan para otro momento |
 | D21 | Las ilustraciones viven en una caché propia (`mba-ilustraciones`), fuera de `PRECACHE`; la app manda la lista desde el catálogo. Recetas dibuja 60 tarjetas por tanda e Inicio muestra hasta 6 en "Te falta poco" | Con 1.000 recetas, Inicio tardaba cerca de 2 s en un teléfono lento y cada versión bajaba todas las ilustraciones (`50_documentacion/activa/50_propuesta_arquitectura.md`) |
+| D22 | Catálogo v2: la fuente es `catalogo/` (un archivo por receta) y `R/30_compilar_catalogo.R` valida y genera `data/recipes.js`, `data/ingredients.js` y `data/collections.js`, que ya no se editan. Una receta puede tener varias specs, una por fuente; la primera es la que se muestra por defecto | Aprobado por Tomás el 2026-12-22. Permite crecer sin duplicar recetas y sin tocar favoritos, notas ni historial |
 | D8 | `validation` en cada receta: owner / verified / approved (desde D20 el catálogo solo admite verified) | Trazabilidad de cada spec: entregada por Tomás, contrastada con la referencia, o propuesta y aprobada. |
 
 ## 2. Modelo de datos (corrección clave de la spec)
@@ -33,6 +34,7 @@ Versión 18 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ]
 ```
 CATÁLOGO (data/, solo lectura, versionado en git)
   ingredients   id, name, category, abv, aliases[], substitutes[{id, quality}]
+  (desde D22, estos módulos se generan desde catalogo/; ver README §4)
   recipes       id, name, family, source, baseSpirit, ingredients[{ingredientId, amount, unit, role}],
                 method, ice, glass, garnish, profile[], difficulty, dilution, image?, parentId?
   collections   id, name, recipeIds[]
@@ -112,15 +114,16 @@ Clasificación hipotética, verificar con la investigación de F1. Desde D20, la
 Ruta aprobada el 2026-12-22 (sesión 3):
 
 1. [x] Coautoría: el historial ya se había reescrito y publicado; equivalencias en `50_documentacion/activa/50_equivalencia_hashes.md`.
-2. [ ] P7: Saturn como copa sling (maqueta presentada; faltan los WebP con R).
+2. [x] P7: Saturn redibujado como copa sling, con sus dos WebP. La hoja de contacto se regenera con la próxima tanda de ilustraciones; P10 (última fila en blanco) queda resuelto en el script.
 3. [ ] P8: revisión visual de El Cardinale, Gin Tonic, Scotch Highball y el ícono, uno por turno.
 4. [ ] Backlog: modelo de la sesión 2 y nota metodológica, con una entrada nueva.
 
 Pedidos de Tomás del 2026-12-22, desarrollados en `50_documentacion/activa/50_propuesta_arquitectura.md`:
 
-- [ ] P11: revisión web de recetas nuevas para un recetario muchísimo más amplio (etapa 3 de la propuesta).
-- [~] P12: auditar y mejorar la arquitectura de datos (auditoría y etapa 1 hechas; etapa 2, catálogo v2, por aprobar).
-- [ ] P13: funcionalidades nuevas coherentes con la meta del proyecto (N1 a N8 de la propuesta).
+- [ ] P11 (sigue): revisión web de recetas nuevas para un recetario muchísimo más amplio (etapa 3 de la propuesta).
+- [x] P12: arquitectura de datos auditada y mejorada (etapas 1 y 2 de la propuesta; caché `mba-v10`).
+- [~] P13: funcionalidades nuevas. Hechas: N1 Modo Barra paso a paso, N2 spec por fuente, N3 página de ingrediente. Siguen N4 a N8.
+- [ ] P14: confirmar la fuente de las 77 specs con `sourceInferred` (junto con P11).
 - [ ] P4 suma los desvíos del eco de `/apertura`: 3 archivos de datos de encargos sin autorización registrada, y `index.html` y `tests.html` alcanzados por `/*.html` del `.gitignore`.
 
 ### Ruta anterior
