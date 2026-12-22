@@ -440,6 +440,15 @@ export function runTests() {
     const top = shoppingSuggestions(RECIPES, inv, ingById, INGREDIENTS.map((i) => i.id))[0];
     assert(top.ingredientId === "campari" && top.unlocks.length >= 8, `${top.ingredientId} ${top.unlocks.length}`);
   });
+  test("Compras: reevaluar solo las recetas afectadas da lo mismo que reevaluar todo", () => {
+    const before = new Set(evaluateAll(RECIPES, inv0, ingById).filter((e) => e.canMake).map((e) => e.recipeId));
+    const sug = shoppingSuggestions(RECIPES, inv0, ingById, INGREDIENTS.map((i) => i.id));
+    for (const i of INGREDIENTS.filter((x) => inv0[x.id].status === "out")) {
+      const after = evaluateAll(RECIPES, { ...inv0, [i.id]: { status: "available" } }, ingById);
+      const unlocks = after.filter((e) => e.canMake && !before.has(e.recipeId)).map((e) => e.recipeId);
+      eq(sug.find((x) => x.ingredientId === i.id)?.unlocks ?? [], unlocks, i.id);
+    }
+  });
 
   return results;
 }

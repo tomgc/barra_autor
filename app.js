@@ -47,13 +47,17 @@ const INV_STATUSES = [
   { id: "out", label: "No" }
 ];
 
+// Tarjetas por tanda en Recetas y tope en Inicio: dibujar cientos de tarjetas en cada tecla frena el teléfono.
+const PAGE_SIZE = 60;
+const HOME_LIMIT = 6;
+
 const catalog = { ingredients: INGREDIENTS, recipes: RECIPES };
 const collectionsById = indexById(COLLECTIONS);
 
 const app = {
   state: null,
   storageMode: "local",
-  ui: { query: "", pendingImport: null, confirmReset: false, bar: null, adjust: {}, confirmDelete: null, labErrors: [], todayProfile: [], todayOffset: 0, todaySeen: [], showPrices: false }
+  ui: { query: "", pendingImport: null, confirmReset: false, bar: null, adjust: {}, confirmDelete: null, labErrors: [], todayProfile: [], todayOffset: 0, todaySeen: [], showPrices: false, recipeLimit: PAGE_SIZE }
 };
 
 // Ajustes de intensidad y dulce/seco por receta (efímeros: la spec original nunca cambia).
@@ -133,15 +137,24 @@ function defaults() {
   return { ...emptyState(), inventory: initialInventory(INGREDIENTS), userState: clone(DEMO_USER_STATE) };
 }
 
-function allIngredients() {
-  return [...INGREDIENTS, ...(app.state.customIngredients ?? [])];
+// Catálogo más lo que creó el usuario, con sus índices. Se rearma solo si cambian las listas del usuario
+// (otra lista u otro largo): rearmarlo por cada nombre de ingrediente frenaba la app con catálogos grandes.
+// Las listas son de solo lectura: quien quiera ordenarlas, que las copie.
+let indexCache = null;
+function catalogIndex() {
+  const { customIngredients = [], recipes = [] } = app.state;
+  const key = [customIngredients, customIngredients.length, recipes, recipes.length];
+  if (!indexCache || key.some((v, i) => v !== indexCache.key[i])) {
+    const allIng = [...INGREDIENTS, ...customIngredients];
+    const allRec = [...RECIPES, ...recipes];
+    indexCache = { key, ingredients: allIng, ingredientsById: indexById(allIng), recipes: allRec, recipesById: indexById(allRec) };
+  }
+  return indexCache;
 }
-function ingredientsById() {
-  return indexById(allIngredients());
-}
-function allRecipes() {
-  return [...RECIPES, ...(app.state.recipes ?? [])];
-}
+const allIngredients = () => catalogIndex().ingredients;
+const ingredientsById = () => catalogIndex().ingredientsById;
+const allRecipes = () => catalogIndex().recipes;
+const recipesById = () => catalogIndex().recipesById;
 function userEntry(recipeId) {
   return app.state.userState[recipeId] ?? { favorite: false, rating: 0, status: "pending", notes: "" };
 }
@@ -225,7 +238,7 @@ function storageBanner() {
 
 function viewHome() {
   const evs = evaluateAll(allRecipes(), app.state.inventory, ingredientsById());
-  const byId = indexById(allRecipes());
+  const byId = recipesById();
   const now = filterByAvailability(evs, "now");
   const one = filterByAvailability(evs, "missing1");
   const favs = allRecipes().filter((r) => userEntry(r.id).favorite);
@@ -273,7 +286,7 @@ function viewHome() {
     ${app.state.history.length ? historyBlock(recentHistory(app.state.history, 5), null) : `<p class="muted">Registra lo que preparas desde el Modo Barra.</p>`}
 
     <h3>Te falta poco</h3>
-    ${one.length ? `<div class="recipe-grid">${one.map((e) => recipeCard(byId[e.recipeId], e)).join("")}</div>` : `<p class="muted">Ninguna receta está a un solo ingrediente.</p>`}
+    ${one.length ? `<div class="recipe-grid">${one.slice(0, HOME_LIMIT).map((e) => recipeCard(byId[e.recipeId], e)).join("")}</div>${one.length > HOME_LIMIT ? `<p><a href="#/recetas?f=missing1">Ver las ${one.length}</a></p>` : ""}` : `<p class="muted">Ninguna receta está a un solo ingrediente.</p>`}
 
     <h3>Nuevos para probar</h3>
     ${newToTry.length ? `<div class="recipe-grid">${newToTry.map((r) => recipeCard(r, evById[r.id])).join("")}</div>` : `<p class="muted">Ya probaste todo lo que puedes preparar hoy.</p>`}
@@ -295,10 +308,11 @@ function viewRecipes(params) {
   const evs = evaluateAll(list, app.state.inventory, ingById);
   const evById = Object.fromEntries(evs.map((e) => [e.recipeId, e]));
   const shown = filterByAvailability(evs, prefs.availabilityFilter)
-    .map((e) => list.find((r) => r.id === e.recipeId))
+    .map((e) => recipesById()[e.recipeId])
     .sort((a, b) => evById[a.id].missingCount - evById[b.id].missingCount || a.name.localeCompare(b.name, "es"));
   const allTags = [...PROFILE_TAGS.structure, { id: "stirred", name: "Stirred" }, { id: "shaken", name: "Shaken" }, ...PROFILE_TAGS.flavor];
   const activeTags = prefs.profileFilter.length;
+  const visible = shown.slice(0, app.ui.recipeLimit);
   return `
     ${storageBanner()}
     <h2>Recetas</h2>
@@ -317,13 +331,14 @@ function viewRecipes(params) {
     </div>
     <p class="muted small" aria-live="polite">${shown.length} de ${allRecipes().length} recetas</p>
     <div class="recipe-grid">
-      ${shown.length ? shown.map((r) => recipeCard(r, evById[r.id])).join("") : `<p class="empty">Sin resultados con estos filtros.</p>`}
+      ${shown.length ? visible.map((r) => recipeCard(r, evById[r.id])).join("") : `<p class="empty">Sin resultados con estos filtros.</p>`}
     </div>
+    ${shown.length > visible.length ? `<p><button class="btn" data-action="more-recipes" style="width:100%">Mostrar más (quedan ${shown.length - visible.length})</button></p>` : ""}
   `;
 }
 
 function viewRecipe(id) {
-  const recipe = allRecipes().find((r) => r.id === id);
+  const recipe = recipesById()[id];
   if (!recipe) return `<p class="empty">No existe la receta “${esc(id)}”. <a href="#/recetas">Volver a recetas</a></p>`;
   const prefs = app.state.preferences;
   const u = userEntry(recipe.id);
@@ -360,7 +375,7 @@ function viewRecipe(id) {
   }).join("");
   const ice = recipe.ice ?? {};
   const iceText = [ICE_LABELS[ice.serve] ?? ice.serve, ice.chilledGlass ? "copa helada" : "", ice.dryShake ? "dry shake previo" : ""].filter(Boolean).join(", ");
-  const parent = recipe.parentId ? allRecipes().find((r) => r.id === recipe.parentId) : null;
+  const parent = recipe.parentId ? recipesById()[recipe.parentId] : null;
 
   return `
     ${storageBanner()}
@@ -466,7 +481,7 @@ function historyBlock(entries, avg) {
 }
 
 function viewBar(id) {
-  const recipe = allRecipes().find((r) => r.id === id);
+  const recipe = recipesById()[id];
   if (!recipe) return `<p class="empty">No existe la receta “${esc(id)}”. <a href="#/recetas">Volver a recetas</a></p>`;
   const prefs = app.state.preferences;
   const session = barSession(recipe.id);
@@ -670,7 +685,7 @@ function viewLab() {
         ${thumbHtml(d)}
         <span class="title">${esc(d.name)}</span>
         <span class="badge">Borrador</span>
-        <span class="meta">${d.ingredients.length} ingredientes · ${esc(METHOD_SHORT[d.method] ?? "")} · editado ${fmtDate(d.updatedAt)}${d.parentId ? ` · variante de ${esc(allRecipes().find((r) => r.id === d.parentId)?.name ?? d.parentId)}` : ""}</span>
+        <span class="meta">${d.ingredients.length} ingredientes · ${esc(METHOD_SHORT[d.method] ?? "")} · editado ${fmtDate(d.updatedAt)}${d.parentId ? ` · variante de ${esc(recipesById()[d.parentId]?.name ?? d.parentId)}` : ""}</span>
       </a>`).join("") : `<p class="muted">No hay borradores.</p>`}
 
     <h3>Mis recetas</h3>
@@ -708,7 +723,7 @@ function viewLabEditor(id) {
   const field = (name, label, value, placeholder = "") => `
     <label class="lab-label" for="f-${name}">${label}</label>
     <input id="f-${name}" class="search" type="text" value="${esc(value ?? "")}" data-action="lab-field" data-field="${name}" placeholder="${esc(placeholder)}">`;
-  const parent = d.parentId ? allRecipes().find((r) => r.id === d.parentId) : null;
+  const parent = d.parentId ? recipesById()[d.parentId] : null;
   const errors = app.ui.labErrors ?? [];
   return `
     ${storageBanner()}
@@ -777,7 +792,7 @@ const DIFF_MARK = {
 
 function viewCompare(params) {
   const prefs = app.state.preferences;
-  const byId = indexById(allRecipes());
+  const byId = recipesById();
   const ids = (params.get("ids") ?? "").split(",").filter((id) => byId[id]).slice(0, 3);
   const chosen = ids.map((id) => byId[id]);
   const sorted = [...allRecipes()].sort((a, b) => a.name.localeCompare(b.name, "es"));
@@ -827,7 +842,7 @@ function viewCompare(params) {
 // ───────── COMPRAS ─────────
 
 function viewShopping() {
-  const byId = indexById(allRecipes());
+  const byId = recipesById();
   const sug = shoppingSuggestions(allRecipes(), app.state.inventory, ingredientsById(), allIngredients().map((i) => i.id));
   const names = (ids) => ids.map((id) => `<a href="#/receta/${esc(id)}">${esc(byId[id]?.name ?? id)}</a>`).join(", ");
   const items = sug.map((x) => `
@@ -871,12 +886,12 @@ function render({ focus = false } = {}) {
   else if (parts[0] === "receta") {
     const id = decodeURIComponent(parts[1] ?? "");
     html = viewRecipe(id); nav = "recipes";
-    title = (allRecipes().find((r) => r.id === id)?.name ?? "Receta") + " · barra de autor";
+    title = (recipesById()[id]?.name ?? "Receta") + " · barra de autor";
   }
   else if (parts[0] === "barra") {
     const id = decodeURIComponent(parts[1] ?? "");
     html = viewBar(id); nav = "recipes";
-    title = "Modo Barra · " + (allRecipes().find((r) => r.id === id)?.name ?? "");
+    title = "Modo Barra · " + (recipesById()[id]?.name ?? "");
   }
   else if (parts[0] === "comparar") { html = viewCompare(params); nav = "recipes"; title = "Comparar specs · " + title; }
   else if (parts[0] === "lab" && parts[1]) { html = viewLabEditor(decodeURIComponent(parts[1])); nav = "lab"; title = "Borrador · " + title; }
@@ -914,13 +929,19 @@ function onClick(e) {
   const { action, id, value } = el.dataset;
   const prefs = app.state.preferences;
   switch (action) {
+    case "more-recipes":
+      app.ui.recipeLimit += PAGE_SIZE;
+      render();
+      break;
     case "avail":
+      app.ui.recipeLimit = PAGE_SIZE;
       prefs.availabilityFilter = value;
       persist();
       history.replaceState(null, "", "#/recetas");
       render();
       break;
     case "tag":
+      app.ui.recipeLimit = PAGE_SIZE;
       prefs.profileFilter = prefs.profileFilter.includes(value) ? prefs.profileFilter.filter((t) => t !== value) : [...prefs.profileFilter, value];
       persist();
       render();
@@ -946,7 +967,7 @@ function onClick(e) {
       render();
       break;
     case "variant-create": {
-      const parent = allRecipes().find((r) => r.id === id);
+      const parent = recipesById()[id];
       const ev = evaluateRecipe(parent, app.state.inventory, ingredientsById());
       // La variante parte del spec que estás viendo (con ajustes y alternativas aplicados), nunca toca el original.
       const draft = newDraft({ ...adjusted(parent, ev).recipe, id: parent.id }, { name: suggestVariantName(parent, app.state.recipes) });
@@ -1077,7 +1098,7 @@ function onClick(e) {
       break;
     }
     case "log": {
-      const recipe = allRecipes().find((r) => r.id === id);
+      const recipe = recipesById()[id];
       const ev = evaluateRecipe(recipe, app.state.inventory, ingredientsById());
       const adjNow = adjusted(recipe, ev);
       const scaledNow = scaleRecipe(adjNow.recipe, prefs.servings, prefs.unit);
@@ -1141,6 +1162,7 @@ function onInput(e) {
   const el = e.target;
   if (el.dataset.action === "search") {
     app.ui.query = el.value;
+    app.ui.recipeLimit = PAGE_SIZE;
     rerenderKeepingSearch();
   } else if (el.dataset.action === "lab-field" && el.tagName !== "SELECT") {
     const d = currentDraft();
@@ -1271,6 +1293,11 @@ function init() {
 function registerServiceWorker() {
   if (!("serviceWorker" in navigator) || !location.protocol.startsWith("http")) return;
   navigator.serviceWorker.register("service-worker.js").catch(() => { /* sin modo offline */ });
+  // Las ilustraciones se guardan aparte y en segundo plano: no bloquean la instalación ni se bajan de nuevo en cada versión.
+  const urls = [GENERIC_IMAGE, ...RECIPES.map((r) => r.image).filter(Boolean)].flatMap((img) => [img.thumb, img.src]);
+  navigator.serviceWorker.ready
+    .then((reg) => reg.active?.postMessage({ type: "guardar-ilustraciones", urls }))
+    .catch(() => { /* sin modo offline */ });
 }
 
 init();

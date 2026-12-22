@@ -1,6 +1,6 @@
 // RECOMMENDATION ENGINE + SHOPPING ENGINE (§23, §24, §25). Funciones puras.
 
-import { evaluateAll } from "./matching.js";
+import { evaluateAll, evaluateRecipe } from "./matching.js";
 import { effectiveProfile } from "./search.js";
 
 // ───────── Similitud (§23) ─────────
@@ -120,10 +120,20 @@ export function shoppingSuggestions(recipes, inventory, ingredientsById, allIngr
   const before = new Set(evBefore.filter((e) => e.canMake).map((e) => e.recipeId));
   const withSubs = new Set(evBefore.filter((e) => e.canMake && e.usesSubstitutes).map((e) => e.recipeId));
   const candidates = allIngredientIds.filter((id) => !["available", "low"].includes(inventory[id]?.status));
+  // Recetas que cada ingrediente puede afectar (directo, como alternativa o como sustituto): solo esas se reevalúan.
+  const touches = new Map();
+  for (const r of recipes) {
+    const ids = r.ingredients.flatMap((l) => [
+      l.ingredientId,
+      ...(l.alternatives ?? []).map((a) => a.ingredientId),
+      ...(ingredientsById[l.ingredientId]?.substitutes ?? []).map((s) => s.id)
+    ]);
+    for (const id of new Set(ids)) touches.has(id) ? touches.get(id).push(r) : touches.set(id, [r]);
+  }
   const out = [];
   for (const id of candidates) {
     const inv = { ...inventory, [id]: { ...(inventory[id] ?? {}), status: "available" } };
-    const evAfter = evaluateAll(recipes, inv, ingredientsById);
+    const evAfter = (touches.get(id) ?? []).map((r) => evaluateRecipe(r, inv, ingredientsById));
     const unlocks = evAfter.filter((e) => e.canMake && !before.has(e.recipeId)).map((e) => e.recipeId);
     // Recetas que ya se podían con sustitución y pasan a hacerse con el ingrediente original.
     const upgrades = evAfter.filter((e) => withSubs.has(e.recipeId) && !e.usesSubstitutes).map((e) => e.recipeId);

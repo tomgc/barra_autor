@@ -97,7 +97,7 @@ image: {
 }
 ```
 
-4. Agrega las dos rutas a `PRECACHE` en `service-worker.js` y sube `CACHE_VERSION`.
+4. Listo: la app guarda las ilustraciones del catálogo para usarlas sin red. No van en `PRECACHE`; si cambiaste `data/recipes.js`, sube `CACHE_VERSION` en `service-worker.js`.
 
 Recetas sin imagen (personales, Laboratorio) usan la genérica (`assets/cocktails/src/_generica.svg` → `_generica.webp`), igual que cualquier ilustración que no cargue. El Modo Barra no muestra ilustración. La cristalería vacía está en `assets/glassware/` (SVG, de referencia para dibujar nuevas recetas). La guía de estilo está en `PLAN.md` (§8) y la referencia visual en `assets/reference/`.
 
