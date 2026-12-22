@@ -57,7 +57,7 @@ Cada receta tiene una o más **specs**, una por fuente. La primera es la que se 
 
 Los valores permitidos están en `catalogo/vocabularios.json`; las fuentes, en `catalogo/fuentes.json`.
 
-Para cargas grandes, `R/31_revisar_candidatas.R` revisa recetas candidatas antes de validarlas: les aplica los mismos chequeos del catálogo, compara dos lecturas independientes de cada página, avisa repetidas y arma la tabla de validación. En el modo `fuentes`, "a mano" quiere decir que la página hay que leerla: la diferencia puede ser una línea sin cifra, un rango, una mezcla o un jarabe convertido. Se prueba con `Rscript R/32_probar_revision.R`.
+Para cargas grandes, `R/31_revisar_candidatas.R` revisa recetas candidatas antes de validarlas: les aplica los mismos chequeos del catálogo, compara dos lecturas independientes de cada página, rechaza los datos que darían pasos malos (una bebida con gas en la mezcla, un agitado sin hielo que solo está en la nota), avisa repetidas y arma la tabla de validación. En el modo `fuentes`, "a mano" quiere decir que la página hay que leerla: la diferencia puede ser una línea sin cifra, un rango, una mezcla o un jarabe convertido. Se prueba con `Rscript R/32_probar_revision.R`.
 
 Las validadas se cargan con `R/34_cargar_candidatas.R`: recibe las candidatas, los ingredientes nuevos y la lista de las que quedan fuera, valida todo y escribe solo si no hay errores (`--ensayo` dice qué haría sin escribir). Después se corren `R/11`, `R/10 --solo-nuevas` y `R/30`, y se sube `CACHE_VERSION`.
 

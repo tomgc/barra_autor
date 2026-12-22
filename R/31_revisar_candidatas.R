@@ -37,10 +37,12 @@ tolerancia_ml <- 0.5       # al convertir a ml (1 2/3 oz = 50 ml)
 tolerancia_relativa <- 0.015 # para volúmenes grandes (1/3 de taza leído 0,33 o 0,333)
 tolerancia_taza <- 1.25    # por taza publicada con dos decimales (1/8 leído 0,13)
 jugo_por_pieza <- c(lime = 30, lemon = 45, orange = 75)   # ml; las demás piezas, hasta 100
-omitido_maximo_ml <- 15    # más que esto fuera de la receta, salvo agua, es una duda
+omitido_maximo_ml <- 15    # más que esto fuera de la receta es una duda, también el agua: ya es parte del trago
 similitud_minima <- 0.98   # coseno de proporciones para avisar "parecida a"
 unidades_ml <- c(ml = 1, cl = 10, oz = 30, tsp = 5, barspoon = 5, tbsp = 15, cup = 240)
 recetas_por_pedido_f <- 20
+con_gas <- c("soda", "tonic", "ginger-beer", "ginger-ale", "cola", "sparkling-wine", "stout", "grapefruit-soda", "lemon-lime-soda")
+con_espuma <- c("egg-white", "whole-egg", "egg-yolk", "aquafaba")
 modos <- c("preparar", "primera", "segunda", "fuentes", "consolidar")
 
 # ---- Argumentos ----------------------------------------------------------------
@@ -250,6 +252,10 @@ revisar_conversion <- function(l) {
   }
   if (!is.null(p$as) && !identical(p$as, "jarabe 2:1")) return(paste0(l$ingredientId, ": \"as\" solo admite \"jarabe 2:1\""))
   if (!is.null(p$as) && !identical(l$ingredientId, "simple-syrup")) return(paste0(l$ingredientId, ": \"as\" solo vale para simple-syrup"))
+  # La solución salina entra como una pizca de sal: la nota dice cuántas gotas pide la fuente.
+  if (identical(l$ingredientId, "salt") && identical(l$unit, "pinch") && p$unit %in% c("drop", "dash", "barspoon", "tsp", "ml", "oz")) {
+    return(if (!nzchar(l$note %||% "")) "salt: solución salina sin nota")
+  }
   # Partes, chorros y piezas no tienen una equivalencia fija en ml: se exige que la nota la diga.
   nominal <- p$unit %in% c("part", "splash") || (p$unit == "unit" && l$unit == "ml")
   if (nominal) {
@@ -284,9 +290,26 @@ revisar_partes <- function(lineas) {
 revisar_omitidos <- function(r) {
   de_mas <- Filter(\(o) {
     k <- clave(o$amount, o$unit)
-    ((k$unidad == "ml" && k$valor > omitido_maximo_ml) || k$unidad %in% c("part", "unit", "splash")) && !grepl("agua|water", o$text, ignore.case = TRUE)
+    # Una piel aporta aceite y no volumen; un chorro o una parte de agua corrige el hielo.
+    pieza <- k$unidad %in% c("part", "unit", "splash") && !grepl("agua|water|piel|cáscara|twist|peel|zest", o$text, ignore.case = TRUE)
+    pieza || (k$unidad == "ml" && k$valor > omitido_maximo_ml)
   }, r$omitted)
   if (length(de_mas) > 0) paste("deja fuera una cantidad importante:", paste(vapply(de_mas, \(o) paste(textual(o$amount, o$unit), o$text), ""), collapse = "; "))
+}
+
+# La app arma los pasos desde los datos (js/engine/steps.js): lo que la nota dice y los datos no, no se ejecuta.
+revisar_pasos <- function(r) {
+  s <- r$specs[[1]]
+  agitadas <- Filter(\(l) l$ingredientId %in% con_gas && !isTRUE(l$top) && is.null(l$stage) && !grepl("agita", l$note %||% "", ignore.case = TRUE), s$ingredients)
+  c(
+    if (!identical(s$method, "build") && length(agitadas) > 0) paste("bebida con gas en la mezcla, sin top:", paste(vapply(agitadas, \(l) l$ingredientId, ""), collapse = ", ")),
+    if (grepl("agita[^.;]*(sin hielo|en seco)", s$specNote %||% "", ignore.case = TRUE) && !isTRUE(s$ice$dryShake)) "la nota pide agitar sin hielo y ice no trae dryShake"
+  )
+}
+# Aviso, no problema: hay páginas que no lo piden.
+espuma_sin_agitado_en_seco <- function(r) {
+  s <- r$specs[[1]]
+  identical(s$method, "shake") && !isTRUE(s$ice$dryShake) && any(vapply(s$ingredients, \(l) l$ingredientId %in% con_espuma, logical(1)))
 }
 
 lineas_publicadas <- function(r) {
@@ -391,6 +414,7 @@ problemas_primera <- function(primera, cat) {
       if (nchar(r$specs[[1]]$specNote %||% "") > 300 || nchar(r$origin$text %||% "") > 300) "texto de más de 300 caracteres",
       unlist(lapply(lineas, revisar_conversion)),
       revisar_partes(lineas),
+      revisar_pasos(r),
       revisar_atribucion(r),
       revisar_omitidos(r)
     )
@@ -604,6 +628,7 @@ nombre_ing <- setNames(vapply(ampliado$ingredientes, \(i) i$name, character(1)),
 celda <- \(x) gsub("|", "/", una_linea(x), fixed = TRUE)
 leidas_fuera <- \(r) vapply(r$omitted %||% list(), \(o) una_linea(paste(textual(o$amount, o$unit), o$text)), "")
 aviso_orden <- "las cantidades no siguen el orden de la página"
+aviso_espuma <- "lleva huevo o aquafaba y no se agita sin hielo"
 aviso_jarabe <- "la página nombra un jarabe rico y se cargó sin convertir"
 # Lo publicado y, si la conversión no es directa, los ml que se cargan.
 cargado <- function(l) {
@@ -620,6 +645,7 @@ fila <- function(r, n, sin_padre) {
     if (r$id %in% arbitradas) "arbitrada",
     if (orden_distinto(r, b_por_id[[r$id]])) aviso_orden,
     if (jarabe_sin_marcar(r, b_por_id[[r$id]])) aviso_jarabe,
+    if (espuma_sin_agitado_en_seco(r)) aviso_espuma,
     if (length(leidas_fuera(r)) > 0) paste("deja fuera", paste(leidas_fuera(r), collapse = ", ")),
     if (sin_padre) paste("deriva de", r$parentId, "que quedó en dudas"),
     s$specNote

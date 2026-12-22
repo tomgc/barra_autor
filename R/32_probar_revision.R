@@ -186,19 +186,27 @@ conversiones <- list(
   con_linea("b-jarabe-tercio", "Caso tercio", suelta(15, "ml", list(amount = 0.33, unit = "oz", as = "jarabe 2:1"))),
   con_linea("b-taza", "Caso taza", suelta(80, "ml", list(amount = 0.33, unit = "cup"))),
   con_linea("b-pieza", "Caso pieza", suelta(15, "ml", list(amount = 0.5, unit = "unit"), id = "lime", note = "jugo de media lima, 15 ml")),
-  con_linea("b-sin-cifra", "Caso sin cifra", suelta(60, "ml", list(amount = NULL, unit = NULL), id = "soda", note = "la fuente no da la cantidad")),
+  con_linea("b-sin-cifra", "Caso sin cifra", suelta(60, "ml", list(amount = NULL, unit = NULL), id = "soda", note = "la fuente no da la cantidad", top = TRUE)),
   con_linea("x-as", "Caso as", suelta(90, "ml", list(amount = 0.25, unit = "oz", as = "jarabe rico"))),
   receta("x-partes", "Caso partes", list(suelta(60, "ml", list(amount = 2, unit = "part"), id = "gin-london-dry", note = "1 parte, 30 ml"), suelta(600, "ml", list(amount = 1, unit = "part"), id = "lemon", note = "1 parte"))),
   receta("x-omitido", "Caso omitido", base, omitted = list(list(text = "gin", amount = 2, unit = "oz"))),
-  receta("b-agua", "Caso agua", base, omitted = list(list(text = "agua fría", amount = 1, unit = "oz"))),
+  receta("b-agua", "Caso agua", base, omitted = list(list(text = "agua fría", amount = 0.5, unit = "oz"))),
+  receta("x-agua", "Caso agua caliente", base, omitted = list(list(text = "agua caliente", amount = 4, unit = "oz"))),
+  receta("b-piel", "Caso piel", base, omitted = list(list(text = "piel de limón", amount = 1, unit = "unit"))),
   receta("b-cruzada", "Caso cruzada", base[2:1]),
-  con_linea("b-octavo", "Caso octavo", suelta(30, "ml", list(amount = 0.13, unit = "cup"), id = "soda")),
+  con_linea("b-octavo", "Caso octavo", suelta(30, "ml", list(amount = 0.13, unit = "cup"), id = "soda", top = TRUE)),
   con_linea("b-rico", "Caso rico", suelta(15, "ml", list(amount = 0.5, unit = "oz"))),
   con_linea("x-as-ajeno", "Caso as ajeno", suelta(22.5, "ml", list(amount = 0.5, unit = "oz", as = "jarabe 2:1"), id = "honey-syrup")),
   con_linea("x-pieza", "Caso pieza grande", suelta(200, "ml", list(amount = 0.5, unit = "unit"), id = "lime", note = "jugo de media lima")),
   receta("x-clara", "Caso clara", base, omitted = list(list(text = "clara de huevo", amount = 1, unit = "unit"))),
   en_spec(receta("x-lote", "Caso lote", base), batch = "sower"),
   en_spec(receta("x-fecha", "Caso fecha", base), accessed = NULL),
+  en_spec(con_linea("x-gas", "Caso gas", linea("soda", 60, "mixer", 2))),
+  con_linea("b-gas", "Caso con soda al final", linea("soda", 60, "mixer", 2, top = TRUE)),
+  con_linea("b-salina", "Caso salina", list(ingredientId = "salt", amount = 1, unit = "pinch", role = "modifier", optional = TRUE, published = list(amount = 2, unit = "drop"), note = "la fuente usa 2 gotas de solución salina")),
+  con_linea("x-salina", "Caso salina sin nota", list(ingredientId = "salt", amount = 1, unit = "pinch", role = "modifier", published = list(amount = 3, unit = "drop"))),
+  en_spec(receta("x-seco", "Caso seco", base), specNote = "Agita primero sin hielo y luego con hielo."),
+  con_linea("b-clara", "Caso con clara", list(ingredientId = "egg-white", amount = 15, unit = "ml", role = "texture", published = list(amount = 0.5, unit = "oz"))),
   cambiar(receta("x-dos-fuentes", "Caso dos fuentes", base), references = list(list(source = "diffords", url = "https://www.diffordsguide.com/dos"), list(source = "punch", url = "https://punchdrink.com/dos")))
 )
 guardar(malas, "50_a_u01.json")
@@ -213,15 +221,15 @@ con <- function(id, ...) { l <- lectura(id, c(1.67, 0.75)); l$lines <- c(l$lines
 cifra <- \(a, u) list(text = "x", amount = a, unit = u)
 guardar(list(
   con("b-jarabe-tercio", cifra(0.333, "oz")), con("b-taza", taza), con("b-pieza", cifra(0.5, "unit")), con("b-sin-cifra", list(text = "soda", amount = NULL, unit = NULL)),
-  con("x-as", cifra(0.25, "oz")), lectura("x-partes", c(2, 1), "part"), con("x-omitido", cifra(2, "oz")), con("b-agua", cifra(1, "oz")), con("b-cruzada"),
+  con("x-as", cifra(0.25, "oz")), lectura("x-partes", c(2, 1), "part"), con("x-omitido", cifra(2, "oz")), con("b-agua", cifra(0.5, "oz")), con("x-agua", cifra(4, "oz")), con("b-piel", cifra(1, "unit")), con("b-cruzada"),
   con("b-octavo", cifra(0.13, "cup")), con("b-rico", list(text = "rich simple syrup (2:1)", amount = 0.5, unit = "oz")), con("x-as-ajeno", cifra(0.5, "oz")), con("x-pieza", cifra(0.5, "unit")),
-  con("x-clara", cifra(1, "unit")), con("x-lote"), con("x-fecha"), con("x-dos-fuentes"),
+  con("x-clara", cifra(1, "unit")), con("x-gas", cifra(2, "oz")), con("b-gas", cifra(2, "oz")), con("b-salina", cifra(2, "drop")), con("x-salina", cifra(3, "drop")), con("x-seco"), con("b-clara", cifra(0.5, "oz")), con("x-lote"), con("x-fecha"), con("x-dos-fuentes"),
   con("b-salto", cifra(0.5, "oz")), list(id = "x-choque", method = "shake", lines = "nada"), "suelto"
 ), "50_b_u02.json")
 writeLines(c("| receta | primera | segunda | página | quién acertó |", "|---|---|---|---|---|", "| b-taza | 1 | 2 | 2 | segunda |"), file.path(trabajo, "50_arbitrajes.md"))
 
 m <- correr("primera")
-probar("mal formadas: van a dudas sin cortar la revisión", m$codigo == 0 && grepl("| recetas 30 | con problemas 21 | mal formadas 11 |", m$resumen, fixed = TRUE))
+probar("mal formadas: van a dudas sin cortar la revisión", m$codigo == 0 && grepl("| recetas 38 | con problemas 25 | mal formadas 11 |", m$resumen, fixed = TRUE))
 probar("mal formadas: el aviso nombra el campo", avisa(m, "m-hielo-texto", "registro mal formado: specs.ice") && avisa(m, "m-references-vacia", "references"))
 probar("mal formadas: también los ingredientes", any(grepl("^ingrediente \\(sin id\\): registro mal formado", m$lineas)))
 probar("conversión: 1/3 oz de jarabe 2:1, 1/3 de taza, una pieza y una línea sin cifra", !any(grepl(" b-", m$lineas)))
@@ -231,16 +239,20 @@ probar("conversión: demasiado jugo por pieza", avisa(m, "x-pieza", "ml por piez
 probar("omitido: una pieza también es una duda", avisa(m, "x-clara", "deja fuera"))
 probar("atribución: una sola referencia, con fecha y sin valores inventados", avisa(m, "x-dos-fuentes", "una sola referencia") && avisa(m, "x-fecha", "accessed") && avisa(m, "x-lote", "batch"))
 probar("conversión: partes desiguales", avisa(m, "x-partes", "una parte"))
-probar("omitido: una cantidad importante es una duda", avisa(m, "x-omitido", "deja fuera"))
+probar("omitido: una cantidad importante es una duda", avisa(m, "x-omitido", "deja fuera") && avisa(m, "x-agua", "deja fuera"))
+probar("omitido: una piel no lo es", !avisa(m, "b-piel", "deja fuera"))
+probar("conversión: solución salina como pizca de sal, con su nota", avisa(m, "x-salina", "sin nota"))
+probar("pasos: el gas no entra en la mezcla y lo que pide la nota está en los datos", avisa(m, "x-gas", "bebida con gas") && avisa(m, "x-seco", "dryShake"))
 probar("ingrediente: mismo id con otra definición", avisa(m, "licor-choque", "otra definición"))
 m2 <- correr("segunda")
 probar("segunda: lectura mal formada", m2$codigo == 0 && avisa(m2, "x-choque", "registro mal formado"))
 m3 <- correr("consolidar")
-probar("consolidar: pasan las buenas y se cuentan las mal formadas", grepl("| recetas 30 | candidatas 9 | con dudas 21 | ingredientes nuevos 2 |", m3$resumen, fixed = TRUE))
+probar("consolidar: pasan las buenas y se cuentan las mal formadas", grepl("| recetas 38 | candidatas 13 | con dudas 25 | ingredientes nuevos 2 |", m3$resumen, fixed = TRUE))
 filas <- readLines(file.path(trabajo, "50_validacion.md"))
 en_fila <- \(id, texto) any(grepl(id, filas, fixed = TRUE) & grepl(texto, filas, fixed = TRUE))
 probar("consolidar: avisa el orden cruzado, lo arbitrado y lo omitido", en_fila("Caso cruzada", "orden de la página") && en_fila("Caso taza", "arbitrada") && en_fila("Caso agua", "deja fuera"))
 probar("consolidar: avisa el jarabe rico sin convertir, solo donde falta", en_fila("Caso rico", "jarabe rico") && !en_fila("Caso tercio", "jarabe rico"))
+probar("consolidar: avisa la clara sin agitado en seco, solo donde va", en_fila("Caso con clara", "huevo o aquafaba") && !en_fila("Caso con soda", "huevo o aquafaba"))
 probar("consolidar: lo convertido muestra los ml cargados", any(grepl("[jarabe 2:1, 15 ml cargados]", readLines(file.path(trabajo, "50_nombres.md")), fixed = TRUE)))
 probar("consolidar: sin avisos en falso", !en_fila("Caso pieza", "orden de la página") && !en_fila("Caso pieza", "arbitrada"))
 probar("consolidar: un salto de línea no parte la fila", en_fila("Caso salto / barra", "https://"))
