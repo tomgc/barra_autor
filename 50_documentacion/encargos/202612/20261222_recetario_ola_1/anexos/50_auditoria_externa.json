@@ -1,0 +1,2026 @@
+{
+ "recetas": [
+  {
+   "lote": 1,
+   "id": "artichoke-hold",
+   "gravedad": "medio",
+   "campo": "historia.year",
+   "cargado": "Sin año",
+   "pagina": "2019",
+   "evidencia": "La sección de historia fecha la receta en 2019 (releída con pregunta puntual).",
+   "propuesta": "Agregar 2019 al texto y al campo year. Si el año se omitió a propósito por dudar de la fuente, dejarlo dicho en la nota."
+  },
+  {
+   "lote": 1,
+   "id": "goombay-smash",
+   "gravedad": "medio",
+   "campo": "ingredientes: Licor de coco",
+   "cargado": "30 ml con id malibu; la nota solo registra la graduación que pide la fuente",
+   "pagina": "30 ml de licor de ron de coco de 35 a 40 %",
+   "evidencia": "La línea exige esa graduación. Un licor tipo Malibu ronda 21 % y es más dulce: el trago pierde unos 5 ml de alcohol puro y queda más dulce y liviano.",
+   "propuesta": "Usar un ingrediente propio (ron de coco de 35 a 40 %) o explicar en la nota el efecto del reemplazo."
+  },
+  {
+   "lote": 1,
+   "id": "goombay-smash",
+   "gravedad": "medio",
+   "campo": "historia",
+   "cargado": "Dice que lo creó Emily Cooper, sin aclarar que esta no es su receta",
+   "pagina": "La receta original es secreta; la publicada es una versión de la fuente",
+   "evidencia": "La página lo dice expresamente al releerla.",
+   "propuesta": "Agregar que la receta original nunca se publicó y que esta es la versión de Difford's Guide."
+  },
+  {
+   "lote": 1,
+   "id": "goombay-smash",
+   "gravedad": "menor",
+   "campo": "garnish",
+   "cargado": "Gajo de piña",
+   "pagina": "Cuña de piña",
+   "evidencia": "\"Gajo\" se usa para los cítricos; la piña no tiene gajos.",
+   "propuesta": "\"Cuña de piña\" o \"trozo de piña\"."
+  },
+  {
+   "lote": 1,
+   "id": "bahama-mama",
+   "gravedad": "medio",
+   "campo": "historia",
+   "cargado": "Atribuye el trago a Greenslade (1963) junto a una receta que no es la suya",
+   "pagina": "La receta de Greenslade lleva ron oscuro, ron de coco, granadina, piña y naranja; la publicada, con café y limón, no tiene autor nombrado",
+   "evidencia": "La página muestra las dos recetas por separado; confirmado al releer.",
+   "propuesta": "Aclarar que la receta es la versión de Difford's Guide y que la de Greenslade lleva granadina y naranja, sin café ni limón."
+  },
+  {
+   "lote": 1,
+   "id": "bahama-mama",
+   "gravedad": "medio",
+   "campo": "historia",
+   "cargado": "El club Pink Elephant, en Bahamas",
+   "pagina": "Nombra el club nocturno sin ubicarlo; solo dice que el bartender nació en Bahamas",
+   "evidencia": "Confirmado al releer: no hay ubicación del local.",
+   "propuesta": "Quitar \"en Bahamas\" del club, o decir \"bartender nacido en Bahamas\"."
+  },
+  {
+   "lote": 1,
+   "id": "bahama-mama",
+   "gravedad": "medio",
+   "campo": "ingredientes: Licor de coco (dos líneas)",
+   "cargado": "Dos líneas de 7,5 ml con el mismo id malibu",
+   "pagina": "7,5 ml de licor de ron de coco de 35 a 40 % y 7,5 ml de Malibu",
+   "evidencia": "Con el mismo ingrediente repetido, en la práctica son 15 ml del licor suave y se pierde el fuerte.",
+   "propuesta": "Separar el ron de coco fuerte como ingrediente propio, o unir en una línea de 15 ml con nota."
+  },
+  {
+   "lote": 1,
+   "id": "bahama-mama",
+   "gravedad": "menor",
+   "campo": "ingredientes: Ron jamaicano (primera línea)",
+   "cargado": "15 ml sin nota, seguida de otra línea \"Ron jamaicano\" de 7,5 ml",
+   "pagina": "Un ron jamaicano estándar y otro de alambique de alta graduación",
+   "evidencia": "Dos líneas con el mismo nombre y solo la segunda explicada.",
+   "propuesta": "Agregar a la primera una nota: ron de graduación normal."
+  },
+  {
+   "lote": 1,
+   "id": "bahama-mama",
+   "gravedad": "menor",
+   "campo": "garnish",
+   "cargado": "Gajo de piña, cereza marrasquino",
+   "pagina": "Cuña de piña y cereza al marrasquino",
+   "evidencia": "\"Gajo\" no corresponde a la piña; falta \"al\" en la cereza.",
+   "propuesta": "\"Cuña de piña, cereza al marrasquino y ramillete de menta\"."
+  },
+  {
+   "lote": 1,
+   "id": "in-seine",
+   "gravedad": "medio",
+   "campo": "ingredientes: Coñac (nota)",
+   "cargado": "La fuente pide coñac VSOP.",
+   "pagina": "Pide coñac, sin categoría",
+   "evidencia": "VSOP aparece solo en el producto enlazado, no en la línea del ingrediente.",
+   "propuesta": "Borrar la nota o cambiarla por \"La fuente enlaza un VSOP como ejemplo\"."
+  },
+  {
+   "lote": 1,
+   "id": "jessica-collins",
+   "gravedad": "medio",
+   "campo": "historia",
+   "cargado": "Leslie Pariseau, Brooklyn (Nueva York), como autora del trago",
+   "pagina": "Leslie Pariseau firma el artículo; no se nombra a quien creó el trago",
+   "evidencia": "Confirmado al releer: solo hay firma del artículo.",
+   "propuesta": "\"Publicado por Leslie Pariseau en Punch, 2014; lleva el nombre de Jessica Seinfeld\"."
+  },
+  {
+   "lote": 1,
+   "id": "eastside-gimlet",
+   "gravedad": "medio",
+   "campo": "ingredientes: Menta",
+   "cargado": "stage muddle, sin aclaración, igual que el pepino",
+   "pagina": "El pepino se maja y después la menta se presiona apenas",
+   "evidencia": "El paso de la menta pide solo magullarla. Majada con la fuerza del pepino, amarga.",
+   "propuesta": "Agregar nota: \"Se añade después del pepino y se presiona apenas\"."
+  },
+  {
+   "lote": 1,
+   "id": "eastside-gimlet",
+   "gravedad": "menor",
+   "campo": "garnish_items",
+   "cargado": "Solo hoja de menta",
+   "pagina": "Hoja de menta en el borde y rodaja de pepino flotando",
+   "evidencia": "El texto del garnish sí trae el pepino; la lista estructurada lo omite.",
+   "propuesta": "Agregar cucumber / wheel."
+  },
+  {
+   "lote": 1,
+   "id": "eastside-gimlet",
+   "gravedad": "menor",
+   "campo": "nota",
+   "cargado": "El pepino se incluyó por influencia de un gin escocés con ese aroma",
+   "pagina": "El pepino se inspiró en un gin que se acababa de lanzar cuando nació el trago",
+   "evidencia": "Frase confusa: no se entiende qué gin ni qué aroma.",
+   "propuesta": "\"El pepino viene de la moda de un gin con pepino recién lanzado entonces; la receta publicada pide London Dry.\""
+  },
+  {
+   "lote": 1,
+   "id": "ruby",
+   "gravedad": "menor",
+   "campo": "ingredientes / nota",
+   "cargado": "No menciona la solución salina",
+   "pagina": "2 gotas de solución salina o una pizca de sal, opcional",
+   "evidencia": "La línea está marcada como opcional.",
+   "propuesta": "Agregar a la nota: \"Opcional: 2 gotas de solución salina o una pizca de sal\"."
+  },
+  {
+   "lote": 1,
+   "id": "irish-maid",
+   "gravedad": "menor",
+   "campo": "origen",
+   "cargado": "author",
+   "pagina": "La fuente lo presenta como versión con whiskey irlandés del Kentucky Maid",
+   "evidencia": "El propio texto de historia dice que deriva del Kentucky Maid; Sunflower y Eastside Gimlet, en el mismo caso, van como riff.",
+   "propuesta": "Cambiar a riff."
+  },
+  {
+   "lote": 1,
+   "id": "gypsy-no-1",
+   "gravedad": "menor",
+   "campo": "variante_de / historia",
+   "cargado": "Sin relación con otro trago",
+   "pagina": "El autor lo llama un homenaje al Last Word",
+   "evidencia": "La cita del autor está en la página.",
+   "propuesta": "Mencionar el Last Word en la historia y, si está en el catálogo, evaluar variante_de."
+  },
+  {
+   "lote": 1,
+   "id": "yellow-jacket",
+   "gravedad": "menor",
+   "campo": "ingredientes: Orange Bitters",
+   "cargado": "Nombre en inglés",
+   "pagina": "Bitter de naranja",
+   "evidencia": "En el mismo lote los otros van en español: \"Amargo de pomelo\", \"Amargo de ruibarbo\", \"Amargo aromático\".",
+   "propuesta": "\"Amargo de naranja\"."
+  },
+  {
+   "lote": 2,
+   "id": "libra",
+   "gravedad": "grave",
+   "campo": "ingredientes[dill-syrup].note / cantidad",
+   "cargado": "22,5 ml de jarabe de eneldo, descrito como partes iguales de azúcar y agua",
+   "pagina": "22,5 ml de jarabe con el doble de azúcar que de agua (2:1)",
+   "evidencia": "1 cup of sugar and 1/2 cup water",
+   "propuesta": "Corregir la nota a dos partes de azúcar por una de agua y mantener 22,5 ml; o, si se deja 1:1, subir a 32,5 ml según la convención. Como está, el trago queda con cerca de un tercio menos de azúcar."
+  },
+  {
+   "lote": 2,
+   "id": "cocogroni",
+   "gravedad": "medio",
+   "campo": "ingredientes[malibu]",
+   "cargado": "Licor de coco (id malibu), 30 ml; la nota solo dice que la fuente pide 35 a 40 %",
+   "pagina": "Ron de coco de 35 a 40 % en partes iguales; la reseña advierte que los más licorosos endulzan el trago",
+   "evidencia": "Coconut rum liqueur (35-40% alc./vol.)",
+   "propuesta": "El ron de coco es aquí el único destilado: con un licor de unos 21 % sale más dulce y liviano. Decirlo en la nota o crear un ingrediente 'Ron de coco'. En poinciana y tropical-caipirinha pasa lo mismo con menor efecto (15 ml)."
+  },
+  {
+   "lote": 2,
+   "id": "macca-margarita",
+   "gravedad": "medio",
+   "campo": "historia.text",
+   "cargado": "Receta de Simon Difford, nombrada por Paul McCartney, que toma la Margarita con un toque de jugo de naranja o clementina.",
+   "pagina": "No nombra autor; el nombre es un homenaje a McCartney",
+   "evidencia": "Relectura puntual: ninguna línea nombra a Simon Difford como autor",
+   "propuesta": "'Nombrada por' se lee como que McCartney le puso el nombre, y la autoría no está en la página. Propuesta: 'Lleva su nombre en honor a Paul McCartney, que toma la Margarita con un toque de jugo de naranja, idealmente de clementina.'"
+  },
+  {
+   "lote": 2,
+   "id": "macca-margarita",
+   "gravedad": "menor",
+   "campo": "garnish_items",
+   "cargado": "Solo borde de sal opcional",
+   "pagina": "Gajo de mandarina en brocheta, además del borde opcional",
+   "evidencia": "Garnish with skewered tangerine/ mandarin/clementine",
+   "propuesta": "Agregar {item: mandarin, form: skewer}; el texto de garnish ya lo dice."
+  },
+  {
+   "lote": 2,
+   "id": "orange-wine",
+   "gravedad": "medio",
+   "campo": "origen",
+   "cargado": "classic",
+   "pagina": "Receta de Punch de 2014, inspirada en la mixología futurista; la página no la llama clásica",
+   "evidencia": "Metadatos de la página: Talia Baiocchi, 2014-09-29",
+   "propuesta": "Cambiar origen a 'author' y, si se quiere, historia: receta publicada por Punch en 2014, inspirada en la mixología futurista italiana."
+  },
+  {
+   "lote": 2,
+   "id": "orange-wine",
+   "gravedad": "menor",
+   "campo": "garnish",
+   "cargado": "Uvas remojadas en aperitivo de naranja amargo, sin explicar cómo se hacen",
+   "pagina": "Uvas cocidas a fuego bajo 5 minutos en Aperol y agua, con Cointreau agregado al final",
+   "evidencia": "Nota del editor: 1 lb de uvas, 1 taza Aperol, 1/2 taza agua, 1 taza Cointreau",
+   "propuesta": "Agregar a la nota la preparación en una frase (incluye triple sec y reposo en frío) o indicar que es optativa."
+  },
+  {
+   "lote": 2,
+   "id": "la-mandarina",
+   "gravedad": "medio",
+   "campo": "ingredientes (equilibrio)",
+   "cargado": "60 ml tequila, 60 ml mandarina, 30 ml lima, sin endulzante",
+   "pagina": "Igual: la página no lista endulzante ni licor de naranja",
+   "evidencia": "Página: solo tequila, jugo de tangerina, jugo de lima y sal",
+   "propuesta": "Fiel a la fuente, pero 30 ml de lima solo compensados por el jugo de mandarina da un trago muy ácido. Agregar nota: si la mandarina no es muy dulce, sumar 7,5 a 10 ml de jarabe de agave o bajar la lima a 22,5 ml."
+  },
+  {
+   "lote": 2,
+   "id": "la-mandarina",
+   "gravedad": "menor",
+   "campo": "garnish_items",
+   "cargado": "Solo borde de sal",
+   "pagina": "Borde de sal rosada y twist de tangerina",
+   "evidencia": "Garnish with tangerine twist",
+   "propuesta": "Agregar {item: mandarin, form: peel}; el texto de garnish ya lo dice."
+  },
+  {
+   "lote": 2,
+   "id": "hibiscus-gin-sour-2-0",
+   "gravedad": "medio",
+   "campo": "ingredientes (equilibrio)",
+   "cargado": "60 ml de jarabe 1:1 de hibisco contra 22,5 ml de lima",
+   "pagina": "Igual",
+   "evidencia": "2 ounces hibiscus syrup",
+   "propuesta": "Fiel a la fuente, pero son más de 30 g de azúcar para 22,5 ml de lima: queda muy dulce aun con la acidez del hibisco. Agregar nota: partir con 30 ml de jarabe y ajustar al gusto."
+  },
+  {
+   "lote": 2,
+   "id": "hibiscus-gin-sour-2-0",
+   "gravedad": "menor",
+   "campo": "ingredientes[hibiscus-syrup].note",
+   "cargado": "Hibisco seco y un poco de manzanilla, sin cantidades",
+   "pagina": "2 cdas de hibisco y 1 cdta de manzanilla en 1 1/4 taza de agua hirviendo, 5 minutos; colar y sumar 1 1/4 taza de azúcar",
+   "evidencia": "Nota del editor del jarabe",
+   "propuesta": "Agregar proporciones y tiempo: sin ellos el jarabe no se puede reproducir."
+  },
+  {
+   "lote": 2,
+   "id": "expect-the-unexpected",
+   "gravedad": "medio",
+   "campo": "ingredientes[cayenne-cilantro-honey-syrup].note",
+   "cargado": "Dos partes de miel por una de agua, con cayena y hojas de cilantro, sin dosis",
+   "pagina": "2 tazas de miel, 1 taza de agua, 1 g de cayena, 8 hojas de cilantro",
+   "evidencia": "Nota del editor: 1 gram cayenne powder",
+   "propuesta": "Agregar la dosis de cayena (1 g por 2 tazas de miel, cerca de 0,2 g por 100 ml de miel): sin ella es fácil hacer un jarabe demasiado picante."
+  },
+  {
+   "lote": 2,
+   "id": "expect-the-unexpected",
+   "gravedad": "menor",
+   "campo": "nota",
+   "cargado": "null",
+   "pagina": "Un solo batido, con hielo",
+   "evidencia": "Combine all ingredients in a cocktail shaker with ice",
+   "propuesta": "Fiel a la fuente. Con 30 ml de aquafaba conviene sugerir en la nota un primer batido sin hielo para montar la espuma, aclarando que la fuente no lo pide."
+  },
+  {
+   "lote": 2,
+   "id": "the-monarch",
+   "gravedad": "medio",
+   "campo": "ingredientes[mandarin].note",
+   "cargado": "Mandarina 30 ml; 'La fuente la lista como fruta fresca, medida en ml'",
+   "pagina": "1 fl oz de mandarina, medida de jugo",
+   "evidencia": "Tangerine / Mandarin / Clementine (fresh fruit)",
+   "propuesta": "La nota no le dice al lector qué servir. Propuesta: 'Jugo recién exprimido; la fuente dice solo fruta fresca'."
+  },
+  {
+   "lote": 2,
+   "id": "tropical-caipirinha",
+   "gravedad": "menor",
+   "campo": "ingredientes[cachaca].note",
+   "cargado": "Sin añejar, del congelador",
+   "pagina": "Cachaça del congelador, sin indicar tipo",
+   "evidencia": "Cachaça from freezer",
+   "propuesta": "Quitar 'Sin añejar' o presentarlo como recomendación propia."
+  },
+  {
+   "lote": 2,
+   "id": "poinciana",
+   "gravedad": "menor",
+   "campo": "familia",
+   "cargado": "Old Fashioned",
+   "pagina": "No declara familia; la agrupa con los tragos agridulces amargos tipo Negroni",
+   "evidencia": "Bittersweet berry fruit scotch rounded by subtle coconut",
+   "propuesta": "Lleva fruta machacada, se agita y se sirve sin hielo en coupé: no se parece a un Old Fashioned. 'Negroni' es lo más cercano entre las familias disponibles."
+  },
+  {
+   "lote": 2,
+   "id": "the-yuzu-fizz",
+   "gravedad": "menor",
+   "campo": "garnish_items",
+   "cargado": "item 'angostura'",
+   "pagina": "Gotas de Peychaud's",
+   "evidencia": "Peychaud's bitters",
+   "propuesta": "El texto y el ingrediente dicen amargo criollo; el item apunta a otro amargo. Crear un item propio o quitarlo."
+  },
+  {
+   "lote": 2,
+   "id": "the-grasshopper-lies-heavy",
+   "gravedad": "menor",
+   "campo": "ingredientes[cognac]",
+   "cargado": "Coñac, con nota de que la fuente pide un brandy francés VSOP",
+   "pagina": "Brandy VSOP, de preferencia St-Rémy, que no es coñac",
+   "evidencia": "VSOP brandy, preferably St-Rémy",
+   "propuesta": "Si existe un ingrediente 'Brandy' en el catálogo, usarlo; si no, decir en la nota que el coñac es un reemplazo."
+  },
+  {
+   "lote": 3,
+   "id": "queen-elizabeth-wine",
+   "gravedad": "medio",
+   "campo": "ingredientes.benedictine",
+   "cargado": "\"Licor de hierbas con miel\", sin nota",
+   "pagina": "Pide Bénédictine D.O.M., 1 oz",
+   "evidencia": "Bénédictine D.O.M. liqueur",
+   "propuesta": "Agregar la nota \"La fuente pide Bénédictine\", como ya se hace con Galliano y Suze. Sin ella se puede entender Drambuie (licor de whisky y miel) y con 30 ml sale otro trago."
+  },
+  {
+   "lote": 3,
+   "id": "duchess",
+   "gravedad": "menor",
+   "campo": "nota / equilibrio",
+   "cargado": "Absenta 15 ml; la nota solo dice que lleva menos que en 1930",
+   "pagina": "La cantidad coincide (1/2 oz). La página lo presenta como trago para amantes de la absenta y un comentario propone 7,5 ml",
+   "evidencia": "1/2 fl oz",
+   "propuesta": "Mantener 15 ml y avisar en la nota que la absenta domina; para una versión más suave, 7,5 ml."
+  },
+  {
+   "lote": 3,
+   "id": "juicebox-cobbler",
+   "gravedad": "menor",
+   "campo": "nota (método)",
+   "cargado": "Termina en \"después va el hielo picado\"",
+   "pagina": "Llena el vaso hasta 3/4 con hielo picado y mezcla un momento con cuchara o bombilla",
+   "evidencia": "Fill the glass 3/4 full",
+   "propuesta": "Agregar: \"llena 3/4 del vaso con hielo picado y revuelve un momento\". Como no se agita, esa mezcla es la que enfría y diluye."
+  },
+  {
+   "lote": 3,
+   "id": "feeling-bubbly",
+   "gravedad": "menor",
+   "campo": "garnish_items",
+   "cargado": "Solo piel de limón; el texto de garnish sí nombra la flor",
+   "pagina": "Flor comestible y piel de limón exprimida",
+   "evidencia": null,
+   "propuesta": "Agregar {\"item\": \"flower\"}, que ya existe en el vocabulario."
+  },
+  {
+   "lote": 3,
+   "id": "feeling-bubbly",
+   "gravedad": "menor",
+   "campo": "ingredientes.tonic.note",
+   "cargado": "\"se carga la cifra menor\"",
+   "pagina": "2 a 3 oz de tónica cítrica",
+   "evidencia": "2 to 3 ounces",
+   "propuesta": "Decirlo para quien prepara: \"Tónica cítrica, entre 60 y 90 ml a gusto\". \"Se carga\" es lenguaje interno."
+  },
+  {
+   "lote": 3,
+   "id": "old-hickory-brittens-recipe",
+   "gravedad": "menor",
+   "campo": "familia",
+   "cargado": "Old Fashioned",
+   "pagina": "Dos vermuts con bitters, revueltos y servidos con hielo; no lleva destilado ni azúcar",
+   "evidencia": null,
+   "propuesta": "Manhattan o Martini, como Diplomat y Duchess. Lo único que comparte con el Old Fashioned es el vaso."
+  },
+  {
+   "lote": 3,
+   "id": "old-hickory-brittens-recipe",
+   "gravedad": "menor",
+   "campo": "ingredientes.peychauds",
+   "cargado": "\"Amargo criollo\", sin nota",
+   "pagina": "Peychaud's u otro bitters de estilo criollo",
+   "evidencia": null,
+   "propuesta": "Agregar la nota \"Tipo Peychaud's\": el nombre genérico no basta para reconocer la botella."
+  },
+  {
+   "lote": 3,
+   "id": "coronation",
+   "gravedad": "menor",
+   "campo": "historia.text",
+   "cargado": "\"en honor a la coronación de Eduardo VII\", dicho como hecho",
+   "pagina": "Creado para la coronación o poco después",
+   "evidencia": "for, or soon after",
+   "propuesta": "\"Creado para la coronación de Eduardo VII o poco después\"."
+  },
+  {
+   "lote": 3,
+   "id": "classic-vermouth-cocktail",
+   "gravedad": "menor",
+   "campo": "historia.text / year",
+   "cargado": "Receta de Harry Johnson de 1882 con \"amargo\", sin decir cuál",
+   "pagina": "La de 1882 lleva amargo de naranja; el Boker's que usa esta ficha aparece en la edición de 1888. El primer vermouth cocktail impreso es de 1869 (J. Haney)",
+   "evidencia": "swaps orange bitters for Boker's bitters",
+   "propuesta": "Aclarar que en 1882 era amargo de naranja y que el Boker's llega en 1888; opcional, mencionar 1869."
+  },
+  {
+   "lote": 3,
+   "id": "fallen-leaves",
+   "gravedad": "menor",
+   "campo": "origen",
+   "cargado": "classic",
+   "pagina": "Creado por Charles Schumann en Múnich en 1982",
+   "evidencia": null,
+   "propuesta": "author: tiene creador, lugar y año conocidos, igual que Rome With a View y Old Hickory. Si \"classic\" incluye clásicos modernos, dejarlo."
+  },
+  {
+   "lote": 3,
+   "id": "fernando",
+   "gravedad": "menor",
+   "campo": "origen",
+   "cargado": "classic",
+   "pagina": "Trago de bar que el autor de la página conoció en 2010 en Employees Only; creador sin nombrar",
+   "evidencia": null,
+   "propuesta": "Revisar el criterio: es un trago contemporáneo de un bar concreto, no un clásico histórico."
+  },
+  {
+   "lote": 3,
+   "id": "fallen-leaves",
+   "gravedad": "menor",
+   "campo": "nota",
+   "cargado": "\"Los dos vermuts suman 30 ml, más que el brandy de manzana.\"",
+   "pagina": "No dice nada equivalente",
+   "evidencia": null,
+   "propuesta": "Quitarla: justifica la clasificación por base y no ayuda a preparar el trago."
+  },
+  {
+   "lote": 3,
+   "id": "rome-with-a-view",
+   "gravedad": "menor",
+   "campo": "nota",
+   "cargado": "\"El vermut seco y el bitter rojo van en partes iguales.\"",
+   "pagina": "Cantidades correctas (1 oz de cada uno)",
+   "evidencia": null,
+   "propuesta": "Quitar esa frase, que repite la lista, y dejar la de la soda."
+  },
+  {
+   "lote": 3,
+   "id": "reverse-manhattan",
+   "gravedad": "menor",
+   "campo": "alcohol_estimado",
+   "cargado": "18",
+   "pagina": "21,62 %, con rye de 50 %",
+   "evidencia": "21.62% alc./vol.",
+   "propuesta": "Revisar la estimación (cerca de 21). También quedan bajo la página Rose (17 frente a 19,65), Duchess (14 frente a 16,75), Fernando (20 frente a 22,5) y Reverse Martini (18 frente a 20,26)."
+  },
+  {
+   "lote": 4,
+   "id": "port-wine-cocktail",
+   "gravedad": "medio",
+   "campo": "historia",
+   "cargado": "Cita el cóctel de Newman (1900) con oporto, angostura y amargo de naranja, con year 1900",
+   "pagina": "La versión de 1900 no lleva brandy y usa otras cantidades de bitters; la receta cargada sí lleva coñac",
+   "evidencia": "Newman: tres dashes de angostura, dos de orange bitters y oporto",
+   "propuesta": "Añadir que la versión de 1900 no llevaba coñac, para que no se lea la receta actual como la de Newman"
+  },
+  {
+   "lote": 4,
+   "id": "port-wine-cocktail",
+   "gravedad": "menor",
+   "campo": "ingredientes: Coñac (note)",
+   "cargado": "VSOP",
+   "pagina": "La línea dice solo coñac; VSOP aparece únicamente en la dirección del enlace",
+   "evidencia": "Cognac (brandy)",
+   "propuesta": "Quitar la nota o redactarla como sugerencia propia"
+  },
+  {
+   "lote": 4,
+   "id": "port-no-2",
+   "gravedad": "medio",
+   "campo": "ingredientes: Triple sec",
+   "cargado": "Triple sec, con nota de que la fuente pide curaçao seco",
+   "pagina": "Curaçao seco; la página no propone triple sec",
+   "evidencia": "Ferrand Dry Curaçao liqueur",
+   "propuesta": "Crear el ingrediente curaçao seco y dejar el triple sec como sustituto en la nota"
+  },
+  {
+   "lote": 4,
+   "id": "belafonte",
+   "gravedad": "medio",
+   "campo": "historia (autoría)",
+   "cargado": "Atribuye la receta a Cas Oh, 2014, sin matiz",
+   "pagina": "La receta de la página es una adaptación de la de Cas Oh",
+   "evidencia": "adaptada de un cóctel de 2014 de Cas Oh (paráfrasis)",
+   "propuesta": "Empezar con 'Adaptado de una receta de Cas Oh'"
+  },
+  {
+   "lote": 4,
+   "id": "flor-de-jerez",
+   "gravedad": "medio",
+   "campo": "historia (autoría)",
+   "cargado": "Joaquín Simó, Death & Company, Nueva York, 2009",
+   "pagina": "Es una adaptación, no la receta original",
+   "evidencia": "Adapted from a recipe created in 2009 by Joaquín Simó",
+   "propuesta": "'Adaptado de una receta de Joaquín Simó (Death & Company, Nueva York, 2009)'"
+  },
+  {
+   "lote": 4,
+   "id": "flor-de-jerez",
+   "gravedad": "menor",
+   "campo": "ingredientes: Ron jamaicano (note)",
+   "cargado": "La fuente pide un ron jamaicano",
+   "pagina": "El ingrediente ya se llama así",
+   "evidencia": "Línea: 1/2 fl oz de ron jamaicano",
+   "propuesta": "Quitar la nota, que repite el nombre del ingrediente"
+  },
+  {
+   "lote": 4,
+   "id": "sketches-of-spain",
+   "gravedad": "medio",
+   "campo": "ingredientes: Coñac",
+   "cargado": "Coñac, con nota de que la fuente pide brandy español",
+   "pagina": "Brandy español; el coñac no aparece como alternativa",
+   "evidencia": "1/2 fl oz | Spanish brandy",
+   "propuesta": "Crear el ingrediente brandy español (brandy de Jerez) y dejar el coñac como sustituto; el origen español es la idea del trago"
+  },
+  {
+   "lote": 4,
+   "id": "sketches-of-spain",
+   "gravedad": "medio",
+   "campo": "historia (autoría)",
+   "cargado": "Kellie Thorn, Atlanta",
+   "pagina": "Es una adaptación de la receta de Thorn",
+   "evidencia": "Adapted from a recipe created by Kellie Thorn of Atlanta, USA",
+   "propuesta": "'Adaptado de una receta de Kellie Thorn, Atlanta'"
+  },
+  {
+   "lote": 4,
+   "id": "king-neptunes-tonic",
+   "gravedad": "medio",
+   "campo": "ingredientes: Ron",
+   "cargado": "Ron genérico; el tipo queda solo en la nota",
+   "pagina": "Ron oscuro",
+   "evidencia": "3/4 ounce dark rum",
+   "propuesta": "Nombrar el ingrediente 'Ron oscuro' (o añejo): con un ron blanco el trago pierde cuerpo"
+  },
+  {
+   "lote": 4,
+   "id": "king-neptunes-tonic",
+   "gravedad": "menor",
+   "campo": "ingredientes: Licor de café (note)",
+   "cargado": "La fuente prefiere uno de espresso",
+   "pagina": "Prefiere una marca concreta, Galliano Ristretto; no usa la palabra espresso",
+   "evidencia": "coffee liqueur, preferably Galliano Ristretto",
+   "propuesta": "'De preferencia uno intenso, tipo ristretto'"
+  },
+  {
+   "lote": 4,
+   "id": "vive-laperitif",
+   "gravedad": "medio",
+   "campo": "origen",
+   "cargado": "classic",
+   "pagina": "Adaptación de un serve promocional de marca; la página no lo llama clásico",
+   "evidencia": "Adapted from a signature serve promoted by Lillet Blanc",
+   "propuesta": "Cambiar origen a riff"
+  },
+  {
+   "lote": 4,
+   "id": "vive-laperitif",
+   "gravedad": "medio",
+   "campo": "garnish_items",
+   "cargado": "Solo menta (sprig)",
+   "pagina": "El pepino es el garnish principal; la frutilla y la menta son lo preferible",
+   "evidencia": "cucumber slice, and preferably also strawberry",
+   "propuesta": "Añadir cucumber (wheel) y, si se quiere, berries"
+  },
+  {
+   "lote": 4,
+   "id": "vive-laperitif",
+   "gravedad": "menor",
+   "campo": "historia (redacción)",
+   "cargado": "El nombre juega con la expresión que significa viva el aperitivo",
+   "pagina": "La página explica el nombre como un 'larga vida al aperitivo'",
+   "evidencia": "Vive: vida o larga vida (paráfrasis)",
+   "propuesta": "'El nombre es francés y quiere decir «viva el aperitivo»'"
+  },
+  {
+   "lote": 4,
+   "id": "shakerato",
+   "gravedad": "menor",
+   "campo": "familia",
+   "cargado": "Negroni",
+   "pagina": "Un solo bitter batido; sin gin ni vermut",
+   "evidencia": "Un único ingrediente: 1 1/2 fl oz de bitter rojo italiano",
+   "propuesta": "Revisar la familia: comparte el bitter con el Negroni, pero no su estructura"
+  },
+  {
+   "lote": 4,
+   "id": "teresa",
+   "gravedad": "medio",
+   "campo": "ingredientes (falta, opcional)",
+   "cargado": "No figura la sal ni hay nota",
+   "pagina": "4 gotas de solución salina o una pizca de sal, opcional",
+   "evidencia": "4 drop | Saline solution",
+   "propuesta": "Añadir la línea como opcional (4 gotas), igual que los bitters del Aperol Sour, o mencionarla en la nota"
+  },
+  {
+   "lote": 4,
+   "id": "teresa",
+   "gravedad": "medio",
+   "campo": "historia (autoría)",
+   "cargado": "Rafael Ballesteros, España",
+   "pagina": "La receta es una adaptación de la suya",
+   "evidencia": "Adapted from a recipe by Rafael Ballesteros of Spain",
+   "propuesta": "'Adaptado de una receta de Rafael Ballesteros, España'"
+  },
+  {
+   "lote": 4,
+   "id": "angostura-sour",
+   "gravedad": "medio",
+   "campo": "ingredientes: Huevo (clara) (note)",
+   "cargado": "La fuente admite un sustituto vegano o un espumante de barra",
+   "pagina": "Solo ofrece 3 dashes de un producto espumador (foamer); no menciona opción vegana. Además, en Chile 'espumante' se entiende como vino espumoso, y así se usa en Limoncello Spritz",
+   "evidencia": "or 3 dash Fee Brothers Fee Foam cocktail foamer",
+   "propuesta": "'Se puede reemplazar por 3 dashes de espumador para cócteles'"
+  },
+  {
+   "lote": 4,
+   "id": "angostura-sour",
+   "gravedad": "medio",
+   "campo": "historia (autoría)",
+   "cargado": "Maks Pazuniak y Kirk Estopinal, 2009",
+   "pagina": "Es una adaptación del trago de 2009",
+   "evidencia": "Adapted from a drink created in 2009 by Maks Pazuniak and Kirk Estopinal",
+   "propuesta": "'Adaptado de un trago de Maks Pazuniak y Kirk Estopinal, 2009'"
+  },
+  {
+   "lote": 4,
+   "id": "aperol-sour",
+   "gravedad": "menor",
+   "campo": "nota (criterio de bartender)",
+   "cargado": "Entre uno y dos minutos de agitado con hielo",
+   "pagina": "La página lo dice así",
+   "evidencia": "continue to shake for one to two minutes",
+   "propuesta": "Mantener el dato como de la fuente y sugerir 15 a 20 segundos: más tiempo agrega agua sin enfriar mucho más"
+  },
+  {
+   "lote": 4,
+   "id": "limoncello-spritz",
+   "gravedad": "medio",
+   "campo": "ingredientes: Espumante brut",
+   "cargado": "Espumante brut, con nota que pide prosecco",
+   "pagina": "Prosecco extra dry, que es más dulce que un brut",
+   "evidencia": "Fiol Extra Dry Prosecco (chilled)",
+   "propuesta": "Completar la nota: 'La fuente pide prosecco extra dry, frío; con brut queda más seco'"
+  },
+  {
+   "lote": 4,
+   "id": "pichuncho-cocktail",
+   "gravedad": "menor",
+   "campo": "nombre",
+   "cargado": "Pichuncho Cocktail",
+   "pagina": "Se basa en el trago tradicional chileno",
+   "evidencia": "Based on the traditional Chilean drink: pisco and vermouth",
+   "propuesta": "'Pichuncho', como se conoce en Chile"
+  },
+  {
+   "lote": 4,
+   "id": "port-wine-cocktail",
+   "gravedad": "menor",
+   "campo": "ingredientes: Orange Bitters (también en port-no-2)",
+   "cargado": "Orange Bitters junto a 'Amargo aromático'; la historia dice 'amargo de naranja'",
+   "pagina": "1 dash de bitters de naranja",
+   "evidencia": "1 dash Orange Bitters",
+   "propuesta": "Unificar en español: 'Amargo de naranja'"
+  },
+  {
+   "lote": 5,
+   "id": "macunaima",
+   "gravedad": "medio",
+   "campo": "nota",
+   "cargado": "La fuente ajustó las proporciones para que quede menos dulce",
+   "pagina": "Quien bajó el dulzor con los años fue el bar. El autor de la página cambió 20 ml de jarabe 1:1 por 15 ml de 2:1, que endulza más, y la lima por limón porque lo prefiere",
+   "evidencia": "the proportions have evolved to make the cocktail less sweet",
+   "propuesta": "Corregir: «El original del bar lleva 20 ml de lima y 20 ml de jarabe 1:1; la fuente prefiere limón y usa un jarabe más concentrado, así que queda algo más dulce»"
+  },
+  {
+   "lote": 5,
+   "id": "macunaima",
+   "gravedad": "menor",
+   "campo": "historia",
+   "cargado": "hacia 2014",
+   "pagina": "2014 sin matiz",
+   "evidencia": "created in 2014",
+   "propuesta": "Quitar «hacia» y aclarar que la receta es una adaptación de la de Hirai"
+  },
+  {
+   "lote": 5,
+   "id": "bitter-in-brazil",
+   "gravedad": "medio",
+   "campo": "ingredientes",
+   "cargado": "No figura el agua ni hay nota que lo diga",
+   "pagina": "15 ml de agua fría, sin opción de omitirla",
+   "evidencia": "1⁄2 fl oz | Chilled water/mineral water",
+   "propuesta": "Agregar nota: la fuente suma 15 ml de agua fría; si se omite, revolver más tiempo. Dulchin, Pini y Yes Dear! ya llevan una nota así"
+  },
+  {
+   "lote": 5,
+   "id": "chirulin",
+   "gravedad": "medio",
+   "campo": "ingredientes",
+   "cargado": "La sal aparece solo en la nota, sin cantidad",
+   "pagina": "3 gotas de solución salina (20 g de sal en 80 g de agua) o una pizca de sal; no es opcional",
+   "evidencia": "Saline solution (20g sea salt to 80g water) or pinch of salt",
+   "propuesta": "Cargar sal, 1 pizca, como ingrediente, o al menos poner la cantidad en la nota. No es un borde de sal: va dentro del trago"
+  },
+  {
+   "lote": 5,
+   "id": "chirulin",
+   "gravedad": "menor",
+   "campo": "perfil",
+   "cargado": "citrus, fruity, spiced",
+   "pagina": "La página lo describe como un sour de pomelo",
+   "evidencia": null,
+   "propuesta": "Agregar «sour», que es la familia cargada"
+  },
+  {
+   "lote": 5,
+   "id": "andean-dusk",
+   "gravedad": "medio",
+   "campo": "ingredientes[sparkling-wine]",
+   "cargado": "Espumante brut (con la nota de que la fuente pide champaña rosada)",
+   "pagina": "Champaña rosada para completar; el color del trago viene de ella",
+   "evidencia": "Top up with Rosé champagne",
+   "propuesta": "Cargar un espumante rosado brut, o advertir en la nota que con uno blanco se pierde el color del que habla la historia"
+  },
+  {
+   "lote": 5,
+   "id": "suzie-cocktail",
+   "gravedad": "medio",
+   "campo": "familia",
+   "cargado": "Smash",
+   "pagina": "Pisco, genciana, jugo de piña, vino blanco y jarabe, batidos; sin hierbas ni fruta machacada",
+   "evidencia": null,
+   "propuesta": "Cambiar a Sour o Cobbler"
+  },
+  {
+   "lote": 5,
+   "id": "picasso-sour",
+   "gravedad": "medio",
+   "campo": "variante_de",
+   "cargado": "null",
+   "pagina": "La página lo presenta como variación del Pisco Sour",
+   "evidencia": "riff on a Pisco Sour",
+   "propuesta": "variante_de: pisco-sour, si esa receta está en el catálogo"
+  },
+  {
+   "lote": 5,
+   "id": "pisco-bees-knees",
+   "gravedad": "menor",
+   "campo": "ingredientes[honey-syrup]",
+   "cargado": "22,5 ml de jarabe de miel 3:1",
+   "pagina": "22,5 ml de jarabe 2:1",
+   "evidencia": "rich honey syrup (2:1 honey to water)",
+   "propuesta": "20 ml de jarabe 3:1 llevan la misma miel (15 ml) que 22,5 ml de 2:1; cambiar la cantidad y quitar la nota de que queda más dulce"
+  },
+  {
+   "lote": 5,
+   "id": "dulchin",
+   "gravedad": "menor",
+   "campo": "nota",
+   "cargado": "Un poco de agua fría; se omite",
+   "pagina": "15 ml, que se omiten con hielo húmedo",
+   "evidencia": "omit if using wet ice",
+   "propuesta": "Dar la cifra (15 ml). Como bartender: sin el agua queda fuerte y dulce, con 7,5 ml de cordial como único ácido; vale sugerir un toque de limón"
+  },
+  {
+   "lote": 5,
+   "id": "pini",
+   "gravedad": "menor",
+   "campo": "origen",
+   "cargado": "classic",
+   "pagina": "Londres, inicios de los 2000, sin creador nombrado",
+   "evidencia": "originated in London during the early 2000s",
+   "propuesta": "Revisar «classic»: es un trago contemporáneo sin autor conocido"
+  },
+  {
+   "lote": 5,
+   "id": "pisco-kid",
+   "gravedad": "menor",
+   "campo": "garnish_items",
+   "cargado": "Solo piel de naranja",
+   "pagina": "Piel de naranja descartada y chocolate blanco",
+   "evidencia": null,
+   "propuesta": "Agregar el ítem chocolate, que existe en el vocabulario"
+  },
+  {
+   "lote": 5,
+   "id": "the-artists-muse",
+   "gravedad": "menor",
+   "campo": "garnish_items",
+   "cargado": "Lista vacía",
+   "pagina": "Absenta atomizada sobre la superficie",
+   "evidencia": null,
+   "propuesta": "La absenta aporta aroma y hay que tenerla: agregarla como ingrediente o decirlo en la nota"
+  },
+  {
+   "lote": 5,
+   "id": "andean-dusk",
+   "gravedad": "menor",
+   "campo": "ingredientes[pisco]",
+   "cargado": "Pisco, sin matiz",
+   "pagina": "Pisco mosto verde de uva Italia",
+   "evidencia": "BarSol Mosto Verde Italia Pisco",
+   "propuesta": "Agregar la nota «La fuente pide un pisco de uva Italia, aromático», como ya se hizo en Pisco Bee's Knees"
+  },
+  {
+   "lote": 5,
+   "id": "the-artists-muse",
+   "gravedad": "menor",
+   "campo": "ingredientes[pisco]",
+   "cargado": "Pisco, sin matiz",
+   "pagina": "Pisco mosto verde de uva Italia",
+   "evidencia": "BarSol Mosto Verde Italia Pisco",
+   "propuesta": "Agregar la nota «La fuente pide un pisco de uva Italia, aromático», como ya se hizo en Pisco Bee's Knees"
+  },
+  {
+   "lote": 5,
+   "id": "pisco-fruit-cup-diffords-cup-no9",
+   "gravedad": "menor",
+   "campo": "ingredientes[pisco]",
+   "cargado": "Pisco, sin matiz",
+   "pagina": "Pisco mosto verde de uva Italia",
+   "evidencia": "BarSol Mosto Verde Italia Pisco",
+   "propuesta": "Agregar la nota «La fuente pide un pisco de uva Italia, aromático», como ya se hizo en Pisco Bee's Knees"
+  },
+  {
+   "lote": 6,
+   "id": "floripa",
+   "gravedad": "medio",
+   "campo": "ingredientes",
+   "cargado": "Cuatro ingredientes; sin sal ni nota que lo avise",
+   "pagina": "Lleva además 3 gotas de solución salina al 20 % o una pizca de sal",
+   "evidencia": "3 drop Saline solution (20g sea salt to 80g water) or pinch of salt",
+   "propuesta": "Agregar la solución salina (3 gotas) o una pizca de sal; ambas unidades existen en el vocabulario. No es grave: afina el sabor, no cambia el trago"
+  },
+  {
+   "lote": 6,
+   "id": "brazilian-cosmopolitan",
+   "gravedad": "medio",
+   "campo": "ingredientes",
+   "cargado": "Cuatro ingredientes; sin sal ni nota que lo avise",
+   "pagina": "Lleva además 2 gotas de solución salina al 20 % o una pizca de sal; no figura como opcional",
+   "evidencia": "Saline solution (20g sea salt to 80g water) or pinch of salt",
+   "propuesta": "Agregar la solución salina (2 gotas) o una pizca de sal. No es grave por la misma razón que en Floripa"
+  },
+  {
+   "lote": 6,
+   "id": "lavarello",
+   "gravedad": "medio",
+   "campo": "ingredientes",
+   "cargado": "Sin agua y sin nota",
+   "pagina": "Pide 10 ml de agua fría (1/3 oz) y no dice que se pueda omitir",
+   "evidencia": "1⁄3 fl oz Chilled water/mineral water",
+   "propuesta": "Agregar 10 ml de agua, o una nota: 'La fuente suma 10 ml de agua fría; sin ella, revuelve un poco más'"
+  },
+  {
+   "lote": 6,
+   "id": "edisons-medicine",
+   "gravedad": "menor",
+   "campo": "nota",
+   "cargado": "Sin agua y sin nota",
+   "pagina": "Pide 10 ml de agua fría, que se omite si el hielo está húmedo",
+   "evidencia": "Chilled water/mineral water (omit if using wet ice)",
+   "propuesta": "Omitirla es válido con hielo casero, pero conviene una nota: 'Con hielo muy frío y seco, suma 10 ml de agua'"
+  },
+  {
+   "lote": 6,
+   "id": "brazuca-remedy",
+   "gravedad": "menor",
+   "campo": "garnish_items",
+   "cargado": "Solo piel de limón (que se descarta)",
+   "pagina": "El garnish que queda en la copa es la hoja de albahaca",
+   "evidencia": "Garnish with a basil leaf boat floated on surface.",
+   "propuesta": "Agregar {item: basil, form: leaf}; el texto del garnish ya está bien"
+  },
+  {
+   "lote": 6,
+   "id": "brazuca-remedy",
+   "gravedad": "menor",
+   "campo": "perfil",
+   "cargado": "sour, citrus, herbal",
+   "pagina": "La reseña lo presenta como agridulce y aperitivo",
+   "evidencia": "Bittersweet and complex",
+   "propuesta": "Sumar 'bitter'. Con 10 ml de limón frente a limoncello, aperitivo y miel, tira más a agridulce que a sour"
+  },
+  {
+   "lote": 6,
+   "id": "brazuca-remedy",
+   "gravedad": "menor",
+   "campo": "ingredientes.clara.note",
+   "cargado": "La fuente admite un sustituto vegano o un espumante para cócteles",
+   "pagina": "Solo ofrece 3 dashes de espumante para cócteles; no habla de sustituto vegano",
+   "evidencia": "or 3 dash Fee Brothers Fee Foam cocktail foamer",
+   "propuesta": "Dejar: 'O 3 dashes de espumante para cócteles'"
+  },
+  {
+   "lote": 6,
+   "id": "floripa",
+   "gravedad": "menor",
+   "campo": "origen",
+   "cargado": "classic",
+   "pagina": "No dice que sea un clásico ni da autor o fecha",
+   "evidencia": "",
+   "propuesta": "Revisar la etiqueta: aperitivo, jarabe de maracuyá y solución salina apuntan a receta moderna. Si 'classic' se usa como 'sin autor conocido', no tocar"
+  },
+  {
+   "lote": 6,
+   "id": "lemon-beat",
+   "gravedad": "menor",
+   "campo": "origen",
+   "cargado": "classic",
+   "pagina": "No dice que sea un clásico ni trae historia o autor",
+   "evidencia": "",
+   "propuesta": "Misma duda que en Floripa: 'classic' no tiene respaldo en la página"
+  },
+  {
+   "lote": 6,
+   "id": "batida-de-coco",
+   "gravedad": "menor",
+   "campo": "familia",
+   "cargado": "Tiki",
+   "pagina": "La presenta como bebida tradicional brasileña",
+   "evidencia": "this is a traditional Brazilian drink",
+   "propuesta": "La batida no pertenece al repertorio tiki; dejar la familia vacía si se permite, o Punch como aproximación"
+  },
+  {
+   "lote": 6,
+   "id": "batida-de-coco",
+   "gravedad": "menor",
+   "campo": "nota",
+   "cargado": "Se licúa con unos 350 ml de hielo picado y se sirve con pajilla.",
+   "pagina": "Mismas cantidades, sin ácido",
+   "evidencia": "",
+   "propuesta": "La carga es fiel, pero 60 ml de crema de coco endulzada más 30 ml de leche condensada sin ácido queda muy dulce. Sugerir en la nota jugo de lima a gusto (idea del auditor, no de la receta)"
+  },
+  {
+   "lote": 6,
+   "id": "batida-rosa",
+   "gravedad": "menor",
+   "campo": "garnish",
+   "cargado": "Gajo de piña en el borde",
+   "pagina": "Cuña de piña en el borde",
+   "evidencia": "",
+   "propuesta": "'Gajo' es para cítricos; escribir 'Trozo (o cuña) de piña en el borde'"
+  },
+  {
+   "lote": 7,
+   "id": "mezcal-margarita",
+   "gravedad": "medio",
+   "campo": "ingredientes",
+   "cargado": "Sin solución salina y sin nota que lo avise",
+   "pagina": "2 gotas de solución salina (20 g de sal en 80 g de agua) o una pizca de sal. También se omiten 8 gotas de bitters de margarita, que la página sí marca como opcionales.",
+   "evidencia": "La línea figura en la lista sin marca de opcional; admite una pizca de sal en su lugar.",
+   "propuesta": "Agregar 2 gotas de solución salina, o decir en la nota que la fuente la lleva y que basta una pizca de sal. No es grave: el trago se reconoce igual, pero pierde el realce que busca la receta."
+  },
+  {
+   "lote": 7,
+   "id": "mezcal-stone-sour",
+   "gravedad": "medio",
+   "campo": "ingredientes",
+   "cargado": "Sin solución salina y sin nota que lo avise",
+   "pagina": "3 gotas de solución salina (20 g de sal en 80 g de agua) o una pizca de sal.",
+   "evidencia": "La línea figura en la lista sin marca de opcional; admite una pizca de sal en su lugar.",
+   "propuesta": "Agregar 3 gotas de solución salina, o decir en la nota que la fuente la lleva y que basta una pizca de sal. No es grave: el trago se reconoce igual, pero pierde el realce que busca la receta."
+  },
+  {
+   "lote": 7,
+   "id": "when-the-smoke-cleared",
+   "gravedad": "medio",
+   "campo": "ingredientes",
+   "cargado": "Sin solución salina y sin nota que lo avise",
+   "pagina": "2 gotas de solución salina (20 g de sal en 80 g de agua) o una pizca de sal.",
+   "evidencia": "La línea figura en la lista sin marca de opcional; admite una pizca de sal en su lugar.",
+   "propuesta": "Agregar 2 gotas de solución salina, o decir en la nota que la fuente la lleva y que basta una pizca de sal. No es grave: el trago se reconoce igual, pero pierde el realce que busca la receta."
+  },
+  {
+   "lote": 7,
+   "id": "single-village-fix",
+   "gravedad": "medio",
+   "campo": "ingredientes",
+   "cargado": "Sin solución salina y sin nota que lo avise",
+   "pagina": "3 gotas de solución salina (20 g de sal en 80 g de agua) o una pizca de sal. También se omiten 6 gotas de bitters de daiquiri, que la página sí marca como opcionales.",
+   "evidencia": "La línea figura en la lista sin marca de opcional; admite una pizca de sal en su lugar.",
+   "propuesta": "Agregar 3 gotas de solución salina, o decir en la nota que la fuente la lleva y que basta una pizca de sal. No es grave: el trago se reconoce igual, pero pierde el realce que busca la receta."
+  },
+  {
+   "lote": 7,
+   "id": "high-noon-mezcal",
+   "gravedad": "medio",
+   "campo": "ingredientes",
+   "cargado": "Sin solución salina y sin nota que lo avise",
+   "pagina": "4 gotas de solución salina (20 g de sal en 80 g de agua) o una pizca de sal.",
+   "evidencia": "La línea figura en la lista sin marca de opcional; admite una pizca de sal en su lugar.",
+   "propuesta": "Agregar 4 gotas de solución salina, o decir en la nota que la fuente la lleva y que basta una pizca de sal. No es grave: el trago se reconoce igual, pero pierde el realce que busca la receta."
+  },
+  {
+   "lote": 7,
+   "id": "tommys-mezcal-margarita",
+   "gravedad": "medio",
+   "campo": "ingredientes",
+   "cargado": "Tres ingredientes, sin bitters ni nota",
+   "pagina": "4 gotas de bitters de margarita (Difford's), sin marca de opcional",
+   "evidencia": "La lista tiene cuatro líneas; la cuarta son los bitters y no dice opcional.",
+   "propuesta": "Agregar una nota: la fuente suma 4 gotas de un bitters de margarita. Sin ellas el trago funciona y es la fórmula habitual de Tommy's."
+  },
+  {
+   "lote": 7,
+   "id": "mezcaletti",
+   "gravedad": "medio",
+   "campo": "ingredientes (averna)",
+   "cargado": "30 ml de amaro siciliano (Averna), con nota que declara el cambio",
+   "pagina": "30 ml de amaro, con Meletti como ejemplo",
+   "evidencia": "La línea pide un amaro genérico y nombra Meletti a modo de ejemplo.",
+   "propuesta": "Cargar un amaro tipo Meletti (azafrán, anís, caramelo) o presentarlo como la primera opción y el siciliano como reemplazo. La página admite otro amaro, por eso no es grave, pero el siciliano da un trago más oscuro y el nombre parece aludir a Meletti (inferencia del auditor, la página no lo dice)."
+  },
+  {
+   "lote": 7,
+   "id": "mezcaletti",
+   "gravedad": "medio",
+   "campo": "variante_de",
+   "cargado": "null",
+   "pagina": "Variación más seca, con base de mezcal, del M & M",
+   "evidencia": "La reseña lo declara variación del M & M y enlaza esa receta.",
+   "propuesta": "variante_de: m-and-m (está en este mismo lote)."
+  },
+  {
+   "lote": 7,
+   "id": "madame-mayahuel",
+   "gravedad": "medio",
+   "campo": "origen",
+   "cargado": "classic",
+   "pagina": "Sin autor, bar ni año; la página no lo llama clásico",
+   "evidencia": "No hay sección de historia; la reseña no menciona origen ni antigüedad.",
+   "propuesta": "No marcarlo como clásico. Usar author o riff, y decir en historia que la fuente no nombra al creador."
+  },
+  {
+   "lote": 7,
+   "id": "golden-cadillac",
+   "gravedad": "medio",
+   "campo": "nota / historia",
+   "cargado": "origen classic, historia de 1952 y ninguna nota sobre la fórmula",
+   "pagina": "La página aclara que la fórmula clásica no lleva jugo de naranja; las recetas antiguas que cita (Jones 1977, Poister 1989) tampoco llevan bitters",
+   "evidencia": "La reseña lo dice al explicar el color dorado; las versiones históricas son solo Galliano, crema de cacao y crema.",
+   "propuesta": "Agregar nota: esta es la versión de la fuente, con 45 ml de naranja y bitters; la clásica lleva solo los dos licores y la crema. Tal como está, la ficha asocia la fórmula con naranja al relato de 1952."
+  },
+  {
+   "lote": 7,
+   "id": "ultima-palabra",
+   "gravedad": "menor",
+   "campo": "ingredientes / nota",
+   "cargado": "Sin agua y sin nota",
+   "pagina": "10 ml de agua fría, que se omiten si el hielo está húmedo",
+   "evidencia": "1/3 fl oz de agua, con la condición de omitirla con hielo húmedo.",
+   "propuesta": "La omisión es válida con hielo de casa. Convendría una nota: con hielo muy frío y seco, sumar 10 ml de agua."
+  },
+  {
+   "lote": 7,
+   "id": "ultima-palabra",
+   "gravedad": "menor",
+   "campo": "nombre / historia",
+   "cargado": "Ultima Palabra; «la Last Word»",
+   "pagina": "La página escribe el título sin tilde; dice que es la traducción al español de Last Word",
+   "evidencia": "Título sin acento en la página.",
+   "propuesta": "Escribir «Última Palabra», por ser español. Unificar el género de los tragos: aquí «la Last Word», en otras fichas «del Martinez», «del Blood & Sand»."
+  },
+  {
+   "lote": 7,
+   "id": "ultima-palabra",
+   "gravedad": "menor",
+   "campo": "ingredientes (nombres de jugos)",
+   "cargado": "«Piña» 22,5 ml, «Lima» 22,5 ml",
+   "pagina": "Jugo de piña y jugo de lima",
+   "evidencia": "La página dice jugo en cada línea.",
+   "propuesta": "En el lote conviven «Pomelo (jugo)» y «Piña», «Naranja», «Lima», «Limón» con ml. Mostrar «jugo» en todos cuando la cantidad es en ml, sobre todo en piña y naranja."
+  },
+  {
+   "lote": 7,
+   "id": "golden-dream",
+   "gravedad": "menor",
+   "campo": "ingredientes (nota de triple sec)",
+   "cargado": "La fuente pide uno de 40 % de alcohol",
+   "pagina": "Solo nombra Cointreau; no da la graduación del licor",
+   "evidencia": "El único grado que muestra la página es el del trago completo.",
+   "propuesta": "Cambiar la nota por «La fuente usa Cointreau (40 %)». El dato es correcto, la atribución no."
+  },
+  {
+   "lote": 7,
+   "id": "mezcal-stone-sour",
+   "gravedad": "menor",
+   "campo": "ingredientes (nota de clara)",
+   "cargado": "La fuente admite un sustituto vegano o un espumante para cócteles",
+   "pagina": "Como alternativa solo aparecen 3 dashes de espumante Fee Foam",
+   "evidencia": "No se menciona sustituto vegano en la extracción de la página.",
+   "propuesta": "«En su lugar, la fuente admite 3 dashes de un espumante para cócteles.» Así queda también la cantidad."
+  },
+  {
+   "lote": 7,
+   "id": "when-the-smoke-cleared",
+   "gravedad": "menor",
+   "campo": "nota",
+   "cargado": "El original del bar lleva el doble de jarabe de jengibre",
+   "pagina": "El doble, pero de un jarabe casero de concentración 1:1",
+   "evidencia": "La página une ambas cosas en la misma frase.",
+   "propuesta": "Agregar que el del bar es casero y 1:1. Sin eso, alguien puede duplicar un jarabe comercial más concentrado y pasarse de dulce."
+  },
+  {
+   "lote": 7,
+   "id": "1910",
+   "gravedad": "menor",
+   "campo": "historia",
+   "cargado": "Parte del Martinez y lleva por nombre el año…",
+   "pagina": "Variación del Martinez, con el nombre del año en que empezó la Revolución mexicana",
+   "evidencia": "La página lo llama variación del Martinez.",
+   "propuesta": "«Variación del Martinez; su nombre es el año en que empezó la Revolución mexicana.» «Parte del» se lee primero como «una parte de»."
+  },
+  {
+   "lote": 7,
+   "id": "smokin-paloma",
+   "gravedad": "menor",
+   "campo": "garnish_items",
+   "cargado": "Solo salt / rim",
+   "pagina": "Borde de canela en polvo y sal con chile",
+   "evidencia": "El borde mezcla canela y sal con chile.",
+   "propuesta": "Agregar {item: cinnamon, form: rim}; el vocabulario ya tiene cinnamon. El texto del garnish está bien."
+  },
+  {
+   "lote": 7,
+   "id": "high-noon-mezcal",
+   "gravedad": "menor",
+   "campo": "nombre",
+   "cargado": "High Noon",
+   "pagina": "High Noon (Mezcal-based)",
+   "evidencia": "El título lleva la aclaración de mezcal entre paréntesis.",
+   "propuesta": "«High Noon (con mezcal)», para no confundirlo con el original de tequila que la propia historia menciona."
+  },
+  {
+   "lote": 8,
+   "id": "industry-sour",
+   "gravedad": "medio",
+   "campo": "ingredientes",
+   "cargado": "Sin sal y sin nota que lo avise",
+   "pagina": "3 gotas de solución salina (20 g de sal en 80 g de agua) o una pizca de sal",
+   "evidencia": "Saline solution (20g sea salt to 80g water) or pinch of salt",
+   "propuesta": "Agregar sal como ingrediente (1 pinch, o 3 drop de solución salina), o al menos una nota. No es grave: el trago es el mismo, pero en un sour amargo la sal suaviza el fernet."
+  },
+  {
+   "lote": 8,
+   "id": "infante",
+   "gravedad": "medio",
+   "campo": "ingredientes",
+   "cargado": "Sin sal y sin nota que lo avise",
+   "pagina": "3 gotas de solución salina (20 g de sal en 80 g de agua) o una pizca de sal",
+   "evidencia": "3 drop Saline solution (20g sea salt to 80g water) or pinch of salt",
+   "propuesta": "Agregar sal como ingrediente (1 pinch, o 3 drop de solución salina), o al menos una nota. No es grave: el trago es el mismo."
+  },
+  {
+   "lote": 8,
+   "id": "monte-sour",
+   "gravedad": "medio",
+   "campo": "variante_de",
+   "cargado": "whiskey-sour, con origen riff",
+   "pagina": "No la presenta como variante de otro trago",
+   "evidencia": "Releída con esa pregunta: no menciona whiskey sour, amaretto sour ni otro trago de partida",
+   "propuesta": "Dejar variante_de en null (así está cynar-sour, que es el mismo caso) y revisar origen: la página no nombra creador ni receta de partida."
+  },
+  {
+   "lote": 8,
+   "id": "industry-sour",
+   "gravedad": "menor",
+   "campo": "ingredientes.egg-white.note",
+   "cargado": "La fuente admite un sustituto vegano o un espumante de barra",
+   "pagina": "El único reemplazo que se lee es Fee Foam, 3 dashes",
+   "evidencia": "or 3 dash Fee Brothers Fee Foam cocktail foamer",
+   "propuesta": "\"Se puede reemplazar por 3 dashes de espumador para cócteles\". \"Espumante\" se confunde con el vino espumante, y la opción vegana no aparece con ese nombre en lo que se pudo leer."
+  },
+  {
+   "lote": 8,
+   "id": "monte-sour",
+   "gravedad": "menor",
+   "campo": "ingredientes.egg-white.note",
+   "cargado": "La fuente admite un sustituto vegano o un espumante de barra",
+   "pagina": "El único reemplazo que se lee es Fee Foam, 3 dashes",
+   "evidencia": "or 3 dash Fee Brothers Fee Foam cocktail foamer",
+   "propuesta": "\"Se puede reemplazar por 3 dashes de espumador para cócteles\". Mismo motivo que en industry-sour."
+  },
+  {
+   "lote": 8,
+   "id": "charlie-chaplin",
+   "gravedad": "menor",
+   "campo": "ingredientes",
+   "cargado": "Sin el agua y sin nota",
+   "pagina": "7,5 ml de agua fría, que se omite si el hielo está húmedo",
+   "evidencia": "Chilled water/mineral water ... (omit if using wet ice)",
+   "propuesta": "Agregar nota: \"Con hielo muy seco, sumar 7,5 ml de agua fría\"."
+  },
+  {
+   "lote": 8,
+   "id": "jagerita",
+   "gravedad": "menor",
+   "campo": "ingredientes.cointreau.note",
+   "cargado": "La fuente pide uno de 40 % de alcohol",
+   "pagina": "Pide la marca Cointreau, sin indicar graduación",
+   "evidencia": "Cointreau L'Unique triple sec liqueur",
+   "propuesta": "\"Conviene uno de 40 % de alcohol\". El dato sirve, pero no lo dice la fuente."
+  },
+  {
+   "lote": 8,
+   "id": "valencia-cocktail-no-1",
+   "gravedad": "menor",
+   "campo": "historia.text",
+   "cargado": "cuatro dashes de amargo",
+   "pagina": "Cuatro dashes de bitters de naranja",
+   "evidencia": "4 dashes of orange bitters, 1/3 orange juice (según el extracto)",
+   "propuesta": "\"cuatro dashes de bitters de naranja\", y \"licor de damasco\" y \"jugo de naranja\" en vez de \"damasco\" y \"naranja\"."
+  },
+  {
+   "lote": 8,
+   "id": "italian-espresso-martini",
+   "gravedad": "menor",
+   "campo": "historia",
+   "cargado": "Autor y lugar, sin año",
+   "pagina": "Hacia 2022, en el Hotel Phillips",
+   "evidencia": "Adapted from a recipe created circa 2022 by Nicholas Boden",
+   "propuesta": "Agregar \"hacia 2022\" y year 2022."
+  },
+  {
+   "lote": 8,
+   "id": "the-waterfront",
+   "gravedad": "menor",
+   "campo": "historia.text",
+   "cargado": "Damon Boelte, Brooklyn.",
+   "pagina": "Estuvo en la carta de apertura de Prime Meats, en Brooklyn, ya cerrado",
+   "evidencia": "Boelte's original menu was at Prime Meats in Carroll Gardens (paráfrasis del extracto)",
+   "propuesta": "\"Damon Boelte, para la carta inaugural de Prime Meats, en Brooklyn\"."
+  },
+  {
+   "lote": 8,
+   "id": "flying-frenchman-absinthe-espresso-martini",
+   "gravedad": "menor",
+   "campo": "base",
+   "cargado": "liqueur",
+   "pagina": "La absenta va en partes iguales con el licor de café y el espresso, y aporta la mayor parte del alcohol",
+   "evidencia": "La Fée Parisienne absinthe (1 fl oz)",
+   "propuesta": "La absenta es un destilado, no un licor, y el vocabulario no tiene una base para ella. Decidir si se agrega \"absinthe\" a baseSpirits o se deja así a sabiendas."
+  },
+  {
+   "lote": 9,
+   "id": "brave-bull",
+   "gravedad": "medio",
+   "campo": "ingredientes",
+   "cargado": "Solo tequila y licor de café; nada avisa que se omitieron dos líneas",
+   "pagina": "Lleva además 6 gotas de un bitter para daiquiri y 2 gotas de solución salina (o una pizca de sal); ninguna figura como opcional",
+   "evidencia": "6 drop | Difford's Daiquiri Bitters",
+   "propuesta": "Agregar los bitters (6 gotas; amargo aromático o de naranja como sustituto, declarado en la nota) y 1 pizca pequeña de sal, o avisar en la nota que se omitieron. No se marca grave: tequila con licor de café sigue siendo un Brave Bull."
+  },
+  {
+   "lote": 9,
+   "id": "ranch-water",
+   "gravedad": "medio",
+   "campo": "ingredientes",
+   "cargado": "Sin sal ni solución salina, y sin nota",
+   "pagina": "4 gotas de solución salina o una pizca de sal, entre los cinco ingredientes que se mezclan primero",
+   "evidencia": "4 drop | Saline solution (20g sea salt to 80g water)",
+   "propuesta": "Agregar Sal, 1 pizca (el catálogo ya tiene ese ingrediente), o al menos mencionarla en la nota. Aquí pesa más que en otras: el trago se asocia a un agua mineral salina."
+  },
+  {
+   "lote": 9,
+   "id": "toreador",
+   "gravedad": "medio",
+   "campo": "ingredientes",
+   "cargado": "Sin sal ni solución salina, y sin nota",
+   "pagina": "2 gotas de solución salina o una pizca de sal; no figura como opcional",
+   "evidencia": "2 drop, Saline solution, or pinch of salt",
+   "propuesta": "Agregar 1 pizca pequeña de Sal o mencionarla en la nota."
+  },
+  {
+   "lote": 9,
+   "id": "champs-elysees",
+   "gravedad": "menor",
+   "campo": "ingredientes",
+   "cargado": "Sin agua ni solución salina, y sin nota",
+   "pagina": "7,5 ml de agua fría (se omite si el hielo está húmedo) y 2 gotas de solución salina o una pizca de sal",
+   "evidencia": "Chilled water/mineral water (omit if using wet ice)",
+   "propuesta": "Mencionar en la nota la pizca de sal y que el agua solo hace falta con hielo muy seco. El trago funciona sin ambas."
+  },
+  {
+   "lote": 9,
+   "id": "the-bird-is-the-word-no-1",
+   "gravedad": "menor",
+   "campo": "historia.text",
+   "cargado": "\"mayo de 2010; parte del Last Word\"",
+   "pagina": "Adaptación influida sobre todo por el Last Word, con algo del Yellow Parrot",
+   "evidencia": "",
+   "propuesta": "\"parte del\" se lee como \"es una parte de\". Cambiar a \"inspirado en el Last Word\"."
+  },
+  {
+   "lote": 9,
+   "id": "picante-de-la-casa",
+   "gravedad": "menor",
+   "campo": "ingredientes[red-chili].note",
+   "cargado": "\"De jalapeño o fresno, sin semillas\"",
+   "pagina": "Una rodaja de ají rojo, jalapeño o fresno, sin semillas",
+   "evidencia": "",
+   "propuesta": "Quitar el \"De\": \"Jalapeño o fresno, sin semillas\"."
+  },
+  {
+   "lote": 9,
+   "id": "picante-de-la-casa",
+   "gravedad": "menor",
+   "campo": "ingredientes[red-chili].publicado",
+   "cargado": "amount 1, unit \"unit\"",
+   "pagina": "La página pide 1 rodaja, no 1 ají entero. La cantidad cargada (1 slice) sí es correcta",
+   "evidencia": "1 slice Red chili pepper",
+   "propuesta": "Publicar la unidad como slice; hoy publishedUnits no la incluye, habría que agregarla."
+  },
+  {
+   "lote": 9,
+   "id": "vampiro",
+   "gravedad": "menor",
+   "campo": "ingredientes[black-pepper]",
+   "cargado": "1 unidad, nota \"Una molienda\"",
+   "pagina": "Una vuelta de molinillo de pimienta negra",
+   "evidencia": "",
+   "propuesta": "\"1 unidad\" de pimienta puede leerse como un grano. Cargar como 1 pizca o cambiar la nota a \"Una vuelta de molinillo\"."
+  },
+  {
+   "lote": 9,
+   "id": "chimayo",
+   "gravedad": "menor",
+   "campo": "nombre",
+   "cargado": "\"Chimayo\" en el nombre y \"Chimayó\" en la historia",
+   "pagina": "Escribe Chimayo, sin tilde, en ambos casos",
+   "evidencia": "",
+   "propuesta": "Unificar la grafía dentro de la ficha."
+  },
+  {
+   "lote": 10,
+   "id": "pan-american-clipper",
+   "gravedad": "medio",
+   "campo": "ingredientes",
+   "cargado": "No hay línea de agua ni nota que explique por qué se omitió.",
+   "pagina": "Pide 1/3 oz (10 ml) de agua fría, que se omite si el hielo es húmedo.",
+   "evidencia": "Chilled water/mineral water (omit if using wet ice)",
+   "propuesta": "Agregar a la nota: con hielo muy frío y seco, sumar 10 ml de agua fría antes de agitar. No cambia el trago, solo la dilución."
+  },
+  {
+   "lote": 10,
+   "id": "japanese-cocktail",
+   "gravedad": "medio",
+   "campo": "ingredientes",
+   "cargado": "No hay línea de agua ni nota que explique por qué se omitió.",
+   "pagina": "Pide 1/3 oz (10 ml) de agua fría, que se omite si el hielo es húmedo.",
+   "evidencia": "Chilled water/mineral water (omit if using wet ice)",
+   "propuesta": "Agregar a la nota: con hielo muy frío y seco, sumar 10 ml de agua fría antes de revolver. Aquí pesa algo más, porque el trago es casi solo coñac."
+  },
+  {
+   "lote": 10,
+   "id": "pan-american-clipper",
+   "gravedad": "menor",
+   "campo": "ingredientes.apple-brandy.note",
+   "cargado": "Presenta calvados, brandy de manzana y applejack como intercambiables a 60 ml.",
+   "pagina": "Recomienda bajar a 50 ml si se usa applejack de graduación alta (bonded).",
+   "evidencia": "knock back to 50ml",
+   "propuesta": "Agregar a la nota: con applejack de 50 % (bonded), bajar a 50 ml."
+  },
+  {
+   "lote": 10,
+   "id": "applejack-rabbit",
+   "gravedad": "menor",
+   "campo": "ingredientes.apple-brandy.note",
+   "cargado": "Presenta calvados, brandy de manzana y applejack como intercambiables a 60 ml.",
+   "pagina": "La reseña usa 45 ml cuando el destilado es applejack bonded de 50 %, y prefiere esa versión.",
+   "evidencia": "45ml (1½oz) straight bottled-in-bond 50% alc./vol. applejack",
+   "propuesta": "Agregar a la nota: con applejack de 50 % (bonded), usar 45 ml."
+  },
+  {
+   "lote": 10,
+   "id": "applejack-rabbit",
+   "gravedad": "menor",
+   "campo": "ingredientes.maple-syrup.note",
+   "cargado": "Ámbar",
+   "pagina": "Pide jarabe de arce sin indicar grado ni color.",
+   "evidencia": "Maple syrup",
+   "propuesta": "Quitar la nota o presentarla como sugerencia propia, no de la fuente."
+  },
+  {
+   "lote": 10,
+   "id": "pan-american-clipper",
+   "gravedad": "menor",
+   "campo": "variante_de",
+   "cargado": null,
+   "pagina": "Lo describe como un Jack Rose con un par de dashes de absenta.",
+   "evidencia": "Essentially, a Jack Rose with a couple of dashes of absinthe",
+   "propuesta": "Si Jack Rose está en el catálogo, enlazarlo en variante_de; si no, mencionarlo en la historia. No pude comprobar el catálogo."
+  },
+  {
+   "lote": 10,
+   "id": "brandy-daisy",
+   "gravedad": "menor",
+   "campo": "historia",
+   "cargado": "Solo cita a Harry Johnson, 1888, y pone ese año.",
+   "pagina": "Cita antes a Jerry Thomas (2.a edición, fechada 1887 en el texto y 1876 en la cita). La receta sí sigue la de Johnson.",
+   "evidencia": "I prefer Johnson's recipe",
+   "propuesta": "Mantener Johnson como origen de la receta y agregar que Jerry Thomas ya había publicado otra versión, con licor de naranja. Así 1888 no se lee como el año de nacimiento del trago."
+  },
+  {
+   "lote": 10,
+   "id": "florence",
+   "gravedad": "menor",
+   "campo": "origen / variante_de",
+   "cargado": "origen: classic; variante_de: null",
+   "pagina": "No da autor, año ni historia, y no lo llama clásico.",
+   "evidencia": "Floral and aromatic grappa shines in this citrusy fresh cocktail",
+   "propuesta": "Revisar 'classic', que la página no respalda. Por estructura (destilado, triple sec, limón) es un Sidecar de grappa: 'riff' con variante_de 'sidecar' sería coherente con Deauville. El parentesco lo señalan solo lectores de la página."
+  },
+  {
+   "lote": 10,
+   "id": "burnt-fuselage",
+   "gravedad": "menor",
+   "campo": "perfil",
+   "cargado": "spirit-forward, dry",
+   "pagina": "El perfil de sabor marca dulzor medio, y un tercio del trago es licor de naranja.",
+   "evidencia": "Sweet: Medium",
+   "propuesta": "Cambiar 'dry' por 'citrus' o 'sweet', o dejar solo 'spirit-forward'."
+  },
+  {
+   "lote": 10,
+   "id": "star",
+   "gravedad": "menor",
+   "campo": "ingredientes.simple-syrup.note",
+   "cargado": "El ingrediente se llama 'Jarabe de Goma' y la nota dice que la fuente pide jarabe de goma.",
+   "pagina": "Pide jarabe de goma (gomme) y no da proporción.",
+   "evidencia": "Gomme syrup",
+   "propuesta": "La nota no explica la diferencia. Sugerencia: 'La fuente pide gomme, un jarabe con goma arábiga; aquí se usa jarabe simple'."
+  }
+ ],
+ "conjunto": [
+  {
+   "gravedad": "grave",
+   "tema": "preparación: gas en la coctelera",
+   "ids": [
+    "addington",
+    "pompier",
+    "rome-with-a-view",
+    "shady-grove",
+    "feeling-bubbly",
+    "king-neptunes-tonic",
+    "batida-rosa",
+    "smokin-paloma",
+    "sloe-gin-fizz",
+    "el-diablo",
+    "jose-collins",
+    "harvard"
+   ],
+   "problema": "La línea con gas no lleva `top: true` y el método es shake o stir. buildSteps la mete en el paso principal: el paso a paso dice «Agrega a la coctelera: ginger beer… Agita con hielo» (o la revuelve en el vaso mezclador). Una coctelera cerrada con soda, ginger beer o espumante se abre a presión, y el trago pierde el gas. En batida-rosa, smokin-paloma, addington y harvard el aviso está solo o también en la nota de la línea, que el Modo Barra no muestra.",
+   "propuesta": "Poner `top: true` en la línea con gas de las 12 (soda en addington, pompier, rome-with-a-view, batida-rosa, jose-collins y harvard; soda de pomelo en shady-grove y smokin-paloma; tónica en feeling-bubbly y king-neptunes-tonic; espumante en sloe-gin-fizz; ginger beer en el-diablo) y agregar una prueba que lo impida, con gin-gin-mule como excepción declarada."
+  },
+  {
+   "gravedad": "grave",
+   "tema": "preparación: falta el dry shake",
+   "ids": [
+    "ruby",
+    "wild-amargo",
+    "coffee-cocktail",
+    "angostura-sour",
+    "picasso-sour",
+    "the-artists-muse",
+    "brazuca-remedy",
+    "mezcal-stone-sour",
+    "industry-sour",
+    "monte-sour",
+    "infante",
+    "grappa-sour",
+    "brandy-flip",
+    "brandy-sour",
+    "libra",
+    "the-grasshopper-lies-heavy",
+    "the-yuzu-fizz",
+    "sherry-flip",
+    "aperol-sour",
+    "cynar-sour"
+   ],
+   "problema": "La nota manda agitar sin hielo, pero `ice` no trae `dryShake` ni `dryShakeLast` (las antiguas pisco-sour, silver-fizz, amaretto-sour, pink-lady y ramos-fizz sí). El paso a paso y el dato «Hielo» dicen solo «Agita con hielo» y «Cuela»: quien los sigue se salta el paso que da la espuma, y la ficha se contradice con su nota.",
+   "propuesta": "`dryShake: true` y `dryShakeLast: true` en: ruby, wild-amargo, coffee-cocktail, angostura-sour, picasso-sour, the-artists-muse, brazuca-remedy, mezcal-stone-sour, industry-sour, monte-sour, infante, grappa-sour, brandy-flip, brandy-sour. `dryShake: true` solo en: libra, the-grasshopper-lies-heavy, the-yuzu-fizz, sherry-flip, aperol-sour, cynar-sour (en cynar-sour vale solo si se usa la clara, que es opcional)."
+  },
+  {
+   "gravedad": "grave",
+   "tema": "sustitutos: jarabe simple por el jarabe que da el sabor",
+   "ids": [
+    "dill-syrup",
+    "hibiscus-syrup",
+    "gooseberry-syrup",
+    "pineapple-syrup",
+    "lemon-syrup",
+    "ginger-syrup",
+    "libra",
+    "hibiscus-gin-sour-2-0",
+    "wild-amargo",
+    "single-village-fix",
+    "tinto-de-verano",
+    "when-the-smoke-cleared"
+   ],
+   "problema": "Estos jarabes se dan por reemplazables con jarabe simple, así que la app dice que la receta sale. Sin ellos, Libra pierde el eneldo, el Hibiscus Gin Sour (60 ml de jarabe) queda en un gin sour muy dulce, Single Village Fix pierde casi toda la piña, When The Smoke Cleared el jengibre, y Tinto de Verano queda en vino con azúcar y soda, sin nada de limón.",
+   "propuesta": "Vaciar `substitutes` en los seis. Si se quiere una salida para lemon-syrup, ginger-syrup y pineapple-syrup, que sea una `alternatives` con cantidades en la receta (en Tinto de Verano, jugo de limón más jarabe). En grapefruit-syrup (7,5 ml en Jessica Collins, que ya lleva jugo de pomelo) el reemplazo se puede dejar."
+  },
+  {
+   "gravedad": "grave",
+   "tema": "sustitutos: soda por gaseosa de lima limón",
+   "ids": [
+    "lemon-lime-soda",
+    "rebujito"
+   ],
+   "problema": "El Rebujito es solo jerez fino y gaseosa. Con soda queda jerez aguado, sin dulzor ni cítrico, y la app lo da por disponible.",
+   "propuesta": "Quitar `soda` de los sustitutos de lemon-lime-soda."
+  },
+  {
+   "gravedad": "grave",
+   "tema": "sustitutos: otra fruta en lugar de la que nombra el trago",
+   "ids": [
+    "banana-liqueur",
+    "sloe-gin",
+    "yuzu",
+    "iz-bananaz",
+    "sloe-gin-fizz",
+    "charlie-chaplin",
+    "the-yuzu-fizz"
+   ],
+   "problema": "Licor de piña por el de plátano deja un Iz Bananaz sin plátano; licor de mora por sloe gin cambia la base del Sloe Gin Fizz (45 ml) y del Charlie Chaplin; limón por yuzu convierte The Yuzu Fizz en un fizz de gin con albahaca. La app los da por disponibles con el mismo nombre.",
+   "propuesta": "Vaciar `substitutes` en los tres. Si se prefiere conservar limón por yuzu, declararlo solo donde el yuzu no sea el sabor central."
+  },
+  {
+   "gravedad": "grave",
+   "tema": "sustitutos antiguos que fallan en recetas nuevas: ingrediente base",
+   "ids": [
+    "amaretto",
+    "green-chartreuse",
+    "orange-brulee",
+    "toasted-almond",
+    "episcopal"
+   ],
+   "problema": "Dos sustitutos que ya existían ahora caen sobre la base del trago. `amaretto → orgeat`: Orange Brûlée saldría con 45 ml de jarabe de almendra y Toasted Almond con 25 ml. `green-chartreuse → yellow-chartreuse`: Episcopal es mitad verde y mitad amarillo, y la app lo da por posible con 60 ml del amarillo.",
+   "propuesta": "Quitar `orgeat` de los sustitutos de amaretto. Para Episcopal, que el motor no acepte un sustituto que ya es otra línea obligatoria de la misma receta, o marcar la línea como no reemplazable."
+  },
+  {
+   "gravedad": "medio",
+   "tema": "sustitutos: otros reemplazos nuevos que cambian el trago",
+   "ids": [
+    "mint-fernet",
+    "kirsch",
+    "oat-milk",
+    "german-amaro",
+    "cayenne-cilantro-honey-syrup",
+    "the-waterfront",
+    "rose-by-johnny-milta",
+    "the-grasshopper-lies-heavy",
+    "jagerita",
+    "expect-the-unexpected"
+   ],
+   "problema": "Crema de menta por fernet de menta suma azúcar y quita amargor (30 ml en The Waterfront). Grappa por kirsch deja el Rose sin cereza. Crema de leche por bebida de avena rompe una receta creada como vegana y mete un lácteo. Amaro siciliano por licor alemán cambia la base de la Jägerita. Jarabe de miel por el de cayena y cilantro quita lo «inesperado» de Expect the Unexpected.",
+   "propuesta": "Quitar los cinco sustitutos. Para la bebida de avena sirve otra bebida vegetal, no la crema."
+  },
+  {
+   "gravedad": "medio",
+   "tema": "sustitutos antiguos que pesan más con las nuevas",
+   "ids": [
+    "mezcal",
+    "cachaca",
+    "grappa",
+    "apple-brandy",
+    "mezcal-margarita",
+    "tommys-mezcal-margarita",
+    "closing-argument",
+    "grappa-sour",
+    "star",
+    "deauville",
+    "tantris-sidecar-no-1",
+    "corpse-reviver-no-1-savoy-recipe",
+    "fallen-leaves"
+   ],
+   "problema": "`mezcal → tequila` alcanza a 23 recetas nuevas y `cachaca → rum` a 21: con tequila, la Mezcal Margarita es una Margarita. `grappa → pisco` vuelve el Grappa Sour un sour de pisco. `apple-brandy → cognac` borra la manzana y, en Deauville, Tantris Sidecar, Corpse Reviver No.1 y Fallen Leaves, duplica el coñac que la receta ya lleva.",
+   "propuesta": "Decidir una regla: un sustituto no debería valer cuando reemplaza el destilado base. Mínimo: quitar `mezcal → tequila` y `grappa → pisco`, y aplicar el control de «el sustituto ya está en la receta»."
+  },
+  {
+   "gravedad": "medio",
+   "tema": "preparación: falta enfriar la copa",
+   "ids": [
+    "left-bank-martini",
+    "sunflower",
+    "devils-soul",
+    "ruby",
+    "maximilian-affair",
+    "gypsy-no-1",
+    "eastside-gimlet",
+    "yellow-jacket",
+    "long-hello",
+    "the-crossing-currents",
+    "poinciana",
+    "improved-bronx",
+    "macca-margarita",
+    "the-monarch",
+    "la-mandarina",
+    "mandarin-lemon-drop",
+    "libra",
+    "the-grasshopper-lies-heavy",
+    "hibiscus-gin-sour-2-0",
+    "expect-the-unexpected",
+    "wild-amargo",
+    "chrysanthemum",
+    "vermouth-cocktail",
+    "classic-vermouth-cocktail",
+    "diplomat",
+    "addington",
+    "duchess",
+    "rose-by-johnny-milta",
+    "reverse-manhattan",
+    "reverse-martini",
+    "queen-elizabeth-wine",
+    "fallen-leaves",
+    "fernando",
+    "feeling-bubbly",
+    "coronation",
+    "coffee-cocktail",
+    "port-wine-cocktail",
+    "port-no-2",
+    "sherry-flip",
+    "flor-de-jerez",
+    "sketches-of-spain",
+    "dubonnet-cocktail-no-1",
+    "shakerato",
+    "teresa",
+    "angostura-sour",
+    "aperol-sour",
+    "el-capitan",
+    "dulchin",
+    "double-grape",
+    "andean-dusk",
+    "pini",
+    "pisco-kid",
+    "picasso-sour",
+    "the-artists-muse",
+    "yes-dear",
+    "pisco-bees-knees",
+    "macunaima",
+    "edisons-medicine",
+    "orinoco",
+    "floripa",
+    "brazilian-cosmopolitan",
+    "brazuca-remedy",
+    "closing-argument",
+    "division-bell",
+    "dragon-punch",
+    "mezcal-stone-sour",
+    "port-of-spain",
+    "ultima-palabra",
+    "velasco-and-sand",
+    "when-the-smoke-cleared",
+    "another-sunken-boat",
+    "1910",
+    "single-village-fix",
+    "madame-mayahuel",
+    "high-noon-mezcal",
+    "golden-cadillac",
+    "golden-dream",
+    "eeyores-requiem",
+    "golden-slipper",
+    "charlie-chaplin",
+    "valencia-cocktail-no-1",
+    "jagerita",
+    "toasted-almond",
+    "cynar-sour",
+    "italian-espresso-martini",
+    "orange-brulee",
+    "flying-frenchman-absinthe-espresso-martini",
+    "industry-sour",
+    "sloe-gin-fizz",
+    "siesta",
+    "toreador",
+    "matador",
+    "silk-stocking",
+    "the-bird-is-the-word-no-1",
+    "east-village-athletic-club",
+    "chimayo",
+    "champs-elysees",
+    "harvard",
+    "saratoga-cocktail",
+    "widows-kiss",
+    "corpse-reviver-no-1-savoy-recipe",
+    "florence",
+    "farmers-armagnac",
+    "brandy-flip",
+    "burnt-fuselage",
+    "honeymoon",
+    "pan-american-clipper",
+    "applejack-rabbit",
+    "star",
+    "tantris-sidecar-no-1",
+    "deauville",
+    "montgomery-smith",
+    "old-friend",
+    "ernest-rita",
+    "japanese-cocktail"
+   ],
+   "problema": "Las 115 recetas nuevas que se sirven sin hielo no traen `ice.chilledGlass`; 86 de las 98 specs antiguas sin hielo sí. El paso a paso no pide enfriar la copa. En las dos fuentes que revisé (Macca Margarita e Hibiscus Gin Sour 2.0) la copa va fría.",
+   "propuesta": "Poner `chilledGlass: true` en las que se sirven en copa, previo cotejo con la fuente de cada una."
+  },
+  {
+   "gravedad": "medio",
+   "tema": "repetidas: Reverse Martini y Astoria",
+   "ids": [
+    "reverse-martini",
+    "astoria"
+   ],
+   "problema": "Misma proporción (dos partes de vermut seco por una de gin), método y copa. Solo cambian el gin (London Dry por Old Tom) y dos dashes de Orange Bitters.",
+   "propuesta": "Dejar una sola con la otra como segunda spec, o mantener ambas y poner `parentId: astoria` en reverse-martini."
+  },
+  {
+   "gravedad": "medio",
+   "tema": "repetidas: Improved Bronx y Bronx",
+   "ids": [
+    "improved-bronx",
+    "bronx"
+   ],
+   "problema": "Las cinco cantidades son iguales; cambia solo el jugo, de naranja a mandarina.",
+   "propuesta": "Pasarla a spec alternativa del Bronx, o quitarla."
+  },
+  {
+   "gravedad": "medio",
+   "tema": "repetidas: los dos Fruit Cup",
+   "ids": [
+    "pisco-fruit-cup-diffords-cup-no9",
+    "cachaca-fruit-cup"
+   ],
+   "problema": "Son la misma receta (triple sec, vermut rosso, amargo, ginger ale, cola, mismo garnish) con 25 ml de pisco o de cachaça en unos 177 ml de mezcla, donde el destilado casi no se nota.",
+   "propuesta": "Conservar la de pisco y registrar la cachaça como `alternatives`, o enlazarlas con `parentId`."
+  },
+  {
+   "gravedad": "medio",
+   "tema": "colecciones: familia Martini fuera de Martini Specs",
+   "ids": [
+    "yellow-jacket",
+    "chrysanthemum",
+    "vermouth-cocktail",
+    "diplomat",
+    "duchess",
+    "rose-by-johnny-milta",
+    "coronation",
+    "dubonnet-cocktail-no-1",
+    "matador",
+    "burnt-fuselage"
+   ],
+   "problema": "En las antiguas, 19 de las 20 de familia Martini están en `martini-specs` (incluidas Adonis y Bamboo, sin gin). En las nuevas, solo 2 de 13. Quien filtra por la colección no ve estas diez. Improved Bronx queda fuera igual que el Bronx, y eso es coherente.",
+   "propuesta": "Agregar `martini-specs` a las diez, o definir la colección por gin o vodka con vermut y revisar Adonis, Bamboo y French Martini."
+  },
+  {
+   "gravedad": "medio",
+   "tema": "colecciones: faltan sours, highballs, verano o negroni-variations",
+   "ids": [
+    "maximilian-affair",
+    "old-friend",
+    "vampiro",
+    "artichoke-hold",
+    "shakerato"
+   ],
+   "problema": "Rompen reglas que las antiguas cumplen: maximilian-affair y old-friend son familia Sour con perfil `sour` y no están en `sours`; vampiro es Highball sin `highballs` (Bloody Mary y Bloody Maria sí están); artichoke-hold es la única de las 21 Tiki sin `verano`; shakerato es la única de las 25 Negroni sin `negroni-variations`.",
+   "propuesta": "Agregar la colección que falta a cada una."
+  },
+  {
+   "gravedad": "medio",
+   "tema": "vasos: un mismo vaso con varios nombres",
+   "ids": [
+    "old-fashioned",
+    "highball",
+    "collins",
+    "coupe",
+    "flauta",
+    "nick-and-nora",
+    "mule",
+    "goblet",
+    "tiki"
+   ],
+   "problema": "`glass` se muestra tal cual y se escribe de dos formas según la tanda: «Old Fashioned» (44 antiguas) y «Vaso Old Fashioned» (44 nuevas); «Highball» y «Vaso Highball»; «Collins» y «Vaso Collins»; «Coupe», «Copa coupe» y «Copa coupé»; «Flauta» y «Copa flauta»; «Nick & Nora» y «Copa Nick & Nora»; «Taza Mule», «Taza de cobre» y «Taza mule grande»; «Vaso alto» para highball; «Copa (goblet)», «Copa grande» y «Copa con pie (copo)». Las nuevas siguen vasos.json; el desajuste viene sobre todo de las antiguas.",
+   "propuesta": "Mostrar el nombre de vasos.json según `glassId` y dejar las alternativas («o copa cóctel», «copa sour o Martini», «vasija de barro o…») en la nota."
+  },
+  {
+   "gravedad": "medio",
+   "tema": "textos: el mismo garnish dicho de varias maneras",
+   "ids": [
+    "new-york-sour",
+    "final-ward",
+    "cosmopolitan",
+    "airmail",
+    "seelbach",
+    "hurricane",
+    "jungle-bird",
+    "painkiller",
+    "scotch-highball",
+    "kentucky-mule",
+    "manhattan",
+    "de-la-louisiane",
+    "cantaritos",
+    "iz-bananaz",
+    "batida-de-coco",
+    "sherry-cobbler",
+    "fernandito"
+   ],
+   "problema": "Conviven: «Twist de limón» y «Piel de limón»; «Cuña de piña» y «Gajo de piña»; «Rueda» y «Rodaja»; «Cereza de cóctel», «Cereza marrasquino», «Cereza» y «cerezas al brandy»; «pajita» (antiguas) y «pajilla» (nuevas); «Sin decoración» y «Sin garnish»; «Nuez moscada rallada» y «recién rallada»; «Piel de limón exprimida» y «exprimida sobre el trago».",
+   "propuesta": "Fijar una lista corta (piel, gajo, rodaja, cereza marrasquino, pajilla, sin garnish, nuez moscada recién rallada) y pasarla por las 396."
+  },
+  {
+   "gravedad": "medio",
+   "tema": "preparación: Juicebox Cobbler se arma donde no corresponde",
+   "ids": [
+    "juicebox-cobbler"
+   ],
+   "problema": "La nota dice machacar en la coctelera y volcar sin colar al vaso con hielo picado. Con método `build`, el paso a paso manda machacar dentro del vaso Collins de servicio; el `strain: false` que trae no tiene efecto en `build`.",
+   "propuesta": "Dejar que los pasos sigan la nota: hace falta un caso «machacar aparte y volcar», o reescribir la nota si se acepta machacar en el vaso."
+  },
+  {
+   "gravedad": "menor",
+   "tema": "garnish: datos incompletos",
+   "ids": [
+    "eastside-gimlet",
+    "macca-margarita",
+    "la-mandarina",
+    "brazuca-remedy",
+    "vive-laperitif"
+   ],
+   "problema": "`garnishItems` no incluye algo que el texto pide: pepino (eastside-gimlet), mandarina (macca-margarita y la-mandarina), albahaca (brazuca-remedy) y pepino (vive-laperitif). La lista de compras de la noche se arma con ese campo.",
+   "propuesta": "Agregar `cucumber`, `mandarin` o `basil`, que ya están en el vocabulario. La frutilla de vive-laperitif no está: usar `fruit`."
+  },
+  {
+   "gravedad": "menor",
+   "tema": "parentId que faltan",
+   "ids": [
+    "picasso-sour",
+    "picante-de-la-casa",
+    "saratoga-cocktail",
+    "cynar-sour",
+    "grappa-sour",
+    "brandy-sour",
+    "harvard",
+    "star",
+    "el-capitan"
+   ],
+   "problema": "Picasso Sour es un Pisco Sour con triple sec y absenta, y Picante de la Casa una Tommy's con ají y cilantro (menos agave): no están enlazadas. Saratoga es un Manhattan partido con coñac; Vieux Carré, casi igual, sí cuelga de manhattan. Aperol Sour y Monte Sour cuelgan de whiskey-sour; Cynar, Grappa y Brandy Sour no.",
+   "propuesta": "picasso-sour → pisco-sour; picante-de-la-casa → tommys-margarita; saratoga, harvard, star y el-capitan → manhattan. Para los sours de una sola base, enlazarlos todos o ninguno."
+  },
+  {
+   "gravedad": "menor",
+   "tema": "parentId discutibles",
+   "ids": [
+    "champs-elysees",
+    "yellow-negroni"
+   ],
+   "problema": "Champs-Élysées no lleva triple sec: es un sour de coñac con licor de hierbas verde, no un Sidecar. Yellow Negroni (genciana y vermut blanco, sin bitter rojo) está más cerca del White Negroni que del Negroni.",
+   "propuesta": "Quitar el parentId de champs-elysees (o apuntarlo a brandy-sour) y cambiar yellow-negroni a white-negroni."
+  },
+  {
+   "gravedad": "menor",
+   "tema": "origen «riff» sin receta madre",
+   "ids": [
+    "hibiscus-gin-sour-2-0",
+    "mezcal-stone-sour",
+    "velasco-and-sand",
+    "high-noon-mezcal"
+   ],
+   "problema": "Se declaran variaciones, pero no tienen `parentId`. En dos, la original (Blood & Sand, High Noon con tequila) no está en el catálogo.",
+   "propuesta": "Cambiar `source` a `author` o `classic`, o aceptar la excepción y anotarla."
+  },
+  {
+   "gravedad": "menor",
+   "tema": "origen «classic» sin respaldo",
+   "ids": [
+    "madame-mayahuel",
+    "fernando",
+    "pini"
+   ],
+   "problema": "Fernando y Pini son de la década de 2000 según su propio texto, y Madame Mayahuel no trae origen y combina mezcal, amaro de alcachofa, jerez y violeta, una mezcla propia de la coctelería moderna.",
+   "propuesta": "Pasarlas a `author`, con «autor no identificado»."
+  },
+  {
+   "gravedad": "menor",
+   "tema": "familia incoherente",
+   "ids": [
+    "brave-bull",
+    "addington",
+    "feeling-bubbly",
+    "king-neptunes-tonic",
+    "poinciana"
+   ],
+   "problema": "Brave Bull es Digestivo y su madre, Black Russian, es Old Fashioned. Addington y Feeling Bubbly son Highball, pero van en coupé y sin hielo. King Neptune's Tonic (jerez, ron, licor de café y tónica) y Poinciana (agitada, con frambuesas y en coupé) no son Old Fashioned.",
+   "propuesta": "brave-bull → Old Fashioned; addington → Martini; king-neptunes-tonic → Highball. Feeling Bubbly y Poinciana no calzan bien con ninguna familia del vocabulario: decidir a criterio."
+  },
+  {
+   "gravedad": "menor",
+   "tema": "baseSpirit de Limoncello Spritz",
+   "ids": [
+    "limoncello-spritz",
+    "spritz",
+    "hugo-spritz"
+   ],
+   "problema": "Limoncello Spritz figura como `wine`; su madre, Spritz, como `bitter`, y Hugo como `liqueur`. En los tres manda el licor, no el espumante.",
+   "propuesta": "limoncello-spritz → `liqueur`. En su línea, el limoncello pasaría a `base`, como el licor de saúco en el Hugo."
+  },
+  {
+   "gravedad": "menor",
+   "tema": "perfil: falta efervescente",
+   "ids": [
+    "glasgow-mule",
+    "pompier",
+    "vermouth-and-soda",
+    "shady-grove"
+   ],
+   "problema": "Llevan entre 60 y 120 ml de una bebida con gas y no tienen `sparkling`; casi todas las antiguas con esa cantidad sí.",
+   "propuesta": "Agregar `sparkling`."
+  },
+  {
+   "gravedad": "menor",
+   "tema": "low-abv sin criterio único",
+   "ids": [
+    "rose-by-johnny-milta",
+    "queen-elizabeth-wine",
+    "port-no-2",
+    "chrysanthemum",
+    "shakerato",
+    "shady-grove",
+    "teresa"
+   ],
+   "problema": "Rose, Queen Elizabeth y Port No.2 están en la colección Low ABV con cerca de 17 % estimado y sin la etiqueta; Chrysanthemum (17 %) y Shakerato (19 %) sí la llevan; Shady Grove (cerca de 8 %) y Teresa están en la colección y no tienen la etiqueta. Entre las antiguas ya pasaba (Black Russian, 29 %).",
+   "propuesta": "Fijar un tope con el estimador de la app y aplicarlo a la colección y a la etiqueta a la vez."
+  },
+  {
+   "gravedad": "menor",
+   "tema": "role distinto para el mismo uso",
+   "ids": [
+    "pineapple",
+    "orange",
+    "maraschino",
+    "lime-cordial",
+    "absinthe",
+    "dulchin",
+    "in-seine",
+    "another-sunken-boat"
+   ],
+   "problema": "Piña: `modifier` en las antiguas, `mixer` en las nuevas. Naranja: `acid` en las antiguas, `mixer` en casi todas las nuevas. Marrasquino: sobre todo `sweetener` antes, siempre `modifier` ahora. Cordial de lima: `sweetener` antes, `acid` en Dulchin. Absenta en dashes: `bitters` en In-Seine y Another Sunken Boat, `modifier` en el resto. Afecta al comparador, no a los ajustes.",
+   "propuesta": "Escribir una regla por ingrediente y aplicarla a las dos tandas."
+  },
+  {
+   "gravedad": "menor",
+   "tema": "dificultad de Brazuca Remedy",
+   "ids": [
+    "brazuca-remedy"
+   ],
+   "problema": "Está en 3 con la misma técnica (dry shake al final) que Picasso Sour, Ruby o Brandy Sour, que están en 2, y sin preparaciones caseras.",
+   "propuesta": "Bajarla a 2."
+  },
+  {
+   "gravedad": "menor",
+   "tema": "ingredientes nuevos: datos",
+   "ids": [
+    "condensed-milk",
+    "armagnac",
+    "lemon-lime-soda"
+   ],
+   "problema": "La leche condensada es un endulzante sin `balanceClass`, así que el ajuste dulce/seco mueve en la Batida de Coco solo la crema de coco. El armañac se puede cambiar por coñac, pero no al revés: con armañac en la barra, ninguna receta de coñac aparece. El alias «gaseosa» significa cualquier refresco en buena parte de América Latina.",
+   "propuesta": "`balanceClass: syrup` en condensed-milk; agregar `armagnac` a los sustitutos de cognac; quitar el alias «gaseosa»."
+  },
+  {
+   "gravedad": "menor",
+   "tema": "textos: detalles",
+   "ids": [
+    "ultima-palabra",
+    "sherry-cobbler"
+   ],
+   "problema": "«Ultima Palabra» va sin tilde. En la nota de Sherry Cobbler (antigua) hay un espacio de más: «7, 5 ml».",
+   "propuesta": "«Última Palabra» si se castellaniza el nombre, y «7,5 ml». Aparte, 19 notas de ingrediente nuevas terminan en punto y 239 no: unificar."
+  }
+ ]
+}
