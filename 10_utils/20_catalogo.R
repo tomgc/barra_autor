@@ -114,7 +114,7 @@ validar_receta <- function(r, cat) {
 
 validar_ingrediente <- function(i, cat) {
   ids <- ids_de(cat$ingredientes)
-  marcas <- Filter(\(b) grepl(tolower(b), tolower(i$name %||% ""), fixed = TRUE), unlist(i$brands))
+  marcas <- Filter(\(b) nzchar(b) && grepl(tolower(b), tolower(i$name %||% ""), fixed = TRUE), unlist(i$brands))
   c(
     if (!grepl(patron_id, i$id %||% "")) "id con formato inválido",
     if (!nzchar(i$name %||% "")) "sin nombre",

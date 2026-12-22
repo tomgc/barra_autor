@@ -11,12 +11,11 @@ library(here)
 library(jsonlite)
 
 trabajo <- tempfile("revision_")
-dir.create(file.path(trabajo, "lectura_a"), recursive = TRUE)
-for (d in c("lectura_b", "lectura_f")) dir.create(file.path(trabajo, d))
+dir.create(trabajo)
 guardar <- function(x, ...) write_json(x, file.path(trabajo, ...), auto_unbox = TRUE, digits = NA, null = "null")
 
-correr <- function(modo) {
-  salida <- suppressWarnings(system2("Rscript", shQuote(c(here("R", "31_revisar_candidatas.R"), paste0("--modo=", modo), paste0("--dir=", trabajo))), stdout = TRUE, stderr = FALSE))
+correr <- function(modo, ...) {
+  salida <- suppressWarnings(system2("Rscript", shQuote(c(here("R", "31_revisar_candidatas.R"), paste0("--modo=", modo), paste0("--dir=", trabajo), ...)), stdout = TRUE, stderr = FALSE))
   list(codigo = attr(salida, "status") %||% 0L, lineas = salida, resumen = tail(salida, 1))
 }
 `%||%` <- function(a, b) if (is.null(a)) b else a
@@ -34,7 +33,7 @@ receta <- function(id, name, lineas, ..., url = paste0("https://www.diffordsguid
   c(list(
     id = id, name = name, family = "Sour", source = "classic", validation = "verified", collections = list("gin"), baseSpirit = "gin",
     profile = list("sour"), difficulty = 1, references = list(list(source = "diffords", url = url)),
-    specs = list(list(id = "diffords", source = "diffords", ingredients = lineas, method = "shake", ice = list(serve = "none"), glass = "Coupe", glassId = glassId, garnish = "Sin garnish", garnishItems = list()))
+    specs = list(list(id = "diffords", source = "diffords", accessed = "2026-12-22", ingredients = lineas, method = "shake", ice = list(serve = "none"), glass = "Coupe", glassId = glassId, garnish = "Sin garnish", garnishItems = list()))
   ), list(...))
 }
 lectura <- function(id, cantidades, unidades = "oz", method = "shake") {
@@ -50,17 +49,17 @@ guardar(list(
   receta("prueba-cifra", "Prueba cifra", base),
   receta("prueba-metodo", "Prueba método", base),
   receta("prueba-sin-b", "Prueba sin segunda", base)
-), "lectura_a", "U01.json")
+), "50_a_u01.json")
 guardar(list(
   receta("otro-negroni", "Negroni", base),
   receta("prueba-conversion", "Prueba conversión", list(linea("gin-london-dry", 30, "base", 2), linea("lemon", 22.5, "acid", 0.75))),
   receta("prueba-marca", "Prueba marca", c(base, list(linea("licor-marca", 15, "modifier", 0.5)))),
   receta("prueba-dominio", "Prueba dominio", base, url = "https://blog.example.com/receta"),
   receta("prueba-vaso", "Prueba vaso", base, glassId = "no-existe")
-), "lectura_a", "U02.json")
+), "50_a_u02.json")
 nuevo <- function(id, name, marca) list(id = id, name = name, category = "modifier", spiritFamily = "liqueur", abv = 20, aliases = list(), brands = list(marca), substitutes = list(), inInitialInventory = FALSE)
-guardar(list(nuevo("licor-de-prueba", "Licor de prueba", "Ejemplo")), "lectura_a", "ingredientes_U01.json")
-guardar(list(nuevo("licor-marca", "Licor Ejemplo", "Ejemplo")), "lectura_a", "ingredientes_U02.json")
+guardar(list(nuevo("licor-de-prueba", "Licor de prueba", "Ejemplo")), "50_a_u01_ingredientes.json")
+guardar(list(nuevo("licor-marca", "Licor Ejemplo", "Ejemplo")), "50_a_u02_ingredientes.json")
 
 dos <- c(0.75, 1.666)
 guardar(list(
@@ -69,44 +68,44 @@ guardar(list(
   lectura("prueba-nuevo", c(dos, 0.5)),
   lectura("prueba-cifra", c(0.75, 1.5)),
   lectura("prueba-metodo", dos, method = "stir")
-), "lectura_b", "U01.json")
+), "50_b_u01.json")
 guardar(list(
   lectura("otro-negroni", dos), lectura("prueba-conversion", c(2, 0.75)), lectura("prueba-marca", c(dos, 0.5)),
   lectura("prueba-dominio", dos), lectura("prueba-vaso", dos)
-), "lectura_b", "U02.json")
+), "50_b_u02.json")
 
 # ---- Pruebas ---------------------------------------------------------------------
 
 preparar <- correr("preparar")
-probar("preparar escribe exclusiones y vocabulario", all(file.exists(file.path(trabajo, c("excluidos.txt", "vocabulario.md")))) && preparar$codigo == 0)
-probar("las exclusiones traen el catálogo", "Negroni" %in% readLines(file.path(trabajo, "excluidos.txt")))
+probar("preparar escribe exclusiones y vocabulario", all(file.exists(file.path(trabajo, c("50_excluidos.txt", "50_vocabulario.md")))) && preparar$codigo == 0)
+probar("las exclusiones traen el catálogo", "Negroni" %in% readLines(file.path(trabajo, "50_excluidos.txt")))
 
 a <- correr("primera")
-probar("primera: resumen", a$resumen == "resumen primera | unidades 2 | recetas 11 | con problemas 5 | ingredientes nuevos 2 | ingredientes con problemas 1")
+probar("primera: resumen", a$resumen == "resumen primera | unidades 2 | recetas 11 | con problemas 5 | mal formadas 0 | ingredientes nuevos 2 | ingredientes con problemas 1")
 avisa <- function(x, id, texto) any(grepl(id, x$lineas, fixed = TRUE) & grepl(texto, x$lineas, fixed = TRUE))
 probar("primera: nombre del catálogo", avisa(a, "otro-negroni", "el nombre ya está en el catálogo"))
 probar("primera: conversión que no sale", avisa(a, "prueba-conversion", "30 ml no sale de 2 oz"))
 probar("primera: ingrediente nombrado por su marca", avisa(a, "ingrediente licor-marca", "nombrado por la marca"))
 probar("primera: url ajena a la fuente", avisa(a, "prueba-dominio", "la url no es de la fuente"))
 probar("primera: vaso desconocido", avisa(a, "prueba-vaso", "no-existe"))
-pedido <- readLines(file.path(trabajo, "pedido_b", "U01.json")) |> paste(collapse = "")
+pedido <- readLines(file.path(trabajo, "50_pedido_b_u01.json")) |> paste(collapse = "")
 probar("el pedido de la segunda lectura no lleva cantidades", grepl("prueba-buena", pedido) && !grepl("amount", pedido))
 
 b <- correr("segunda")
-probar("segunda: resumen", b$resumen == "resumen segunda | recetas 11 | coinciden 8 | difieren 3")
+probar("segunda: resumen", b$resumen == "resumen segunda | recetas 11 | coinciden 8 | difieren 2 | sin segunda 1")
 probar("segunda: cifra distinta", avisa(b, "prueba-cifra", "1.67 oz") && avisa(b, "prueba-cifra", "1.5 oz"))
 probar("segunda: método distinto", avisa(b, "prueba-metodo", "método distinto: shake y stir"))
 probar("segunda: receta sin lectura", avisa(b, "prueba-sin-b", "sin segunda lectura"))
 
 fin <- correr("consolidar")
 probar("consolidar: resumen", grepl("^resumen consolidar \\| recetas 11 \\| candidatas 3 \\| con dudas 8 \\| ingredientes nuevos 1 \\|", fin$resumen))
-candidatas <- read_json(file.path(trabajo, "candidatas.json"))
+candidatas <- read_json(file.path(trabajo, "50_candidatas.json"))
 probar("consolidar: solo pasan las buenas", identical(sort(vapply(candidatas, \(r) r$id, "")), c("prueba-buena", "prueba-jarabe", "prueba-nuevo")))
 probar("consolidar: lo omitido no viaja", all(vapply(candidatas, \(r) is.null(r$omitted), logical(1))))
-tabla <- readLines(file.path(trabajo, "validacion.md"))
+tabla <- readLines(file.path(trabajo, "50_validacion.md"))
 probar("consolidar: una fila por candidata", sum(grepl("^\\| [0-9]+ \\|", tabla)) == 3)
-probar("consolidar: los nombres se pueden contrastar", sum(grepl("^- leído: ", readLines(file.path(trabajo, "nombres.md")))) == 3)
-probar("consolidar: las dudas quedan escritas", sum(grepl("^- U", readLines(file.path(trabajo, "dudas.md")))) == 8)
+probar("consolidar: los nombres se pueden contrastar", sum(grepl("^- leído: ", readLines(file.path(trabajo, "50_nombres.md")))) == 3)
+probar("consolidar: las dudas quedan escritas", sum(grepl("^- u", readLines(file.path(trabajo, "50_dudas.md")))) == 8)
 
 # Fuentes: tres recetas del catálogo con lecturas armadas desde su propia spec.
 por_confirmar <- list.files(here("catalogo", "recetas"), full.names = TRUE) |>
@@ -116,14 +115,111 @@ if (length(por_confirmar) >= 3) {
   como_lectura <- \(r, factor = 1) lapply(r$specs[[1]]$ingredients, \(l) { p <- l$published %||% l; list(text = "x", amount = p$amount * factor, unit = p$unit) })
   armar <- function(r, factores) list(id = r$id, readings = Map(\(x, f) list(source = x$source, method = "stir", lines = como_lectura(r, f)), r$references[1:2], factores) |> unname())
   orden <- \(r) if (identical(r$references[[1]]$source, r$specs[[1]]$source)) 1:2 else 2:1
-  guardar(list(armar(por_confirmar[[1]], c(1, 3)[orden(por_confirmar[[1]])]), armar(por_confirmar[[2]], c(3, 1)[orden(por_confirmar[[2]])]), armar(por_confirmar[[3]], c(3, 3))), "lectura_f", "V1.json")
+  guardar(list(armar(por_confirmar[[1]], c(1, 3)[orden(por_confirmar[[1]])]), armar(por_confirmar[[2]], c(3, 1)[orden(por_confirmar[[2]])]), armar(por_confirmar[[3]], c(3, 3))), "50_f_v1.json")
   f <- correr("fuentes")
-  probar("fuentes: confirmada, otra, ninguna y sin lectura", grepl("| confirmada 1 | otra 1 | ninguna 1 | sin lectura ", f$resumen, fixed = TRUE))
+  probar("fuentes: confirmada, otra, ninguna y sin lectura", grepl("| confirmada 1 | otra 1 | parcial 0 | ninguna 1 | sin lectura ", f$resumen, fixed = TRUE))
+  una <- armar(por_confirmar[[1]], c(3, 3))
+  una$readings <- Filter(\(x) !identical(x$source, por_confirmar[[1]]$specs[[1]]$source), una$readings)
+  guardar(list(una), "50_f_v1.json")
+  f <- correr("fuentes")
+  probar("fuentes: sin leer la atribuida no se dice ninguna", grepl("| ninguna 0 |", f$resumen, fixed = TRUE) && any(grepl("sin leer", readLines(file.path(trabajo, "50_fuentes.md")), fixed = TRUE)))
 }
 
-writeLines("{ roto", file.path(trabajo, "lectura_a", "U03.json"))
+# ---- Registros mal formados y casos límite: otra tanda, con las lecturas anteriores retiradas ----
+
+unlink(list.files(trabajo, full.names = TRUE))
+cambiar <- function(r, ...) { cambios <- list(...); for (k in names(cambios)) r[k] <- cambios[k]; r }
+en_spec <- function(r, ...) { r$specs[[1]] <- cambiar(r$specs[[1]], ...); r }
+con_linea <- function(id, name, l, ...) receta(id, name, c(base, list(l)), ...)
+suelta <- function(amount, unit, published, ..., id = "simple-syrup") list(ingredientId = id, amount = amount, unit = unit, role = "sweetener", published = published, ...)
+r0 <- \(id) receta(id, paste("Caso", id), base)
+malas <- list(
+  "un texto suelto",
+  cambiar(r0("m-references-vacia"), references = list()),
+  cambiar(r0("m-references-objeto"), references = list(source = "diffords", url = "https://www.diffordsguide.com/x")),
+  cambiar(r0("m-specs-vacia"), specs = list()),
+  cambiar(r0("m-nombre-nulo"), name = NULL),
+  en_spec(r0("m-hielo-texto"), ice = "cubes"),
+  en_spec(r0("m-garnish-texto"), garnishItems = list("lemon")),
+  en_spec(r0("m-sin-vaso"), glass = NULL),
+  cambiar(r0("m-omitted-texto"), omitted = "agua"),
+  con_linea("m-published-sin-unidad", "Caso m9", suelta(10, "ml", list(amount = 10))),
+  con_linea("m-cantidad-texto", "Caso m10", suelta("10", "ml", list(amount = 10, unit = "ml")))
+)
+conversiones <- list(
+  con_linea("b-jarabe-tercio", "Caso tercio", suelta(15, "ml", list(amount = 0.33, unit = "oz", as = "jarabe 2:1"))),
+  con_linea("b-taza", "Caso taza", suelta(80, "ml", list(amount = 0.33, unit = "cup"))),
+  con_linea("b-pieza", "Caso pieza", suelta(15, "ml", list(amount = 0.5, unit = "unit"), id = "lime", note = "jugo de media lima, 15 ml")),
+  con_linea("b-sin-cifra", "Caso sin cifra", suelta(60, "ml", list(amount = NULL, unit = NULL), id = "soda", note = "la fuente no da la cantidad")),
+  con_linea("x-as", "Caso as", suelta(90, "ml", list(amount = 0.25, unit = "oz", as = "jarabe rico"))),
+  receta("x-partes", "Caso partes", list(suelta(60, "ml", list(amount = 2, unit = "part"), id = "gin-london-dry", note = "1 parte, 30 ml"), suelta(600, "ml", list(amount = 1, unit = "part"), id = "lemon", note = "1 parte"))),
+  receta("x-omitido", "Caso omitido", base, omitted = list(list(text = "gin", amount = 2, unit = "oz"))),
+  receta("b-agua", "Caso agua", base, omitted = list(list(text = "agua fría", amount = 1, unit = "oz"))),
+  receta("b-cruzada", "Caso cruzada", base[2:1]),
+  con_linea("b-octavo", "Caso octavo", suelta(30, "ml", list(amount = 0.13, unit = "cup"), id = "soda")),
+  con_linea("b-rico", "Caso rico", suelta(15, "ml", list(amount = 0.5, unit = "oz"))),
+  con_linea("x-as-ajeno", "Caso as ajeno", suelta(22.5, "ml", list(amount = 0.5, unit = "oz", as = "jarabe 2:1"), id = "honey-syrup")),
+  con_linea("x-pieza", "Caso pieza grande", suelta(200, "ml", list(amount = 0.5, unit = "unit"), id = "lime", note = "jugo de media lima")),
+  receta("x-clara", "Caso clara", base, omitted = list(list(text = "clara de huevo", amount = 1, unit = "unit"))),
+  en_spec(receta("x-lote", "Caso lote", base), batch = "sower"),
+  en_spec(receta("x-fecha", "Caso fecha", base), accessed = NULL),
+  cambiar(receta("x-dos-fuentes", "Caso dos fuentes", base), references = list(list(source = "diffords", url = "https://www.diffordsguide.com/dos"), list(source = "punch", url = "https://punchdrink.com/dos")))
+)
+guardar(malas, "50_a_u01.json")
+guardar(conversiones, "50_a_u02.json")
+guardar(list(receta("b-salto", "Caso\nsalto | barra", c(base, list(linea("licor-hijo", 15, "modifier", 0.5)))), receta("x-choque", "Caso choque", c(base, list(linea("licor-choque", 15, "modifier", 0.5))))), "50_a_u03.json")
+hijo <- cambiar(nuevo("licor-hijo", "Licor hijo", ""), kindOf = "licor-padre")
+otro_choque <- cambiar(nuevo("licor-choque", "Licor de choque", ""), abv = 55)
+guardar(list(hijo, nuevo("licor-choque", "Licor de choque", "")), "50_a_u03_ingredientes.json")
+guardar(list(nuevo("licor-padre", "Licor padre", ""), otro_choque, "suelto"), "50_a_u02_ingredientes.json")
+taza <- list(text = "x", amount = 0.333, unit = "cup")
+con <- function(id, ...) { l <- lectura(id, c(1.67, 0.75)); l$lines <- c(l$lines, list(...)); l }
+cifra <- \(a, u) list(text = "x", amount = a, unit = u)
+guardar(list(
+  con("b-jarabe-tercio", cifra(0.333, "oz")), con("b-taza", taza), con("b-pieza", cifra(0.5, "unit")), con("b-sin-cifra", list(text = "soda", amount = NULL, unit = NULL)),
+  con("x-as", cifra(0.25, "oz")), lectura("x-partes", c(2, 1), "part"), con("x-omitido", cifra(2, "oz")), con("b-agua", cifra(1, "oz")), con("b-cruzada"),
+  con("b-octavo", cifra(0.13, "cup")), con("b-rico", list(text = "rich simple syrup (2:1)", amount = 0.5, unit = "oz")), con("x-as-ajeno", cifra(0.5, "oz")), con("x-pieza", cifra(0.5, "unit")),
+  con("x-clara", cifra(1, "unit")), con("x-lote"), con("x-fecha"), con("x-dos-fuentes"),
+  con("b-salto", cifra(0.5, "oz")), list(id = "x-choque", method = "shake", lines = "nada"), "suelto"
+), "50_b_u02.json")
+writeLines(c("| receta | primera | segunda | página | quién acertó |", "|---|---|---|---|---|", "| b-taza | 1 | 2 | 2 | segunda |"), file.path(trabajo, "50_arbitrajes.md"))
+
+m <- correr("primera")
+probar("mal formadas: van a dudas sin cortar la revisión", m$codigo == 0 && grepl("| recetas 30 | con problemas 21 | mal formadas 11 |", m$resumen, fixed = TRUE))
+probar("mal formadas: el aviso nombra el campo", avisa(m, "m-hielo-texto", "registro mal formado: specs.ice") && avisa(m, "m-references-vacia", "references"))
+probar("mal formadas: también los ingredientes", any(grepl("^ingrediente \\(sin id\\): registro mal formado", m$lineas)))
+probar("conversión: 1/3 oz de jarabe 2:1, 1/3 de taza, una pieza y una línea sin cifra", !any(grepl(" b-", m$lineas)))
+probar("conversión: as desconocido", avisa(m, "x-as", "jarabe 2:1"))
+probar("conversión: as en otro ingrediente", avisa(m, "x-as-ajeno", "solo vale para simple-syrup"))
+probar("conversión: demasiado jugo por pieza", avisa(m, "x-pieza", "ml por pieza"))
+probar("omitido: una pieza también es una duda", avisa(m, "x-clara", "deja fuera"))
+probar("atribución: una sola referencia, con fecha y sin valores inventados", avisa(m, "x-dos-fuentes", "una sola referencia") && avisa(m, "x-fecha", "accessed") && avisa(m, "x-lote", "batch"))
+probar("conversión: partes desiguales", avisa(m, "x-partes", "una parte"))
+probar("omitido: una cantidad importante es una duda", avisa(m, "x-omitido", "deja fuera"))
+probar("ingrediente: mismo id con otra definición", avisa(m, "licor-choque", "otra definición"))
+m2 <- correr("segunda")
+probar("segunda: lectura mal formada", m2$codigo == 0 && avisa(m2, "x-choque", "registro mal formado"))
+m3 <- correr("consolidar")
+probar("consolidar: pasan las buenas y se cuentan las mal formadas", grepl("| recetas 30 | candidatas 9 | con dudas 21 | ingredientes nuevos 2 |", m3$resumen, fixed = TRUE))
+filas <- readLines(file.path(trabajo, "50_validacion.md"))
+en_fila <- \(id, texto) any(grepl(id, filas, fixed = TRUE) & grepl(texto, filas, fixed = TRUE))
+probar("consolidar: avisa el orden cruzado, lo arbitrado y lo omitido", en_fila("Caso cruzada", "orden de la página") && en_fila("Caso taza", "arbitrada") && en_fila("Caso agua", "deja fuera"))
+probar("consolidar: avisa el jarabe rico sin convertir, solo donde falta", en_fila("Caso rico", "jarabe rico") && !en_fila("Caso tercio", "jarabe rico"))
+probar("consolidar: lo convertido muestra los ml cargados", any(grepl("[jarabe 2:1, 15 ml cargados]", readLines(file.path(trabajo, "50_nombres.md")), fixed = TRUE)))
+probar("consolidar: sin avisos en falso", !en_fila("Caso pieza", "orden de la página") && !en_fila("Caso pieza", "arbitrada"))
+probar("consolidar: un salto de línea no parte la fila", en_fila("Caso salto / barra", "https://"))
+probar("consolidar: el tipo de un ingrediente nuevo viaja con él", setequal(vapply(read_json(file.path(trabajo, "50_ingredientes_nuevos.json")), \(i) i$id, ""), c("licor-hijo", "licor-padre")))
+m4 <- correr("primera", "--fuentes=iba,punch")
+probar("fuentes admitidas: rechaza las demás", avisa(m4, "b-agua", "fuente no admitida") && correr("preparar", "--fuentes=no-existe")$codigo == 2)
+
+writeLines("{ roto", file.path(trabajo, "50_a_u03.json"))
 roto <- correr("primera")
-probar("una lectura ilegible corta con código 1", roto$codigo == 1 && grepl("U03", roto$resumen))
+probar("una lectura ilegible corta con código 1", roto$codigo == 1 && grepl("u03", roto$resumen))
+writeLines("[]", file.path(trabajo, "50_a_u03.json"))
+probar("una unidad perdida, dejada como lista vacía, no corta", correr("primera")$codigo == 0)
+writeLines("{ roto", file.path(trabajo, "50_a_u02_ingredientes.json"))
+roto <- correr("primera")
+probar("un archivo de ingredientes ilegible también se nombra", roto$codigo == 1 && grepl("u02", roto$resumen))
 
 unlink(trabajo, recursive = TRUE)
 fallas <- sum(!unlist(resultados))
