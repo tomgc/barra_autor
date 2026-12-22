@@ -34,7 +34,6 @@
     {
       "id": "campari-academy",
       "source": "campari-academy",
-      "sourceInferred": true,
       "ingredients": [
         {
           "ingredientId": "rye",

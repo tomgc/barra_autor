@@ -34,7 +34,6 @@
     {
       "id": "punch",
       "source": "punch",
-      "sourceInferred": true,
       "ingredients": [
         {
           "ingredientId": "cynar",

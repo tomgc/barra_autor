@@ -33,7 +33,6 @@
     {
       "id": "vinepair",
       "source": "vinepair",
-      "sourceInferred": true,
       "ingredients": [
         {
           "ingredientId": "bourbon",

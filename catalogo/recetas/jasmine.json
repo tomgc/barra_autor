@@ -35,7 +35,6 @@
     {
       "id": "punch",
       "source": "punch",
-      "sourceInferred": true,
       "ingredients": [
         {
           "ingredientId": "gin-london-dry",

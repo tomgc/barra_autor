@@ -34,7 +34,6 @@
     {
       "id": "diffords",
       "source": "diffords",
-      "sourceInferred": true,
       "ingredients": [
         {
           "ingredientId": "rum-jamaican",

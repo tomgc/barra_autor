@@ -32,7 +32,6 @@
     {
       "id": "diffords",
       "source": "diffords",
-      "sourceInferred": true,
       "ingredients": [
         {
           "ingredientId": "gin-london-dry",
