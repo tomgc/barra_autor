@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-256 -256 512 512" role="img" aria-label="Pieza: cucumber__ribbon">
+<g id="tinta" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-46 -4 L50 -20" stroke="#B98A4E" stroke-width="2.6" fill="none"></path>
+<path d="M-26 -6 C-30 -30 -8 -34 -6 -12 C-4 -36 16 -36 16 -13 C18 -34 36 -30 32 -8 C28 2 18 0 16 -6 C12 4 -2 4 -6 -5 C-10 4 -22 4 -26 -6 Z" fill="#D9EBB0"></path>
+<path d="M-22 -8 C-24 -24 -11 -26 -9 -9 M-2 -10 C0 -28 12 -28 13 -10 M20 -11 C22 -26 31 -24 29 -8" fill="none" stroke="#B4D47C" stroke-width="2"></path>
+</g>
+<g id="linea" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-26 -6 C-30 -30 -8 -34 -6 -12 C-4 -36 16 -36 16 -13 C18 -34 36 -30 32 -8 C28 2 18 0 16 -6 C12 4 -2 4 -6 -5 C-10 4 -22 4 -26 -6 Z" stroke="#4F6E14" stroke-width="1.8"></path>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-256 -256 512 512" role="img" aria-label="Pieza: apple__wedge">
+<g id="tinta" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(-8 -2) rotate(-24)"><path d="M-25 0 A25 25 0 0 1 25 0 Z" fill="#C8342B"></path><path d="M-21 0 A21 21 0 0 1 21 0 Z" fill="#FBF3D6"></path><path d="M-3 -3 L-6 -9 M3 -3 L6 -9" stroke="#6A3A1E" stroke-width="3" fill="none"></path></g>
+</g>
+<g id="linea" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(-8 -2) rotate(-24)"><path d="M-25 0 A25 25 0 0 1 25 0 Z" stroke="#7C1712" stroke-width="1.8"></path></g>
+</g>
+</svg>

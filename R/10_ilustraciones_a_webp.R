@@ -2,7 +2,7 @@
 #
 # Entrada : assets/cocktails/src/<id>.svg   (más _generica.svg)
 # Salida  : assets/cocktails/<id>.webp (512 px) y assets/cocktails/<id>-256.webp (256 px)
-#           assets/cocktails/_hoja_contacto.png (6 x 6, para revisar la coherencia del set)
+#           assets/cocktails/_hoja_contacto.jpg (12 columnas, para revisar la coherencia del set)
 #
 # Motivo: los filtros SVG (feTurbulence, feDisplacementMap) son caros de pintar en el
 # teléfono con muchas tarjetas en pantalla; el WebP ya viene pintado.
@@ -13,6 +13,7 @@
 #
 # Uso (desde la raíz del proyecto, en la consola de R o con Rscript):
 #   source(here::here("R", "10_ilustraciones_a_webp.R"))
+#   Rscript R/10_ilustraciones_a_webp.R --solo-nuevas    convierte solo las que no tienen WebP
 
 library(here)
 library(rsvg)
@@ -46,25 +47,29 @@ svg_a_webp <- function(id, px) {
 ids_con_svg <- list.files(dir_svg, pattern = "\\.svg$") |>
   sub(pattern = "\\.svg$", replacement = "")
 ids_a_convertir <- c(intersect(ids_catalogo, ids_con_svg), intersect("_generica", ids_con_svg))
+if ("--solo-nuevas" %in% commandArgs(trailingOnly = TRUE)) {
+  ids_a_convertir <- Filter(\(id) !all(file.exists(vapply(tamanos, \(px) nombre_salida(id, px), ""))), ids_a_convertir)
+}
 
 for (id in ids_a_convertir) {
   for (px in tamanos) svg_a_webp(id, px)
 }
 message("Convertidas ", length(ids_a_convertir), " ilustraciones (", paste(tamanos, collapse = " y "), " px).")
 
-# hoja de contacto 6 x 6 con los WebP de 256 px, en orden alfabético por id
-n_col <- 6
+# hoja de contacto con los WebP de 256 px reducidos, en orden alfabético por id
+n_col <- 12
+lado <- 160
 papel <- "#F3EBDD"           # fondo de las ilustraciones: rellena los huecos de la última fila
 ids_hoja <- ids_catalogo[file.exists(nombre_salida(ids_catalogo, 256))]
 if (length(ids_hoja) > 0) {
-  mosaicos <- lapply(ids_hoja, \(id) image_read(nombre_salida(id, 256)))
+  mosaicos <- lapply(ids_hoja, \(id) image_read(nombre_salida(id, 256)) |> image_resize(paste0(lado, "x", lado)))
   huecos <- (n_col - length(mosaicos) %% n_col) %% n_col
-  mosaicos <- c(mosaicos, rep(list(image_blank(256, 256, color = papel)), huecos))
+  mosaicos <- c(mosaicos, rep(list(image_blank(lado, lado, color = papel)), huecos))
   filas <- split(mosaicos, ceiling(seq_along(mosaicos) / n_col)) |>
     lapply(\(fila) do.call(c, fila) |> image_append())
   do.call(c, filas) |>
     image_append(stack = TRUE) |>
-    image_write(file.path(dir_out, "_hoja_contacto.png"), format = "png")
+    image_write(file.path(dir_out, "_hoja_contacto.jpg"), format = "jpeg", quality = 88)
 }
 
 # chequeo final: toda receta del catálogo necesita SVG y los dos WebP

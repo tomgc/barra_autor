@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-256 -256 512 512" role="img" aria-label="Pieza: apricot__wedge">
+<g id="tinta" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(-8 -2) rotate(-24)"><path d="M-25 0 A25 25 0 0 1 25 0 Z" fill="#E88A2C"></path><path d="M-21 0 A21 21 0 0 1 21 0 Z" fill="#F8B458"></path><path d="M-6 0 A6 5 0 0 1 6 0 Z" fill="#D97A24"></path></g>
+</g>
+<g id="linea" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(-8 -2) rotate(-24)"><path d="M-25 0 A25 25 0 0 1 25 0 Z" stroke="#93500F" stroke-width="1.8"></path></g>
+</g>
+</svg>

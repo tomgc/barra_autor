@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-256 -256 512 512" role="img" aria-label="Pieza: basil__leaf">
+<g id="tinta" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(0 2) rotate(72)"><path d="M0 -17.0 C13.3 -9.4 11.9 10.2 0 17.0 C-11.9 10.2 -13.3 -9.4 0 -17.0 Z" fill="#3F8A34"></path><path d="M0 14.4 L0 -13.6 M0 5.1 L6.1 -0.9 M0 5.1 L-6.1 -0.9" fill="none" stroke="#93CC78" stroke-width="1.2"></path></g>
+</g>
+<g id="linea" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path transform="translate(0 2) rotate(72)" d="M0 -17.0 C13.3 -9.4 11.9 10.2 0 17.0 C-11.9 10.2 -13.3 -9.4 0 -17.0 Z" stroke="#256020" stroke-width="1.5"></path>
+</g>
+</svg>

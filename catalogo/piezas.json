@@ -641,6 +641,10 @@
  },
  "garnish": {
   "almonds": "centro",
+  "apple__wedge": "borde",
+  "apricot__wedge": "borde",
+  "basil__leaf": "superficie",
+  "basil__sprig": "centro",
   "berries": "centro",
   "blackberry": "centro",
   "candied-ginger": "centro",
@@ -652,6 +656,8 @@
   "cocktail-onion": "centro",
   "coffee-beans": "superficie",
   "cucumber": "superficie",
+  "cucumber__ribbon": "centro",
+  "dill__sprig": "centro",
   "flag": "centro",
   "flower": "centro",
   "fruit__wedge": "centro",
@@ -672,6 +678,7 @@
   "lime__quarter-wheel": "borde",
   "lime__wedge": "borde",
   "lime__wheel": "borde",
+  "mandarin__wedge": "borde",
   "mint__leaf": "superficie",
   "mint__sprig": "centro",
   "olive": "centro",
@@ -688,6 +695,7 @@
   "red-chili": "borde",
   "star-anise": "superficie",
   "straw": "centro",
+  "thyme__sprig": "centro",
   "umbrella": "centro"
  }
 }

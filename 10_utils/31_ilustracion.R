@@ -136,7 +136,7 @@ escarcha <- function(boca, color, cuantos = 120) {
 
 # ---- Garnish -------------------------------------------------------------------
 
-espolvoreados <- c(nutmeg = "#6B4226", `black-pepper` = "#2E2620", cinnamon = "#8A4A22", cocoa = "#4A2414", sugar = "#FFFDF6")
+espolvoreados <- c(nutmeg = "#6B4226", `black-pepper` = "#2E2620", cinnamon = "#8A4A22", cocoa = "#4A2414", sugar = "#FFFDF6", chocolate = "#4A2414", coconut = "#FFFDF6")
 granos <- c(salt = "#FBFAF5", sugar = "#FFFDF6", `celery-salt` = "#E4DFC8", `chili-salt` = "#D98A5E")
 
 # Pieza de un garnish: la de su forma, la suelta, o la forma más parecida que exista.
@@ -151,7 +151,7 @@ clave_garnish <- function(g, piezas) {
 nombre_garnish <- c(
   lemon = "lim..?n", lime = "lima", orange = "naranja", grapefruit = "pomelo|toronja", pineapple = "pi..?a", mint = "menta", cherry = "cereza|guinda",
   olive = "aceituna", nutmeg = "nuez moscada", salt = "sal", sugar = "az..?car", celery = "apio", blackberry = "mora", raspberry = "frambuesa",
-  cilantro = "cilantro", straw = "pajita|bombilla", cucumber = "pepino", umbrella = "sombrilla", flower = "flor"
+  cilantro = "cilantro", straw = "pajita|bombilla", cucumber = "pepino", umbrella = "sombrilla", flower = "flor", basil = "albahaca"
 )
 garnish_visible <- function(s) {
   texto <- gsub("exprimid([oa]s?) y descartad", "descartad", tolower(s$garnish %||% ""))
