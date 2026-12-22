@@ -22,6 +22,7 @@ import { batchAmounts, batchPlan, nightMoment, nightNeeds, nightShopping, planMe
 import { similarRecipes, whatToDrink, shoppingSuggestions, ingredientReport } from "./engine/discovery.js";
 import { applySpec } from "./engine/specs.js";
 import { buildSteps, lineStage } from "./engine/steps.js";
+import { TECHNIQUES, techniqueFor, techniqueSvg } from "./techniques.js";
 
 // Spec v1 §4. Desde D20 (2026-10-14) el catálogo solo muestra recetas del almanaque con fuente:
 // las 9 obligatorias de la casa quedan archivadas en data/recetas-propias.js (ARCHIVED).
@@ -652,6 +653,28 @@ export function runTests() {
     const merged = applyImport(current, v, "merge", catalog).state;
     eq(applyImport(merged, validateBackup(JSON.stringify(exportBackup(full)), merged, catalog), "merge", catalog).state.nights.length, 1, "una sola");
     eq(applyImport(current, v, "replace", catalog).state.shopping.items.length, 1, "reemplazar");
+  });
+  test("Técnicas: agitar, agitar sin hielo, revolver y colar tienen dibujo; los demás pasos, no", () => {
+    const withArt = new Set(["shake", "dry-shake", "stir", "strain"]);
+    for (const r of RECIPES) for (const s of buildSteps(r)) {
+      if (s.action === "garnish") continue;
+      eq(techniqueFor(s, r), withArt.has(s.action) ? s.action : null, `${r.id}: ${s.action}`);
+    }
+  });
+  test("Técnicas: la piel se dibuja solo si la receta dice que se exprime", () => {
+    const step = { action: "garnish" };
+    const peel = [{ item: "lemon", form: "peel" }];
+    eq(techniqueFor(step, { garnish: "Piel de limón exprimida sobre el trago", garnishItems: peel }), "peel", "exprimida");
+    eq(techniqueFor(step, { garnish: "Piel de limón", garnishItems: peel }), null, "a secas");
+    eq(techniqueFor(step, { garnish: "Rodaja de limón", garnishItems: [{ item: "lemon", form: "wheel" }] }), null, "rodaja");
+  });
+  test("Técnicas: cada dibujo trae su descripción y no usa filtros", () => {
+    eq(TECHNIQUES.length, 5, "técnicas");
+    for (const t of TECHNIQUES) {
+      const svg = techniqueSvg(t);
+      assert(/role="img" aria-label="[^"]{20,}"/.test(svg) && !/filter|undefined|@@/.test(svg), t);
+    }
+    eq(techniqueSvg("otra"), "", "desconocida");
   });
 
   return results;

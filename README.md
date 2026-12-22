@@ -125,6 +125,8 @@ source(here::here("R", "10_ilustraciones_a_webp.R"))
 
 Recetas sin imagen (personales, Laboratorio) usan la genérica (`assets/cocktails/src/_generica.svg` → `_generica.webp`), igual que cualquier ilustración que no cargue. El Modo Barra no muestra ilustración. La cristalería vacía está en `assets/glassware/` (SVG, de referencia para dibujar nuevas recetas). La guía de estilo está en `PLAN.md` (§8) y la referencia visual en `assets/reference/`.
 
+Las técnicas animadas del paso a paso ("Ver cómo se hace") están en `js/techniques.js` y su movimiento en `styles.css` (clases `tec-*`). `techniqueFor()` decide qué paso lleva dibujo. Usan solo `transform` y `opacity`, sin filtros SVG; con movimiento reducido queda un cuadro fijo.
+
 ## 10. Estructura JSON
 
 Estado guardado en el navegador:

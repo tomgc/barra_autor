@@ -21,6 +21,7 @@ Cocktail manager personal (PWA sin servidor): inventario de barra, recetas dispo
 - `R/30_compilar_catalogo.R`: valida `catalogo/` y genera `data/recipes.js`, `data/ingredients.js` y `data/collections.js`. Esos tres no se editan a mano.
 - `R/11_componer_ilustraciones.R`: compone la ilustración de las recetas sin una a mano (D23), con `10_utils/30_color.R`, `10_utils/31_ilustracion.R`, `catalogo/colores.json`, `catalogo/piezas.json` y `assets/cocktails/piezas/`; su prueba es `R/33_probar_ilustraciones.R`.
 - `js/engine/`: motores puros (disponibilidad, escalado, ajuste, búsqueda, comparación, descubrimiento, estado de las botellas y noche en casa).
+- `js/techniques.js`: dibujos animados de las técnicas del Modo Barra (D31).
 - `js/tests.js`: pruebas (se ven en `tests.html`).
 - `assets/cocktails/src/`: SVG fuente de cada ilustración (plantilla de estilo aprobada: `pisco-sour`; El Cardinale y Gin Tonic se redibujaron el 2026-10-14 y esperan la revisión de Tomás).
 - `assets/cocktails/`: WebP generados (`<id>.webp` 512 px, `<id>-256.webp`).
@@ -51,6 +52,7 @@ El detalle y las fuentes están en `50_documentacion/activa/50_aprovechar_opus_5
 
 ## Últimos cambios
 
+- 2026-12-22: técnicas animadas en el Modo Barra, a pedido (D31); `R/31` marca "a mano" lo que una cifra no puede juzgar (P17); 122 pruebas; caché `mba-v17`.
 - 2026-12-22: 126 specs anteriores releídas contra su fuente, 8 recetas corregidas y ninguna con la fuente por confirmar (D29); el agua nunca falta (D30); 119 pruebas; caché `mba-v16`.
 - 2026-12-22: el ingrediente principal de un trago no se reemplaza por otro distinto (D28); 118 pruebas; caché `mba-v15`.
 - 2026-12-22: primera ola cargada (396 recetas y 175 ingredientes) tras una auditoría externa; el gas va siempre al final, el agitado en seco está en los pasos, un vaso tiene un solo nombre y un sustituto no puede ser algo que la receta ya lleva (D26, D27); 117 pruebas; caché `mba-v14`.

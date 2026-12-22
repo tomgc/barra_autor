@@ -1,6 +1,6 @@
 # barra de autor: plan de proyecto
 
-Versión 26 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
+Versión 27 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
 
 ## 1. Decisiones tomadas
 
@@ -35,6 +35,7 @@ Versión 26 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ]
 | D28 | En el ingrediente principal (`role: "base"`) solo se acepta otra versión de lo mismo, marcada con `base: true` en `substitutes`: gin por gin, whiskey por whiskey americano, ron por ron, jerez por jerez. Tequila por mezcal, ron por cachaça, pisco por grappa o coñac por brandy de manzana ya no: la receta aparece como incompleta | Decisión de Tomás (2026-12-22): "un cocktail al que falta su ingrediente principal ya no es ese cocktail" |
 | D29 | Correcciones contra la fuente en recetas anteriores: Greenpoint, Tom Collins, Vodka Martini, Canchánchara, Whiskey Sour, y la sal opcional en El Claridge, Rosita y Martinez | Tomás pidió resolver toda duda antes de cerrar (2026-12-22); detalle en `50_documentacion/encargos/202612/20261222_recetario_ola_1/anexos/50_auditoria_externa.md` |
 | D30 | El agua está siempre disponible: no falta, no se compra ni aparece en Mi barra (`ALWAYS_THERE` en `js/engine/matching.js`) | Duchess aparecía incompleta por "Agua fría" |
+| D31 | El Modo Barra paso a paso ofrece "Ver cómo se hace" en agitar, agitar sin hielo, revolver, colar y exprimir una piel: un dibujo animado que se abre a pedido y sigue abierto hasta ocultarlo (`js/techniques.js`). La piel se dibuja solo si la receta dice que se exprime | Aprobado por Tomás el 2026-12-22 con maqueta. A pedido, para que las cantidades sigan a la vista; "Piel de limón" a secas no pide exprimirla y no se agrega lo que la fuente no dice |
 | D8 | `validation` en cada receta: owner / verified / approved (desde D20 el catálogo solo admite verified) | Trazabilidad de cada spec: entregada por Tomás, contrastada con la referencia, o propuesta y aprobada. |
 
 ## 2. Modelo de datos (corrección clave de la spec)
@@ -122,7 +123,7 @@ Clasificación hipotética, verificar con la investigación de F1. Desde D20, la
 Ruta de la sesión 4 (2026-12-22). Tomás postergó para el final todas las revisiones en el teléfono: Mi barra desde fotos (N9, con P5), márgenes e ícono (P3) e ilustraciones (P8). Antes de reinstalar la app para revisar el ícono se exporta un respaldo, y N9 parte de ese respaldo: "Combinar" no toca el inventario y "Reemplazar todo" borra favoritas e historial si el archivo no los trae.
 
 - [x] P17: `R/31` distingue "a mano" de "ninguna" cuando la página trae una línea sin cifra, un rango, una mezcla o un jarabe convertido, y dice qué cantidad no calza. Con las lecturas de la primera ola, las cuatro recetas que daba por malas sin serlo pasan a "a mano" y Greenpoint sigue en "ninguna".
-- [~] P13: técnicas animadas en el Modo Barra. Maqueta con cinco técnicas; Tomás corrigió colar, exprimir una piel y revolver (§9). Falta su visto bueno al dibujo corregido.
+- [x] P13, primera parte: técnicas animadas en el Modo Barra (D31, caché `mba-v17`). Siguen pendientes N6 a N8.
 - [ ] P11: encargo de la segunda ola.
 
 Ruta aprobada el 2026-12-22 (sesión 3):

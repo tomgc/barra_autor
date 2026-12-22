@@ -16,6 +16,7 @@ import { scaleRecipe, SERVING_OPTIONS } from "./js/engine/scaling.js";
 import { searchRecipes, filterByProfile } from "./js/engine/search.js";
 import { applySpec } from "./js/engine/specs.js";
 import { buildSteps } from "./js/engine/steps.js";
+import { techniqueFor, techniqueSvg } from "./js/techniques.js";
 import { levelsFor, levelLabel, isMine, shoppingList } from "./js/engine/stock.js";
 import { planMenu, sortMenu, splitServings, nightNeeds, nightShopping, nightMoment, MOMENT_LABELS, NIGHT_DEFAULTS, NIGHT_LIMITS } from "./js/engine/night.js";
 import { emptyState, loadState, saveState, resetState } from "./js/storage.js";
@@ -96,7 +97,7 @@ function adjustControls(recipe, result) {
 
 // Estado efímero del Modo Barra (no se persiste): receta, checklist y sesión en curso.
 function barSession(recipeId) {
-  if (app.ui.bar?.recipeId !== recipeId) app.ui.bar = { recipeId, checked: [], step: 0, rating: 0, notes: "" };
+  if (app.ui.bar?.recipeId !== recipeId) app.ui.bar = { recipeId, checked: [], step: 0, how: false, rating: 0, notes: "" };
   return app.ui.bar;
 }
 
@@ -597,12 +598,17 @@ function guidedSteps(recipe, session, lineView) {
   const n = Math.min(session.step, steps.length - 1);
   const s = steps[n];
   const last = n === steps.length - 1;
+  const technique = techniqueFor(s, recipe);
   return `
     <section class="card guided" aria-live="polite">
       <p class="muted small">Paso ${n + 1} de ${steps.length}</p>
       <h3>${esc(s.title)}</h3>
       ${s.text ? `<p class="guided-text">${esc(s.text)}</p>` : ""}
       ${s.lines.length ? `<ul class="guided-lines">${s.lines.map((i) => `<li>${lineView(i)}</li>`).join("")}</ul>` : ""}
+      ${technique ? `<div class="guided-how">
+        <button class="btn" data-action="bar-how" aria-expanded="${session.how}">${session.how ? "Ocultar" : "Ver cómo se hace"}</button>
+        ${session.how ? techniqueSvg(technique) : ""}
+      </div>` : ""}
     </section>
     <div class="btn-row guided-nav">
       <button class="btn" data-action="bar-prev"${n === 0 ? " disabled" : ""}>Atrás</button>
@@ -1578,6 +1584,11 @@ function onClick(e) {
       prefs.barView = value;
       persist();
       render();
+      break;
+    case "bar-how":
+      app.ui.bar.how = !app.ui.bar.how;
+      render();
+      document.querySelector('[data-action="bar-how"]')?.focus({ preventScroll: true });
       break;
     case "bar-prev":
     case "bar-next":
