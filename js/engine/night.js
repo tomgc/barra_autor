@@ -14,7 +14,7 @@ import { safeMl } from "./stock.js";
 export const NIGHT_LIMITS = { guests: [2, 20], perGuest: [1, 4], size: [2, 6] };
 export const NIGHT_DEFAULTS = { guests: 6, perGuest: 2, size: 4, maxBuy: 0, profile: [] };
 
-/** Jugo que rinde una pieza, en ml. */
+/** Jugo que rinde una pieza al exprimirla, en ml. */
 export const JUICE_PER_PIECE = { lime: 30, lemon: 45, mandarin: 40, orange: 75, grapefruit: 150 };
 /** Hielo por trago, en gramos: el que se usa al preparar y el que va en el vaso. */
 const ICE_PREP_G = { shake: 150, stir: 150, blend: 150, build: 0 };
@@ -60,7 +60,7 @@ export function batchPlan(recipe, ingredientsById) {
   const special = recipe.ingredients.filter((l) => !inGlass.includes(l));
   const bubbly = inGlass.filter((l) => isBubbly(l, ingredientsById));
   const fresh = inGlass.filter((l) => isFresh(l, ingredientsById));
-  const stable = inGlass.filter((l) => !bubbly.includes(l) && !fresh.includes(l) && nominalMl(l.amount, l.unit) > 0);
+  const stable = inGlass.filter((l) => !bubbly.includes(l) && !fresh.includes(l) && nominalMl(l) > 0);
   const later = [...fresh, ...bubbly, ...special];
   if (recipe.method === "stir" && !bubbly.length && !fresh.length && stable.length > 1) return { kind: "bottle", lines: stable, later: special };
   if (stable.length > 1) return { kind: "premix", lines: stable, later };
@@ -70,8 +70,8 @@ export function batchPlan(recipe, ingredientsById) {
 /** Cantidades de la mezcla adelantada para n tragos. En "bottle" suma el agua de la dilución. */
 export function batchAmounts(recipe, servings, ingredientsById) {
   const plan = batchPlan(recipe, ingredientsById);
-  const lines = plan.lines.map((l) => ({ ingredientId: l.ingredientId, ml: Math.round(nominalMl(l.amount, l.unit) * servings), dashes: l.unit === "dash" ? l.amount * servings : null }));
-  const mix = plan.lines.reduce((s, l) => s + nominalMl(l.amount, l.unit) * servings, 0);
+  const lines = plan.lines.map((l) => ({ ingredientId: l.ingredientId, ml: Math.round(nominalMl(l) * servings), dashes: l.unit === "dash" ? l.amount * servings : null }));
+  const mix = plan.lines.reduce((s, l) => s + nominalMl(l) * servings, 0);
   const water = plan.kind === "bottle" ? Math.round(mix * dilutionFor(recipe).rate / 5) * 5 : 0;
   return { ...plan, lines, water, totalMl: Math.round(mix + water), perServingMl: servings ? Math.round((mix + water) / servings) : 0 };
 }
@@ -173,7 +173,7 @@ const isPiece = (id) => id in JUICE_PER_PIECE;
 export function buyLabel(id, need) {
   const garnish = need.garnishPieces ?? 0;
   if (isPiece(id)) return String(Math.max(1, Math.ceil(need.ml / JUICE_PER_PIECE[id] + need.units) + Math.ceil(garnish)));
-  if (id === "egg-white") return plural(Math.max(1, Math.ceil(need.ml / 30)), "huevo", "huevos");
+  if (id === "egg-white") return plural(Math.max(1, Math.ceil(need.ml / 30 + need.units)), "huevo", "huevos");
   if (id === "mint" || id === "basil") return need.leaves + need.sprigs > 25 ? "2 atados" : "1 atado";
   if (need.ml >= 1000) return `${String(Math.ceil(need.ml / 100) / 10).replace(".", ",")} L`;
   if (need.ml >= 1) return `${Math.ceil(need.ml / 5) * 5} ml`;
@@ -213,7 +213,8 @@ export function nightNeeds({ menu, recipesById, inventory, ingredientsById }) {
       if (l.unit === "leaf") add(l.ingredientId, { leaves: n, recipe: base.id });
       else if (l.unit === "sprig") add(l.ingredientId, { sprigs: n, recipe: base.id });
       else if (l.unit === "unit" || l.unit === "cube") add(l.ingredientId, { units: n, recipe: base.id });
-      else add(l.ingredientId, { ml: nominalMl(l.amount, l.unit) * m.servings, recipe: base.id });
+      else if (l.unit === "slice" || l.unit === "wedge") add(l.ingredientId, { units: n / 8, recipe: base.id });
+      else add(l.ingredientId, { ml: nominalMl(l) * m.servings, recipe: base.id });
     }
     for (const g of recipe.garnishItems ?? []) {
       if (g.or) continue;   // "piel de limón o aceituna": cuenta la primera opción

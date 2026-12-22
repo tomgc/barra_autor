@@ -745,7 +745,7 @@ function viewSettings() {
 // ───────── VARIANTES Y LABORATORIO ─────────
 
 const METHOD_SHORT = { stir: "Stir", shake: "Shake", build: "Build", blend: "Blend" };
-const UNIT_SHORT = { ml: "ml", oz: "oz", dash: "dash", barspoon: "cdta bar", cube: "terrón", unit: "unidad" };
+const UNIT_SHORT = { ml: "ml", oz: "oz", dash: "dash", barspoon: "cdta bar", cube: "terrón", unit: "unidad", slice: "rodaja", wedge: "gajo", leaf: "hoja", sprig: "ramita", drop: "gota", pinch: "pizca" };
 
 function fmtDate(iso) {
   try { return new Date(iso).toLocaleDateString("es-CL", { day: "numeric", month: "short", year: "numeric" }); } catch { return ""; }

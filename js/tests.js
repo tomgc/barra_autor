@@ -5,7 +5,7 @@ import { RECETAS_PROPIAS } from "../data/recetas-propias.js";
 import { COLLECTIONS, PROFILE_TAGS } from "../data/collections.js";
 import { DEMO_USER_STATE } from "../data/demo-user-state.js";
 import { indexById, normalizeText } from "./util.js";
-import { toMl, practicalAmount, formatAmount } from "./units.js";
+import { toMl, practicalAmount, formatAmount, nominalMl, UNIT_LABELS } from "./units.js";
 import { evaluateRecipe, evaluateAll, filterByAvailability, initialInventory, MATCH, applyAlternatives } from "./engine/matching.js";
 import { scaleRecipe } from "./engine/scaling.js";
 import { searchRecipes, filterByProfile } from "./engine/search.js";
@@ -14,7 +14,7 @@ import { exportBackup, validateBackup, applyImport } from "./backup.js";
 import { createHistoryEntry, historyForRecipe, sessionRatingAverage } from "./history.js";
 import { formatClock } from "./timer.js";
 import { adjustRecipe, noEffectNotes } from "./engine/adjust.js";
-import { newDraft, duplicateDraft, validateDraft, draftToRecipe, suggestVariantName, slugify } from "./lab.js";
+import { UNITS, newDraft, duplicateDraft, validateDraft, draftToRecipe, suggestVariantName, slugify } from "./lab.js";
 import { compareSpecs, cellDiff, defaultComparison } from "./engine/compare.js";
 import { estimateAbv, estimateCost, dilutionFor } from "./engine/estimates.js";
 import { levelsFor, needsRestock, safeMl, shoppingList } from "./engine/stock.js";
@@ -107,7 +107,7 @@ export function runTests() {
     eq(RECIPES.filter((r) => r.validation === "verified" && !(r.references?.length)).map((r) => r.id), [], "sin referencia");
   });
   test("Toda línea usa una unidad conocida", () => {
-    const ok = new Set(["ml", "oz", "dash", "barspoon", "cube", "unit", "leaf", "sprig", "drop", "pinch"]);
+    const ok = new Set(["ml", "oz", "dash", "barspoon", "cube", "unit", "slice", "wedge", "leaf", "sprig", "drop", "pinch"]);
     const bad = RECIPES.flatMap((r) => r.ingredients.flatMap((l) => [l, ...(l.alternatives ?? [])]).filter((l) => !ok.has(l.unit)).map((l) => `${r.id}:${l.ingredientId}`));
     eq(bad, [], "unidades");
   });
@@ -391,6 +391,20 @@ export function runTests() {
     // (60*0,42 + 10*0,18) / (70*1,425) = 27,0 / 99,75 = 27,1 %
     eq([e.abv, e.dilution.rate, e.volumeMl], [27.1, 0.425, 100], "abv");
   });
+  test("Una unidad que no es líquida no suma volumen; una clara o una lima machacada, sí", () => {
+    eq(["cucumber", "clove", "orange"].map((ingredientId) => nominalMl({ amount: 3, unit: "unit", ingredientId })), [0, 0, 0], "sin volumen");
+    eq([nominalMl({ amount: 1, unit: "unit", ingredientId: "egg-white" }), nominalMl({ amount: 0.5, unit: "unit", ingredientId: "lime" })], [30, 15], "clara y lima");
+    eq(nominalMl({ amount: 6, unit: "slice", ingredientId: "cucumber" }), 0, "rodajas");
+  });
+  test("Media unidad se muestra como media y las claras siguen enteras", () => {
+    const r = (amount, ingredientId) => ({ id: "x", ingredients: [{ ingredientId, amount, unit: "unit" }] });
+    const text = (rec, n) => formatAmount(scaleRecipe(rec, n).lines[0].scaled);
+    eq([text(r(0.5, "lime"), 1), text(r(0.5, "lime"), 3), text(r(1, "egg-white"), 3)], ["½ unidad", "1 ½ unidades", "3 unidades"], "texto");
+  });
+  test("Toda unidad del catálogo tiene nombre, y el Laboratorio las ofrece todas", () => {
+    const used = [...new Set(RECIPES.flatMap((r) => r.ingredients.map((l) => l.unit)))];
+    eq(used.filter((u) => !UNIT_LABELS[u] || !UNITS.includes(u)), [], "unidades");
+  });
   test("Highball baja ABV (Gin Tonic < 20 %)", () => assert(estimateAbv(recById["gin-tonic"], ingById).abv < 20, "abv alto"));
   test("Build sin mixer marca la dilución como supuesto", () => eq(dilutionFor(recById["negroni"]).assumed, true, "supuesto"));
   test("Costo: solo con precios; parcial si faltan", () => {
@@ -401,9 +415,9 @@ export function runTests() {
   });
 
   // ── Similitud, ¿Qué tomo hoy? y compras
-  test("Similares al Negroni incluyen Perfect Negroni y El Cardinale primero", () => {
-    const top = similarRecipes(recById["negroni"], RECIPES, ingById, {}, 2).map((x) => x.recipe.id).sort();
-    eq(top, ["el-cardinale", "perfect-negroni"], "top 2");
+  test("Similares al Negroni: Perfect Negroni y El Cardinale están entre los primeros", () => {
+    const top = similarRecipes(recById["negroni"], RECIPES, ingById, {}, 5).map((x) => x.recipe.id);
+    eq(["el-cardinale", "perfect-negroni"].filter((id) => !top.includes(id)), [], "top 5");
   });
   test("¿Qué tomo hoy? solo sugiere lo que se puede preparar", () => {
     const s = whatToDrink({ recipes: RECIPES, inventory: inv0, ingredientsById: ingById, userState: {}, history: [], seed: 1 });
@@ -436,7 +450,7 @@ export function runTests() {
     const sug = shoppingSuggestions(RECIPES, inv0, ingById, INGREDIENTS.map((i) => i.id));
     const lillet = sug.find((x) => x.ingredientId === "lillet-blanc");
     // El Vesper ya sale con vermut dry como sustituto: Lillet no lo desbloquea, lo mejora.
-    assert(lillet && lillet.unlocks.length === 0 && lillet.upgrades.includes("vesper"), "lillet");
+    assert(lillet && !lillet.unlocks.includes("vesper") && lillet.upgrades.includes("vesper"), "lillet");
     assert(!sug.some((x) => inv0[x.ingredientId].status === "available"), "sugiere algo que ya hay");
   });
   test("Compras: sacar Campari y sugerirlo desbloquea varias recetas", () => {

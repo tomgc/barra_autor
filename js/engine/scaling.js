@@ -13,7 +13,9 @@ export function scaleRecipe(recipe, servings, targetUnit = "ml") {
   const n = Number.isFinite(servings) && servings > 0 ? servings : 1;
   const lines = recipe.ingredients.map((line) => {
     const raw = line.amount * n;
-    const amount = line.unit === "unit" || line.unit === "cube" ? Math.ceil(raw) : raw;
+    // Media lima se puede usar; media clara no: se sube a la media solo si la receta ya pide una fracción.
+    const step = Number.isInteger(line.amount) ? 1 : 0.5;
+    const amount = line.unit === "unit" || line.unit === "cube" ? Math.ceil(raw / step) * step : raw;
     return { ...line, scaled: practicalAmount(amount, line.unit, targetUnit) };
   });
   return { recipeId: recipe.id, servings: n, lines, preparation: preparationMode(recipe, n) };

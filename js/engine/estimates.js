@@ -33,7 +33,7 @@ export function estimateAbv(recipe, ingredientsById) {
   let alcohol = 0;
   const missingAbv = [];
   for (const line of recipe.ingredients) {
-    const ml = nominalMl(line.amount, line.unit);
+    const ml = nominalMl(line);
     const ing = ingredientsById[line.ingredientId];
     if (ing?.abv == null) missingAbv.push(line.ingredientId);
     volume += ml;
@@ -69,7 +69,7 @@ export function estimateCost(recipe, inventory) {
   let priced = 0;
   for (const line of recipe.ingredients) {
     const inv = inventory?.[line.ingredientId] ?? {};
-    const ml = nominalMl(line.amount, line.unit);
+    const ml = nominalMl(line);
     if (inv.price > 0 && inv.sizeMl > 0) {
       const cost = (ml / inv.sizeMl) * inv.price;
       lines.push({ ingredientId: line.ingredientId, cost });

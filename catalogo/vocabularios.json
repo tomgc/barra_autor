@@ -156,7 +156,9 @@
     "leaf",
     "sprig",
     "drop",
-    "pinch"
+    "pinch",
+    "slice",
+    "wedge"
   ],
   "roles": [
     "base",
@@ -184,7 +186,8 @@
     "leaf",
     "grated",
     "half",
-    "skewer"
+    "skewer",
+    "ribbon"
   ],
   "garnishItems": [
     "lemon",
@@ -217,7 +220,20 @@
     "flag",
     "ice-cone",
     "fruit",
-    "umbrella"
+    "umbrella",
+    "cucumber",
+    "basil",
+    "dill",
+    "thyme",
+    "flower",
+    "star-anise",
+    "cinnamon",
+    "cocoa",
+    "chocolate",
+    "coconut",
+    "mandarin",
+    "apricot",
+    "apple"
   ],
   "families": [
     "Buck",
