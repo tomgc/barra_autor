@@ -411,6 +411,13 @@ export function runTests() {
     const bad = RECIPES.filter((r) => /agita[^.;]*(sin hielo|en seco)/i.test(r.specNote ?? "") && !r.ice?.dryShake).map((r) => r.id);
     eq(bad, [], "sin paso");
   });
+  test("Sin su ingrediente principal, un trago no se puede preparar", () => {
+    const inv = { ...inv0, tequila: { status: "available" }, mezcal: { status: "out" }, bourbon: { status: "available" }, rye: { status: "out" } };
+    const missing = (id) => evaluateRecipe(recById[id], inv, ingById).missingIngredients;
+    assert(missing("mezcal-margarita").includes("mezcal"), "tequila por mezcal");
+    assert(missing("caipirinha").includes("cachaca"), "ron por cachaça");
+    assert(!missing("manhattan").includes("rye"), "bourbon por rye sigue valiendo");
+  });
   test("Un sustituto no vale si la receta ya lleva ese ingrediente", () => {
     const by = indexById([{ id: "a", name: "A", substitutes: [{ id: "b" }] }, { id: "b", name: "B" }]);
     const inv = { b: { status: "available" } };

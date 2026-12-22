@@ -154,7 +154,7 @@ export function shoppingSuggestions(recipes, inventory, ingredientsById, allIngr
  * Todo lo que da un ingrediente, suponiendo que lo tienes.
  * - uses: recetas donde entra (exacto, como alternativa o como sustituto), con su evaluación; primero las que salen hoy.
  * - buyNext: qué otro ingrediente suelto desbloquea más de esas recetas.
- * - replacedBy / replaces: sustituciones en ambos sentidos.
+ * - replacedBy / replaces: sustituciones en ambos sentidos. replacedMinor: las que no valen si es la base del trago.
  */
 export function ingredientReport(id, recipes, inventory, ingredientsById) {
   const inv = { ...inventory, [id]: { ...(inventory[id] ?? {}), status: inventory[id]?.status === "low" ? "low" : "available" } };
@@ -170,10 +170,13 @@ export function ingredientReport(id, recipes, inventory, ingredientsById) {
     .map(([ingredientId, ids]) => ({ ingredientId, unlocks: ids }))
     .sort((a, b) => b.unlocks.length - a.unlocks.length || a.ingredientId.localeCompare(b.ingredientId));
   const kinds = kindsOf(ingredientsById)[id] ?? [];
+  const subs = ingredientsById[id]?.substitutes ?? [];
+  const full = [...new Set([...kinds, ...subs.filter((s) => s.base).map((s) => s.id)])];
   return {
     uses,
     buyNext,
-    replacedBy: [...new Set([...kinds, ...(ingredientsById[id]?.substitutes ?? []).map((s) => s.id)])],
+    replacedBy: full,
+    replacedMinor: subs.map((s) => s.id).filter((s) => !full.includes(s)),
     replaces: Object.values(ingredientsById).filter((i) => ingredientsById[id]?.kindOf === i.id || (i.substitutes ?? []).some((s) => s.id === id)).map((i) => i.id)
   };
 }

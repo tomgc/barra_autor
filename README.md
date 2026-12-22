@@ -63,7 +63,7 @@ Las validadas se cargan con `R/34_cargar_candidatas.R`: recibe las candidatas, l
 
 ## 5. Agregar ingredientes
 
-Agrega el ingrediente en `catalogo/ingredientes.json` y compila igual que una receta. Se nombra por su tipo, nunca por la marca (la marca va en `brands`). `substitutes` lista sustituciones aceptables. `kindOf` indica que es un tipo de otro más general: un ron jamaicano sirve cuando la receta pide ron, pero no al revés. `abv` es una graduación de referencia y `balanceClass` indica si lo mueve el ajuste dulce/seco.
+Agrega el ingrediente en `catalogo/ingredientes.json` y compila igual que una receta. Se nombra por su tipo, nunca por la marca (la marca va en `brands`). `substitutes` lista sustituciones aceptables; con `"base": true` valen también cuando el ingrediente es el principal del trago (rye por bourbon). Sin esa marca, valen solo en las demás líneas: tequila por mezcal cambia el trago. `kindOf` indica que es un tipo de otro más general: un ron jamaicano sirve cuando la receta pide ron, pero no al revés. `abv` es una graduación de referencia y `balanceClass` indica si lo mueve el ajuste dulce/seco.
 
 ## 6. Importar y exportar
 

@@ -12,7 +12,8 @@
     "substitutes": [
       {
         "id": "gin-pajarillo",
-        "note": "Más botánico"
+        "note": "Más botánico",
+        "base": true
       }
     ],
     "inInitialInventory": true
@@ -35,7 +36,8 @@
     "substitutes": [
       {
         "id": "gin-london-dry",
-        "note": "Menos botánico"
+        "note": "Menos botánico",
+        "base": true
       }
     ],
     "inInitialInventory": true
@@ -63,11 +65,13 @@
     "substitutes": [
       {
         "id": "rye",
-        "note": "Más especiado"
+        "note": "Más especiado",
+        "base": true
       },
       {
         "id": "jack-daniels",
-        "note": "Tennessee, perfil similar"
+        "note": "Tennessee, perfil similar",
+        "base": true
       }
     ],
     "inInitialInventory": true
@@ -85,7 +89,8 @@
     "substitutes": [
       {
         "id": "bourbon",
-        "note": "Más dulce y redondo"
+        "note": "Más dulce y redondo",
+        "base": true
       }
     ],
     "inInitialInventory": false
@@ -120,7 +125,8 @@
     "substitutes": [
       {
         "id": "bourbon",
-        "note": "Perfil similar"
+        "note": "Perfil similar",
+        "base": true
       }
     ],
     "inInitialInventory": true
@@ -207,7 +213,8 @@
     "substitutes": [
       {
         "id": "rum",
-        "note": "Menos melaza y cuerpo"
+        "note": "Menos melaza y cuerpo",
+        "base": true
       }
     ],
     "inInitialInventory": false,
@@ -229,7 +236,8 @@
     "substitutes": [
       {
         "id": "rum",
-        "note": "Menos funk"
+        "note": "Menos funk",
+        "base": true
       }
     ],
     "inInitialInventory": false,
@@ -944,11 +952,13 @@
     "substitutes": [
       {
         "id": "palo-cortado-sherry",
-        "note": "Perfil cercano"
+        "note": "Perfil cercano",
+        "base": true
       },
       {
         "id": "fino-sherry",
-        "note": "Más ligero y salino"
+        "note": "Más ligero y salino",
+        "base": true
       }
     ],
     "inInitialInventory": false
@@ -1094,7 +1104,8 @@
     "substitutes": [
       {
         "id": "rye",
-        "note": "Más especiado; es la base de Punch."
+        "note": "Más especiado; es la base de Punch.",
+        "base": true
       }
     ],
     "inInitialInventory": false
@@ -1194,7 +1205,8 @@
     "substitutes": [
       {
         "id": "vodka",
-        "note": "Pierde el aroma de limón"
+        "note": "Pierde el aroma de limón",
+        "base": true
       }
     ],
     "inInitialInventory": false
@@ -1296,7 +1308,8 @@
     "substitutes": [
       {
         "id": "creme-de-cacao-white",
-        "note": "mismo sabor, sin color"
+        "note": "mismo sabor, sin color",
+        "base": true
       }
     ],
     "inInitialInventory": false
@@ -1321,7 +1334,8 @@
     "substitutes": [
       {
         "id": "creme-de-cacao-dark",
-        "note": "cambia el color"
+        "note": "cambia el color",
+        "base": true
       }
     ],
     "inInitialInventory": false
@@ -1346,7 +1360,8 @@
     "substitutes": [
       {
         "id": "creme-de-menthe-white",
-        "note": "mismo sabor, sin color"
+        "note": "mismo sabor, sin color",
+        "base": true
       }
     ],
     "inInitialInventory": false
@@ -1371,7 +1386,8 @@
     "substitutes": [
       {
         "id": "creme-de-menthe-green",
-        "note": "cambia el color"
+        "note": "cambia el color",
+        "base": true
       }
     ],
     "inInitialInventory": false
@@ -1510,7 +1526,8 @@
     "substitutes": [
       {
         "id": "amontillado-sherry",
-        "note": "Más oxidativo y con nuez"
+        "note": "Más oxidativo y con nuez",
+        "base": true
       }
     ],
     "inInitialInventory": false
@@ -1794,7 +1811,8 @@
     "substitutes": [
       {
         "id": "scotch",
-        "note": "Pierde el ahumado"
+        "note": "Pierde el ahumado",
+        "base": true
       }
     ],
     "inInitialInventory": false,
@@ -1906,11 +1924,13 @@
     "substitutes": [
       {
         "id": "rum-demerara",
-        "note": "Componente principal del estilo navy"
+        "note": "Componente principal del estilo navy",
+        "base": true
       },
       {
         "id": "rum-jamaican",
-        "note": "Más afrutado"
+        "note": "Más afrutado",
+        "base": true
       }
     ],
     "inInitialInventory": false,
@@ -1932,7 +1952,8 @@
     "substitutes": [
       {
         "id": "gin-london-dry",
-        "note": "Más seco; se puede compensar con unas gotas de jarabe"
+        "note": "Más seco; se puede compensar con unas gotas de jarabe",
+        "base": true
       }
     ],
     "inInitialInventory": false
@@ -1966,7 +1987,8 @@
     "substitutes": [
       {
         "id": "amontillado-sherry",
-        "note": "Más ligero"
+        "note": "Más ligero",
+        "base": true
       }
     ],
     "inInitialInventory": false
@@ -2021,7 +2043,8 @@
     "substitutes": [
       {
         "id": "amontillado-sherry",
-        "note": "Perfil cercano, algo más ligero"
+        "note": "Perfil cercano, algo más ligero",
+        "base": true
       }
     ],
     "inInitialInventory": false
@@ -2269,7 +2292,8 @@
       },
       {
         "id": "rum",
-        "note": "Pierde el carácter herbal"
+        "note": "Pierde el carácter herbal",
+        "base": true
       }
     ],
     "inInitialInventory": false,
@@ -2366,7 +2390,8 @@
     "substitutes": [
       {
         "id": "vodka",
-        "note": "Agregar unas gotas de extracto de vainilla"
+        "note": "Agregar unas gotas de extracto de vainilla",
+        "base": true
       }
     ],
     "inInitialInventory": false
@@ -2476,7 +2501,8 @@
     "substitutes": [
       {
         "id": "cointreau",
-        "note": "Sin el coñac; más seco"
+        "note": "Sin el coñac; más seco",
+        "base": true
       }
     ],
     "inInitialInventory": false
@@ -2512,7 +2538,8 @@
     "substitutes": [
       {
         "id": "tawny-port",
-        "note": "Más oxidado y seco"
+        "note": "Más oxidado y seco",
+        "base": true
       }
     ],
     "inInitialInventory": false
@@ -3088,7 +3115,8 @@
     "substitutes": [
       {
         "id": "malibu",
-        "note": "Más dulce y con cerca de la mitad del alcohol"
+        "note": "Más dulce y con cerca de la mitad del alcohol",
+        "base": true
       }
     ],
     "inInitialInventory": false

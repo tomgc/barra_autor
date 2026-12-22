@@ -1,6 +1,6 @@
 # barra de autor: plan de proyecto
 
-Versión 23 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
+Versión 24 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
 
 ## 1. Decisiones tomadas
 
@@ -32,6 +32,7 @@ Versión 23 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ]
 | D25 | Unidades `slice` (rodaja) y `wedge` (gajo). Una `unit` suma volumen solo si es líquida o rinde jugo en el vaso (clara, yema, huevo, espresso, lima machacada): `PIECE_ML` en `js/units.js` | Toda `unit` sumaba 30 ml, también un clavo o una rodaja de pepino, y eso bajaba el ABV estimado |
 | D26 | Las recetas de una ola se cargan todas, sin validación una por una: las respalda la doble lectura y una auditoría externa. La que no guste se quita después | Decisión de Tomás (2026-12-22); reemplaza la validación previa de D19 y P11 |
 | D27 | Un sustituto no vale si la receta ya lleva ese ingrediente, ni se declara si quita el sabor que da nombre al trago | Auditoría externa: la app daba por posibles un Episcopal de un solo licor y un Hibiscus Gin Sour sin hibisco |
+| D28 | En el ingrediente principal (`role: "base"`) solo se acepta otra versión de lo mismo, marcada con `base: true` en `substitutes`: gin por gin, whiskey por whiskey americano, ron por ron, jerez por jerez. Tequila por mezcal, ron por cachaça, pisco por grappa o coñac por brandy de manzana ya no: la receta aparece como incompleta | Decisión de Tomás (2026-12-22): "un cocktail al que falta su ingrediente principal ya no es ese cocktail" |
 | D8 | `validation` en cada receta: owner / verified / approved (desde D20 el catálogo solo admite verified) | Trazabilidad de cada spec: entregada por Tomás, contrastada con la referencia, o propuesta y aprobada. |
 
 ## 2. Modelo de datos (corrección clave de la spec)

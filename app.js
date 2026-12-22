@@ -616,7 +616,7 @@ function viewIngredient(id) {
   const ing = ingredientsById()[id];
   if (!ing) return `<p class="empty">No existe el ingrediente “${esc(id)}”. <a href="#/inventario">Volver a Mi barra</a></p>`;
   const status = app.state.inventory[id]?.status ?? "out";
-  const { uses, buyNext, replacedBy, replaces } = ingredientReport(id, allRecipes(), app.state.inventory, ingredientsById());
+  const { uses, buyNext, replacedBy, replacedMinor, replaces } = ingredientReport(id, allRecipes(), app.state.inventory, ingredientsById());
   const ready = uses.filter((u) => u.evaluation.canMake);
   const rest = uses.filter((u) => !u.evaluation.canMake);
   const links = (ids) => ids.map((x) => `<a href="#/ingrediente/${esc(x)}">${esc(ingredientName(x))}</a>`).join(", ");
@@ -638,10 +638,11 @@ function viewIngredient(id) {
     <ul class="card plain-list">${buyNext.slice(0, 5).map((b) => `<li><a href="#/ingrediente/${esc(b.ingredientId)}">${esc(ingredientName(b.ingredientId))}</a> <span class="muted small">suma ${b.unlocks.length}: ${esc(b.unlocks.map((r) => recipesById()[r]?.name ?? r).join(", "))}</span></li>`).join("")}</ul>` : ""}
     ${rest.length ? `<h3>Otras recetas que lo usan (${rest.length})</h3>${cards(rest)}` : ""}`
     : `<p class="muted">Ninguna receta del almanaque lo usa todavía.</p>`}
-    ${replacedBy.length || replaces.length ? `
+    ${replacedBy.length || replacedMinor.length || replaces.length ? `
     <h3>Sustituciones</h3>
     <div class="card small">
       ${replacedBy.length ? `<p>Si no hay, sirve: ${links(replacedBy)}.</p>` : ""}
+      ${replacedMinor.length ? `<p>Si no es la base del trago, sirve: ${links(replacedMinor)}.</p>` : ""}
       ${replaces.length ? `<p>Puede reemplazar a: ${links(replaces)}.</p>` : ""}
     </div>` : ""}
   `;

@@ -28,7 +28,7 @@ Las 200 páginas abrieron. Ninguna cantidad de licor, jugo o jarabe estaba mal; 
 
 ## Sin cambiar, a criterio de Tomás
 
-- Reemplazos del destilado base que ya existían: mezcal por tequila, cachaça por ron, grappa por pisco, brandy de manzana por coñac. La app los muestra como reemplazo.
+- Reemplazos del destilado base que ya existían (tequila por mezcal, ron por cachaça, pisco por grappa, coñac por brandy de manzana): resuelto el mismo día, ya no valen (D28).
 - Recetas casi iguales: Improved Bronx y Bronx, Reverse Martini y Astoria, los dos Fruit Cup.
 - Nombres del mismo garnish escritos de varias maneras en las 196 recetas anteriores, y "Orange Bitters" en inglés.
 - El papel de la piña, la naranja y el marrasquino en el comparador, y el tope de Low ABV.

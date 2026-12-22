@@ -26,6 +26,8 @@ export function kindsOf(ingredientsById) {
  * Resuelve un ingrediente de receta contra el inventario.
  * taken: los ingredientes que la receta ya pide en otras líneas. Un sustituto no puede ser uno de ellos: con licor
  * amarillo en lugar del verde, un trago mitad y mitad queda con el doble del mismo.
+ * En el ingrediente principal (role "base") solo vale otra versión de lo mismo, marcada con base: true en
+ * catalogo/ingredientes.json: bourbon por rye sí; tequila por mezcal no, porque ya es otro trago.
  */
 export function resolveIngredient(line, inventory, ingredientsById, taken = new Set()) {
   const id = line.ingredientId;
@@ -43,7 +45,7 @@ export function resolveIngredient(line, inventory, ingredientsById, taken = new 
     return { ...line, match: MATCH.SUBSTITUTE, usedId: kind, substituteNote: `Es un tipo de ${ingredientsById[id].name}`, low: inventory[kind].status === "low" };
   }
   const subs = ingredientsById[id]?.substitutes ?? [];
-  const sub = subs.find((s) => !taken.has(s.id) && isAvailable(inventory, s.id));
+  const sub = subs.find((s) => (line.role !== "base" || s.base) && !taken.has(s.id) && isAvailable(inventory, s.id));
   if (sub) {
     return { ...line, match: MATCH.SUBSTITUTE, usedId: sub.id, substituteNote: sub.note ?? "", low: inventory[sub.id].status === "low" };
   }

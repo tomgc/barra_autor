@@ -121,6 +121,7 @@ validar_ingrediente <- function(i, cat) {
     fuera_de(i$category %||% "(vacía)", ids_de(cat$vocab$ingredientCategories), "categoría"),
     if (!is.numeric(i$abv)) "sin abv",
     fuera_de(lapply(i$substitutes, \(s) s$id), ids, "sustituto"),
+    if (any(vapply(i$substitutes, \(s) !is.null(s$base) && !is.logical(s$base), logical(1)))) "sustituto con base distinta de true o false",
     fuera_de(i$kindOf, ids, "kindOf"),
     if (identical(i$kindOf, i$id)) "kindOf apunta a sí mismo",
     # D17: el ingrediente se nombra por su tipo; la marca va en brands.
