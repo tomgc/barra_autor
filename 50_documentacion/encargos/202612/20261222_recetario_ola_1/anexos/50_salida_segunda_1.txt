@@ -1,0 +1,10 @@
+u01 old-friend: sin segunda lectura
+u01 ernest-rita: sin segunda lectura
+u02 la-mandarina: solo en la segunda lectura: Pink sea salt, for rim sin cifra
+u02 mandarin-lemon-drop: solo en la segunda lectura: fine sugar 1 tsp
+u02 the-yuzu-fizz: solo en la primera lectura: soda sin cifra
+u03 juicebox-cobbler: solo en la primera lectura: lemon 1 unit; solo en la segunda lectura: 1-inch cube fresh pineapple 1 cube
+u05 the-peruvian-paloma: solo en la segunda lectura: Salt sin cifra
+u08 search-for-delicious: solo en la segunda lectura: lemon twists, including 1 for garnish 5 unit
+u10 brandy-daisy: solo en la primera lectura: soda 1 splash; solo en la segunda lectura: Soda from siphon 10 ml
+resumen segunda | recetas 200 | coinciden 191 | difieren 7 | sin segunda 2

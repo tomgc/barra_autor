@@ -1,0 +1,282 @@
+[
+  {
+    "id": "mary-pickford",
+    "name": "Mary Pickford",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/mary-pickford/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1268/mary-pickford-cocktail"
+      }
+    ]
+  },
+  {
+    "id": "missionarys-downfall",
+    "name": "Missionary's Downfall",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/missionarys-downfall/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1334/missionarys-downfall"
+      }
+    ]
+  },
+  {
+    "id": "monte-carlo",
+    "name": "Monte Carlo",
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2506/monte-carlo"
+      },
+      {
+        "source": "vinepair",
+        "url": "https://vinepair.com/cocktail-college/monte-carlo/"
+      }
+    ]
+  },
+  {
+    "id": "naked-and-famous",
+    "name": "Naked and Famous",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/naked-and-famous/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3640/naked-and-famous"
+      }
+    ]
+  },
+  {
+    "id": "new-york-sour",
+    "name": "New York Sour",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/new-york-sour/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3398/new-york-sour"
+      }
+    ]
+  },
+  {
+    "id": "old-cuban",
+    "name": "Old Cuban",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/old-cuban/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2529/old-cuban"
+      }
+    ]
+  },
+  {
+    "id": "old-pal",
+    "name": "Old Pal",
+    "references": [
+      {
+        "source": "campari-academy",
+        "url": "https://www.campariacademy.com/en-us/training/recipes/old-pal/"
+      },
+      {
+        "source": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Old_pal"
+      }
+    ]
+  },
+  {
+    "id": "painkiller",
+    "name": "Painkiller",
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1454/painkiller"
+      },
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/painkiller/"
+      }
+    ]
+  },
+  {
+    "id": "paloma",
+    "name": "Paloma",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/paloma/"
+      },
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/paloma/"
+      }
+    ]
+  },
+  {
+    "id": "paradise",
+    "name": "Paradise",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/paradise/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1466/paradise"
+      }
+    ]
+  },
+  {
+    "id": "pisco-punch",
+    "name": "Pisco Punch",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/pisco-punch/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1557/pisco-punch-diffords-recipe"
+      }
+    ]
+  },
+  {
+    "id": "porn-star-martini",
+    "name": "Porn Star Martini",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/porn-star-martini/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2883/porn-star-martini"
+      }
+    ]
+  },
+  {
+    "id": "porto-flip",
+    "name": "Porto Flip",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/porto-flip/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2546/porto-flip"
+      }
+    ]
+  },
+  {
+    "id": "rabo-de-galo",
+    "name": "Rabo de Galo",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/rabo-de-galo/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3889/rabo-de-galo"
+      }
+    ]
+  },
+  {
+    "id": "ramos-fizz",
+    "name": "Ramos Fizz",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/ramos-fizz/"
+      },
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/ramos-gin-fizz/"
+      }
+    ]
+  },
+  {
+    "id": "red-hook",
+    "name": "Red Hook",
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2892/red-hook"
+      },
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/red-hook/"
+      }
+    ]
+  },
+  {
+    "id": "remember-the-maine",
+    "name": "Remember the Maine",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/remember-the-maine/"
+      },
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/remember-the-maine/"
+      }
+    ]
+  },
+  {
+    "id": "rusty-nail",
+    "name": "Rusty Nail",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/rusty-nail/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1721/rusty-nail-cocktail"
+      }
+    ]
+  },
+  {
+    "id": "saturn",
+    "name": "Saturn",
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/4885/saturn"
+      },
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/the-saturn/"
+      }
+    ]
+  },
+  {
+    "id": "sazerac",
+    "name": "Sazerac",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/sazerac/"
+      },
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/sazerac/"
+      }
+    ]
+  }
+]

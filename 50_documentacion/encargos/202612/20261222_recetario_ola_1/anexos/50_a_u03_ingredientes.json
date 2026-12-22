@@ -1,0 +1,58 @@
+[
+  {
+    "id": "blanc-vermouth",
+    "name": "Vermut Blanco",
+    "category": "modifier",
+    "spiritFamily": "vermouth",
+    "abv": 16,
+    "abvNote": "Valor supuesto, varía por marca (15 a 18 %)",
+    "balanceClass": "sweet-vermouth",
+    "aliases": ["vermut bianco", "vermouth blanc", "vermouth bianco"],
+    "brands": ["Contratto Bianco", "Dolin Blanc"],
+    "substitutes": [{ "id": "lillet-blanc", "note": "Más amargo y con más cítrico" }],
+    "inInitialInventory": false
+  },
+  {
+    "id": "kirsch",
+    "name": "Aguardiente de cereza (kirsch)",
+    "category": "spirit",
+    "spiritFamily": "brandy",
+    "abv": 40,
+    "abvNote": "Valor supuesto, verificar en la etiqueta",
+    "aliases": ["kirsch", "kirschwasser", "eau-de-vie de cereza"],
+    "brands": ["G. Miclo"],
+    "substitutes": [
+      { "id": "grappa", "note": "También seca y sin envejecer; pierde la cereza" }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "redcurrant-syrup",
+    "name": "Jarabe de grosella roja",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": ["groseille", "redcurrant syrup", "sirope de grosella"],
+    "brands": [],
+    "substitutes": [
+      { "id": "raspberry-syrup", "note": "Otra fruta roja, menos ácida" },
+      { "id": "grenadine", "note": "Color similar, cambia la fruta" }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "vanilla-anise-liqueur",
+    "name": "Licor de vainilla y anís",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 42.3,
+    "abvNote": "Valor supuesto, verificar en la etiqueta",
+    "balanceClass": "sweet-liqueur",
+    "aliases": ["galliano", "galliano l'autentico"],
+    "brands": ["Galliano L'Autentico"],
+    "substitutes": [
+      { "id": "vanilla-citrus-liqueur", "note": "Más dulce y sin anís" }
+    ],
+    "inInitialInventory": false
+  }
+]

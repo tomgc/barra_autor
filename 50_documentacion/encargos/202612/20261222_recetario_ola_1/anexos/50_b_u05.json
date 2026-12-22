@@ -1,0 +1,131 @@
+[
+  { "id": "el-capitan", "method": "stir", "lines": [
+    { "text": "Pisco", "amount": 45, "unit": "ml" },
+    { "text": "Strucchi Rosso Vermouth (chilled)", "amount": 45, "unit": "ml" },
+    { "text": "Angostura Aromatic Bitters", "amount": 1, "unit": "dash" }
+  ] },
+  { "id": "pichuncho-cocktail", "method": "stir", "lines": [
+    { "text": "Pisco", "amount": 60, "unit": "ml" },
+    { "text": "Strucchi Rosso Vermouth", "amount": 20, "unit": "ml" },
+    { "text": "Strucchi Bianco Vermouth", "amount": 20, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 2.5, "unit": "ml" }
+  ] },
+  { "id": "pisco-naranja", "method": "shake", "lines": [
+    { "text": "Pisco", "amount": 40, "unit": "ml" },
+    { "text": "Ferrand Dry Curaçao liqueur", "amount": 20, "unit": "ml" },
+    { "text": "Orange juice (freshly squeezed)", "amount": 90, "unit": "ml" }
+  ] },
+  { "id": "pisco-collins", "method": "shake", "lines": [
+    { "text": "Pisco", "amount": 60, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 25, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 15, "unit": "ml" },
+    { "text": "Thomas Henry Soda Water", "amount": 50, "unit": "ml" }
+  ] },
+  { "id": "mosquito", "method": "shake", "lines": [
+    { "text": "fresh Mint leaves", "amount": 6, "unit": "leaf" },
+    { "text": "Pisco", "amount": 60, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 30, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 22.5, "unit": "ml" },
+    { "text": "Difford's Daiquiri Bitters (optional)", "amount": 4, "unit": "drop" }
+  ] },
+  { "id": "chirulin", "method": "shake", "lines": [
+    { "text": "Pisco", "amount": 60, "unit": "ml" },
+    { "text": "Pink grapefruit juice (freshly squeezed)", "amount": 30, "unit": "ml" },
+    { "text": "Cinnamon syrup", "amount": 15, "unit": "ml" },
+    { "text": "Saline solution (20g sea salt to 80g water) or pinch of salt", "amount": 3, "unit": "drop" }
+  ] },
+  { "id": "dulchin", "method": "shake", "lines": [
+    { "text": "Pisco", "amount": 60, "unit": "ml" },
+    { "text": "Grand Marnier or other cognac orange liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Luxardo Apricot Albicocca Liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Lime cordial (sweetened lime juice)", "amount": 7.5, "unit": "ml" },
+    { "text": "Grenadine/pomegranate syrup", "amount": 7.5, "unit": "ml" },
+    { "text": "Chilled water/mineral water (omit if using wet ice)", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "double-grape", "method": "stir", "lines": [
+    { "text": "Pisco", "amount": 52.5, "unit": "ml" },
+    { "text": "Dubonnet, Byrrh etc. rouge light quinquina", "amount": 52.5, "unit": "ml" },
+    { "text": "Bob's Grapefruit Bitters", "amount": 1, "unit": "dash" }
+  ] },
+  { "id": "andean-dusk", "method": "shake", "lines": [
+    { "text": "fresh Red grapes (seedless)", "amount": 3, "unit": "unit" },
+    { "text": "Pisco", "amount": 30, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 7.5, "unit": "ml" },
+    { "text": "Rosé champagne", "amount": null, "unit": null }
+  ] },
+  { "id": "pini", "method": "shake", "lines": [
+    { "text": "Pisco", "amount": 50, "unit": "ml" },
+    { "text": "V.S.O.P Cognac (brandy)", "amount": 15, "unit": "ml" },
+    { "text": "Giffard White Crème de Cacao Liqueur", "amount": 7.5, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 5, "unit": "ml" },
+    { "text": "Chilled water/mineral water (omit if using wet ice)", "amount": 7.5, "unit": "ml" }
+  ] },
+  { "id": "pisco-kid", "method": "stir", "lines": [
+    { "text": "Pisco", "amount": 45, "unit": "ml" },
+    { "text": "Giffard White Crème de Cacao Liqueur", "amount": 22.5, "unit": "ml" },
+    { "text": "Sauvignon Blanc wine (chilled)", "amount": 10, "unit": "ml" },
+    { "text": "Lustau Jarana Fino Sherry (chilled)", "amount": 10, "unit": "ml" }
+  ] },
+  { "id": "suzie-cocktail", "method": "shake", "lines": [
+    { "text": "Pisco", "amount": 45, "unit": "ml" },
+    { "text": "Tempus Fugit Gentiane du Sommet", "amount": 10, "unit": "ml" },
+    { "text": "Pineapple juice", "amount": 37.5, "unit": "ml" },
+    { "text": "Sauvignon Blanc wine", "amount": 15, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 10, "unit": "ml" }
+  ] },
+  { "id": "pisco-fruit-cup-diffords-cup-no9", "method": "build", "lines": [
+    { "text": "Pisco", "amount": 25, "unit": "ml" },
+    { "text": "Ferrand Dry Curaçao liqueur", "amount": 25, "unit": "ml" },
+    { "text": "Strucchi Rosso Vermouth", "amount": 25, "unit": "ml" },
+    { "text": "Amargo Chuncho bitters", "amount": 2, "unit": "dash" },
+    { "text": "Thomas Henry Ginger Ale", "amount": 50, "unit": "ml" },
+    { "text": "Cola", "amount": 50, "unit": "ml" }
+  ] },
+  { "id": "picasso-sour", "method": "shake", "lines": [
+    { "text": "Pisco", "amount": 45, "unit": "ml" },
+    { "text": "Triple sec liqueur (40% alc./vol.)", "amount": 15, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 25, "unit": "ml" },
+    { "text": "Egg white (pasteurised) or Vegg White vegan egg white alternative or 3 dash Fee Brothers Fee Foam cocktail foamer", "amount": 20, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 10, "unit": "ml" },
+    { "text": "La Fée Parisienne absinthe", "amount": 4, "unit": "dash" }
+  ] },
+  { "id": "the-artists-muse", "method": "shake", "lines": [
+    { "text": "Pisco", "amount": 30, "unit": "ml" },
+    { "text": "Tempus Fugit Gentiane du Sommet", "amount": 30, "unit": "ml" },
+    { "text": "Giffard Crème de Pêche de Vigne liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 22.5, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 10, "unit": "ml" },
+    { "text": "Egg white (pasteurised) or Vegg White vegan egg white alternative or 3 dash Fee Brothers Fee Foam cocktail foamer", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "yellow-negroni", "method": "build", "lines": [
+    { "text": "Pisco", "amount": 20, "unit": "ml" },
+    { "text": "Pallini Limoncello liqueur", "amount": 20, "unit": "ml" },
+    { "text": "Tempus Fugit Gentiane du Sommet", "amount": 20, "unit": "ml" },
+    { "text": "Yellow Chartreuse (or génépy liqueur)", "amount": 20, "unit": "ml" },
+    { "text": "Strucchi Bianco Vermouth (chilled)", "amount": 20, "unit": "ml" }
+  ] },
+  { "id": "south-pacific-contessa", "method": "stir", "lines": [
+    { "text": "Pisco", "amount": 30, "unit": "ml" },
+    { "text": "Aperitivo Luxardo (Aperol-style liqueur)", "amount": 30, "unit": "ml" },
+    { "text": "Strucchi Dry Vermouth", "amount": 30, "unit": "ml" },
+    { "text": "Orange Bitters by Angostura", "amount": 1, "unit": "dash" }
+  ] },
+  { "id": "yes-dear", "method": "shake", "lines": [
+    { "text": "Pisco", "amount": 30, "unit": "ml" },
+    { "text": "Green Chartreuse (or alternative herbal liqueur)", "amount": 20, "unit": "ml" },
+    { "text": "Luxardo Maraschino liqueur", "amount": 20, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 20, "unit": "ml" },
+    { "text": "Chilled water/mineral water", "amount": 10, "unit": "ml" }
+  ] },
+  { "id": "pisco-bees-knees", "method": "shake", "lines": [
+    { "text": "Suyo Italia Pisco", "amount": 2, "unit": "oz" },
+    { "text": "rich honey syrup (2:1, honey to water)", "amount": 0.75, "unit": "oz" },
+    { "text": "lemon juice", "amount": 0.75, "unit": "oz" }
+  ] },
+  { "id": "the-peruvian-paloma", "method": "build", "lines": [
+    { "text": "pisco", "amount": 2, "unit": "oz" },
+    { "text": "lime juice", "amount": 0.75, "unit": "oz" },
+    { "text": "grapefruit soda", "amount": 2, "unit": "oz" }
+  ] }
+]

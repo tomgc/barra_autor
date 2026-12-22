@@ -1,0 +1,668 @@
+[
+  {
+    "id": "el-diablo",
+    "name": "El Diablo",
+    "family": "Buck",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["highballs", "verano"],
+    "baseSpirit": "tequila",
+    "profile": ["highball", "fruity", "spiced", "sparkling"],
+    "difficulty": 1,
+    "origin": { "text": "La versión con tequila aparece en un libro de Trader Vic de 1946 como Mexican El Diablo; hay una anterior con ron, de 1940. Quedó como El Diablo hacia 1968.", "year": 1946 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/700/el-diablo-cocktail" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "tequila", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "Reposado" },
+          { "ingredientId": "cassis", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "lime", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "ginger-beer", "amount": 60, "unit": "ml", "role": "mixer", "published": { "amount": 60, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Gajo de lima",
+        "garnishItems": [{ "item": "lime", "form": "wedge" }],
+        "specNote": "Se agitan los tres primeros ingredientes; la ginger beer se agrega en el vaso."
+      }
+    ]
+  },
+  {
+    "id": "siesta",
+    "name": "Siesta",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "tequila",
+    "profile": ["sour", "citrus", "bitter"],
+    "difficulty": 1,
+    "origin": { "text": "Katie Stipe, Flatiron Lounge, Nueva York, hacia 2006.", "year": 2006 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/5086/siesta" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "tequila", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "Blanco" },
+          { "ingredientId": "campari", "amount": 7.5, "unit": "ml", "role": "modifier", "published": { "amount": 7.5, "unit": "ml" } },
+          { "ingredientId": "lime", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "grapefruit", "amount": 15, "unit": "ml", "role": "mixer", "published": { "amount": 15, "unit": "ml" }, "note": "Pomelo rosado" },
+          { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml", "role": "sweetener", "published": { "amount": 15, "unit": "ml", "as": "jarabe 2:1" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de pomelo exprimida sobre el trago",
+        "garnishItems": [{ "item": "grapefruit", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "infante",
+    "name": "Infante",
+    "parentId": "margarita",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "tequila",
+    "profile": ["sour", "citrus", "sweet"],
+    "difficulty": 2,
+    "origin": { "text": "Giuseppe González, Dutch Kills, Long Island City (Nueva York), 2009. Lleva el nombre del actor y cantante mexicano Pedro Infante.", "year": 2009 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/29518/infante" }],
+    "omitted": [{ "text": "solución salina", "amount": 3, "unit": "drop" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "tequila", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" }, "note": "Blanco" },
+          { "ingredientId": "lime", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "orgeat", "amount": 15, "unit": "ml", "role": "sweetener", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "egg-white", "amount": 10, "unit": "ml", "role": "texture", "published": { "amount": 10, "unit": "ml" } },
+          { "ingredientId": "orange-flower-water", "amount": 6, "unit": "drop", "role": "modifier", "published": { "amount": 6, "unit": "drop" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Canela en polvo",
+        "garnishItems": [],
+        "batch": "sour",
+        "specNote": "Primero se agita con hielo y después en seco. La clara y la canela son un agregado de Simon Difford de 2025; no estaban en la receta original."
+      }
+    ]
+  },
+  {
+    "id": "mexican-firing-squad-special",
+    "name": "Mexican Firing Squad Special",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "tequila",
+    "profile": ["sour", "fruity", "citrus"],
+    "difficulty": 1,
+    "origin": { "text": "Charles H. Baker la probó en el bar La Cucaracha, Ciudad de México, en 1937 y la publicó en 1939.", "year": 1937 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/4945/mexican-firing-squad-special" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "tequila", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" }, "note": "Reposado" },
+          { "ingredientId": "lime", "amount": 20, "unit": "ml", "role": "acid", "published": { "amount": 20, "unit": "ml" } },
+          { "ingredientId": "grenadine", "amount": 12.5, "unit": "ml", "role": "sweetener", "published": { "amount": 12.5, "unit": "ml" } },
+          { "ingredientId": "angostura", "amount": 2, "unit": "dash", "role": "bitters", "published": { "amount": 2, "unit": "dash" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Highball",
+        "glassId": "highball",
+        "garnish": "Rodaja de naranja, trozo de piña y cereza marrasquino",
+        "garnishItems": [{ "item": "orange", "form": "wheel" }, { "item": "pineapple", "form": "wedge" }, { "item": "cherry" }],
+        "specNote": "Se sirve en vaso Highball de hasta 300 ml, sin completar con soda."
+      }
+    ]
+  },
+  {
+    "id": "toreador",
+    "name": "Toreador",
+    "family": "Daisy",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "tequila",
+    "profile": ["sour", "fruity", "citrus"],
+    "difficulty": 1,
+    "origin": { "text": "Publicada por William J. Tarling en el libro del Café Royal, 1937.", "year": 1937 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/2207/toreador" }],
+    "omitted": [{ "text": "solución salina", "amount": 2, "unit": "drop" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "tequila", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "Blanco" },
+          { "ingredientId": "apricot-liqueur", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "lime", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 7.5, "unit": "ml", "role": "sweetener", "published": { "amount": 5, "unit": "ml", "as": "jarabe 2:1" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Gajo de lima en el borde",
+        "garnishItems": [{ "item": "lime", "form": "wedge" }]
+      }
+    ]
+  },
+  {
+    "id": "matador",
+    "name": "Matador",
+    "family": "Martini",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "tequila",
+    "profile": ["spirit-forward", "dry", "citrus"],
+    "difficulty": 1,
+    "origin": { "text": "Adaptada del libro del Café Royal de William J. Tarling, 1937.", "year": 1937 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/9729/matador" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "tequila", "amount": 25, "unit": "ml", "role": "base", "published": { "amount": 25, "unit": "ml" }, "note": "Reposado" },
+          { "ingredientId": "cointreau", "amount": 25, "unit": "ml", "role": "modifier", "published": { "amount": 25, "unit": "ml" }, "note": "La fuente pide curaçao seco" },
+          { "ingredientId": "dry-vermouth", "amount": 30, "unit": "ml", "role": "modifier", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "mezcal", "amount": 2.5, "unit": "ml", "role": "modifier", "published": { "amount": 2.5, "unit": "ml" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "brave-bull",
+    "name": "Brave Bull",
+    "parentId": "black-russian",
+    "family": "Digestivo",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "tequila",
+    "profile": ["spirit-forward", "sweet"],
+    "difficulty": 1,
+    "origin": { "text": "De la década de 1970, sobre el modelo del Black Russian. Adaptada de la guía de bar de Stanley M. Jones, 1977.", "year": 1977 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/23029/brave-bull" }],
+    "omitted": [{ "text": "amargo para daiquiri, opcional", "amount": 6, "unit": "drop" }, { "text": "solución salina, opcional", "amount": 2, "unit": "drop" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "tequila", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "Reposado" },
+          { "ingredientId": "coffee-liqueur", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "silk-stocking",
+    "name": "Silk Stocking",
+    "family": "Digestivo",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "tequila",
+    "profile": ["sweet", "fruity"],
+    "difficulty": 1,
+    "origin": { "text": "De fines de los setenta o comienzos de los ochenta; la primera referencia citada es de 1982. Esta spec es de Ryan Chetiyawardana, 2009." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/1774/silk-stocking" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "tequila", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" }, "note": "Blanco" },
+          { "ingredientId": "creme-de-cacao-white", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "grenadine", "amount": 7.5, "unit": "ml", "role": "sweetener", "published": { "amount": 7.5, "unit": "ml" } },
+          { "ingredientId": "cream", "amount": 22.5, "unit": "ml", "role": "texture", "published": { "amount": 22.5, "unit": "ml" }, "note": "Crema para batir" }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Nuez moscada rallada",
+        "garnishItems": [{ "item": "nutmeg", "form": "grated" }]
+      }
+    ]
+  },
+  {
+    "id": "mexican-55",
+    "name": "Mexican 55",
+    "parentId": "french-75",
+    "family": "Champagne Cocktail",
+    "source": "riff",
+    "validation": "verified",
+    "collections": ["highballs"],
+    "baseSpirit": "tequila",
+    "profile": ["sour", "citrus", "sparkling"],
+    "difficulty": 1,
+    "origin": { "text": "Bar La Perla, París, 1988; adaptación del French 75 con tequila.", "year": 1988 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/1301/mexican-55" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "tequila", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "Reposado" },
+          { "ingredientId": "lemon", "amount": 30, "unit": "ml", "role": "acid", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml", "role": "sweetener", "published": { "amount": 15, "unit": "ml", "as": "jarabe 2:1" } },
+          { "ingredientId": "angostura", "amount": 2, "unit": "dash", "role": "bitters", "published": { "amount": 2, "unit": "dash" } },
+          { "ingredientId": "sparkling-wine", "amount": 60, "unit": "ml", "role": "mixer", "top": true, "note": "La fuente no da la cantidad: pide completar con champaña o espumante brut" }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Gajo de lima",
+        "garnishItems": [{ "item": "lime", "form": "wedge" }],
+        "specNote": "Se agitan los cuatro primeros ingredientes; el espumante se agrega en el vaso."
+      }
+    ]
+  },
+  {
+    "id": "freddy-fudpucker",
+    "name": "Freddy Fudpucker",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["highballs"],
+    "baseSpirit": "tequila",
+    "profile": ["highball", "fruity", "sweet"],
+    "difficulty": 1,
+    "origin": { "text": "Atribuida a Donato Antone, a mediados de la década de 1960. Es un Harvey Wallbanger con tequila." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/788/freddy-fudpucker" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "tequila", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" }, "note": "Reposado" },
+          { "ingredientId": "orange", "amount": 105, "unit": "ml", "role": "mixer", "published": { "amount": 105, "unit": "ml" } },
+          { "ingredientId": "vanilla-anise-liqueur", "amount": 15, "unit": "ml", "role": "modifier", "stage": "float", "published": { "amount": 15, "unit": "ml" }, "note": "La fuente pide Galliano L'Autentico" }
+        ],
+        "method": "stir",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodaja de naranja",
+        "garnishItems": [{ "item": "orange", "form": "wheel" }]
+      }
+    ]
+  },
+  {
+    "id": "the-bird-is-the-word-no-1",
+    "name": "The Bird is the Word No.1",
+    "parentId": "last-word",
+    "family": "Daisy",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "tequila",
+    "profile": ["sour", "herbal", "fruity"],
+    "difficulty": 1,
+    "origin": { "text": "Fraser Campbell, Tony Starr's Kitten Club, Melbourne, mayo de 2010; parte del Last Word.", "year": 2010 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/2779/the-bird-is-the-word-no1" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "tequila", "amount": 37.5, "unit": "ml", "role": "base", "published": { "amount": 37.5, "unit": "ml" }, "note": "Reposado" },
+          { "ingredientId": "yellow-chartreuse", "amount": 25, "unit": "ml", "role": "modifier", "published": { "amount": 25, "unit": "ml" } },
+          { "ingredientId": "apricot-liqueur", "amount": 12.5, "unit": "ml", "role": "modifier", "published": { "amount": 12.5, "unit": "ml" } },
+          { "ingredientId": "lemon", "amount": 25, "unit": "ml", "role": "acid", "published": { "amount": 25, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "east-village-athletic-club",
+    "name": "East Village Athletic Club",
+    "parentId": "last-word",
+    "family": "Daisy",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "tequila",
+    "profile": ["sour", "herbal", "citrus"],
+    "difficulty": 1,
+    "origin": { "text": "Equipo del bar PDT, Nueva York, 2008; variación del Last Word con el nombre del barrio del bar.", "year": 2008 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/2393/east-village-athletic-club" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "tequila", "amount": 22.5, "unit": "ml", "role": "base", "published": { "amount": 22.5, "unit": "ml" }, "note": "Blanco" },
+          { "ingredientId": "yellow-chartreuse", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "orange-cognac-liqueur", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "lemon", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Gajo de lima en el borde",
+        "garnishItems": [{ "item": "lime", "form": "wedge" }]
+      }
+    ]
+  },
+  {
+    "id": "picante-de-la-casa",
+    "name": "Picante de la Casa (Soho House Tonic)",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["sours", "verano"],
+    "baseSpirit": "tequila",
+    "profile": ["sour", "spiced", "herbal"],
+    "difficulty": 2,
+    "origin": { "text": "Chris Ojeda, Soho House, West Hollywood." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/4723/picante-de-la-casa-soho-house-tonic" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "red-chili", "amount": 1, "unit": "unit", "role": "modifier", "stage": "muddle", "published": { "amount": 1, "unit": "unit" }, "note": "Una rodaja de jalapeño o fresno, sin semillas" },
+          { "ingredientId": "cilantro", "amount": 3, "unit": "sprig", "role": "modifier", "stage": "muddle", "published": { "amount": 3, "unit": "sprig" } },
+          { "ingredientId": "tequila", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" }, "note": "Reposado" },
+          { "ingredientId": "lime", "amount": 30, "unit": "ml", "role": "acid", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "agave-syrup", "amount": 20, "unit": "ml", "role": "sweetener", "published": { "amount": 20, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Rodajas de ají",
+        "garnishItems": [{ "item": "red-chili" }],
+        "specNote": "El ají y el cilantro se machacan en la coctelera."
+      }
+    ]
+  },
+  {
+    "id": "almond-old-fashioned",
+    "name": "Almond Old Fashioned",
+    "parentId": "old-fashioned",
+    "family": "Old Fashioned",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "tequila",
+    "profile": ["spirit-forward", "sweet"],
+    "difficulty": 1,
+    "origin": { "text": "Mark Prat, Maze, Londres, 2005.", "year": 2005 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/52/almond-old-fashioned" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "tequila", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" }, "note": "Reposado" },
+          { "ingredientId": "amaretto", "amount": 7.5, "unit": "ml", "role": "modifier", "published": { "amount": 7.5, "unit": "ml" } },
+          { "ingredientId": "agave-syrup", "amount": 5, "unit": "ml", "role": "sweetener", "published": { "amount": 5, "unit": "ml" } },
+          { "ingredientId": "orange-bitters", "amount": 2, "unit": "dash", "role": "bitters", "published": { "amount": 2, "unit": "dash" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "large-cube" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Piel de naranja exprimida sobre el trago",
+        "garnishItems": [{ "item": "orange", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "teqroni",
+    "name": "Teqroni",
+    "parentId": "negroni",
+    "family": "Negroni",
+    "source": "riff",
+    "validation": "verified",
+    "collections": ["negroni-variations"],
+    "baseSpirit": "tequila",
+    "profile": ["spirit-forward", "bitter", "citrus"],
+    "difficulty": 1,
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/3311/teqroni" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "tequila", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" }, "note": "Blanco" },
+          { "ingredientId": "aperol", "amount": 30, "unit": "ml", "role": "modifier", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "sweet-vermouth", "amount": 30, "unit": "ml", "role": "modifier", "published": { "amount": 30, "unit": "ml" } }
+        ],
+        "method": "build",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Piel de naranja exprimida sobre el trago",
+        "garnishItems": [{ "item": "orange", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "vampiro",
+    "name": "Vampiro",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "tequila",
+    "profile": ["spiced", "citrus", "fruity"],
+    "difficulty": 2,
+    "origin": { "text": "Trago popular de México, sin autor identificado." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/2024/vampiro" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "tequila", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" }, "note": "Reposado" },
+          { "ingredientId": "tomato-juice", "amount": 30, "unit": "ml", "role": "mixer", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "orange", "amount": 30, "unit": "ml", "role": "mixer", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "lime", "amount": 15, "unit": "ml", "role": "acid", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "grenadine", "amount": 15, "unit": "ml", "role": "sweetener", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "hot-sauce", "amount": 7, "unit": "drop", "role": "modifier", "published": { "amount": 7, "unit": "drop" } },
+          { "ingredientId": "salt", "amount": 1, "unit": "pinch", "role": "modifier", "published": { "amount": 1, "unit": "pinch" }, "note": "Sal de mar" },
+          { "ingredientId": "black-pepper", "amount": 1, "unit": "unit", "role": "modifier", "published": { "amount": 1, "unit": "unit" }, "note": "Una molienda" }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Gajo de lima",
+        "garnishItems": [{ "item": "lime", "form": "wedge" }]
+      }
+    ]
+  },
+  {
+    "id": "jose-collins",
+    "name": "Jose Collins",
+    "parentId": "tom-collins",
+    "family": "Collins",
+    "source": "riff",
+    "validation": "verified",
+    "collections": ["highballs", "verano"],
+    "baseSpirit": "tequila",
+    "profile": ["highball", "citrus", "sparkling"],
+    "difficulty": 1,
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/1071/jose-collins" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "tequila", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" }, "note": "Reposado" },
+          { "ingredientId": "lemon", "amount": 25, "unit": "ml", "role": "acid", "published": { "amount": 25, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml", "role": "sweetener", "published": { "amount": 15, "unit": "ml", "as": "jarabe 2:1" } },
+          { "ingredientId": "soda", "amount": 50, "unit": "ml", "role": "mixer", "published": { "amount": 50, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodaja de naranja y cereza marrasquino en brocheta",
+        "garnishItems": [{ "item": "orange", "form": "wheel" }, { "item": "cherry", "form": "skewer" }],
+        "specNote": "Se agitan los tres primeros ingredientes; la soda se vierte al mismo tiempo que se cuela."
+      }
+    ]
+  },
+  {
+    "id": "ranch-water",
+    "name": "Ranch Water",
+    "family": "Highball",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["highballs", "verano"],
+    "baseSpirit": "tequila",
+    "profile": ["highball", "citrus", "sparkling"],
+    "difficulty": 1,
+    "origin": { "text": "Atribuida a Kevin Williamson, Ranch 616, Austin (Texas), en la carta desde 1998.", "year": 1998 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/10034/ranch-water" }],
+    "omitted": [{ "text": "solución salina", "amount": 4, "unit": "drop" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "tequila", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "Blanco" },
+          { "ingredientId": "lime", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "cointreau", "amount": 10, "unit": "ml", "role": "modifier", "published": { "amount": 10, "unit": "ml" } },
+          { "ingredientId": "agave-syrup", "amount": 10, "unit": "ml", "role": "sweetener", "published": { "amount": 10, "unit": "ml" } },
+          { "ingredientId": "soda", "amount": 75, "unit": "ml", "role": "mixer", "published": { "amount": 75, "unit": "ml" }, "note": "También sirve agua mineral con gas" }
+        ],
+        "method": "build",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Gajo o rodaja de lima",
+        "garnishItems": [{ "item": "lime", "form": "wedge" }],
+        "specNote": "Se mezcla todo menos la soda, se agrega la soda y al final el hielo."
+      }
+    ]
+  },
+  {
+    "id": "cantaritos",
+    "name": "Cantaritos",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["highballs", "verano"],
+    "baseSpirit": "tequila",
+    "profile": ["highball", "citrus", "fruity", "sparkling"],
+    "difficulty": 1,
+    "origin": { "text": "Trago popular de Jalisco, México, que se sirve en una vasija de barro." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/3074/cantaritos" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "tequila", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" }, "note": "Reposado" },
+          { "ingredientId": "orange", "amount": 45, "unit": "ml", "role": "mixer", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "grapefruit", "amount": 22.5, "unit": "ml", "role": "mixer", "published": { "amount": 22.5, "unit": "ml" }, "note": "Pomelo rosado" },
+          { "ingredientId": "lime", "amount": 15, "unit": "ml", "role": "acid", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "salt", "amount": 1, "unit": "pinch", "role": "modifier", "published": { "amount": 1, "unit": "pinch" }, "note": "Sal de mar" },
+          { "ingredientId": "grapefruit-soda", "amount": 60, "unit": "ml", "role": "mixer", "published": { "amount": 60, "unit": "ml" } }
+        ],
+        "method": "build",
+        "ice": { "serve": "cubes" },
+        "glass": "Vasija de barro o vaso Collins",
+        "glassId": "collins",
+        "garnish": "Gajo de lima y pajilla",
+        "garnishItems": [{ "item": "lime", "form": "wedge" }, { "item": "straw" }],
+        "specNote": "Si se usa la vasija de barro, se sumerge antes en agua fría."
+      }
+    ]
+  },
+  {
+    "id": "chimayo",
+    "name": "Chimayo",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "tequila",
+    "profile": ["fruity", "sour"],
+    "difficulty": 1,
+    "origin": { "text": "Toma el nombre de El Potrero de Chimayó, en el norte de Nuevo México, Estados Unidos." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/415/chimayo" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "tequila", "amount": 50, "unit": "ml", "role": "base", "published": { "amount": 50, "unit": "ml" }, "note": "Blanco" },
+          { "ingredientId": "cassis", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "apple-juice", "amount": 22.5, "unit": "ml", "role": "mixer", "published": { "amount": 22.5, "unit": "ml" }, "note": "Turbio y sin azúcar" },
+          { "ingredientId": "lemon", "amount": 7.5, "unit": "ml", "role": "acid", "published": { "amount": 7.5, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Lámina de manzana roja en el borde",
+        "garnishItems": []
+      }
+    ]
+  }
+]

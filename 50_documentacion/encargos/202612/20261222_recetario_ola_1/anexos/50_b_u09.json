@@ -1,0 +1,134 @@
+[
+  { "id": "el-diablo", "method": "shake", "lines": [
+    { "text": "Olmeca Altos Reposado Tequila", "amount": 45, "unit": "ml" },
+    { "text": "Crème de cassis liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 22.5, "unit": "ml" },
+    { "text": "Thomas Henry Spicy Ginger Beer", "amount": 60, "unit": "ml" }
+  ] },
+  { "id": "siesta", "method": "shake", "lines": [
+    { "text": "Olmeca Altos Plata tequila", "amount": 45, "unit": "ml" },
+    { "text": "Strucchi Red Bitter (Campari-style liqueur)", "amount": 7.5, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 22.5, "unit": "ml" },
+    { "text": "Pink grapefruit juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "infante", "method": "shake", "lines": [
+    { "text": "Olmeca Altos Plata tequila", "amount": 60, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 22.5, "unit": "ml" },
+    { "text": "Orgeat (almond) sugar syrup (2:1)", "amount": 15, "unit": "ml" },
+    { "text": "Egg white (pasteurised) or Vegg White vegan egg white alternative or 3 dash Fee Brothers Fee Foam cocktail foamer", "amount": 10, "unit": "ml" },
+    { "text": "Orange flower/blossom water", "amount": 6, "unit": "drop" },
+    { "text": "Saline solution (20g sea salt to 80g water) or pinch of salt", "amount": 3, "unit": "drop" }
+  ] },
+  { "id": "mexican-firing-squad-special", "method": "shake", "lines": [
+    { "text": "Olmeca Altos Reposado Tequila", "amount": 60, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 20, "unit": "ml" },
+    { "text": "Grenadine/pomegranate syrup", "amount": 12.5, "unit": "ml" },
+    { "text": "Angostura Aromatic Bitters", "amount": 2, "unit": "dash" }
+  ] },
+  { "id": "toreador", "method": "shake", "lines": [
+    { "text": "Olmeca Altos Plata tequila", "amount": 45, "unit": "ml" },
+    { "text": "Luxardo Apricot Albicocca Liqueur", "amount": 22.5, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 22.5, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 5, "unit": "ml" },
+    { "text": "Saline solution (20g sea salt to 80g water) or pinch of salt", "amount": 2, "unit": "drop" }
+  ] },
+  { "id": "matador", "method": "stir", "lines": [
+    { "text": "Olmeca Altos Reposado Tequila", "amount": 25, "unit": "ml" },
+    { "text": "Ferrand Dry Curaçao liqueur", "amount": 25, "unit": "ml" },
+    { "text": "Strucchi Dry Vermouth", "amount": 30, "unit": "ml" },
+    { "text": "Del Maguey Vida Clásico Mezcal", "amount": 2.5, "unit": "ml" }
+  ] },
+  { "id": "brave-bull", "method": "stir", "lines": [
+    { "text": "Olmeca Altos Reposado Tequila", "amount": 45, "unit": "ml" },
+    { "text": "Galliano Espresso Coffee liqueur", "amount": 22.5, "unit": "ml" },
+    { "text": "Difford's Daiquiri Bitters (optional)", "amount": 6, "unit": "drop" },
+    { "text": "Saline solution (20g sea salt to 80g water) or pinch of salt (optional)", "amount": 2, "unit": "drop" }
+  ] },
+  { "id": "silk-stocking", "method": "shake", "lines": [
+    { "text": "Olmeca Altos Plata tequila", "amount": 60, "unit": "ml" },
+    { "text": "Giffard White Crème de Cacao Liqueur", "amount": 22.5, "unit": "ml" },
+    { "text": "Grenadine/pomegranate syrup", "amount": 7.5, "unit": "ml" },
+    { "text": "Whipping cream", "amount": 22.5, "unit": "ml" }
+  ] },
+  { "id": "mexican-55", "method": "shake", "lines": [
+    { "text": "Olmeca Altos Reposado Tequila", "amount": 45, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 30, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 15, "unit": "ml" },
+    { "text": "Angostura Aromatic Bitters", "amount": 2, "unit": "dash" },
+    { "text": "Brut champagne/sparkling wine", "amount": null, "unit": null }
+  ] },
+  { "id": "freddy-fudpucker", "method": "stir", "lines": [
+    { "text": "Olmeca Altos Reposado Tequila", "amount": 60, "unit": "ml" },
+    { "text": "Orange juice (freshly squeezed)", "amount": 105, "unit": "ml" },
+    { "text": "Galliano L'Autentico liqueur", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "the-bird-is-the-word-no-1", "method": "shake", "lines": [
+    { "text": "Olmeca Altos Reposado Tequila", "amount": 37.5, "unit": "ml" },
+    { "text": "Yellow Chartreuse (or génépy liqueur)", "amount": 25, "unit": "ml" },
+    { "text": "Luxardo Apricot Albicocca Liqueur", "amount": 12.5, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 25, "unit": "ml" }
+  ] },
+  { "id": "east-village-athletic-club", "method": "shake", "lines": [
+    { "text": "Olmeca Altos Plata tequila", "amount": 22.5, "unit": "ml" },
+    { "text": "Yellow Chartreuse (or génépy liqueur)", "amount": 22.5, "unit": "ml" },
+    { "text": "Grand Marnier or other cognac orange liqueur", "amount": 22.5, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 22.5, "unit": "ml" }
+  ] },
+  { "id": "picante-de-la-casa", "method": "shake", "lines": [
+    { "text": "slice Jalapeño or fresno chili pepper (deseeded)", "amount": 1, "unit": "unit" },
+    { "text": "Coriander/Cilantro leaves", "amount": 3, "unit": "sprig" },
+    { "text": "Olmeca Altos Reposado Tequila", "amount": 60, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 30, "unit": "ml" },
+    { "text": "Agave syrup (agave nectar)", "amount": 20, "unit": "ml" }
+  ] },
+  { "id": "almond-old-fashioned", "method": "stir", "lines": [
+    { "text": "Olmeca Altos Reposado Tequila", "amount": 60, "unit": "ml" },
+    { "text": "Adriatico Amaretto Liqueur", "amount": 7.5, "unit": "ml" },
+    { "text": "Agave syrup (agave nectar)", "amount": 5, "unit": "ml" },
+    { "text": "Orange Bitters by Angostura", "amount": 2, "unit": "dash" }
+  ] },
+  { "id": "teqroni", "method": "build", "lines": [
+    { "text": "Olmeca Altos Plata tequila", "amount": 30, "unit": "ml" },
+    { "text": "Aperitivo Luxardo (Aperol-style liqueur)", "amount": 30, "unit": "ml" },
+    { "text": "Strucchi Rosso Vermouth", "amount": 30, "unit": "ml" }
+  ] },
+  { "id": "vampiro", "method": "shake", "lines": [
+    { "text": "Olmeca Altos Reposado Tequila", "amount": 60, "unit": "ml" },
+    { "text": "Tomato juice", "amount": 30, "unit": "ml" },
+    { "text": "Orange juice (freshly squeezed)", "amount": 30, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Grenadine/pomegranate syrup", "amount": 15, "unit": "ml" },
+    { "text": "Hot pepper sauce (red, vinegar-based e.g. Tabasco)", "amount": 7, "unit": "drop" },
+    { "text": "Salt (sea salt)", "amount": 1, "unit": "pinch" },
+    { "text": "grind Black pepper", "amount": 1, "unit": "unit" }
+  ] },
+  { "id": "jose-collins", "method": "shake", "lines": [
+    { "text": "Olmeca Altos Reposado Tequila", "amount": 60, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 25, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 15, "unit": "ml" },
+    { "text": "Thomas Henry Soda Water", "amount": 50, "unit": "ml" }
+  ] },
+  { "id": "ranch-water", "method": "build", "lines": [
+    { "text": "Olmeca Altos Plata tequila", "amount": 45, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 22.5, "unit": "ml" },
+    { "text": "Triple sec liqueur (40% alc./vol.)", "amount": 10, "unit": "ml" },
+    { "text": "Agave syrup (agave nectar)", "amount": 10, "unit": "ml" },
+    { "text": "Saline solution (20g sea salt to 80g water) or pinch of salt", "amount": 4, "unit": "drop" },
+    { "text": "Thomas Henry Soda Water", "amount": 75, "unit": "ml" }
+  ] },
+  { "id": "cantaritos", "method": "build", "lines": [
+    { "text": "Olmeca Altos Reposado Tequila", "amount": 60, "unit": "ml" },
+    { "text": "Orange juice (freshly squeezed)", "amount": 45, "unit": "ml" },
+    { "text": "Pink grapefruit juice (freshly squeezed)", "amount": 22.5, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Salt (sea salt)", "amount": 1, "unit": "pinch" },
+    { "text": "Thomas Henry Pink Grapefruit soda", "amount": 60, "unit": "ml" }
+  ] },
+  { "id": "chimayo", "method": "shake", "lines": [
+    { "text": "Olmeca Altos Plata tequila", "amount": 50, "unit": "ml" },
+    { "text": "Crème de cassis liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Apple juice/apple cider (cloudy & unsweetened)", "amount": 22.5, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 7.5, "unit": "ml" }
+  ] }
+]

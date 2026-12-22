@@ -1,0 +1,50 @@
+[
+  {
+    "id": "apple-juice",
+    "name": "Manzana (jugo)",
+    "category": "mixer",
+    "abv": 0,
+    "aliases": ["jugo de manzana", "apple juice"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "condensed-milk",
+    "name": "Leche condensada",
+    "category": "sweetener",
+    "abv": 0,
+    "aliases": ["leche condensada azucarada", "condensed milk"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "banana-liqueur",
+    "name": "Licor de plátano",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 25,
+    "abvNote": "Valor supuesto, verificar en la etiqueta",
+    "balanceClass": "sweet-liqueur",
+    "aliases": ["licor de banana", "crema de banana", "crème de banane"],
+    "brands": ["Giffard Banane du Brésil"],
+    "substitutes": [{ "id": "pineapple-liqueur", "note": "También tropical; cambia la fruta" }],
+    "inInitialInventory": false
+  },
+  {
+    "id": "montenegro",
+    "name": "Amaro ligero de hierbas y cítricos",
+    "category": "modifier",
+    "spiritFamily": "amaro",
+    "abv": 23,
+    "abvNote": "Valor supuesto, verificar en la etiqueta",
+    "aliases": ["amaro montenegro", "amaro boloñés"],
+    "brands": ["Amaro Montenegro"],
+    "substitutes": [
+      { "id": "amaro-nonino", "note": "También ligero, con más alcohol" },
+      { "id": "averna", "note": "Más oscuro y más dulce" }
+    ],
+    "inInitialInventory": false
+  }
+]

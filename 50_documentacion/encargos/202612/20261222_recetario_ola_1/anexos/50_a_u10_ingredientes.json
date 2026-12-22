@@ -1,0 +1,24 @@
+[
+  {
+    "id": "armagnac",
+    "name": "Armañac",
+    "category": "spirit",
+    "spiritFamily": "brandy",
+    "abv": 40,
+    "abvNote": "Valor supuesto, verificar en la etiqueta",
+    "aliases": ["armagnac", "brandy de Armagnac"],
+    "brands": [],
+    "substitutes": [{ "id": "cognac", "note": "Más suave y menos rústico" }],
+    "inInitialInventory": false
+  },
+  {
+    "id": "whole-egg",
+    "name": "Huevo entero",
+    "category": "other",
+    "abv": 0,
+    "aliases": ["huevo completo", "whole egg"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  }
+]

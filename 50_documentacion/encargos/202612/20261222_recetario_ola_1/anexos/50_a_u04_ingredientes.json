@@ -1,0 +1,45 @@
+[
+  {
+    "id": "white-port",
+    "name": "Oporto blanco",
+    "category": "modifier",
+    "spiritFamily": "wine",
+    "abv": 20,
+    "abvNote": "Valor supuesto, verificar en la etiqueta",
+    "aliases": ["white port", "porto branco"],
+    "brands": ["Cockburn's White Heights"],
+    "substitutes": [{ "id": "lillet-blanc", "note": "Menos alcohol y más cítrico" }],
+    "inInitialInventory": false
+  },
+  {
+    "id": "whole-egg",
+    "name": "Huevo entero",
+    "category": "other",
+    "abv": 0,
+    "aliases": ["huevo completo", "whole egg"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "lemon-lime-soda",
+    "name": "Gaseosa de lima limón",
+    "category": "mixer",
+    "abv": 0,
+    "aliases": ["lemon-lime soda", "bebida lima limón", "gaseosa"],
+    "brands": ["Sprite", "7-Up"],
+    "substitutes": [{ "id": "soda", "note": "Sin azúcar ni cítrico; se compensa con jarabe y limón" }],
+    "inInitialInventory": false
+  },
+  {
+    "id": "lemon-syrup",
+    "name": "Jarabe de limón",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": ["lemon syrup", "sirope de limón"],
+    "brands": [],
+    "substitutes": [{ "id": "simple-syrup", "note": "Le falta la acidez; se suma jugo de limón" }],
+    "inInitialInventory": false
+  }
+]

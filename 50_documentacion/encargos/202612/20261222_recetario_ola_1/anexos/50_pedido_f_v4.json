@@ -1,0 +1,240 @@
+[
+  {
+    "id": "sea-breeze",
+    "name": "Sea Breeze",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/sea-breeze/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1763/sea-breeze"
+      }
+    ]
+  },
+  {
+    "id": "sex-on-the-beach",
+    "name": "Sex on the Beach",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/sex-on-the-beach/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/4266/sex-on-the-beach-diffords-recipe"
+      }
+    ]
+  },
+  {
+    "id": "sherry-cobbler",
+    "name": "Sherry Cobbler",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/sherry-cobbler/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2895/sherry-cobbler"
+      }
+    ]
+  },
+  {
+    "id": "spicy-fifty",
+    "name": "Spicy Fifty",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/spicy-fifty/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3611/spicy-fifty"
+      }
+    ]
+  },
+  {
+    "id": "stinger",
+    "name": "Stinger",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/stinger/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1874/stinger"
+      }
+    ]
+  },
+  {
+    "id": "tequila-sunrise",
+    "name": "Tequila Sunrise",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/tequila-sunrise/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1935/tequila-sunrise"
+      }
+    ]
+  },
+  {
+    "id": "three-dots-and-a-dash",
+    "name": "Three Dots and a Dash",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/three-dots-and-a-dash/"
+      },
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/three-dots-and-a-dash/"
+      }
+    ]
+  },
+  {
+    "id": "tipperary",
+    "name": "Tipperary",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/tipperary/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1958/tipperary-no1"
+      }
+    ]
+  },
+  {
+    "id": "tommys-margarita",
+    "name": "Tommy's Margarita",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/tommys-margarita/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1975/tommys-margarita"
+      }
+    ]
+  },
+  {
+    "id": "toronto",
+    "name": "Toronto",
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3442/toronto-cocktail"
+      },
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/toronto/"
+      }
+    ]
+  },
+  {
+    "id": "trinidad-sour",
+    "name": "Trinidad Sour",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/trinidad-sour/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3328/trinidad-sour"
+      }
+    ]
+  },
+  {
+    "id": "tuxedo",
+    "name": "Tuxedo",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/tuxedo/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/4602/tuxedo-cocktail-no2-savoy-and-duffys-recipe"
+      }
+    ]
+  },
+  {
+    "id": "unusual-negroni",
+    "name": "Unusual Negroni",
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3049/unusual-negroni-cocktail"
+      },
+      {
+        "source": "kindred-cocktails",
+        "url": "https://kindredcocktails.com/cocktail/unusual-negroni"
+      }
+    ]
+  },
+  {
+    "id": "vieux-carre",
+    "name": "Vieux Carré",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/vieux-carre/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2048/vieux-carre"
+      }
+    ]
+  },
+  {
+    "id": "white-negroni",
+    "name": "White Negroni",
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3420/white-negroni"
+      },
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/white-negroni/"
+      }
+    ]
+  },
+  {
+    "id": "white-russian",
+    "name": "White Russian",
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2093/white-russian"
+      },
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/white-russian/"
+      }
+    ]
+  },
+  {
+    "id": "zombie",
+    "name": "Zombie",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/zombie/"
+      },
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/zombie/"
+      }
+    ]
+  }
+]

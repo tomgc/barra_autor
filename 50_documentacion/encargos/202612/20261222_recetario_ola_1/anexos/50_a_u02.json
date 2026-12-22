@@ -1,0 +1,685 @@
+[
+  {
+    "id": "goombay-smash",
+    "name": "Goombay Smash",
+    "family": "Tiki",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["verano"],
+    "baseSpirit": "rum",
+    "profile": ["fruity", "sweet", "citrus"],
+    "difficulty": 2,
+    "origin": { "text": "Creado por Emily Cooper en el Blue Bee Bar de New Plymouth, Green Turtle Cay, Bahamas." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/887/goombay-smash" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "rum-jamaican", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "malibu", "amount": 30, "unit": "ml", "role": "modifier", "published": { "amount": 30, "unit": "ml" }, "note": "La fuente pide licor de ron de coco de 35 a 40 %" },
+          { "ingredientId": "apricot-liqueur", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "pineapple", "amount": 45, "unit": "ml", "role": "mixer", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "orange", "amount": 30, "unit": "ml", "role": "mixer", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "lime", "amount": 10, "unit": "ml", "role": "acid", "published": { "amount": 10, "unit": "ml" } },
+          { "ingredientId": "angostura", "amount": 2, "unit": "dash", "role": "bitters", "published": { "amount": 2, "unit": "dash" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Copa sling",
+        "glassId": "sling",
+        "garnish": "Gajo de piña y rodaja de naranja",
+        "garnishItems": [{ "item": "pineapple", "form": "wedge" }, { "item": "orange", "form": "wheel" }]
+      }
+    ]
+  },
+  {
+    "id": "bahama-mama",
+    "name": "Bahama Mama",
+    "family": "Tiki",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["verano"],
+    "baseSpirit": "rum",
+    "profile": ["fruity", "sweet"],
+    "difficulty": 2,
+    "origin": { "text": "El bartender Oswald Greenslade dice haberlo creado en 1963 en el club Pink Elephant, en Bahamas; hay quienes lo discuten.", "year": 1963 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/144/bahama-mama" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "rum-jamaican", "amount": 15, "unit": "ml", "role": "base", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "rum-jamaican", "amount": 7.5, "unit": "ml", "role": "base", "published": { "amount": 7.5, "unit": "ml" }, "note": "Ron añejo de alambique, de alta graduación y muy aromático" },
+          { "ingredientId": "malibu", "amount": 7.5, "unit": "ml", "role": "modifier", "published": { "amount": 7.5, "unit": "ml" }, "note": "La fuente pide aquí un licor de ron de coco de 35 a 40 %" },
+          { "ingredientId": "malibu", "amount": 7.5, "unit": "ml", "role": "modifier", "published": { "amount": 7.5, "unit": "ml" }, "note": "Segundo licor de coco, el de graduación baja" },
+          { "ingredientId": "coffee-liqueur", "amount": 7.5, "unit": "ml", "role": "modifier", "published": { "amount": 7.5, "unit": "ml" } },
+          { "ingredientId": "lemon", "amount": 15, "unit": "ml", "role": "acid", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "pineapple", "amount": 90, "unit": "ml", "role": "mixer", "published": { "amount": 90, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso tiki o Collins",
+        "glassId": "tiki",
+        "garnish": "Gajo de piña, cereza marrasquino y ramillete de menta",
+        "garnishItems": [{ "item": "pineapple", "form": "wedge" }, { "item": "cherry" }, { "item": "mint", "form": "sprig" }]
+      }
+    ]
+  },
+  {
+    "id": "cocogroni",
+    "name": "Cocogroni",
+    "parentId": "negroni",
+    "family": "Negroni",
+    "source": "riff",
+    "validation": "verified",
+    "collections": ["negroni-variations"],
+    "baseSpirit": "liqueur",
+    "profile": ["bitter", "sweet"],
+    "difficulty": 1,
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/24442/cocogroni" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "malibu", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" }, "note": "La fuente pide licor de ron de coco de 35 a 40 %" },
+          { "ingredientId": "campari", "amount": 30, "unit": "ml", "role": "modifier", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "sweet-vermouth", "amount": 30, "unit": "ml", "role": "modifier", "published": { "amount": 30, "unit": "ml" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "large-cube" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Hojuelas de coco sobre la superficie",
+        "garnishItems": []
+      }
+    ]
+  },
+  {
+    "id": "coconut-mojito",
+    "name": "Coconut Mojito",
+    "parentId": "mojito",
+    "family": "Highball",
+    "source": "riff",
+    "validation": "verified",
+    "collections": ["highballs", "verano"],
+    "baseSpirit": "rum",
+    "profile": ["highball", "herbal", "citrus", "sparkling"],
+    "difficulty": 2,
+    "origin": { "text": "Creado por Simon Difford en septiembre de 2025.", "year": 2025 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/37236/coconut-mojito" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "mint", "amount": 14, "unit": "leaf", "role": "texture", "published": { "amount": 14, "unit": "leaf" }, "note": "Se revuelve con el hielo, sin machacar" },
+          { "ingredientId": "rum", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" }, "note": "Ron dorado ligero de 1 a 3 años" },
+          { "ingredientId": "malibu", "amount": 22.5, "unit": "ml", "role": "sweetener", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "lime", "amount": 15, "unit": "ml", "role": "acid", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "soda", "amount": 15, "unit": "ml", "role": "mixer", "top": true, "published": { "amount": 15, "unit": "ml" } }
+        ],
+        "method": "build",
+        "ice": { "serve": "crushed" },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Ramillete de menta",
+        "garnishItems": [{ "item": "mint", "form": "sprig" }]
+      }
+    ]
+  },
+  {
+    "id": "donna-reed",
+    "name": "Donna Reed",
+    "parentId": "negroni",
+    "family": "Negroni",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["negroni-variations", "gin"],
+    "baseSpirit": "gin",
+    "profile": ["spirit-forward", "bitter"],
+    "difficulty": 2,
+    "origin": { "text": "Creado por Sarah Morrissey, de Frenchette, Nueva York, tras servir un Negroni con un medidor que tenía restos de licor de coco." },
+    "references": [{ "source": "punch", "url": "https://punchdrink.com/recipes/donna-reed/" }],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "campari", "amount": 30, "unit": "ml", "role": "modifier", "published": { "amount": 1, "unit": "oz" } },
+          { "ingredientId": "gin-london-dry", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 1, "unit": "oz" }, "note": "La fuente prefiere un gin estilo Plymouth" },
+          { "ingredientId": "sweet-vermouth", "amount": 7.5, "unit": "ml", "role": "modifier", "published": { "amount": 0.25, "unit": "oz" } },
+          { "ingredientId": "malibu", "amount": 7.5, "unit": "ml", "role": "modifier", "published": { "amount": 0.25, "unit": "oz" } },
+          { "ingredientId": "sparkling-wine", "amount": 60, "unit": "ml", "role": "mixer", "stage": "side", "note": "Champaña en una copa pequeña aparte; la fuente no da la cantidad, 60 ml como volumen nominal" }
+        ],
+        "method": "stir",
+        "ice": { "serve": "large-cube" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Piel de pomelo",
+        "garnishItems": [{ "item": "grapefruit", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "the-crossing-currents",
+    "name": "The Crossing Currents",
+    "parentId": "manhattan",
+    "family": "Manhattan",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["whiskey"],
+    "baseSpirit": "whiskey",
+    "profile": ["spirit-forward", "sweet"],
+    "difficulty": 1,
+    "origin": { "text": "Creado por Joaquín Simó, de Pouring Ribbons, Nueva York, como versión tropical del Manhattan." },
+    "references": [{ "source": "vinepair", "url": "https://vinepair.com/cocktail-recipe/the-crossing-currents-recipe/" }],
+    "specs": [
+      {
+        "id": "vinepair",
+        "source": "vinepair",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "irish-whiskey", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 2, "unit": "oz" } },
+          { "ingredientId": "blanc-vermouth", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 0.75, "unit": "oz" } },
+          { "ingredientId": "malibu", "amount": 5, "unit": "ml", "role": "modifier", "published": { "amount": 1, "unit": "tsp" } },
+          { "ingredientId": "angostura", "amount": 1, "unit": "dash", "role": "bitters", "published": { "amount": 1, "unit": "dash" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Copa cóctel",
+        "glassId": "coctel",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "poinciana",
+    "name": "Poinciana",
+    "family": "Old Fashioned",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["whiskey"],
+    "baseSpirit": "whiskey",
+    "profile": ["spirit-forward", "fruity", "bitter"],
+    "difficulty": 2,
+    "origin": { "text": "Adaptado de una receta de 2020 de J. E. Clapham; el nombre viene de una canción de 1936.", "year": 2020 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/4987/poinciana" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "raspberry", "amount": 4, "unit": "unit", "role": "modifier", "stage": "muddle", "published": { "amount": 4, "unit": "unit" }, "note": "Frescas, machacadas en la coctelera" },
+          { "ingredientId": "scotch", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" }, "note": "Single malt de Speyside" },
+          { "ingredientId": "malibu", "amount": 15, "unit": "ml", "role": "sweetener", "published": { "amount": 15, "unit": "ml" }, "note": "La fuente pide licor de ron de coco de 35 a 40 %" },
+          { "ingredientId": "campari", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón exprimida y descartada; frambuesa en brocheta",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }, { "item": "raspberry", "form": "skewer" }]
+      }
+    ]
+  },
+  {
+    "id": "tropical-caipirinha",
+    "name": "Tropical Caipirinha",
+    "parentId": "caipirinha",
+    "family": "Sour",
+    "source": "riff",
+    "validation": "verified",
+    "collections": ["sours", "verano"],
+    "baseSpirit": "cachaca",
+    "profile": ["sour", "fruity", "citrus"],
+    "difficulty": 2,
+    "origin": { "text": "Creado por Simon Difford en 2003.", "year": 2003 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/1995/tropical-caipirinha" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "lime", "amount": 0.5, "unit": "unit", "role": "acid", "stage": "muddle", "published": { "amount": 0.5, "unit": "unit" }, "note": "Media lima en ocho medias rodajas, machacada con el azúcar" },
+          { "ingredientId": "sugar", "amount": 3, "unit": "barspoon", "role": "sweetener", "stage": "muddle", "published": { "amount": 3, "unit": "barspoon" }, "note": "Azúcar blanca molida fina" },
+          { "ingredientId": "cachaca", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "Sin añejar, del congelador" },
+          { "ingredientId": "malibu", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" }, "note": "La fuente pide licor de ron de coco de 35 a 40 %" },
+          { "ingredientId": "pineapple", "amount": 22.5, "unit": "ml", "role": "mixer", "published": { "amount": 22.5, "unit": "ml" } }
+        ],
+        "method": "build",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Highball",
+        "glassId": "highball",
+        "garnish": "Sin garnish",
+        "garnishItems": [],
+        "specNote": "Cubos grandes quebrados y más hielo encima. Se sirve con revolvedor."
+      }
+    ]
+  },
+  {
+    "id": "improved-bronx",
+    "name": "Improved Bronx",
+    "parentId": "bronx",
+    "family": "Martini",
+    "source": "riff",
+    "validation": "verified",
+    "collections": ["gin"],
+    "baseSpirit": "gin",
+    "profile": ["citrus", "fruity"],
+    "difficulty": 1,
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/4726/improved-bronx" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "gin-london-dry", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "sweet-vermouth", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "dry-vermouth", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "mandarin", "amount": 30, "unit": "ml", "role": "acid", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "orange-bitters", "amount": 1, "unit": "dash", "role": "bitters", "published": { "amount": 1, "unit": "dash" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Gajo de mandarina en el borde",
+        "garnishItems": []
+      }
+    ]
+  },
+  {
+    "id": "macca-margarita",
+    "name": "Macca Margarita",
+    "parentId": "margarita",
+    "family": "Sour",
+    "source": "riff",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "tequila",
+    "profile": ["sour", "citrus", "fruity"],
+    "difficulty": 1,
+    "origin": { "text": "Receta de Simon Difford, nombrada por Paul McCartney, que toma la Margarita con un toque de jugo de naranja o clementina." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/4303/macca-margarita" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "tequila", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "Reposado" },
+          { "ingredientId": "cointreau", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "mandarin-liqueur", "amount": 10, "unit": "ml", "role": "modifier", "published": { "amount": 10, "unit": "ml" } },
+          { "ingredientId": "lime", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "mandarin", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Gajo de mandarina en brocheta; borde de sal opcional",
+        "garnishItems": [{ "item": "salt", "form": "rim", "optional": true }]
+      }
+    ]
+  },
+  {
+    "id": "the-monarch",
+    "name": "The Monarch",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "rum",
+    "profile": ["sour", "herbal", "citrus"],
+    "difficulty": 2,
+    "origin": { "text": "Creado en 2018 por Jenna Hemsworth, de Restaurant Hubert, Sídney, para el concurso Bacardí Legacy.", "year": 2018 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/4733/the-monarch" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "rum", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "Ron blanco ligero" },
+          { "ingredientId": "benedictine", "amount": 15, "unit": "ml", "role": "sweetener", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "mandarin", "amount": 30, "unit": "ml", "role": "acid", "published": { "amount": 30, "unit": "ml" }, "note": "La fuente la lista como fruta fresca, medida en ml" },
+          { "ingredientId": "mandarin", "amount": 1, "unit": "unit", "role": "modifier", "published": { "amount": 1, "unit": "unit" }, "note": "Solo la piel de una mandarina, agitada con el resto" },
+          { "ingredientId": "lime", "amount": 20, "unit": "ml", "role": "acid", "published": { "amount": 20, "unit": "ml" } },
+          { "ingredientId": "basil", "amount": 8, "unit": "leaf", "role": "modifier", "published": { "amount": 8, "unit": "leaf" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Ramita de albahaca",
+        "garnishItems": []
+      }
+    ]
+  },
+  {
+    "id": "orange-wine",
+    "name": "Orange Wine",
+    "family": "Champagne Cocktail",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["low-abv", "verano"],
+    "baseSpirit": "vermouth",
+    "profile": ["low-abv", "sparkling", "herbal", "fruity"],
+    "difficulty": 2,
+    "references": [{ "source": "punch", "url": "https://punchdrink.com/recipes/orange-wine/" }],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "blanc-vermouth", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 1, "unit": "oz" } },
+          { "ingredientId": "saffron-herbal-liqueur", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 0.5, "unit": "oz" } },
+          { "ingredientId": "sweet-vermouth", "amount": 7.5, "unit": "ml", "role": "modifier", "published": { "amount": 0.25, "unit": "oz" } },
+          { "ingredientId": "mandarin", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 0.75, "unit": "oz" } },
+          { "ingredientId": "sparkling-wine", "amount": 90, "unit": "ml", "role": "mixer", "top": true, "published": { "amount": 3, "unit": "oz" }, "note": "Prosecco" }
+        ],
+        "method": "build",
+        "ice": { "serve": "cubes" },
+        "glass": "Copa de vino",
+        "glassId": "vino",
+        "garnish": "Tres uvas blancas remojadas en aperitivo de naranja amargo, en brocheta",
+        "garnishItems": [{ "item": "grapes", "form": "skewer" }],
+        "specNote": "La fuente no nombra a un creador. El trago imita el color y el sabor de un vino naranja."
+      }
+    ]
+  },
+  {
+    "id": "la-mandarina",
+    "name": "La Mandarina",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["sours", "verano"],
+    "baseSpirit": "tequila",
+    "profile": ["sour", "citrus", "fruity"],
+    "difficulty": 1,
+    "origin": { "text": "Receta de Emily Saladino para VinePair." },
+    "references": [{ "source": "vinepair", "url": "https://vinepair.com/cocktail-recipe/la-mandarina-recipe/" }],
+    "specs": [
+      {
+        "id": "vinepair",
+        "source": "vinepair",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "tequila", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 2, "unit": "oz" }, "note": "Blanco" },
+          { "ingredientId": "mandarin", "amount": 60, "unit": "ml", "role": "mixer", "published": { "amount": 2, "unit": "oz" } },
+          { "ingredientId": "lime", "amount": 30, "unit": "ml", "role": "acid", "published": { "amount": 1, "unit": "oz" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa Martini o coupé",
+        "glassId": "coupe",
+        "garnish": "Borde de sal rosada y piel de mandarina",
+        "garnishItems": [{ "item": "salt", "form": "rim" }]
+      }
+    ]
+  },
+  {
+    "id": "mandarin-lemon-drop",
+    "name": "Mandarin Lemon Drop",
+    "parentId": "lemon-drop-martini",
+    "family": "Sour",
+    "source": "riff",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "vodka",
+    "profile": ["sour", "citrus", "fruity"],
+    "difficulty": 1,
+    "origin": { "text": "Receta de Natalie Migliarini para VinePair." },
+    "references": [{ "source": "vinepair", "url": "https://vinepair.com/cocktail-recipe/mandarin-lemon-drop-recipe/" }],
+    "specs": [
+      {
+        "id": "vinepair",
+        "source": "vinepair",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "vodka", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 1.5, "unit": "oz" } },
+          { "ingredientId": "cointreau", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 0.5, "unit": "oz" } },
+          { "ingredientId": "lemon", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 0.75, "unit": "oz" } },
+          { "ingredientId": "mandarin", "amount": 30, "unit": "ml", "role": "acid", "published": { "amount": 1, "unit": "oz" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa cóctel",
+        "glassId": "coctel",
+        "garnish": "Borde de azúcar",
+        "garnishItems": [{ "item": "sugar", "form": "rim" }],
+        "specNote": "La cucharadita de azúcar fina de la lista es para el borde; no entra en la coctelera."
+      }
+    ]
+  },
+  {
+    "id": "libra",
+    "name": "Libra",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "tequila",
+    "profile": ["sour", "herbal", "citrus"],
+    "difficulty": 3,
+    "origin": { "text": "Creado por Morgan Schick en Trick Dog, San Francisco, para una carta de invierno basada en el zodíaco." },
+    "references": [{ "source": "punch", "url": "https://punchdrink.com/recipes/libra/" }],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "tequila", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 2, "unit": "oz" }, "note": "La fuente prefiere uno blanco" },
+          { "ingredientId": "dill-syrup", "amount": 22.5, "unit": "ml", "role": "sweetener", "published": { "amount": 0.75, "unit": "oz" }, "note": "Partes iguales de azúcar y agua, con eneldo infusionado en caliente" },
+          { "ingredientId": "mandarin", "amount": 30, "unit": "ml", "role": "acid", "published": { "amount": 1, "unit": "oz" } },
+          { "ingredientId": "lime", "amount": 15, "unit": "ml", "role": "acid", "published": { "amount": 0.5, "unit": "oz" } },
+          { "ingredientId": "egg-white", "amount": 22.5, "unit": "ml", "role": "texture", "published": { "amount": 0.75, "unit": "oz" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa cóctel o coupé",
+        "glassId": "coupe",
+        "garnish": "Té matcha en polvo y ramita de eneldo",
+        "garnishItems": [],
+        "batch": "sour",
+        "specNote": "Se agita primero sin hielo y luego con hielo."
+      }
+    ]
+  },
+  {
+    "id": "the-grasshopper-lies-heavy",
+    "name": "The Grasshopper Lies Heavy",
+    "parentId": "grasshopper",
+    "family": "Digestivo",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "brandy",
+    "profile": ["sweet", "herbal"],
+    "difficulty": 3,
+    "origin": { "text": "Creado por David Kinsey en Kindred, San Diego, como versión vegana del Grasshopper." },
+    "references": [{ "source": "punch", "url": "https://punchdrink.com/recipes/the-grasshopper-lies-heavy/" }],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cognac", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 1.5, "unit": "oz" }, "note": "La fuente pide un brandy francés VSOP" },
+          { "ingredientId": "creme-de-menthe-white", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 0.5, "unit": "oz" } },
+          { "ingredientId": "creme-de-cacao-white", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 0.5, "unit": "oz" }, "note": "La fuente no dice si es blanca u oscura" },
+          { "ingredientId": "oat-milk", "amount": 22.5, "unit": "ml", "role": "texture", "published": { "amount": 0.75, "unit": "oz" }, "note": "Entera" },
+          { "ingredientId": "coconut-cream", "amount": 7.5, "unit": "ml", "role": "sweetener", "published": { "amount": 0.25, "unit": "oz" } },
+          { "ingredientId": "aquafaba", "amount": 15, "unit": "ml", "role": "texture", "published": { "amount": 0.5, "unit": "oz" } },
+          { "ingredientId": "cocoa-bitters", "amount": 2, "unit": "dash", "role": "bitters", "published": { "amount": 2, "unit": "dash" }, "note": "La fuente da de 2 a 3 dashes" }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Virutas de chocolate de mesa",
+        "garnishItems": [],
+        "batch": "sour",
+        "specNote": "Se agita primero sin hielo y luego con hielo."
+      }
+    ]
+  },
+  {
+    "id": "hibiscus-gin-sour-2-0",
+    "name": "Hibiscus Gin Sour 2.0",
+    "family": "Sour",
+    "source": "riff",
+    "validation": "verified",
+    "collections": ["sours", "gin", "verano"],
+    "baseSpirit": "gin",
+    "profile": ["sour", "fruity", "citrus"],
+    "difficulty": 2,
+    "origin": { "text": "Receta del bar White Lyan, de Londres." },
+    "references": [{ "source": "punch", "url": "https://punchdrink.com/recipes/hibiscus-gin-sour-2-0/" }],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "gin-london-dry", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 1.5, "unit": "oz" }, "note": "La fuente no pide un estilo de gin" },
+          { "ingredientId": "hibiscus-syrup", "amount": 60, "unit": "ml", "role": "sweetener", "published": { "amount": 2, "unit": "oz" }, "note": "Volúmenes iguales de azúcar y agua, con hibisco seco y un poco de manzanilla" },
+          { "ingredientId": "lime", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 0.75, "unit": "oz" } },
+          { "ingredientId": "aquafaba", "amount": 7.5, "unit": "ml", "role": "texture", "published": { "amount": 0.25, "unit": "oz" } },
+          { "ingredientId": "peychauds", "amount": 2, "unit": "dash", "role": "bitters", "published": { "amount": 2, "unit": "dash" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé o cóctel",
+        "glassId": "coupe",
+        "garnish": "Sin garnish",
+        "garnishItems": [],
+        "batch": "sour"
+      }
+    ]
+  },
+  {
+    "id": "expect-the-unexpected",
+    "name": "Expect the Unexpected",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "tequila",
+    "profile": ["sour", "spiced", "citrus"],
+    "difficulty": 3,
+    "origin": { "text": "Creado por Eric Simmons en Maple & Ash, Chicago." },
+    "references": [{ "source": "punch", "url": "https://punchdrink.com/recipes/expect-the-unexpected/" }],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "tequila", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 2, "unit": "oz" }, "note": "Reposado" },
+          { "ingredientId": "lime", "amount": 15, "unit": "ml", "role": "acid", "published": { "amount": 0.5, "unit": "oz" } },
+          { "ingredientId": "grapefruit", "amount": 15, "unit": "ml", "role": "acid", "published": { "amount": 0.5, "unit": "oz" } },
+          { "ingredientId": "aquafaba", "amount": 30, "unit": "ml", "role": "texture", "published": { "amount": 1, "unit": "oz" } },
+          { "ingredientId": "cayenne-cilantro-honey-syrup", "amount": 15, "unit": "ml", "role": "sweetener", "published": { "amount": 0.5, "unit": "oz" }, "note": "Dos partes de miel por una de agua, con cayena y hojas de cilantro" }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Hoja de cilantro",
+        "garnishItems": [{ "item": "cilantro", "form": "leaf" }],
+        "batch": "sour"
+      }
+    ]
+  },
+  {
+    "id": "the-yuzu-fizz",
+    "name": "The Yuzu Fizz",
+    "family": "Fizz",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["gin", "verano"],
+    "baseSpirit": "gin",
+    "profile": ["fizz", "citrus", "herbal", "sparkling"],
+    "difficulty": 3,
+    "origin": { "text": "Creado por Aleah Quinones y el equipo de bar de Wayan, Nueva York." },
+    "references": [{ "source": "vinepair", "url": "https://vinepair.com/cocktail-recipe/yuzu-fizz-recipe/" }],
+    "specs": [
+      {
+        "id": "vinepair",
+        "source": "vinepair",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "gin-london-dry", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 2, "unit": "oz" } },
+          { "ingredientId": "yuzu", "amount": 15, "unit": "ml", "role": "acid", "published": { "amount": 0.5, "unit": "oz" } },
+          { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml", "role": "sweetener", "published": { "amount": 0.75, "unit": "oz" } },
+          { "ingredientId": "aquafaba", "amount": 30, "unit": "ml", "role": "texture", "published": { "amount": 1, "unit": "oz" }, "note": "La fuente admite clara de huevo en su lugar" },
+          { "ingredientId": "basil", "amount": 4, "unit": "leaf", "role": "modifier", "stage": "muddle", "published": { "amount": 4, "unit": "leaf" }, "note": "Albahaca tailandesa, machacada en el jarabe" },
+          { "ingredientId": "peychauds", "amount": 3, "unit": "drop", "role": "bitters", "note": "Unas gotas sobre la espuma; la fuente no da la cantidad, 3 gotas como valor nominal" },
+          { "ingredientId": "soda", "amount": 30, "unit": "ml", "role": "mixer", "top": true, "note": "Aparece solo en los pasos, sin cantidad; 30 ml como volumen nominal" }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Hoja de albahaca tailandesa y gotas de amargo criollo",
+        "garnishItems": [],
+        "batch": "sour",
+        "specNote": "Se agita primero sin hielo y luego con hielo. La soda levanta la espuma sobre el borde."
+      }
+    ]
+  },
+  {
+    "id": "wild-amargo",
+    "name": "Wild Amargo",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["sours", "gin"],
+    "baseSpirit": "gin",
+    "profile": ["sour", "bitter", "fruity"],
+    "difficulty": 3,
+    "origin": { "text": "Creado por Lou Bernard en Mita, Washington D. C." },
+    "references": [{ "source": "punch", "url": "https://punchdrink.com/recipes/wild-amargo/" }],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "lemon", "amount": 30, "unit": "ml", "role": "acid", "published": { "amount": 1, "unit": "oz" } },
+          { "ingredientId": "gin-london-dry", "amount": 22.5, "unit": "ml", "role": "base", "published": { "amount": 0.75, "unit": "oz" }, "note": "La fuente no pide un estilo de gin" },
+          { "ingredientId": "gentian-liqueur", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 0.75, "unit": "oz" } },
+          { "ingredientId": "fino-sherry", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 0.75, "unit": "oz" } },
+          { "ingredientId": "gooseberry-syrup", "amount": 22.5, "unit": "ml", "role": "sweetener", "published": { "amount": 0.75, "unit": "oz" }, "note": "Partes iguales de jugo de la fruta y azúcar, con jugo de limón" },
+          { "ingredientId": "pineapple-liqueur", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 0.5, "unit": "oz" } },
+          { "ingredientId": "aquafaba", "amount": 15, "unit": "ml", "role": "texture", "published": { "amount": 0.5, "unit": "oz" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Flores comestibles",
+        "garnishItems": [],
+        "batch": "sour",
+        "specNote": "Se agita con hielo, se cuela y se agita otra vez sin hielo."
+      }
+    ]
+  }
+]

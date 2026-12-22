@@ -1,0 +1,653 @@
+[
+  {
+    "id": "golden-cadillac",
+    "name": "Golden Cadillac",
+    "family": "Digestivo",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "liqueur",
+    "profile": ["sweet", "herbal", "citrus"],
+    "difficulty": 1,
+    "origin": { "text": "El bar Poor Red's lo atribuye a su bartender Frank Klein, que lo habría preparado en 1952 para una pareja recién comprometida. Entre 1964 y 1967 lo difundió una campaña publicitaria del licor de vainilla y anís.", "year": 1952 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/872/golden-cadillac" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "creme-de-cacao-white", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "vanilla-anise-liqueur", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "orange", "amount": 45, "unit": "ml", "role": "acid", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "cream", "amount": 30, "unit": "ml", "role": "texture", "published": { "amount": 30, "unit": "ml" }, "note": "Crema para batir" },
+          { "ingredientId": "orange-bitters", "amount": 2, "unit": "dash", "role": "bitters", "published": { "amount": 2, "unit": "dash" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Nuez moscada recién rallada",
+        "garnishItems": [{ "item": "nutmeg", "form": "grated" }]
+      }
+    ]
+  },
+  {
+    "id": "golden-dream",
+    "name": "Golden Dream",
+    "family": "Digestivo",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "liqueur",
+    "profile": ["sweet", "citrus"],
+    "difficulty": 1,
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/875/golden-dream" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cointreau", "amount": 25, "unit": "ml", "role": "base", "published": { "amount": 25, "unit": "ml" }, "note": "La fuente pide uno de 40 % de alcohol" },
+          { "ingredientId": "vanilla-anise-liqueur", "amount": 25, "unit": "ml", "role": "base", "published": { "amount": 25, "unit": "ml" } },
+          { "ingredientId": "orange", "amount": 37.5, "unit": "ml", "role": "acid", "published": { "amount": 37.5, "unit": "ml" } },
+          { "ingredientId": "cream", "amount": 25, "unit": "ml", "role": "texture", "published": { "amount": 25, "unit": "ml" }, "note": "Crema para batir" }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Galleta de champaña",
+        "garnishItems": []
+      }
+    ]
+  },
+  {
+    "id": "eeyores-requiem",
+    "name": "Eeyore's Requiem",
+    "family": "Negroni",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["negroni-variations"],
+    "baseSpirit": "bitter",
+    "profile": ["spirit-forward", "bitter", "herbal"],
+    "difficulty": 1,
+    "origin": { "text": "Toby Maloney, The Violet Hour, Chicago, hacia 2009. Figura en su libro The Bartender's Manifesto, de 2022.", "year": 2009 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/11460/eeyores-requiem" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "campari", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "blanc-vermouth", "amount": 30, "unit": "ml", "role": "modifier", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "gin-london-dry", "amount": 20, "unit": "ml", "role": "modifier", "published": { "amount": 20, "unit": "ml" } },
+          { "ingredientId": "cynar", "amount": 7.5, "unit": "ml", "role": "modifier", "published": { "amount": 7.5, "unit": "ml" } },
+          { "ingredientId": "fernet", "amount": 7.5, "unit": "ml", "role": "modifier", "published": { "amount": 7.5, "unit": "ml" } },
+          { "ingredientId": "orange-bitters", "amount": 2, "unit": "dash", "role": "bitters", "published": { "amount": 2, "unit": "dash" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja flameada sobre el trago",
+        "garnishItems": [{ "item": "orange", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "golden-slipper",
+    "name": "Golden Slipper",
+    "family": "Flip",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "liqueur",
+    "profile": ["sweet", "herbal", "fruity"],
+    "difficulty": 2,
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/884/golden-slipper" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "yellow-chartreuse", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "La fuente admite génépy" },
+          { "ingredientId": "apricot-liqueur", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "egg-yolk", "amount": 1, "unit": "unit", "role": "texture", "published": { "amount": 1, "unit": "unit" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa Martini",
+        "glassId": "martini",
+        "garnish": "Lámina de damasco",
+        "garnishItems": []
+      }
+    ]
+  },
+  {
+    "id": "episcopal",
+    "name": "Episcopal",
+    "family": "Digestivo",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "liqueur",
+    "profile": ["spirit-forward", "herbal", "sweet"],
+    "difficulty": 1,
+    "origin": { "text": "Lo promovió la propia casa productora de los dos licores. El nombre alude al verde y al dorado, colores del clero." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/721/episcopal" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "green-chartreuse", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "yellow-chartreuse", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" }, "note": "La fuente admite génépy" }
+        ],
+        "method": "stir",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Sin garnish",
+        "garnishItems": []
+      }
+    ]
+  },
+  {
+    "id": "picon-punch",
+    "name": "Picon Punch",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["highballs"],
+    "baseSpirit": "bitter",
+    "profile": ["highball", "bitter", "citrus", "sparkling"],
+    "difficulty": 1,
+    "origin": { "text": "Ligado a la inmigración vasca en Estados Unidos. La fuente ubica su origen probable en un hotel de Bakersfield, California." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/4825/picon-punch" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "french-amer", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "grenadine", "amount": 7.5, "unit": "ml", "role": "sweetener", "published": { "amount": 7.5, "unit": "ml" } },
+          { "ingredientId": "soda", "amount": 45, "unit": "ml", "role": "mixer", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "cognac", "amount": 15, "unit": "ml", "role": "modifier", "stage": "float", "published": { "amount": 15, "unit": "ml" }, "note": "VSOP" }
+        ],
+        "method": "build",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Highball",
+        "glassId": "highball",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }],
+        "specNote": "Conviene un vaso de hasta 300 ml."
+      }
+    ]
+  },
+  {
+    "id": "fuzzy-navel",
+    "name": "Fuzzy Navel",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["low-abv", "highballs", "verano"],
+    "baseSpirit": "liqueur",
+    "profile": ["low-abv", "highball", "fruity", "sweet"],
+    "difficulty": 1,
+    "origin": { "text": "Nació en 1984 en Estados Unidos, dentro de la campaña de lanzamiento de un licor de durazno. El nombre lo puso la agencia de publicidad.", "year": 1984 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/822/fuzzy-navel" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "peach-liqueur", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" }, "note": "La fuente pide peach schnapps" },
+          { "ingredientId": "orange", "amount": 120, "unit": "ml", "role": "mixer", "published": { "amount": 120, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodaja de limón",
+        "garnishItems": [{ "item": "lemon", "form": "wheel" }]
+      }
+    ]
+  },
+  {
+    "id": "charlie-chaplin",
+    "name": "Charlie Chaplin",
+    "family": "Daisy",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "liqueur",
+    "profile": ["sour", "fruity"],
+    "difficulty": 1,
+    "origin": { "text": "Creado en el antiguo Waldorf-Astoria de Nueva York antes de 1920, en honor al actor. Albert Stevens Crockett lo recoge en su libro de 1935, en tercios iguales." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/2914/charlie-chaplin-cocktail" }],
+    "omitted": [{ "text": "agua fría (se omite si el hielo está mojado)", "amount": 7.5, "unit": "ml" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "apricot-liqueur", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "sloe-gin", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "lime", "amount": 30, "unit": "ml", "role": "acid", "published": { "amount": 30, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Gajo de damasco, o medio damasco seco, en el borde",
+        "garnishItems": []
+      }
+    ]
+  },
+  {
+    "id": "valencia-cocktail-no-1",
+    "name": "Valencia Cocktail No. 1",
+    "family": "Daisy",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "liqueur",
+    "profile": ["sweet", "fruity", "citrus"],
+    "difficulty": 1,
+    "origin": { "text": "Adaptado de The Savoy Cocktail Book, de Harry Craddock, 1930: dos tercios de damasco, un tercio de naranja y cuatro dashes de amargo.", "year": 1930 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/10866/valencia-cocktail-no-1" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "apricot-liqueur", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "orange", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "orange-bitters", "amount": 4, "unit": "dash", "role": "bitters", "published": { "amount": 4, "unit": "dash" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa Nick & Nora",
+        "glassId": "nick-and-nora",
+        "garnish": "Piel de naranja exprimida sobre el trago",
+        "garnishItems": [{ "item": "orange", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "jagerita",
+    "name": "Jägerita",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "parentId": "margarita",
+    "collections": ["sours"],
+    "baseSpirit": "bitter",
+    "profile": ["sour", "herbal", "citrus"],
+    "difficulty": 1,
+    "origin": { "text": "David Cordoba, The Cabinet Room, Londres, 2008. Jeffrey Morgenthaler lo llevó a Portland y lo puso en la carta inaugural de Pépé Le Moko en 2014.", "year": 2008 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/2455/jagerita" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "german-amaro", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "cointreau", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" }, "note": "La fuente pide uno de 40 % de alcohol" },
+          { "ingredientId": "lime", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 7.5, "unit": "ml", "role": "sweetener", "published": { "amount": 5, "unit": "ml", "as": "jarabe 2:1" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Gajo de lima",
+        "garnishItems": [{ "item": "lime", "form": "wedge" }]
+      }
+    ]
+  },
+  {
+    "id": "toasted-almond",
+    "name": "Toasted Almond",
+    "family": "Digestivo",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "liqueur",
+    "profile": ["sweet"],
+    "difficulty": 1,
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/1963/toasted-almond" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "vodka", "amount": 25, "unit": "ml", "role": "base", "published": { "amount": 25, "unit": "ml" } },
+          { "ingredientId": "amaretto", "amount": 25, "unit": "ml", "role": "base", "published": { "amount": 25, "unit": "ml" } },
+          { "ingredientId": "coffee-liqueur", "amount": 20, "unit": "ml", "role": "modifier", "published": { "amount": 20, "unit": "ml" } },
+          { "ingredientId": "cream", "amount": 40, "unit": "ml", "role": "texture", "published": { "amount": 40, "unit": "ml" }, "note": "Crema para batir" }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa Martini",
+        "glassId": "martini",
+        "garnish": "Cacao en polvo o nuez moscada recién molida",
+        "garnishItems": [{ "item": "nutmeg", "form": "grated" }]
+      }
+    ]
+  },
+  {
+    "id": "cynar-sour",
+    "name": "Cynar Sour",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["low-abv", "sours"],
+    "baseSpirit": "bitter",
+    "profile": ["low-abv", "sour", "bitter", "herbal"],
+    "difficulty": 2,
+    "origin": { "text": "Guido Martelli, Filadelfia." },
+    "references": [{ "source": "punch", "url": "https://punchdrink.com/recipes/cynar-sour/" }],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cynar", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 2, "unit": "oz" } },
+          { "ingredientId": "maraschino", "amount": 7.5, "unit": "ml", "role": "modifier", "published": { "amount": 0.25, "unit": "oz" } },
+          { "ingredientId": "lemon", "amount": 30, "unit": "ml", "role": "acid", "published": { "amount": 1, "unit": "oz" } },
+          { "ingredientId": "agave-syrup", "amount": 7.5, "unit": "ml", "role": "sweetener", "published": { "amount": 0.25, "unit": "oz" } },
+          { "ingredientId": "egg-white", "amount": 1, "unit": "unit", "role": "texture", "optional": true, "published": { "amount": 1, "unit": "unit" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "batch": "sour",
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Rodaja de pepino o piel de naranja",
+        "garnishItems": [{ "item": "orange", "form": "peel" }],
+        "specNote": "Con clara, se agita primero sin hielo y después con hielo."
+      }
+    ]
+  },
+  {
+    "id": "the-waterfront",
+    "name": "The Waterfront",
+    "family": "Mule",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["highballs"],
+    "baseSpirit": "bitter",
+    "profile": ["highball", "bitter", "herbal", "sparkling"],
+    "difficulty": 1,
+    "origin": { "text": "Damon Boelte, Brooklyn." },
+    "references": [{ "source": "punch", "url": "https://punchdrink.com/recipes/the-waterfront/" }],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "fernet", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 2, "unit": "oz" } },
+          { "ingredientId": "mint-fernet", "amount": 30, "unit": "ml", "role": "modifier", "published": { "amount": 1, "unit": "oz" } },
+          { "ingredientId": "lime", "amount": 15, "unit": "ml", "role": "acid", "published": { "amount": 0.5, "unit": "oz" } },
+          { "ingredientId": "ginger-beer", "amount": 90, "unit": "ml", "role": "mixer", "top": true, "note": "La fuente no da la cantidad; 90 ml como volumen nominal" }
+        ],
+        "method": "build",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Highball",
+        "glassId": "highball",
+        "garnish": "Rodaja o gajo de lima y ramita de menta",
+        "garnishItems": [{ "item": "lime", "form": "wheel" }, { "item": "mint", "form": "sprig" }]
+      }
+    ]
+  },
+  {
+    "id": "search-for-delicious",
+    "name": "Search for Delicious",
+    "family": "Manhattan",
+    "source": "author",
+    "validation": "verified",
+    "parentId": "bitter-giuseppe",
+    "collections": ["low-abv"],
+    "baseSpirit": "bitter",
+    "profile": ["low-abv", "bitter", "herbal"],
+    "difficulty": 2,
+    "origin": { "text": "Kirk Estopinal, Nueva Orleans. Salió de un intento de reproducir de memoria el Bitter Giuseppe, de Stephen Cole, con la receta mal recordada." },
+    "references": [{ "source": "punch", "url": "https://punchdrink.com/recipes/search-for-delicious/" }],
+    "omitted": [{ "text": "twists de limón, uno de ellos de garnish", "amount": 5, "unit": "unit" }],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "salt", "amount": 1, "unit": "pinch", "role": "modifier", "published": { "amount": 1, "unit": "pinch" }, "note": "Sal de mar, a gusto; apenas debe notarse" },
+          { "ingredientId": "cynar", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 2, "unit": "oz" } },
+          { "ingredientId": "vermouth-amaro", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 0.75, "unit": "oz" } },
+          { "ingredientId": "lemon", "amount": 18, "unit": "drop", "role": "acid", "published": { "amount": 18, "unit": "drop" } },
+          { "ingredientId": "orange-bitters", "amount": 6, "unit": "dash", "role": "bitters", "published": { "amount": 6, "unit": "dash" } }
+        ],
+        "method": "build",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Sal en un octavo del borde; cinco pieles de limón exprimidas sobre el trago, una de ellas dentro del vaso",
+        "garnishItems": [{ "item": "salt", "form": "rim" }, { "item": "lemon", "form": "peel" }],
+        "specNote": "La sal se disuelve en el amaro antes de sumar el resto y el hielo. Las cinco pieles aportan solo sus aceites."
+      }
+    ]
+  },
+  {
+    "id": "italian-espresso-martini",
+    "name": "Italian Espresso Martini",
+    "family": "Café",
+    "source": "author",
+    "validation": "verified",
+    "parentId": "espresso-martini",
+    "collections": [],
+    "baseSpirit": "bitter",
+    "profile": ["bitter", "sweet"],
+    "difficulty": 2,
+    "origin": { "text": "Adaptado de una receta de Nicholas Boden, Tavernonna Italian Kitchen, Kansas City." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/20323/italian-espresso-martini" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "averna", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "coffee", "amount": 30, "unit": "ml", "role": "modifier", "published": { "amount": 30, "unit": "ml" }, "note": "Recién hecho y caliente" },
+          { "ingredientId": "coffee-liqueur", "amount": 15, "unit": "ml", "role": "sweetener", "published": { "amount": 15, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa Nick & Nora",
+        "glassId": "nick-and-nora",
+        "garnish": "Tres granos de café sobre la espuma",
+        "garnishItems": [{ "item": "coffee-beans" }]
+      }
+    ]
+  },
+  {
+    "id": "orange-brulee",
+    "name": "Orange Brûlée",
+    "family": "Digestivo",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "liqueur",
+    "profile": ["spirit-forward", "sweet", "citrus"],
+    "difficulty": 2,
+    "origin": { "text": "Xavier Laigle, Bar le Forum, París, 2005.", "year": 2005 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/1441/orange-brulee" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "amaretto", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "orange-cognac-liqueur", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "cognac", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" }, "note": "VSOP" },
+          { "ingredientId": "cream", "amount": 7.5, "unit": "ml", "role": "texture", "stage": "float", "published": { "amount": 7.5, "unit": "ml" }, "note": "Crema espesa, en una capa fina sobre todo el trago" }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Cacao en polvo o nuez moscada recién rallada",
+        "garnishItems": [{ "item": "nutmeg", "form": "grated" }]
+      }
+    ]
+  },
+  {
+    "id": "flying-frenchman-absinthe-espresso-martini",
+    "name": "Flying Frenchman (Absinthe Espresso Martini)",
+    "family": "Café",
+    "source": "author",
+    "validation": "verified",
+    "parentId": "espresso-martini",
+    "collections": [],
+    "baseSpirit": "liqueur",
+    "profile": ["spirit-forward", "herbal", "sweet"],
+    "difficulty": 2,
+    "origin": { "text": "Andy Mil, London Cocktail Club, 2014. El original llevaba un licor de café con tequila y 15 ml de jarabe.", "year": 2014 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/3364/flying-frenchman-absinthe-espresso-martini" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "absinthe", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "coffee-liqueur", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "coffee", "amount": 30, "unit": "ml", "role": "modifier", "published": { "amount": 30, "unit": "ml" }, "note": "Recién hecho y caliente" }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Anís estrellado flotando en la superficie",
+        "garnishItems": []
+      }
+    ]
+  },
+  {
+    "id": "industry-sour",
+    "name": "Industry Sour",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "bitter",
+    "profile": ["sour", "bitter", "herbal"],
+    "difficulty": 2,
+    "origin": { "text": "Adaptado de una receta de Ted Kilgore, Taste by Niche, San Luis, 2011. El original iba en partes iguales de fernet, licor de hierbas verde, lima y jarabe.", "year": 2011 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/25001/industry-sour" }],
+    "omitted": [{ "text": "solución salina", "amount": 3, "unit": "drop" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "fernet", "amount": 22.5, "unit": "ml", "role": "base", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "green-chartreuse", "amount": 22.5, "unit": "ml", "role": "base", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "lime", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml", "role": "sweetener", "published": { "amount": 15, "unit": "ml", "as": "jarabe 2:1" } },
+          { "ingredientId": "egg-white", "amount": 15, "unit": "ml", "role": "texture", "published": { "amount": 15, "unit": "ml" }, "note": "La fuente admite un sustituto vegano o un espumante de barra" }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "batch": "sour",
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Rodaja de lima, de preferencia deshidratada",
+        "garnishItems": [{ "item": "lime", "form": "wheel" }],
+        "specNote": "Se agita con hielo, se cuela y se agita otra vez en seco antes de servir."
+      }
+    ]
+  },
+  {
+    "id": "sloe-gin-fizz",
+    "name": "Sloe Gin Fizz",
+    "family": "Fizz",
+    "source": "classic",
+    "validation": "verified",
+    "parentId": "gin-fizz",
+    "collections": ["verano"],
+    "baseSpirit": "liqueur",
+    "profile": ["fizz", "sour", "fruity", "sparkling"],
+    "difficulty": 1,
+    "origin": { "text": "Lawton Mackall lo comenta en la revista Esquire de agosto de 1941, en un texto que rescató David Wondrich." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/1780/sloe-gin-fizz" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "sloe-gin", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "lemon", "amount": 30, "unit": "ml", "role": "acid", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "sugar", "amount": 1, "unit": "barspoon", "role": "sweetener", "published": { "amount": 1, "unit": "barspoon" }, "note": "Azúcar blanca molida fina en mortero" },
+          { "ingredientId": "sparkling-wine", "amount": 120, "unit": "ml", "role": "mixer", "published": { "amount": 120, "unit": "ml" }, "note": "La fuente admite soda en su lugar" }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Vaso Highball",
+        "glassId": "highball",
+        "garnish": "Rodaja de limón en el borde",
+        "garnishItems": [{ "item": "lemon", "form": "wheel" }],
+        "specNote": "El espumante se agrega al final, en el vaso y sin hielo. Conviene un vaso de hasta 300 ml."
+      }
+    ]
+  },
+  {
+    "id": "monte-sour",
+    "name": "Monte Sour",
+    "family": "Sour",
+    "source": "riff",
+    "validation": "verified",
+    "parentId": "whiskey-sour",
+    "collections": ["low-abv", "sours"],
+    "baseSpirit": "bitter",
+    "profile": ["low-abv", "sour", "citrus", "bitter"],
+    "difficulty": 2,
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/5581/monte-sour" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "montenegro", "amount": 50, "unit": "ml", "role": "base", "published": { "amount": 50, "unit": "ml" } },
+          { "ingredientId": "lemon", "amount": 25, "unit": "ml", "role": "acid", "published": { "amount": 25, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml", "role": "sweetener", "published": { "amount": 10, "unit": "ml", "as": "jarabe 2:1" } },
+          { "ingredientId": "egg-white", "amount": 20, "unit": "ml", "role": "texture", "published": { "amount": 20, "unit": "ml" }, "note": "La fuente admite un sustituto vegano o un espumante de barra" }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "batch": "sour",
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }],
+        "specNote": "Se agita con hielo, se cuela y se agita otra vez en seco antes de servir."
+      }
+    ]
+  }
+]

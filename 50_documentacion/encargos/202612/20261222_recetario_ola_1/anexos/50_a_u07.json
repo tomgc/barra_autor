@@ -1,0 +1,669 @@
+[
+  {
+    "id": "closing-argument",
+    "name": "Closing Argument",
+    "parentId": "last-word",
+    "family": "Daisy",
+    "source": "riff",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "mezcal",
+    "profile": ["sour", "herbal", "citrus"],
+    "difficulty": 1,
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/3448/closing-argument" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "mezcal", "amount": 22.5, "unit": "ml", "role": "base", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "green-chartreuse", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "maraschino", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "lime", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de lima exprimida sobre el trago",
+        "garnishItems": [{ "item": "lime", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "division-bell",
+    "name": "Division Bell",
+    "parentId": "last-word",
+    "family": "Daisy",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "mezcal",
+    "profile": ["sour", "bitter", "citrus"],
+    "difficulty": 1,
+    "origin": { "text": "Phil Ward, Mayahuel, Nueva York, 2009.", "year": 2009 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/3634/division-bell" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "mezcal", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "aperol", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "maraschino", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "lime", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de pomelo exprimida sobre el trago",
+        "garnishItems": [{ "item": "grapefruit", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "dragon-punch",
+    "name": "Dragon Punch",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "mezcal",
+    "profile": ["sour", "herbal", "spiced"],
+    "difficulty": 1,
+    "origin": { "text": "Robert Weeks, The Coldroom, Montreal, 2020.", "year": 2020 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/6829/dragon-punch" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "mezcal", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "yellow-chartreuse", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" }, "note": "La fuente admite génépy en su lugar" },
+          { "ingredientId": "lime", "amount": 30, "unit": "ml", "role": "acid", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "orgeat", "amount": 15, "unit": "ml", "role": "sweetener", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "hot-sauce", "amount": 2, "unit": "dash", "role": "modifier", "published": { "amount": 2, "unit": "dash" }, "note": "Roja, a base de vinagre" }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Cinta de pepino enrollada en brocheta",
+        "garnishItems": []
+      }
+    ]
+  },
+  {
+    "id": "mezcal-margarita",
+    "name": "Mezcal Margarita",
+    "parentId": "margarita",
+    "family": "Sour",
+    "source": "riff",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "mezcal",
+    "profile": ["sour", "citrus"],
+    "difficulty": 1,
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/2497/mezcal-margarita" }],
+    "omitted": [
+      { "text": "solución salina", "amount": 2, "unit": "drop" },
+      { "text": "amargo para margarita (opcional)", "amount": 8, "unit": "drop" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "mezcal", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "cointreau", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "lime", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "agave-syrup", "amount": 5, "unit": "ml", "role": "sweetener", "published": { "amount": 5, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Gajo de lima",
+        "garnishItems": [{ "item": "lime", "form": "wedge" }],
+        "specNote": "El jarabe de agave se ajusta al gusto: 2,5 ml o nada para un trago más seco, 7,5 ml para uno más dulce."
+      }
+    ]
+  },
+  {
+    "id": "tommys-mezcal-margarita",
+    "name": "Tommy's Mezcal Margarita",
+    "parentId": "tommys-margarita",
+    "family": "Sour",
+    "source": "riff",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "mezcal",
+    "profile": ["sour", "citrus"],
+    "difficulty": 1,
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/8709/tommys-mezcal-margarita" }],
+    "omitted": [{ "text": "amargo para margarita", "amount": 4, "unit": "drop" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "mezcal", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" } },
+          { "ingredientId": "lime", "amount": 30, "unit": "ml", "role": "acid", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "agave-syrup", "amount": 15, "unit": "ml", "role": "sweetener", "published": { "amount": 15, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Gajo de lima",
+        "garnishItems": [{ "item": "lime", "form": "wedge" }]
+      }
+    ]
+  },
+  {
+    "id": "mezcal-stone-sour",
+    "name": "Mezcal Stone Sour",
+    "family": "Sour",
+    "source": "riff",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "mezcal",
+    "profile": ["sour", "citrus"],
+    "difficulty": 2,
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/30051/mezcal-stone-sour" }],
+    "omitted": [{ "text": "solución salina", "amount": 3, "unit": "drop" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "mezcal", "amount": 50, "unit": "ml", "role": "base", "published": { "amount": 50, "unit": "ml" } },
+          { "ingredientId": "lemon", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "orange", "amount": 22.5, "unit": "ml", "role": "mixer", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml", "role": "sweetener", "published": { "amount": 15, "unit": "ml", "as": "jarabe 2:1" } },
+          { "ingredientId": "egg-white", "amount": 15, "unit": "ml", "role": "texture", "published": { "amount": 15, "unit": "ml" }, "note": "La fuente admite un sustituto vegano o un espumante para cócteles" },
+          { "ingredientId": "orange-bitters", "amount": 2, "unit": "dash", "role": "bitters", "published": { "amount": 2, "unit": "dash" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "batch": "sour",
+        "glass": "Copa toddy",
+        "glassId": "irish-coffee",
+        "garnish": "Borde con sazonador de ají, lima y sal; piel de naranja del tamaño de una moneda, exprimida y flotando",
+        "garnishItems": [{ "item": "salt", "form": "rim" }, { "item": "orange", "form": "peel" }],
+        "specNote": "Se agita con hielo, se cuela y se agita otra vez sin hielo."
+      }
+    ]
+  },
+  {
+    "id": "port-of-spain",
+    "name": "Port of Spain (by Dominic Alling)",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "mezcal",
+    "profile": ["sour", "bitter", "spiced"],
+    "difficulty": 1,
+    "origin": { "text": "Dominic Alling, Beretta, San Francisco, 2013.", "year": 2013 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/5800/port-of-spain-by-dominic-alling" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "mezcal", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "orgeat", "amount": 20, "unit": "ml", "role": "sweetener", "published": { "amount": 20, "unit": "ml" } },
+          { "ingredientId": "lime", "amount": 20, "unit": "ml", "role": "acid", "published": { "amount": 20, "unit": "ml" } },
+          { "ingredientId": "angostura", "amount": 15, "unit": "ml", "role": "bitters", "published": { "amount": 15, "unit": "ml" }, "note": "Son 15 ml, no dashes: el amargo pesa como un ingrediente más" }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Rodaja de lima flotando, fresca o deshidratada",
+        "garnishItems": [{ "item": "lime", "form": "wheel" }]
+      }
+    ]
+  },
+  {
+    "id": "smokin-paloma",
+    "name": "Smokin' Paloma",
+    "parentId": "paloma",
+    "family": "Highball",
+    "source": "riff",
+    "validation": "verified",
+    "collections": ["highballs", "verano"],
+    "baseSpirit": "mezcal",
+    "profile": ["highball", "citrus", "sparkling"],
+    "difficulty": 2,
+    "origin": { "text": "La fuente la encontró en 2015 en Building on Bond, Brooklyn (Nueva York); no nombra a un creador." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/3598/smokin-paloma" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "mezcal", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "grapefruit", "amount": 45, "unit": "ml", "role": "mixer", "published": { "amount": 45, "unit": "ml" }, "note": "La fuente pide pomelo rosado" },
+          { "ingredientId": "lime", "amount": 15, "unit": "ml", "role": "acid", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "agave-syrup", "amount": 10, "unit": "ml", "role": "sweetener", "published": { "amount": 10, "unit": "ml" } },
+          { "ingredientId": "grapefruit-soda", "amount": 30, "unit": "ml", "role": "mixer", "published": { "amount": 30, "unit": "ml" }, "note": "No se agita; se vierte a la vez que el resto se cuela" }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Borde con canela en polvo y sal de ají",
+        "garnishItems": [{ "item": "salt", "form": "rim" }]
+      }
+    ]
+  },
+  {
+    "id": "ultima-palabra",
+    "name": "Ultima Palabra",
+    "parentId": "last-word",
+    "family": "Daisy",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "mezcal",
+    "profile": ["sour", "herbal", "fruity"],
+    "difficulty": 1,
+    "origin": { "text": "Simone De Luca, High Road House Club, Londres. Variación de la Last Word con mezcal y piña." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/3663/ultima-palabra" }],
+    "omitted": [{ "text": "agua fría", "amount": 10, "unit": "ml" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "mezcal", "amount": 22.5, "unit": "ml", "role": "base", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "green-chartreuse", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "maraschino", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "pineapple", "amount": 22.5, "unit": "ml", "role": "mixer", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "lime", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Ramita de tomillo",
+        "garnishItems": []
+      }
+    ]
+  },
+  {
+    "id": "velasco-and-sand",
+    "name": "Velasco & Sand",
+    "family": "Daisy",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "mezcal",
+    "profile": ["fruity", "sweet", "citrus"],
+    "difficulty": 1,
+    "origin": { "text": "Variación con mezcal del Blood & Sand, sugerida por Adéle Robberstad. Simon Difford la nombró por la batalla de Velasco, de 1832." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/3808/velasco-and-sand" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "mezcal", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "cherry-liqueur", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "sweet-vermouth", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "orange", "amount": 30, "unit": "ml", "role": "mixer", "published": { "amount": 30, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja exprimida sobre el trago",
+        "garnishItems": [{ "item": "orange", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "when-the-smoke-cleared",
+    "name": "When The Smoke Cleared",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "mezcal",
+    "profile": ["sour", "fruity", "spiced"],
+    "difficulty": 2,
+    "origin": { "text": "Stephen Wicker, Raleigh Bar, Miami Beach, 2016.", "year": 2016 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/3944/when-the-smoke-cleared" }],
+    "omitted": [{ "text": "solución salina", "amount": 2, "unit": "drop" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "mezcal", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "aperol", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "ginger-syrup", "amount": 7.5, "unit": "ml", "role": "sweetener", "published": { "amount": 7.5, "unit": "ml" } },
+          { "ingredientId": "lime", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "pineapple", "amount": 22.5, "unit": "ml", "role": "mixer", "published": { "amount": 22.5, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Jengibre confitado en brocheta",
+        "garnishItems": [{ "item": "candied-ginger", "form": "skewer" }],
+        "specNote": "El original del bar lleva el doble de jarabe de jengibre."
+      }
+    ]
+  },
+  {
+    "id": "another-sunken-boat",
+    "name": "Another Sunken Boat",
+    "family": "Manhattan",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "mezcal",
+    "profile": ["spirit-forward", "bitter", "fruity"],
+    "difficulty": 1,
+    "origin": { "text": "Phil Ward, Long Island Bar, Nueva York, 2022.", "year": 2022 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/16014/another-sunken-boat" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "mezcal", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "vermouth-amaro", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "cherry-liqueur", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "absinthe", "amount": 2, "unit": "dash", "role": "bitters", "published": { "amount": 2, "unit": "dash" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Cereza marrasquino",
+        "garnishItems": [{ "item": "cherry" }]
+      }
+    ]
+  },
+  {
+    "id": "loaded-pistol",
+    "name": "Loaded Pistol",
+    "family": "Manhattan",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "mezcal",
+    "profile": ["spirit-forward", "herbal", "sweet"],
+    "difficulty": 1,
+    "origin": { "text": "Erick Castro, Polite Provisions, San Diego, 2019.", "year": 2019 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/5457/loaded-pistol" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "mezcal", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "sweet-vermouth", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "saffron-herbal-liqueur", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "grapefruit-bitters", "amount": 4, "unit": "drop", "role": "bitters", "published": { "amount": 4, "unit": "drop" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "large-cube" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Borde con sal",
+        "garnishItems": [{ "item": "salt", "form": "rim" }],
+        "specNote": "El borde se humedece con jugo de pomelo antes de pasarlo por la sal."
+      }
+    ]
+  },
+  {
+    "id": "m-and-m",
+    "name": "M & M",
+    "family": "Old Fashioned",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "mezcal",
+    "profile": ["spirit-forward", "bitter", "herbal"],
+    "difficulty": 1,
+    "origin": { "text": "Marco Montefiori, 2015. Robert Krueger lo hizo conocido en Employees Only, Nueva York.", "year": 2015 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/5588/m-and-m" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "montenegro", "amount": 40, "unit": "ml", "role": "modifier", "published": { "amount": 40, "unit": "ml" } },
+          { "ingredientId": "mezcal", "amount": 40, "unit": "ml", "role": "base", "published": { "amount": 40, "unit": "ml" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "large-cube" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Piel de naranja (o de lima) exprimida sobre el trago",
+        "garnishItems": [{ "item": "orange", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "1910",
+    "name": "1910",
+    "parentId": "martinez",
+    "family": "Manhattan",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "mezcal",
+    "profile": ["spirit-forward", "bitter", "sweet"],
+    "difficulty": 1,
+    "origin": { "text": "Ezra Star, Drink, Boston, 2014. Parte del Martinez y lleva por nombre el año en que empezó la Revolución mexicana.", "year": 2014 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/4834/1910" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "mezcal", "amount": 22.5, "unit": "ml", "role": "base", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "cognac", "amount": 22.5, "unit": "ml", "role": "base", "published": { "amount": 22.5, "unit": "ml" }, "note": "La fuente pide un VSOP" },
+          { "ingredientId": "maraschino", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "vermouth-amaro", "amount": 30, "unit": "ml", "role": "modifier", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "peychauds", "amount": 2, "unit": "dash", "role": "bitters", "published": { "amount": 2, "unit": "dash" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja exprimida sobre el trago",
+        "garnishItems": [{ "item": "orange", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "mezcal-mule",
+    "name": "Mezcal Mule",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["sours", "verano"],
+    "baseSpirit": "mezcal",
+    "profile": ["sour", "fruity", "spiced"],
+    "difficulty": 2,
+    "origin": { "text": "Jim Meehan, PDT, Nueva York, 2008.", "year": 2008 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/14828/mezcal-mule" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cucumber", "amount": 4, "unit": "unit", "role": "texture", "stage": "muddle", "published": { "amount": 4, "unit": "unit" }, "note": "Son rodajas" },
+          { "ingredientId": "mezcal", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "ginger-liqueur", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "lime", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "passion-fruit-puree", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "agave-syrup", "amount": 15, "unit": "ml", "role": "sweetener", "published": { "amount": 15, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Jengibre confitado en brocheta y ají en hojuelas espolvoreado",
+        "garnishItems": [{ "item": "candied-ginger", "form": "skewer" }],
+        "specNote": "El original llevaba 30 ml de un jarabe de jengibre casero en lugar del licor. No lleva ginger beer."
+      }
+    ]
+  },
+  {
+    "id": "single-village-fix",
+    "name": "Single Village Fix",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "mezcal",
+    "profile": ["sour", "fruity", "citrus"],
+    "difficulty": 2,
+    "origin": { "text": "Thad Vogler, Beretta, San Francisco, 2008.", "year": 2008 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/14829/single-village-fix" }],
+    "omitted": [
+      { "text": "amargo para daiquiri (opcional)", "amount": 6, "unit": "drop" },
+      { "text": "solución salina", "amount": 3, "unit": "drop" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "mezcal", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "lime", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "pineapple-syrup", "amount": 15, "unit": "ml", "role": "sweetener", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "pineapple", "amount": 5, "unit": "ml", "role": "mixer", "published": { "amount": 5, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Gajo de lima",
+        "garnishItems": [{ "item": "lime", "form": "wedge" }],
+        "specNote": "El original llevaba solo mezcal, jarabe de piña y jugo de lima."
+      }
+    ]
+  },
+  {
+    "id": "mezcaletti",
+    "name": "Mezcaletti",
+    "family": "Old Fashioned",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "mezcal",
+    "profile": ["spirit-forward", "bitter", "herbal"],
+    "difficulty": 1,
+    "origin": { "text": "Richard Boccato, Bar Clacson, Los Ángeles." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/22520/mezcaletti" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "mezcal", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "averna", "amount": 30, "unit": "ml", "role": "modifier", "published": { "amount": 30, "unit": "ml" }, "note": "La fuente pide un amaro y da Meletti como ejemplo; aquí va el siciliano del catálogo" },
+          { "ingredientId": "orange-bitters", "amount": 2, "unit": "dash", "role": "bitters", "published": { "amount": 2, "unit": "dash" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "madame-mayahuel",
+    "name": "Madame Mayahuel",
+    "family": "Manhattan",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "mezcal",
+    "profile": ["spirit-forward", "bitter", "herbal"],
+    "difficulty": 1,
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/5051/madame-mayahuel" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "mezcal", "amount": 40, "unit": "ml", "role": "base", "published": { "amount": 40, "unit": "ml" } },
+          { "ingredientId": "cynar", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "amontillado-sherry", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "creme-de-violette", "amount": 5, "unit": "ml", "role": "modifier", "published": { "amount": 5, "unit": "ml" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "high-noon-mezcal",
+    "name": "High Noon (Mezcal-based)",
+    "family": "Daisy",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "mezcal",
+    "profile": ["bitter", "citrus"],
+    "difficulty": 1,
+    "origin": { "text": "Versión con mezcal del High Noon de Naren Young, de 2013, que lleva tequila y se asocia a Empellón Cocina, Nueva York." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/11286/high-noon-mezcal-based" }],
+    "omitted": [{ "text": "solución salina", "amount": 4, "unit": "drop" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "mezcal", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "campari", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "cointreau", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "grapefruit", "amount": 30, "unit": "ml", "role": "mixer", "published": { "amount": 30, "unit": "ml" }, "note": "La fuente pide pomelo rosado" }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de pomelo exprimida sobre el trago",
+        "garnishItems": [{ "item": "grapefruit", "form": "peel" }]
+      }
+    ]
+  }
+]

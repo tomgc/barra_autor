@@ -1,0 +1,282 @@
+[
+  {
+    "id": "airmail",
+    "name": "Airmail",
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/27/airmail"
+      },
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/airmail/"
+      }
+    ]
+  },
+  {
+    "id": "alaska",
+    "name": "Alaska",
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/33/alaska-savoy-recipe"
+      },
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/alaska/"
+      }
+    ]
+  },
+  {
+    "id": "astoria",
+    "name": "Astoria",
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2260/astoria"
+      },
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/astoria/"
+      }
+    ]
+  },
+  {
+    "id": "aviation",
+    "name": "Aviation",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/aviation/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/127/aviation-cocktail-diffords-recipe"
+      }
+    ]
+  },
+  {
+    "id": "batanga",
+    "name": "Batanga",
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/540/batanga"
+      },
+      {
+        "source": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Batanga_(cocktail)"
+      }
+    ]
+  },
+  {
+    "id": "between-the-sheets",
+    "name": "Between the Sheets",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/between-the-sheets/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/209/between-the-sheets"
+      }
+    ]
+  },
+  {
+    "id": "bijou",
+    "name": "Bijou",
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3269/bijou-cocktail-diffords-recipe"
+      },
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/bijou/"
+      }
+    ]
+  },
+  {
+    "id": "bitter-giuseppe",
+    "name": "Bitter Giuseppe",
+    "references": [
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/bitter-giuseppe/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/4856/bitter-giuseppe"
+      }
+    ]
+  },
+  {
+    "id": "black-manhattan",
+    "name": "Black Manhattan",
+    "references": [
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/black-manhattan/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/en-au/cocktails/recipe/4345/black-manhattan"
+      }
+    ]
+  },
+  {
+    "id": "black-velvet",
+    "name": "Black Velvet",
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/237/black-velvet"
+      },
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/black-velvet/"
+      }
+    ]
+  },
+  {
+    "id": "bobby-burns",
+    "name": "Bobby Burns",
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/280/bobby-burns"
+      },
+      {
+        "source": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bobby_Burns_(drink)"
+      }
+    ]
+  },
+  {
+    "id": "brandy-crusta",
+    "name": "Brandy Crusta",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/brandy-crusta/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/310/brandy-crusta"
+      }
+    ]
+  },
+  {
+    "id": "bronx",
+    "name": "Bronx",
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/325/bronx"
+      },
+      {
+        "source": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bronx_(cocktail)"
+      }
+    ]
+  },
+  {
+    "id": "brooklyn",
+    "name": "Brooklyn",
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2785/brooklyn"
+      },
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/brooklyn/"
+      }
+    ]
+  },
+  {
+    "id": "casino",
+    "name": "Casino",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/casino/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2332/casino"
+      }
+    ]
+  },
+  {
+    "id": "champagne-cocktail",
+    "name": "Champagne Cocktail",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/champagne-cocktail/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/393/champagne-cocktail"
+      }
+    ]
+  },
+  {
+    "id": "chartreuse-swizzle",
+    "name": "Chartreuse Swizzle",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/chartreuse-swizzle/"
+      },
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/chartreuse-swizzle/"
+      }
+    ]
+  },
+  {
+    "id": "clover-club",
+    "name": "Clover Club",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/clover-club/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2344/clover-club"
+      }
+    ]
+  },
+  {
+    "id": "cosmopolitan",
+    "name": "Cosmopolitan",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/cosmopolitan/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3387/cosmopolitan-cocktail-toby-cecchinis-recipe"
+      }
+    ]
+  },
+  {
+    "id": "de-la-louisiane",
+    "name": "De La Louisiane",
+    "references": [
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/de-la-louisiane/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2985/la-louisiane"
+      }
+    ]
+  }
+]

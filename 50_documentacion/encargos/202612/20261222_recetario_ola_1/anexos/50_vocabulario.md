@@ -1,0 +1,191 @@
+# Vocabulario del catálogo
+
+## Ingredientes
+- `gin-london-dry`: Gin London Dry
+- `gin-pajarillo`: Gin botánico
+- `vodka`: Vodka
+- `bourbon`: Bourbon
+- `rye`: Rye Whiskey
+- `scotch`: Scotch
+- `jack-daniels`: Whiskey de Tennessee
+- `pisco`: Pisco
+- `rum`: Ron
+- `malibu`: Licor de coco
+- `tequila`: Tequila
+- `cognac`: Coñac
+- `rum-demerara`: Ron demerara
+- `rum-jamaican`: Ron jamaicano
+- `campari`: Bitter rojo italiano
+- `dry-vermouth`: Vermut Dry
+- `sweet-vermouth`: Vermut Rosso
+- `cointreau`: Triple sec
+- `st-germain`: Licor de flor de saúco
+- `calafate-liqueur`: Licor de Calafate
+- `lillet-blanc`: Vino aperitivo blanco (quinquina)
+- `apricot-liqueur`: Licor de damasco
+- `dubonnet`: Quinquina rojo
+- `aperol`: Aperitivo de naranja amargo
+- `amaro-nonino`: Amaro ligero de grappa
+- `sparkling-wine`: Espumante brut
+- `coffee-liqueur`: Licor de café
+- `limoncello`: Limoncello
+- `nocino`: Licor de nuez (nocino)
+- `cassis`: Crema de cassis
+- `falernum`: Falernum
+- `absinthe`: Absenta
+- `cynar`: Amaro de alcachofa
+- `averna`: Amaro siciliano
+- `angostura`: Amargo aromático
+- `orange-bitters`: Orange Bitters
+- `tonic`: Tónica
+- `ginger-beer`: Ginger Beer
+- `ginger-ale`: Ginger Ale
+- `soda`: Soda
+- `cola`: Bebida cola
+- `stout`: Cerveza stout
+- `grapefruit-soda`: Soda de pomelo
+- `simple-syrup`: Jarabe de Goma
+- `calafate-syrup`: Jarabe de Calafate
+- `sugar`: Azúcar
+- `honey-syrup`: Jarabe de miel (3:1)
+- `coconut-cream`: Crema de coco endulzada
+- `gardenia-mix`: Mezcla Gardenia
+- `lemon`: Limón
+- `lime`: Lima
+- `mandarin`: Mandarina
+- `orange`: Naranja
+- `mint`: Menta
+- `pineapple`: Piña
+- `peach-puree`: Puré de durazno blanco
+- `egg-white`: Huevo (clara)
+- `aquafaba`: Aquafaba
+- `agave-syrup`: Jarabe de agave
+- `allspice-dram`: Licor de pimienta de Jamaica
+- `amaretto`: Licor de almendra
+- `amontillado-sherry`: Jerez amontillado
+- `apple-brandy`: Brandy de manzana
+- `basil`: Albahaca
+- `benedictine`: Licor de hierbas con miel
+- `black-pepper`: Pimienta negra
+- `blackberry-liqueur`: Licor de mora
+- `cachaca`: Cachaça
+- `canadian-whisky`: Whisky canadiense
+- `celery-salt`: Sal de apio
+- `chamomile-cordial`: Cordial de manzanilla
+- `cherry-liqueur`: Licor de cereza
+- `cinnamon-syrup`: Jarabe de canela
+- `citrus-vodka`: Vodka cítrico
+- `clove`: Clavo de olor
+- `cocoa-bitters`: Amargo de cacao
+- `coffee`: Café espresso
+- `cranberry-juice`: Jugo de arándano rojo
+- `cream`: Crema de leche
+- `creme-de-cacao-dark`: Crema de cacao oscura
+- `creme-de-cacao-white`: Crema de cacao blanca
+- `creme-de-menthe-green`: Crema de menta verde
+- `creme-de-menthe-white`: Crema de menta blanca
+- `creme-de-violette`: Licor de violeta
+- `drambuie`: Licor de whisky escocés con miel
+- `dry-white-wine`: Vino blanco seco
+- `egg-yolk`: Huevo (yema)
+- `elderflower-cordial`: Cordial de flor de saúco
+- `fernet`: Fernet
+- `fino-sherry`: Jerez fino
+- `french-amer`: Amer francés de naranja
+- `genepy`: Génépy
+- `gentian-liqueur`: Licor de genciana
+- `ginger`: Jengibre fresco
+- `grapefruit`: Pomelo (jugo)
+- `grapefruit-bitters`: Amargo de pomelo
+- `grappa`: Grappa
+- `green-chartreuse`: Licor de hierbas verde
+- `grenadine`: Granadina
+- `hazelnut-liqueur`: Licor de avellana
+- `horseradish`: Salsa de rábano picante
+- `hot-sauce`: Salsa picante de ají
+- `irish-whiskey`: Whiskey irlandés
+- `islay-scotch`: Whisky escocés de Islay ahumado
+- `lime-cordial`: Cordial de lima
+- `maple-syrup`: Jarabe de arce
+- `maraschino`: Licor marrasquino
+- `mezcal`: Mezcal
+- `navy-rum`: Ron navy
+- `old-tom-gin`: Gin Old Tom
+- `olive-brine`: Salmuera de aceituna
+- `oloroso-sherry`: Jerez oloroso
+- `orange-flower-water`: Agua de azahar
+- `orgeat`: Jarabe de almendra (orgeat)
+- `palo-cortado-sherry`: Jerez palo cortado
+- `passion-fruit-liqueur`: Licor de maracuyá
+- `passion-fruit-puree`: Puré de maracuyá
+- `passion-fruit-syrup`: Jarabe de maracuyá
+- `peach-liqueur`: Licor de durazno
+- `peychauds`: Amargo criollo
+- `pineapple-chunks`: Piña (trozos)
+- `pineapple-liqueur`: Licor de piña
+- `raspberry-liqueur`: Licor de frambuesa
+- `raspberry-syrup`: Jarabe de frambuesa
+- `red-chili`: Ají rojo fresco
+- `red-wine`: Vino tinto
+- `rhum-agricole`: Ron agrícola
+- `salt`: Sal
+- `sugarcane-juice`: Caña de azúcar (jugo)
+- `tawny-port`: Oporto tawny
+- `tomato-juice`: Tomate (jugo)
+- `vanilla-extract`: Extracto de vainilla
+- `vanilla-vodka`: Vodka de vainilla
+- `vermouth-amaro`: Vermut rojo amargo
+- `water`: Agua fría
+- `worcestershire`: Salsa inglesa
+- `yellow-chartreuse`: Licor de hierbas amarillo
+- `vanilla-citrus-liqueur`: Licor de vainilla y cítricos
+- `orange-cognac-liqueur`: Licor de naranja con coñac
+- `filter-coffee`: Café de filtro
+- `ruby-port`: Oporto ruby
+
+## Vasos (glassId)
+- `old-fashioned`: Vaso Old Fashioned
+- `old-fashioned-doble`: Vaso Old Fashioned doble
+- `highball`: Vaso Highball
+- `collins`: Vaso Collins
+- `tumbler-alto`: Tumbler alto
+- `coctel`: Copa cóctel
+- `martini`: Copa Martini
+- `coupe`: Copa coupé
+- `nick-and-nora`: Copa Nick & Nora
+- `flauta`: Copa flauta
+- `copa-champana`: Copa de champaña
+- `vino`: Copa de vino
+- `goblet`: Copa goblet
+- `hurricane`: Copa Hurricane
+- `sling`: Copa sling
+- `julep`: Vaso julep
+- `mule`: Taza Mule
+- `tiki`: Vaso tiki
+- `irish-coffee`: Copa Irish Coffee
+
+## Fuentes admitidas
+- `diffords`: Difford's Guide, diffordsguide.com
+- `iba`: IBA, iba-world.com
+- `imbibe`: Imbibe, imbibemagazine.com
+- `liquor-com`: Liquor.com, liquor.com
+- `punch`: Punch, punchdrink.com
+- `saveur`: Saveur, saveur.com
+- `vinepair`: VinePair, vinepair.com
+
+## Listas cerradas
+- families: Buck, Café, Champagne Cocktail, Cobbler, Collins, Daisy, Digestivo, Fizz, Flip, Highball, Julep, Manhattan, Martini, Mule, Negroni, Old Fashioned, Punch, Smash, Sour, Tiki
+- baseSpirits: gin, vodka, whiskey, rum, tequila, mezcal, brandy, pisco, cachaca, vermouth, wine, bitter, liqueur, none
+- sources: classic, riff, author
+- methods: stir, shake, build, blend
+- iceServes: none, cubes, large-cube, crushed
+- units: ml, oz, dash, barspoon, cube, unit, leaf, sprig, drop, pinch
+- publishedUnits: ml, oz, dash, barspoon, cube, unit, leaf, sprig, drop, pinch, cl, tsp, tbsp, part, cup, splash
+- roles: base, modifier, sweetener, acid, bitters, mixer, texture
+- stages: muddle, rinse, float, side
+- garnishItems: lemon, lime, orange, grapefruit, pineapple, mint, cherry, olive, cocktail-onion, nutmeg, coffee-beans, raspberry, blackberry, passion-fruit, salt, sugar, almonds, celery, red-chili, cilantro, candied-ginger, grapes, orchid, berries, angostura, black-pepper, straw, flag, ice-cone, fruit, umbrella
+- garnishForms: peel, half-wheel, quarter-wheel, wheel, wedge, rim, sprig, leaf, grated, half, skewer
+- collections: martini-specs, negroni-variations, sours, low-abv, highballs, whiskey, gin, pisco, verano
+- profile: spirit-forward, sour, highball, fizz, low-abv, ultra-dry, dry, bitter, herbal, citrus, sweet, fruity, spiced, sparkling
+- spiritFamily: amaro, anise, aperitif-wine, beer, bitter-liqueur, bitters, brandy, cachaca, fortified-wine, gin, grappa, liqueur, mezcal, pisco, rum, sherry, tequila, vermouth, vodka, whiskey, wine
+- ingredientCategories: spirit, modifier, bitters, mixer, sweetener, fresh, other

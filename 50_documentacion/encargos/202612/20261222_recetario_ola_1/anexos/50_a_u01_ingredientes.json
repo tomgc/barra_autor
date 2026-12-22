@@ -1,0 +1,35 @@
+[
+  {
+    "id": "cucumber",
+    "name": "Pepino",
+    "category": "fresh",
+    "abv": 0,
+    "aliases": ["pepino fresco", "pepino de ensalada"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "grapefruit-syrup",
+    "name": "Jarabe de pomelo",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": ["jarabe de cáscara de pomelo"],
+    "brands": [],
+    "substitutes": [{ "id": "simple-syrup", "note": "Sin el aroma de la cáscara" }],
+    "inInitialInventory": false
+  },
+  {
+    "id": "rhubarb-bitters",
+    "name": "Amargo de ruibarbo",
+    "category": "bitters",
+    "spiritFamily": "bitters",
+    "abv": 40,
+    "abvNote": "Supuesto; verificar en la etiqueta",
+    "aliases": ["bitter de ruibarbo", "rhubarb bitters"],
+    "brands": [],
+    "substitutes": [{ "id": "grapefruit-bitters", "note": "Más cítrico" }],
+    "inInitialInventory": false
+  }
+]

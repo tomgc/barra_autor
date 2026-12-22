@@ -1,0 +1,666 @@
+[
+  {
+    "id": "macunaima",
+    "name": "Macunaíma",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "cachaca",
+    "profile": ["sour", "bitter", "herbal"],
+    "difficulty": 1,
+    "origin": { "text": "Arnaldo Hirai, bar Boca de Ouro, São Paulo, hacia 2014. Toma el nombre de la novela de Mário de Andrade de 1928.", "year": 2014 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/5885/macunaima" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cachaca", "amount": 50, "unit": "ml", "role": "base", "published": { "amount": 50, "unit": "ml" }, "note": "Sin añejar" },
+          { "ingredientId": "lemon", "amount": 20, "unit": "ml", "role": "acid", "published": { "amount": 20, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml", "role": "sweetener", "published": { "amount": 15, "unit": "ml", "as": "jarabe 2:1" } },
+          { "ingredientId": "fernet", "amount": 7.5, "unit": "ml", "role": "modifier", "published": { "amount": 7.5, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Sin garnish",
+        "garnishItems": [],
+        "specNote": "El original del bar llevaba jugo de lima y jarabe 1:1; la fuente ajustó las proporciones para que quede menos dulce."
+      }
+    ]
+  },
+  {
+    "id": "bitter-in-brazil",
+    "name": "Bitter in Brazil",
+    "family": "Old Fashioned",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "cachaca",
+    "profile": ["spirit-forward", "bitter", "herbal"],
+    "difficulty": 1,
+    "origin": { "text": "Adaptado de una receta de The Citizen Wine Bar, Worcester (Massachusetts)." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/3511/bitter-in-brazil" }],
+    "omitted": [{ "text": "agua fría", "amount": 15, "unit": "ml" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cachaca", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "Sin añejar" },
+          { "ingredientId": "cointreau", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" }, "note": "La fuente pide curaçao seco" },
+          { "ingredientId": "vermouth-amaro", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 7.5, "unit": "ml", "role": "sweetener", "published": { "amount": 5, "unit": "ml", "as": "jarabe 2:1" } },
+          { "ingredientId": "fernet", "amount": 0.5, "unit": "barspoon", "role": "modifier", "published": { "amount": 0.5, "unit": "barspoon" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "large-cube" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Piel de naranja exprimida sobre el trago",
+        "garnishItems": [{ "item": "orange", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "brazil-66",
+    "name": "Brazil 66",
+    "family": "Daisy",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "cachaca",
+    "profile": ["sour", "citrus"],
+    "difficulty": 1,
+    "origin": { "text": "Adaptado de una receta de Absinthe Brasserie & Bar, San Francisco. El nombre puede aludir a la banda de Sérgio Mendes o al Mundial de 1966." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/3512/brazil-66" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cachaca", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "Sin añejar" },
+          { "ingredientId": "cointreau", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "orange", "amount": 15, "unit": "ml", "role": "mixer", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 10, "unit": "ml", "role": "sweetener", "published": { "amount": 7.5, "unit": "ml", "as": "jarabe 2:1" } },
+          { "ingredientId": "lime", "amount": 15, "unit": "ml", "role": "acid", "published": { "amount": 15, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Gajo de lima",
+        "garnishItems": [{ "item": "lime", "form": "wedge" }]
+      }
+    ]
+  },
+  {
+    "id": "brazil-basil-smash",
+    "name": "Brazil Basil Smash",
+    "parentId": "gin-basil-smash",
+    "family": "Smash",
+    "source": "riff",
+    "validation": "verified",
+    "collections": ["sours", "verano"],
+    "baseSpirit": "cachaca",
+    "profile": ["sour", "herbal", "citrus"],
+    "difficulty": 2,
+    "origin": { "text": "Jörg Meyer, Le Lion, Hamburgo, 2011; lo preparó para una feria de bares en Róterdam como homenaje a la Caipirinha.", "year": 2011 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/23042/brazil-basil-smash" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "basil", "amount": 12, "unit": "leaf", "role": "modifier", "stage": "muddle", "published": { "amount": 12, "unit": "leaf" }, "note": "Machacada en la coctelera" },
+          { "ingredientId": "cachaca", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" }, "note": "Sin añejar" },
+          { "ingredientId": "lemon", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml", "role": "sweetener", "published": { "amount": 15, "unit": "ml", "as": "jarabe 2:1" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "crushed" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Ramillete de albahaca",
+        "garnishItems": []
+      }
+    ]
+  },
+  {
+    "id": "brazilian-contessa",
+    "name": "Brazilian Contessa",
+    "parentId": "contessa",
+    "family": "Negroni",
+    "source": "riff",
+    "validation": "verified",
+    "collections": ["negroni-variations"],
+    "baseSpirit": "cachaca",
+    "profile": ["spirit-forward", "bitter", "citrus"],
+    "difficulty": 1,
+    "origin": { "text": "Receta de Tiago Carpenedo, a partir de la Contessa de John Gertsen, que lleva gin." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/33254/brazilian-contessa" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cachaca", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" }, "note": "Sin añejar" },
+          { "ingredientId": "aperol", "amount": 30, "unit": "ml", "role": "modifier", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "dry-vermouth", "amount": 30, "unit": "ml", "role": "modifier", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "orange-bitters", "amount": 1, "unit": "dash", "role": "bitters", "published": { "amount": 1, "unit": "dash" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "large-cube" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Rodaja de naranja",
+        "garnishItems": [{ "item": "orange", "form": "wheel" }]
+      }
+    ]
+  },
+  {
+    "id": "cachaca-fruit-cup",
+    "name": "Cachaça Fruit Cup (Difford's Cup No.10)",
+    "family": "Highball",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["highballs", "verano"],
+    "baseSpirit": "cachaca",
+    "profile": ["highball", "fruity", "spiced", "sparkling"],
+    "difficulty": 1,
+    "origin": { "text": "Simon Difford, The Cabinet Room, Londres, junio de 2017.", "year": 2017 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/4213/cachaca-fruit-cup-diffords-cup-no10" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cachaca", "amount": 25, "unit": "ml", "role": "base", "published": { "amount": 25, "unit": "ml" }, "note": "Sin añejar" },
+          { "ingredientId": "cointreau", "amount": 25, "unit": "ml", "role": "modifier", "published": { "amount": 25, "unit": "ml" }, "note": "La fuente pide curaçao seco" },
+          { "ingredientId": "sweet-vermouth", "amount": 25, "unit": "ml", "role": "modifier", "published": { "amount": 25, "unit": "ml" } },
+          { "ingredientId": "angostura", "amount": 2, "unit": "dash", "role": "bitters", "published": { "amount": 2, "unit": "dash" } },
+          { "ingredientId": "ginger-ale", "amount": 50, "unit": "ml", "role": "mixer", "published": { "amount": 50, "unit": "ml" } },
+          { "ingredientId": "cola", "amount": 50, "unit": "ml", "role": "mixer", "published": { "amount": 50, "unit": "ml" } }
+        ],
+        "method": "build",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodajas de limón, naranja y frutilla, ramita de menta y borraja",
+        "garnishItems": [{ "item": "lemon", "form": "wheel" }, { "item": "orange", "form": "wheel" }, { "item": "mint", "form": "sprig" }],
+        "specNote": "Parte de los cítricos y de la menta va entre el hielo; el resto, encima."
+      }
+    ]
+  },
+  {
+    "id": "edisons-medicine",
+    "name": "Edison's Medicine",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "cachaca",
+    "profile": ["sour", "herbal", "citrus"],
+    "difficulty": 1,
+    "origin": { "text": "Pete Gugni, The Bedford, Chicago, 2011.", "year": 2011 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/3534/edisons-medicine-cocktail" }],
+    "omitted": [{ "text": "agua fría", "amount": 10, "unit": "ml" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "basil", "amount": 6, "unit": "leaf", "role": "modifier", "published": { "amount": 6, "unit": "leaf" }, "note": "Se agita con el resto, sin machacar" },
+          { "ingredientId": "cachaca", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "Sin añejar" },
+          { "ingredientId": "yellow-chartreuse", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" }, "note": "La fuente admite génépy en su lugar" },
+          { "ingredientId": "lime", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "agave-syrup", "amount": 15, "unit": "ml", "role": "sweetener", "published": { "amount": 15, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Hoja de albahaca flotando",
+        "garnishItems": []
+      }
+    ]
+  },
+  {
+    "id": "lavarello",
+    "name": "Lavarello",
+    "parentId": "rabo-de-galo",
+    "family": "Negroni",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["negroni-variations"],
+    "baseSpirit": "cachaca",
+    "profile": ["spirit-forward", "bitter", "herbal"],
+    "difficulty": 1,
+    "origin": { "text": "Márcio Silva, 2014, cuando era embajador de una marca de cachaça. Cambia el vermut del Rabo de Galo por un aperitivo de naranja.", "year": 2014 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/5396/lavarello" }],
+    "omitted": [{ "text": "agua fría", "amount": 10, "unit": "ml" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cachaca", "amount": 40, "unit": "ml", "role": "base", "published": { "amount": 40, "unit": "ml" }, "note": "Sin añejar" },
+          { "ingredientId": "aperol", "amount": 20, "unit": "ml", "role": "modifier", "published": { "amount": 20, "unit": "ml" } },
+          { "ingredientId": "cynar", "amount": 10, "unit": "ml", "role": "modifier", "published": { "amount": 10, "unit": "ml" } },
+          { "ingredientId": "cocoa-bitters", "amount": 1, "unit": "dash", "role": "bitters", "published": { "amount": 1, "unit": "dash" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "large-cube" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Piel de naranja exprimida sobre el trago",
+        "garnishItems": [{ "item": "orange", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "lemon-beat",
+    "name": "Lemon Beat",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["sours", "verano"],
+    "baseSpirit": "cachaca",
+    "profile": ["sour", "citrus"],
+    "difficulty": 1,
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/1139/lemon-beat" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cachaca", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" }, "note": "Sin añejar" },
+          { "ingredientId": "lemon", "amount": 30, "unit": "ml", "role": "acid", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "honey-syrup", "amount": 15, "unit": "ml", "role": "sweetener", "published": { "amount": 15, "unit": "ml" }, "note": "Tres partes de miel por una de agua, en peso" }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Rodaja de limón",
+        "garnishItems": [{ "item": "lemon", "form": "wheel" }]
+      }
+    ]
+  },
+  {
+    "id": "orinoco",
+    "name": "Orinoco",
+    "family": "Punch",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "cachaca",
+    "profile": ["fruity", "sweet"],
+    "difficulty": 1,
+    "origin": { "text": "Sergio Padilla, Boca Chica, Barcelona, 2015. El original se licuaba.", "year": 2015 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/3516/orinoco" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cachaca", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" }, "note": "Sin añejar" },
+          { "ingredientId": "apple-juice", "amount": 45, "unit": "ml", "role": "mixer", "published": { "amount": 45, "unit": "ml" }, "note": "Turbio y sin azúcar" },
+          { "ingredientId": "fino-sherry", "amount": 10, "unit": "ml", "role": "modifier", "published": { "amount": 10, "unit": "ml" } },
+          { "ingredientId": "creme-de-cacao-white", "amount": 7.5, "unit": "ml", "role": "modifier", "published": { "amount": 7.5, "unit": "ml" } },
+          { "ingredientId": "orgeat", "amount": 10, "unit": "ml", "role": "sweetener", "published": { "amount": 10, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Cacao en polvo espolvoreado",
+        "garnishItems": []
+      }
+    ]
+  },
+  {
+    "id": "pineapple-and-mint-caipirinha",
+    "name": "Pineapple & Mint Caipirinha",
+    "parentId": "caipirinha",
+    "family": "Sour",
+    "source": "riff",
+    "validation": "verified",
+    "collections": ["sours", "verano"],
+    "baseSpirit": "cachaca",
+    "profile": ["sour", "fruity", "herbal"],
+    "difficulty": 2,
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/4135/pineapple-and-mint-caipirinha" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "lime", "amount": 0.5, "unit": "unit", "role": "acid", "stage": "muddle", "published": { "amount": 0.5, "unit": "unit" }, "note": "Media lima en unas ocho medias rodajas finas" },
+          { "ingredientId": "sugar", "amount": 3, "unit": "barspoon", "role": "sweetener", "stage": "muddle", "published": { "amount": 3, "unit": "barspoon" }, "note": "Azúcar blanca molida fina" },
+          { "ingredientId": "pineapple-chunks", "amount": 4, "unit": "cube", "role": "modifier", "stage": "muddle", "published": { "amount": 4, "unit": "cube" } },
+          { "ingredientId": "mint", "amount": 2, "unit": "leaf", "role": "modifier", "stage": "muddle", "published": { "amount": 2, "unit": "leaf" } },
+          { "ingredientId": "cachaca", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" }, "note": "Sin añejar, del congelador" }
+        ],
+        "method": "build",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Highball",
+        "glassId": "highball",
+        "garnish": "Sin garnish",
+        "garnishItems": [],
+        "specNote": "Cubos chicos o quebrados y más hielo encima. Se machaca en un vaso resistente, se pasa al de servicio y va con revolvedor."
+      }
+    ]
+  },
+  {
+    "id": "ironbound",
+    "name": "Ironbound",
+    "family": "Old Fashioned",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "cachaca",
+    "profile": ["spirit-forward", "herbal", "spiced"],
+    "difficulty": 1,
+    "origin": { "text": "Mayur Subbarao, Nueva York." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/3614/ironbound" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cachaca", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" }, "note": "Sin añejar" },
+          { "ingredientId": "apple-brandy", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" }, "note": "Calvados u otro brandy de manzana" },
+          { "ingredientId": "benedictine", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 7.5, "unit": "ml", "role": "sweetener", "published": { "amount": 5, "unit": "ml", "as": "jarabe 2:1" }, "note": "La fuente lo pide de azúcar morena o demerara" },
+          { "ingredientId": "peychauds", "amount": 2, "unit": "dash", "role": "bitters", "published": { "amount": 2, "unit": "dash" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }],
+        "specNote": "El original lleva applejack de 50 %, más seco; con calvados se puede bajar el jarabe."
+      }
+    ]
+  },
+  {
+    "id": "brasil",
+    "name": "Brasil",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "cachaca",
+    "profile": ["sour", "herbal", "citrus"],
+    "difficulty": 1,
+    "origin": { "text": "Will Ballantine, Wild by Tart, Londres, mayo de 2021.", "year": 2021 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/8746/brasil" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cachaca", "amount": 40, "unit": "ml", "role": "base", "published": { "amount": 40, "unit": "ml" }, "note": "Sin añejar" },
+          { "ingredientId": "yellow-chartreuse", "amount": 20, "unit": "ml", "role": "modifier", "published": { "amount": 20, "unit": "ml" }, "note": "La fuente admite génépy en su lugar" },
+          { "ingredientId": "lemon", "amount": 25, "unit": "ml", "role": "acid", "published": { "amount": 25, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml", "role": "sweetener", "published": { "amount": 10, "unit": "ml", "as": "jarabe 2:1" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Ramillete de albahaca",
+        "garnishItems": []
+      }
+    ]
+  },
+  {
+    "id": "batida-rosa",
+    "name": "Batida Rosa",
+    "family": "Collins",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["highballs", "verano"],
+    "baseSpirit": "cachaca",
+    "profile": ["highball", "fruity", "citrus", "sparkling"],
+    "difficulty": 1,
+    "origin": { "text": "Jeffrey Morgenthaler, Bel Ami Lounge, Oregón, 2008.", "year": 2008 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/2285/batida-rosa" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "soda", "amount": 45, "unit": "ml", "role": "mixer", "published": { "amount": 45, "unit": "ml" }, "note": "Va primero en el vaso con hielo; no se agita" },
+          { "ingredientId": "cachaca", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "Sin añejar" },
+          { "ingredientId": "pineapple", "amount": 22.5, "unit": "ml", "role": "mixer", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "lemon", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "grenadine", "amount": 15, "unit": "ml", "role": "sweetener", "published": { "amount": 15, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Gajo de piña en el borde",
+        "garnishItems": [{ "item": "pineapple", "form": "wedge" }]
+      }
+    ]
+  },
+  {
+    "id": "batida-de-coco",
+    "name": "Batida de Coco",
+    "family": "Tiki",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["verano"],
+    "baseSpirit": "cachaca",
+    "profile": ["sweet", "fruity"],
+    "difficulty": 2,
+    "origin": { "text": "Trago tradicional de Brasil." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/182/batida-de-coco" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cachaca", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" }, "note": "Sin añejar" },
+          { "ingredientId": "coconut-cream", "amount": 60, "unit": "ml", "role": "sweetener", "published": { "amount": 60, "unit": "ml" } },
+          { "ingredientId": "condensed-milk", "amount": 30, "unit": "ml", "role": "sweetener", "published": { "amount": 30, "unit": "ml" } }
+        ],
+        "method": "blend",
+        "ice": { "serve": "crushed" },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Nuez moscada rallada",
+        "garnishItems": [{ "item": "nutmeg", "form": "grated" }],
+        "specNote": "Se licúa con unos 350 ml de hielo picado y se sirve con pajilla."
+      }
+    ]
+  },
+  {
+    "id": "floripa",
+    "name": "Floripa",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["sours", "verano"],
+    "baseSpirit": "cachaca",
+    "profile": ["sour", "fruity", "bitter"],
+    "difficulty": 1,
+    "origin": { "text": "Lleva el apodo de Florianópolis, capital de Santa Catarina, en el sur de Brasil. La fuente no nombra a un creador." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/31301/floripa" }],
+    "omitted": [{ "text": "solución salina", "amount": 3, "unit": "drop" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cachaca", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "Sin añejar" },
+          { "ingredientId": "lemon", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "aperol", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "passion-fruit-syrup", "amount": 10, "unit": "ml", "role": "sweetener", "published": { "amount": 10, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "brazilian-cosmopolitan",
+    "name": "Brazilian Cosmopolitan",
+    "parentId": "cosmopolitan",
+    "family": "Daisy",
+    "source": "riff",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "cachaca",
+    "profile": ["sour", "fruity", "citrus"],
+    "difficulty": 1,
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/565/brazilian-cosmopolitan" }],
+    "omitted": [{ "text": "solución salina", "amount": 2, "unit": "drop" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cachaca", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" }, "note": "Sin añejar" },
+          { "ingredientId": "cointreau", "amount": 25, "unit": "ml", "role": "modifier", "published": { "amount": 25, "unit": "ml" } },
+          { "ingredientId": "cranberry-juice", "amount": 40, "unit": "ml", "role": "mixer", "published": { "amount": 40, "unit": "ml" }, "note": "Endulzado" },
+          { "ingredientId": "lime", "amount": 15, "unit": "ml", "role": "acid", "published": { "amount": 15, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja exprimida sobre el trago",
+        "garnishItems": [{ "item": "orange", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "brazilian-nail",
+    "name": "Brazilian Nail",
+    "parentId": "rusty-nail",
+    "family": "Old Fashioned",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "cachaca",
+    "profile": ["spirit-forward", "sweet", "herbal"],
+    "difficulty": 1,
+    "origin": { "text": "Jamie Stephenson, Mánchester, 2010.", "year": 2010 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/2783/brazilian-nail" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cachaca", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "Sin añejar" },
+          { "ingredientId": "scotch", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" }, "note": "Blended" },
+          { "ingredientId": "drambuie", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Piel de lima exprimida sobre el trago",
+        "garnishItems": [{ "item": "lime", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "brazuca-remedy",
+    "name": "Brazuca Remedy",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "cachaca",
+    "profile": ["sour", "citrus", "herbal"],
+    "difficulty": 3,
+    "origin": { "text": "João Paulo Balzani, Aqua Spirit, Hong Kong." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/4245/brazuca-remedy" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "basil", "amount": 3, "unit": "leaf", "role": "modifier", "stage": "muddle", "published": { "amount": 3, "unit": "leaf" }, "note": "Machacada en la coctelera" },
+          { "ingredientId": "cachaca", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "Sin añejar" },
+          { "ingredientId": "limoncello", "amount": 20, "unit": "ml", "role": "modifier", "published": { "amount": 20, "unit": "ml" } },
+          { "ingredientId": "aperol", "amount": 20, "unit": "ml", "role": "modifier", "published": { "amount": 20, "unit": "ml" } },
+          { "ingredientId": "lemon", "amount": 10, "unit": "ml", "role": "acid", "published": { "amount": 10, "unit": "ml" } },
+          { "ingredientId": "honey-syrup", "amount": 5, "unit": "ml", "role": "sweetener", "published": { "amount": 5, "unit": "ml" }, "note": "Tres partes de miel por una de agua, en peso" },
+          { "ingredientId": "egg-white", "amount": 15, "unit": "ml", "role": "texture", "published": { "amount": 15, "unit": "ml" }, "note": "La fuente admite un sustituto vegano o un espumante para cócteles" }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa sour o Martini",
+        "glassId": "martini",
+        "garnish": "Piel de limón exprimida y descartada; hoja de albahaca flotando",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }],
+        "batch": "sour",
+        "specNote": "Se agita con hielo, se cuela y se agita otra vez sin hielo."
+      }
+    ]
+  },
+  {
+    "id": "iz-bananaz",
+    "name": "Iz Bananaz",
+    "family": "Tiki",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["sours", "verano"],
+    "baseSpirit": "cachaca",
+    "profile": ["sour", "fruity", "bitter"],
+    "difficulty": 1,
+    "origin": { "text": "Robert Krueger, Extra Fancy, Brooklyn (Nueva York), hacia 2014.", "year": 2014 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/19259/iz-bananaz" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cachaca", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "Sin añejar" },
+          { "ingredientId": "montenegro", "amount": 30, "unit": "ml", "role": "modifier", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "banana-liqueur", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "lemon", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "crushed" },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Piel de naranja exprimida sobre el trago; se sirve con pajilla",
+        "garnishItems": [{ "item": "orange", "form": "peel" }, { "item": "straw" }]
+      }
+    ]
+  }
+]

@@ -1,0 +1,751 @@
+[
+  {
+    "id": "chrysanthemum",
+    "name": "Chrysanthemum",
+    "family": "Martini",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["low-abv"],
+    "baseSpirit": "vermouth",
+    "profile": ["low-abv", "herbal"],
+    "difficulty": 1,
+    "origin": {
+      "text": "Figura en el recetario de Hugo Ensslin de 1917 y en The Savoy Cocktail Book de 1930.",
+      "year": 1917
+    },
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/2338/chrysanthemum" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "dry-vermouth", "amount": 50, "unit": "ml", "role": "base", "published": { "amount": 50, "unit": "ml" }, "note": "Frío de refrigerador" },
+          { "ingredientId": "benedictine", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "absinthe", "amount": 4, "unit": "dash", "role": "modifier", "published": { "amount": 4, "unit": "dash" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Copa Nick & Nora",
+        "glassId": "nick-and-nora",
+        "garnish": "Piel de naranja exprimida sobre el trago",
+        "garnishItems": [{ "item": "orange", "form": "peel" }],
+        "specNote": "Conviene revolver más de lo habitual, porque gana con la dilución."
+      }
+    ]
+  },
+  {
+    "id": "vermouth-cocktail",
+    "name": "Vermouth Cocktail",
+    "family": "Martini",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["low-abv"],
+    "baseSpirit": "vermouth",
+    "profile": ["low-abv", "dry", "herbal"],
+    "difficulty": 1,
+    "origin": {
+      "text": "Un cóctel de vermut ya aparece en un manual de barra de 1869; Harry Johnson publicó en 1882 una versión con jarabe, marrasquino y amargo.",
+      "year": 1869
+    },
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/5639/vermouth-cocktail" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "dry-vermouth", "amount": 75, "unit": "ml", "role": "base", "published": { "amount": 75, "unit": "ml" }, "note": "Frío de refrigerador" },
+          { "ingredientId": "simple-syrup", "amount": 10, "unit": "ml", "role": "sweetener", "published": { "amount": 7.5, "unit": "ml", "as": "jarabe 2:1" } },
+          { "ingredientId": "maraschino", "amount": 2.5, "unit": "ml", "role": "modifier", "published": { "amount": 2.5, "unit": "ml" } },
+          { "ingredientId": "angostura", "amount": 12, "unit": "drop", "role": "bitters", "published": { "amount": 12, "unit": "drop" }, "note": "La fuente pide un amargo aromático de estilo Boker's" }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Copa Nick & Nora",
+        "glassId": "nick-and-nora",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "classic-vermouth-cocktail",
+    "name": "Classic Vermouth Cocktail",
+    "family": "Manhattan",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["low-abv"],
+    "baseSpirit": "vermouth",
+    "profile": ["low-abv", "sweet", "herbal"],
+    "difficulty": 1,
+    "origin": {
+      "text": "Versión con vermut rosso, cercana a la que Harry Johnson publicó en 1882 con jarabe de goma, marrasquino y amargo.",
+      "year": 1882
+    },
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/27283/classic-vermouth-cocktail" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "sweet-vermouth", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" } },
+          { "ingredientId": "maraschino", "amount": 2.5, "unit": "ml", "role": "modifier", "published": { "amount": 2.5, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 2.5, "unit": "ml", "role": "sweetener", "published": { "amount": 2.5, "unit": "ml" }, "note": "La fuente pide jarabe de goma y no indica la proporción de azúcar" },
+          { "ingredientId": "angostura", "amount": 2, "unit": "dash", "role": "bitters", "published": { "amount": 2, "unit": "dash" }, "note": "La fuente pide un amargo aromático de estilo Boker's" }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Copa Nick & Nora",
+        "glassId": "nick-and-nora",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "diplomat",
+    "name": "Diplomat",
+    "family": "Martini",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["low-abv"],
+    "baseSpirit": "vermouth",
+    "profile": ["low-abv", "dry", "herbal"],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de The Savoy Cocktail Book, de Harry Craddock, 1930.",
+      "year": 1930
+    },
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/648/diplomat" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "dry-vermouth", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" } },
+          { "ingredientId": "sweet-vermouth", "amount": 30, "unit": "ml", "role": "modifier", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "maraschino", "amount": 5, "unit": "ml", "role": "modifier", "published": { "amount": 5, "unit": "ml" } },
+          { "ingredientId": "orange-bitters", "amount": 1, "unit": "dash", "role": "bitters", "published": { "amount": 1, "unit": "dash" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Coupe",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja exprimida y descartada; cereza marrasquino en brocheta",
+        "garnishItems": [
+          { "item": "orange", "form": "peel" },
+          { "item": "cherry", "form": "skewer" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "addington",
+    "name": "Addington",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["low-abv"],
+    "baseSpirit": "vermouth",
+    "profile": ["low-abv", "herbal", "sparkling"],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de The Savoy Cocktail Book, de Harry Craddock, 1930: dos vermuts en partes iguales y soda.",
+      "year": 1930
+    },
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/2135/addington" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "dry-vermouth", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "sweet-vermouth", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "soda", "amount": 30, "unit": "ml", "role": "mixer", "published": { "amount": 30, "unit": "ml" }, "note": "Bien fría; se agrega al final, en la copa" }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Coupe",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja exprimida sobre el trago",
+        "garnishItems": [{ "item": "orange", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "duchess",
+    "name": "Duchess",
+    "family": "Martini",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "vermouth",
+    "profile": ["herbal"],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de The Savoy Cocktail Book, de 1930, que lo hacía con absenta y dos vermuts en tercios iguales.",
+      "year": 1930
+    },
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/4100/duchess" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "sweet-vermouth", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "dry-vermouth", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "absinthe", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "water", "amount": 15, "unit": "ml", "role": "mixer", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "orange-bitters", "amount": 1, "unit": "dash", "role": "bitters", "published": { "amount": 1, "unit": "dash" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Coupe",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja exprimida sobre el trago",
+        "garnishItems": [{ "item": "orange", "form": "peel" }],
+        "specNote": "Lleva mucha menos absenta que la versión de 1930."
+      }
+    ]
+  },
+  {
+    "id": "old-hickory-brittens-recipe",
+    "name": "Old Hickory (Britten's recipe)",
+    "family": "Old Fashioned",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["low-abv"],
+    "baseSpirit": "vermouth",
+    "profile": ["low-abv", "herbal", "spiced"],
+    "difficulty": 1,
+    "origin": {
+      "text": "Maxwell Britten, Maison Premiere, Brooklyn, 2017, a partir de un cóctel de Nueva Orleans del mismo nombre, que alude al presidente Andrew Jackson.",
+      "year": 2017
+    },
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/4132/old-hickory-brittens-recipe" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "sweet-vermouth", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "La fuente pide un rosso con cuerpo, tipo Carpano Antica" },
+          { "ingredientId": "dry-vermouth", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "peychauds", "amount": 4, "unit": "dash", "role": "bitters", "published": { "amount": 4, "unit": "dash" } },
+          { "ingredientId": "orange-bitters", "amount": 2, "unit": "dash", "role": "bitters", "published": { "amount": 2, "unit": "dash" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Piel de pomelo exprimida sobre el trago",
+        "garnishItems": [{ "item": "grapefruit", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "rose-by-johnny-milta",
+    "name": "Rose (by Johnny Milta)",
+    "family": "Martini",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["low-abv"],
+    "baseSpirit": "vermouth",
+    "profile": ["dry", "fruity"],
+    "difficulty": 1,
+    "origin": {
+      "text": "Johnny Milta, bar del hotel Chatham, París, 1919 según un libro de 1922. La fuente adapta la versión que David Embury publicó en 1948.",
+      "year": 1919
+    },
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/1691/rose-by-johnny-milta" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "dry-vermouth", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" } },
+          { "ingredientId": "kirsch", "amount": 30, "unit": "ml", "role": "modifier", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "redcurrant-syrup", "amount": 5, "unit": "ml", "role": "sweetener", "published": { "amount": 5, "unit": "ml" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Coupe",
+        "glassId": "coupe",
+        "garnish": "Cereza marrasquino en brocheta",
+        "garnishItems": [{ "item": "cherry", "form": "skewer" }]
+      }
+    ]
+  },
+  {
+    "id": "pompier",
+    "name": "Pompier",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["low-abv", "highballs", "verano"],
+    "baseSpirit": "vermouth",
+    "profile": ["low-abv", "highball", "fruity"],
+    "difficulty": 1,
+    "origin": {
+      "text": "Conocido en Nueva York a fines de la década de 1930. El nombre significa bombero en francés."
+    },
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/5809/pompier" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "dry-vermouth", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "cassis", "amount": 15, "unit": "ml", "role": "sweetener", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "soda", "amount": 60, "unit": "ml", "role": "mixer", "published": { "amount": 60, "unit": "ml" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Highball",
+        "glassId": "highball",
+        "garnish": "Rodaja de limón",
+        "garnishItems": [{ "item": "lemon", "form": "wheel" }],
+        "specNote": "Solo el vermut y el cassis se revuelven con hielo; la soda se vierte en el vaso al mismo tiempo que se cuela la mezcla."
+      }
+    ]
+  },
+  {
+    "id": "reverse-manhattan",
+    "name": "Reverse Manhattan",
+    "family": "Manhattan",
+    "source": "riff",
+    "validation": "verified",
+    "parentId": "manhattan",
+    "collections": ["whiskey"],
+    "baseSpirit": "vermouth",
+    "profile": ["sweet", "spiced"],
+    "difficulty": 1,
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/5169/reverse-manhattan" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "sweet-vermouth", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" } },
+          { "ingredientId": "rye", "amount": 30, "unit": "ml", "role": "modifier", "published": { "amount": 30, "unit": "ml" }, "note": "La fuente pide un rye de 50 % de alcohol" },
+          { "ingredientId": "angostura", "amount": 2, "unit": "dash", "role": "bitters", "published": { "amount": 2, "unit": "dash" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Coupe",
+        "glassId": "coupe",
+        "garnish": "Cereza marrasquino",
+        "garnishItems": [{ "item": "cherry" }],
+        "specNote": "Invierte la proporción del Manhattan: dos partes de vermut por una de whiskey."
+      }
+    ]
+  },
+  {
+    "id": "reverse-martini",
+    "name": "Reverse Martini",
+    "family": "Martini",
+    "source": "riff",
+    "validation": "verified",
+    "parentId": "dry-martini",
+    "collections": ["martini-specs"],
+    "baseSpirit": "vermouth",
+    "profile": ["dry", "herbal"],
+    "difficulty": 1,
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/2560/reverse-martini" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "dry-vermouth", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" } },
+          { "ingredientId": "gin-london-dry", "amount": 30, "unit": "ml", "role": "modifier", "published": { "amount": 30, "unit": "ml" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Copa Martini",
+        "glassId": "martini",
+        "garnish": "Aceituna verde en brocheta o piel de limón",
+        "garnishItems": [
+          { "item": "olive", "form": "skewer" },
+          { "item": "lemon", "form": "peel", "or": true }
+        ],
+        "specNote": "Invierte la proporción del Martini: dos partes de vermut por una de gin."
+      }
+    ]
+  },
+  {
+    "id": "queen-elizabeth-wine",
+    "name": "Queen Elizabeth Wine",
+    "family": "Daisy",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["low-abv", "sours"],
+    "baseSpirit": "vermouth",
+    "profile": ["herbal", "citrus"],
+    "difficulty": 1,
+    "origin": {
+      "text": "Herbert L. Quick, hotel Benjamin Franklin, Filadelfia, hacia 1934. Lleva el nombre de su esposa, Elizabeth, y ganó un concurso de Bénédictine.",
+      "year": 1934
+    },
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/14241/queen-elizabeth-wine" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "dry-vermouth", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "benedictine", "amount": 30, "unit": "ml", "role": "modifier", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "lime", "amount": 15, "unit": "ml", "role": "acid", "published": { "amount": 15, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Coupe",
+        "glassId": "coupe",
+        "garnish": "Piel de lima exprimida sobre el trago",
+        "garnishItems": [{ "item": "lime", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "fallen-leaves",
+    "name": "Fallen Leaves",
+    "family": "Manhattan",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "vermouth",
+    "profile": ["fruity", "herbal"],
+    "difficulty": 1,
+    "origin": {
+      "text": "Charles Schumann, Múnich, 1982; publicado en su libro American Bar.",
+      "year": 1982
+    },
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/2652/fallen-leaves" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "apple-brandy", "amount": 22.5, "unit": "ml", "role": "base", "published": { "amount": 22.5, "unit": "ml" }, "note": "Calvados u otro brandy de manzana" },
+          { "ingredientId": "sweet-vermouth", "amount": 22.5, "unit": "ml", "role": "base", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "dry-vermouth", "amount": 7.5, "unit": "ml", "role": "modifier", "published": { "amount": 7.5, "unit": "ml" } },
+          { "ingredientId": "cognac", "amount": 5, "unit": "ml", "role": "modifier", "published": { "amount": 5, "unit": "ml" }, "note": "VSOP" }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Copa Nick & Nora",
+        "glassId": "nick-and-nora",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }],
+        "specNote": "Los dos vermuts suman 30 ml, más que el brandy de manzana."
+      }
+    ]
+  },
+  {
+    "id": "fernando",
+    "name": "Fernando",
+    "family": "Digestivo",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "vermouth",
+    "profile": ["bitter", "herbal"],
+    "difficulty": 1,
+    "origin": {
+      "text": "Employees Only, Nueva York. La fuente lo conoció allí en 2010 y no nombra a su creador."
+    },
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/2798/fernando" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "blanc-vermouth", "amount": 35, "unit": "ml", "role": "base", "published": { "amount": 35, "unit": "ml" } },
+          { "ingredientId": "fernet", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "vanilla-anise-liqueur", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" }, "note": "La fuente pide Galliano L'Autentico" }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Copa Nick & Nora",
+        "glassId": "nick-and-nora",
+        "garnish": "Sin garnish",
+        "garnishItems": []
+      }
+    ]
+  },
+  {
+    "id": "vermouth-and-soda",
+    "name": "Vermouth & Soda",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["low-abv", "highballs", "verano"],
+    "baseSpirit": "vermouth",
+    "profile": ["low-abv", "highball", "herbal"],
+    "difficulty": 1,
+    "origin": {
+      "text": "Aperitivo muy extendido en España, sobre todo en Cataluña, donde casi siempre se sirve con vermut rojo."
+    },
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/35966/vermouth-and-soda" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "sweet-vermouth", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" }, "note": "Frío; la fuente admite también vermut seco o bianco" },
+          { "ingredientId": "soda", "amount": 60, "unit": "ml", "role": "mixer", "published": { "amount": 60, "unit": "ml" }, "note": "Bien fría" }
+        ],
+        "method": "build",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Media rodaja de naranja y aceituna verde en brocheta",
+        "garnishItems": [
+          { "item": "orange", "form": "half-wheel" },
+          { "item": "olive", "form": "skewer" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rome-with-a-view",
+    "name": "Rome With a View",
+    "family": "Collins",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["low-abv", "highballs", "verano"],
+    "baseSpirit": "vermouth",
+    "profile": ["low-abv", "bitter", "citrus", "sparkling"],
+    "difficulty": 1,
+    "origin": {
+      "text": "Michael McIlroy, Milk & Honey, Nueva York, 2008.",
+      "year": 2008
+    },
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/11291/rome-with-a-view" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "campari", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "dry-vermouth", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "lime", "amount": 30, "unit": "ml", "role": "acid", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml", "role": "sweetener", "published": { "amount": 15, "unit": "ml", "as": "jarabe 2:1" } },
+          { "ingredientId": "soda", "amount": 45, "unit": "ml", "role": "mixer", "published": { "amount": 45, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodaja de naranja",
+        "garnishItems": [{ "item": "orange", "form": "wheel" }],
+        "specNote": "El vermut seco y el bitter rojo van en partes iguales. La soda se agrega al final, sin agitar."
+      }
+    ]
+  },
+  {
+    "id": "juicebox-cobbler",
+    "name": "Juicebox Cobbler",
+    "family": "Cobbler",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["low-abv", "verano"],
+    "baseSpirit": "vermouth",
+    "profile": ["low-abv", "fruity", "sweet"],
+    "difficulty": 2,
+    "origin": {
+      "text": "Dan Greenbaum, Diamond Reef, Brooklyn."
+    },
+    "references": [
+      { "source": "punch", "url": "https://punchdrink.com/recipes/juicebox-cobbler/" }
+    ],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "pineapple-chunks", "amount": 1, "unit": "unit", "role": "modifier", "published": { "amount": 1, "unit": "unit" }, "stage": "muddle", "note": "Un trozo de piña fresca de unos 2,5 cm por lado" },
+          { "ingredientId": "orange", "amount": 1, "unit": "unit", "role": "modifier", "published": { "amount": 1, "unit": "unit" }, "stage": "muddle", "note": "Una media rodaja, no la naranja entera" },
+          { "ingredientId": "lemon", "amount": 1, "unit": "unit", "role": "acid", "published": { "amount": 1, "unit": "unit" }, "stage": "muddle", "note": "Un gajo, no el limón entero" },
+          { "ingredientId": "passion-fruit-syrup", "amount": 15, "unit": "ml", "role": "sweetener", "published": { "amount": 0.5, "unit": "oz" }, "note": "La fuente lo prepara con una parte de puré de maracuyá y dos de jarabe simple" },
+          { "ingredientId": "sweet-vermouth", "amount": 90, "unit": "ml", "role": "base", "published": { "amount": 3, "unit": "oz" }, "note": "La fuente prefiere un rosso con cuerpo, tipo Carpano Antica" }
+        ],
+        "method": "build",
+        "strain": false,
+        "ice": { "serve": "crushed" },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Piña, ramita de menta y naranja",
+        "garnishItems": [
+          { "item": "pineapple" },
+          { "item": "mint", "form": "sprig" },
+          { "item": "orange" }
+        ],
+        "specNote": "La fruta se machaca con el jarabe en la coctelera, se suma el vermut y todo se vierte al vaso sin agitar ni colar; después va el hielo picado."
+      }
+    ]
+  },
+  {
+    "id": "shady-grove",
+    "name": "Shady Grove",
+    "family": "Highball",
+    "source": "author",
+    "validation": "verified",
+    "parentId": "paloma",
+    "collections": ["low-abv", "highballs", "verano"],
+    "baseSpirit": "vermouth",
+    "profile": ["highball", "bitter", "citrus"],
+    "difficulty": 2,
+    "origin": {
+      "text": "Jon Mullen, Brooklyn. Lleva la Paloma al terreno del aperitivo, con vermut bianco y genciana."
+    },
+    "references": [
+      { "source": "punch", "url": "https://punchdrink.com/recipes/shady-grove-3/" }
+    ],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "blanc-vermouth", "amount": 40, "unit": "ml", "role": "base", "published": { "amount": 1.33, "unit": "oz" } },
+          { "ingredientId": "gentian-liqueur", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 0.75, "unit": "oz" }, "note": "La fuente pide Suze" },
+          { "ingredientId": "apple-brandy", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 0.75, "unit": "oz" }, "note": "Calvados" },
+          { "ingredientId": "lemon", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 0.75, "unit": "oz" } },
+          { "ingredientId": "simple-syrup", "amount": 10, "unit": "ml", "role": "sweetener", "published": { "amount": 0.33, "unit": "oz" } },
+          { "ingredientId": "angostura", "amount": 1, "unit": "dash", "role": "bitters", "published": { "amount": 1, "unit": "dash" } },
+          { "ingredientId": "salt", "amount": 1, "unit": "pinch", "role": "modifier", "published": { "amount": 1, "unit": "pinch" } },
+          { "ingredientId": "grapefruit-soda", "amount": 75, "unit": "ml", "role": "mixer", "published": { "amount": 2.5, "unit": "oz" }, "note": "Bien fría" }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Sin garnish",
+        "garnishItems": [],
+        "specNote": "La soda de pomelo se agrega al final, sin agitar. La fuente admite cambiar el calvados por tequila, gin o ron agrícola."
+      }
+    ]
+  },
+  {
+    "id": "the-sun-also-rises",
+    "name": "The Sun Also Rises",
+    "family": "Daisy",
+    "source": "author",
+    "validation": "verified",
+    "parentId": "hemingway-special",
+    "collections": ["low-abv", "sours", "verano"],
+    "baseSpirit": "vermouth",
+    "profile": ["low-abv", "sour", "citrus"],
+    "difficulty": 1,
+    "origin": {
+      "text": "Tim Heege, Horse Inn. Versión de baja graduación del daiquiri de Hemingway, con vermut seco en lugar de ron."
+    },
+    "references": [
+      { "source": "vinepair", "url": "https://vinepair.com/articles/low-abv-cocktail-recipes-top-bartenders/" }
+    ],
+    "specs": [
+      {
+        "id": "vinepair",
+        "source": "vinepair",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "dry-vermouth", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 1.5, "unit": "oz" } },
+          { "ingredientId": "grapefruit", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 0.75, "unit": "oz" } },
+          { "ingredientId": "lime", "amount": 15, "unit": "ml", "role": "acid", "published": { "amount": 0.5, "unit": "oz" } },
+          { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml", "role": "sweetener", "published": { "amount": 0.5, "unit": "oz" } },
+          { "ingredientId": "maraschino", "amount": 7.5, "unit": "ml", "role": "modifier", "published": { "amount": 0.25, "unit": "oz" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Piel de pomelo",
+        "garnishItems": [{ "item": "grapefruit", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "feeling-bubbly",
+    "name": "Feeling Bubbly",
+    "family": "Highball",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["low-abv", "verano"],
+    "baseSpirit": "vermouth",
+    "profile": ["low-abv", "citrus", "sparkling"],
+    "difficulty": 1,
+    "origin": {
+      "text": "Receta de Tyler Zielinski."
+    },
+    "references": [
+      { "source": "vinepair", "url": "https://vinepair.com/articles/best-low-alcohol-cocktails-recipes-trend/" }
+    ],
+    "specs": [
+      {
+        "id": "vinepair",
+        "source": "vinepair",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "dry-vermouth", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 2, "unit": "oz" } },
+          { "ingredientId": "lemon", "amount": 15, "unit": "ml", "role": "acid", "published": { "amount": 0.5, "unit": "oz" } },
+          { "ingredientId": "tonic", "amount": 60, "unit": "ml", "role": "mixer", "published": { "amount": 2, "unit": "oz" }, "note": "La fuente pide tónica cítrica, de 2 a 3 oz; se carga la cifra menor" }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Coupe",
+        "glassId": "coupe",
+        "garnish": "Flor comestible y piel de limón exprimida",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }],
+        "specNote": "Solo el vermut y el limón se revuelven con hielo; la tónica se agrega en la copa."
+      }
+    ]
+  }
+]

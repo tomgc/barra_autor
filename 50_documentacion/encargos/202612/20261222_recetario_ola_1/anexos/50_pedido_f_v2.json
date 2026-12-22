@@ -1,0 +1,282 @@
+[
+  {
+    "id": "dons-special-daiquiri",
+    "name": "Don's Special Daiquiri",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/dons-special-daiquiri/"
+      },
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/dons-special-daiquiri/"
+      }
+    ]
+  },
+  {
+    "id": "fanciulli",
+    "name": "Fanciulli",
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/25114/fanciulli"
+      },
+      {
+        "source": "kindred-cocktails",
+        "url": "https://kindredcocktails.com/cocktail/fanciulli-manhattan"
+      }
+    ]
+  },
+  {
+    "id": "final-ward",
+    "name": "Final Ward",
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2406/final-ward"
+      },
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/final-ward/"
+      }
+    ]
+  },
+  {
+    "id": "fog-cutter",
+    "name": "Fog Cutter",
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/778/fog-cutter-1"
+      },
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/fog-cutter/"
+      }
+    ]
+  },
+  {
+    "id": "french-connection",
+    "name": "French Connection",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/french-connection/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2415/french-connection"
+      }
+    ]
+  },
+  {
+    "id": "french-martini",
+    "name": "French Martini",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/french-martini/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/798/french-martini"
+      }
+    ]
+  },
+  {
+    "id": "gold-rush",
+    "name": "Gold Rush",
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3629/gold-rush"
+      },
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/gold-rush/"
+      }
+    ]
+  },
+  {
+    "id": "grand-margarita",
+    "name": "Grand Margarita",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/grand-margarita/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/889/cadillac-margarita-aka-grand-margarita"
+      }
+    ]
+  },
+  {
+    "id": "grasshopper",
+    "name": "Grasshopper",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/grasshopper/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2674/grasshopper"
+      }
+    ]
+  },
+  {
+    "id": "greenpoint",
+    "name": "Greenpoint",
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3635/greenpoint"
+      },
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/greenpoint/"
+      }
+    ]
+  },
+  {
+    "id": "hanky-panky",
+    "name": "Hanky Panky",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/hanky-panky/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/930/hanky-panky"
+      }
+    ]
+  },
+  {
+    "id": "hemingway-special",
+    "name": "Hemingway Special",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/hemingway-special/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/954/hemingway-special-daiquiri-papa-doble"
+      }
+    ]
+  },
+  {
+    "id": "italian-sidecar",
+    "name": "Italian Sidecar",
+    "references": [
+      {
+        "source": "saveur",
+        "url": "https://www.saveur.com/article/recipes/italian-sidecar-cocktail/"
+      },
+      {
+        "source": "iannetelli",
+        "url": "https://www.iannetelli.com/pages/italian-sidecar"
+      }
+    ]
+  },
+  {
+    "id": "jasmine",
+    "name": "Jasmine",
+    "references": [
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/jasmine/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1058/jasmine"
+      }
+    ]
+  },
+  {
+    "id": "kentucky-mule",
+    "name": "Kentucky Mule",
+    "references": [
+      {
+        "source": "vinepair",
+        "url": "https://vinepair.com/cocktail-recipe/kentucky-mule-recipe/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/13404/bourbon-mule"
+      }
+    ]
+  },
+  {
+    "id": "kingston-negroni",
+    "name": "Kingston Negroni",
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3475/kingston-negroni"
+      },
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/kingston-negroni/"
+      }
+    ]
+  },
+  {
+    "id": "last-word",
+    "name": "Last Word",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/last-word/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1133/last-word"
+      }
+    ]
+  },
+  {
+    "id": "little-italy",
+    "name": "Little Italy",
+    "references": [
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/little-italy/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2819/little-italy"
+      }
+    ]
+  },
+  {
+    "id": "marguerite",
+    "name": "Marguerite",
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1258/marguerite"
+      },
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/plymouth-gin-marguerite/"
+      }
+    ]
+  },
+  {
+    "id": "martinez",
+    "name": "Martinez",
+    "references": [
+      {
+        "source": "iba",
+        "url": "https://iba-world.com/iba-cocktail/martinez/"
+      },
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2490/martinez-with-london-dry-gin"
+      }
+    ]
+  }
+]

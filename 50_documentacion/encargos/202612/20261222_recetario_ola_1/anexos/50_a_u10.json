@@ -1,0 +1,666 @@
+[
+  {
+    "id": "champs-elysees",
+    "name": "Champs-Élysées",
+    "parentId": "sidecar",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "brandy",
+    "profile": ["sour", "herbal", "citrus"],
+    "difficulty": 1,
+    "origin": { "text": "La primera receta conocida está en un libro de Nina Toye y Arthur H. Adair de 1925. Lleva el nombre de la avenida de París.", "year": 1925 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/396/champs-elysees" }],
+    "omitted": [
+      { "text": "agua fría (se omite si el hielo está húmedo)", "amount": 7.5, "unit": "ml" },
+      { "text": "solución salina", "amount": 2, "unit": "drop" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cognac", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "VSOP" },
+          { "ingredientId": "green-chartreuse", "amount": 10, "unit": "ml", "role": "modifier", "published": { "amount": 10, "unit": "ml" } },
+          { "ingredientId": "lemon", "amount": 20, "unit": "ml", "role": "acid", "published": { "amount": 20, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml", "role": "sweetener", "published": { "amount": 15, "unit": "ml", "as": "jarabe 2:1" } },
+          { "ingredientId": "angostura", "amount": 1, "unit": "dash", "role": "bitters", "published": { "amount": 1, "unit": "dash" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "harvard",
+    "name": "Harvard",
+    "family": "Manhattan",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "brandy",
+    "profile": ["spirit-forward", "sweet", "spiced"],
+    "difficulty": 1,
+    "origin": { "text": "La primera referencia conocida es el libro de George J. Kappeler de 1895. Lleva el nombre de la universidad.", "year": 1895 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/934/harvard" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cognac", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "VSOP" },
+          { "ingredientId": "sweet-vermouth", "amount": 45, "unit": "ml", "role": "modifier", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 2.5, "unit": "ml", "role": "sweetener", "published": { "amount": 2.5, "unit": "ml" }, "note": "La fuente pide jarabe de goma, sin indicar la proporción" },
+          { "ingredientId": "angostura", "amount": 3, "unit": "dash", "role": "bitters", "published": { "amount": 3, "unit": "dash" } },
+          { "ingredientId": "soda", "amount": 15, "unit": "ml", "role": "mixer", "published": { "amount": 15, "unit": "ml" }, "note": "Bien fría" }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }],
+        "specNote": "Se revuelven los cuatro primeros ingredientes; la soda se agrega en la copa."
+      }
+    ]
+  },
+  {
+    "id": "saratoga-cocktail",
+    "name": "Saratoga Cocktail",
+    "family": "Manhattan",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "brandy",
+    "profile": ["spirit-forward", "spiced"],
+    "difficulty": 1,
+    "origin": { "text": "Adaptado de la edición póstuma de 1887 del manual de Jerry Thomas. El nombre viene de Saratoga Springs, ciudad termal del estado de Nueva York.", "year": 1887 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/2196/saratoga-cocktail" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cognac", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" }, "note": "VSOP" },
+          { "ingredientId": "rye", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" }, "note": "De 50 % de alcohol" },
+          { "ingredientId": "sweet-vermouth", "amount": 30, "unit": "ml", "role": "modifier", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "angostura", "amount": 1, "unit": "dash", "role": "bitters", "published": { "amount": 1, "unit": "dash" }, "optional": true, "note": "La fuente pide un amargo aromático de estilo Boker's" }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja o de limón exprimida sobre el trago",
+        "garnishItems": [{ "item": "orange", "form": "peel" }],
+        "specNote": "La fuente prefiere escanciar el trago de un vaso a otro con hielo; revolver es la alternativa que ofrece."
+      }
+    ]
+  },
+  {
+    "id": "widows-kiss",
+    "name": "Widow's Kiss",
+    "family": "Digestivo",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "brandy",
+    "profile": ["spirit-forward", "herbal", "sweet"],
+    "difficulty": 1,
+    "origin": { "text": "George J. Kappeler, Holland House Hotel, Nueva York; publicado en su libro de 1895.", "year": 1895 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/2098/widows-kiss" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "apple-brandy", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "Calvados, brandy de manzana o applejack sin mezcla" },
+          { "ingredientId": "benedictine", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "yellow-chartreuse", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "angostura", "amount": 2, "unit": "dash", "role": "bitters", "published": { "amount": 2, "unit": "dash" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Copa Nick & Nora",
+        "glassId": "nick-and-nora",
+        "garnish": "Dos cerezas marrasquino en brocheta",
+        "garnishItems": [{ "item": "cherry", "form": "skewer" }]
+      }
+    ]
+  },
+  {
+    "id": "corpse-reviver-no-1-savoy-recipe",
+    "name": "Corpse Reviver No.1 (Savoy recipe)",
+    "family": "Manhattan",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "brandy",
+    "profile": ["spirit-forward", "fruity"],
+    "difficulty": 1,
+    "origin": { "text": "Adaptado del libro del Savoy de Harry Craddock, 1930. Suele atribuirse a Frank Meier, del Ritz de París, aunque él no lo reclamó en su propio libro.", "year": 1930 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/471/corpse-reviver-no1-savoy-recipe" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cognac", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "VSOP" },
+          { "ingredientId": "apple-brandy", "amount": 22.5, "unit": "ml", "role": "base", "published": { "amount": 22.5, "unit": "ml" }, "note": "Calvados, brandy de manzana o applejack sin mezcla" },
+          { "ingredientId": "sweet-vermouth", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "orange-bitters", "amount": 1, "unit": "dash", "role": "bitters", "published": { "amount": 1, "unit": "dash" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja exprimida sobre el trago",
+        "garnishItems": [{ "item": "orange", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "grappa-sour",
+    "name": "Grappa Sour",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "brandy",
+    "profile": ["sour", "citrus"],
+    "difficulty": 2,
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/4962/grappa-sour" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "grappa", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "De uva moscatel" },
+          { "ingredientId": "lemon", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml", "role": "sweetener", "published": { "amount": 15, "unit": "ml", "as": "jarabe 2:1" } },
+          { "ingredientId": "egg-white", "amount": 15, "unit": "ml", "role": "texture", "published": { "amount": 15, "unit": "ml" }, "note": "La fuente admite un sustituto vegano" }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Piel de limón exprimida y descartada; rodaja de limón",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }, { "item": "lemon", "form": "wheel" }],
+        "batch": "sour",
+        "specNote": "Primero se agita con hielo y después en seco."
+      }
+    ]
+  },
+  {
+    "id": "florence",
+    "name": "Florence",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "brandy",
+    "profile": ["sour", "citrus"],
+    "difficulty": 1,
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/4961/florence" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "grappa", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "De uva moscatel" },
+          { "ingredientId": "cointreau", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" }, "note": "De 40 % de alcohol" },
+          { "ingredientId": "lemon", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 10, "unit": "ml", "role": "sweetener", "published": { "amount": 7.5, "unit": "ml", "as": "jarabe 2:1" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "farmers-armagnac",
+    "name": "Farmer's Armagnac",
+    "parentId": "sidecar",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "brandy",
+    "profile": ["sour", "herbal", "citrus"],
+    "difficulty": 2,
+    "origin": { "text": "Damon Boelte, Grand Army, Brooklyn (Nueva York). El nombre juega con el del almanaque Farmer's Almanac." },
+    "references": [{ "source": "punch", "url": "https://punchdrink.com/recipes/farmers-armagnac/" }],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "armagnac", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 1.5, "unit": "oz" } },
+          { "ingredientId": "benedictine", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 0.5, "unit": "oz" } },
+          { "ingredientId": "cointreau", "amount": 7.5, "unit": "ml", "role": "modifier", "published": { "amount": 0.25, "unit": "oz" }, "note": "La fuente pide curaçao" },
+          { "ingredientId": "lemon", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 0.75, "unit": "oz" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé o copa cóctel",
+        "glassId": "coupe",
+        "garnish": "Media corona de azúcar y piel de limón",
+        "garnishItems": [{ "item": "sugar", "form": "rim" }, { "item": "lemon", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "japanese-cocktail",
+    "name": "Japanese Cocktail",
+    "family": "Old Fashioned",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "brandy",
+    "profile": ["spirit-forward", "sweet", "spiced"],
+    "difficulty": 1,
+    "origin": { "text": "Publicado por Jerry Thomas en 1862. Se cree que lo creó en 1860 por la primera misión diplomática japonesa a Estados Unidos.", "year": 1862 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/1055/japanese-cocktail" }],
+    "omitted": [
+      { "text": "tiras de piel de limón, que se revuelven con el hielo", "amount": 2, "unit": "unit" },
+      { "text": "agua fría (se omite si el hielo está húmedo)", "amount": 10, "unit": "ml" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cognac", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" }, "note": "VSOP" },
+          { "ingredientId": "orgeat", "amount": 10, "unit": "ml", "role": "sweetener", "published": { "amount": 10, "unit": "ml" }, "note": "La fuente pide orgeat de proporción 2:1" },
+          { "ingredientId": "angostura", "amount": 3, "unit": "dash", "role": "bitters", "published": { "amount": 3, "unit": "dash" }, "note": "La fuente pide un amargo aromático de estilo Boker's" }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Copa Nick & Nora",
+        "glassId": "nick-and-nora",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }],
+        "specNote": "La fuente revuelve el trago con dos tiras de piel de limón dentro del vaso mezclador, además de la del garnish."
+      }
+    ]
+  },
+  {
+    "id": "brandy-flip",
+    "name": "Brandy Flip",
+    "family": "Flip",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "brandy",
+    "profile": ["sweet", "spiced"],
+    "difficulty": 2,
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/313/brandy-flip" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cognac", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" }, "note": "VSOP" },
+          { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml", "role": "sweetener", "published": { "amount": 15, "unit": "ml", "as": "jarabe 2:1" } },
+          { "ingredientId": "whole-egg", "amount": 1, "unit": "unit", "role": "texture", "published": { "amount": 1, "unit": "unit" }, "note": "Clara y yema" }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Nuez moscada recién rallada",
+        "garnishItems": [{ "item": "nutmeg", "form": "grated" }],
+        "specNote": "Primero se agita con hielo y después en seco."
+      }
+    ]
+  },
+  {
+    "id": "burnt-fuselage",
+    "name": "Burnt Fuselage",
+    "family": "Martini",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "brandy",
+    "profile": ["spirit-forward", "dry"],
+    "difficulty": 1,
+    "origin": { "text": "Aparece en el libro de Harry MacElhone de 1927, como el trago del aviador Chuck Kerwood, cliente de Harry's New York Bar.", "year": 1927 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/4912/burnt-fuselage" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cognac", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" }, "note": "VSOP" },
+          { "ingredientId": "orange-cognac-liqueur", "amount": 30, "unit": "ml", "role": "modifier", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "dry-vermouth", "amount": 30, "unit": "ml", "role": "modifier", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "orange-bitters", "amount": 1, "unit": "dash", "role": "bitters", "published": { "amount": 1, "unit": "dash" }, "optional": true }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón o de naranja exprimida sobre el trago",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "honeymoon",
+    "name": "Honeymoon",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "brandy",
+    "profile": ["sour", "herbal", "sweet"],
+    "difficulty": 1,
+    "origin": { "text": "Publicado por Hugo R. Ensslin en 1916 y difundido en los años veinte por el Brown Derby de Los Ángeles. También se conoce como Farmer's Daughter.", "year": 1916 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/969/honeymoon" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "apple-brandy", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" }, "note": "Calvados, brandy de manzana o applejack sin mezcla" },
+          { "ingredientId": "benedictine", "amount": 30, "unit": "ml", "role": "modifier", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "lemon", "amount": 15, "unit": "ml", "role": "acid", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "cointreau", "amount": 5, "unit": "ml", "role": "modifier", "published": { "amount": 5, "unit": "ml" }, "note": "La fuente pide curaçao seco" }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja exprimida sobre el trago",
+        "garnishItems": [{ "item": "orange", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "pan-american-clipper",
+    "name": "Pan American Clipper",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "brandy",
+    "profile": ["sour", "fruity", "citrus"],
+    "difficulty": 1,
+    "origin": { "text": "Charles H. Baker lo publicó en 1939, tomado del cuaderno de un amigo piloto.", "year": 1939 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/5068/pan-american-clipper" }],
+    "omitted": [{ "text": "agua fría (se omite si el hielo está húmedo)", "amount": 10, "unit": "ml" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "apple-brandy", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" }, "note": "Calvados, brandy de manzana o applejack sin mezcla" },
+          { "ingredientId": "lime", "amount": 15, "unit": "ml", "role": "acid", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "grenadine", "amount": 5, "unit": "ml", "role": "sweetener", "published": { "amount": 5, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 7.5, "unit": "ml", "role": "sweetener", "published": { "amount": 5, "unit": "ml", "as": "jarabe 2:1" } },
+          { "ingredientId": "absinthe", "amount": 2, "unit": "dash", "role": "modifier", "published": { "amount": 2, "unit": "dash" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Rodaja de lima en el borde",
+        "garnishItems": [{ "item": "lime", "form": "wheel" }]
+      }
+    ]
+  },
+  {
+    "id": "applejack-rabbit",
+    "name": "Applejack Rabbit",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "brandy",
+    "profile": ["sour", "fruity", "citrus"],
+    "difficulty": 1,
+    "origin": { "text": "Figura en el libro del Savoy de Harry Craddock, 1930, y en el de David A. Embury, 1948, que también lo llama Applejack Dynamite.", "year": 1930 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/3066/applejack-rabbit" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "apple-brandy", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" }, "note": "Calvados, brandy de manzana o applejack sin mezcla" },
+          { "ingredientId": "orange", "amount": 22.5, "unit": "ml", "role": "mixer", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "lemon", "amount": 15, "unit": "ml", "role": "acid", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "maple-syrup", "amount": 15, "unit": "ml", "role": "sweetener", "published": { "amount": 15, "unit": "ml" }, "note": "Ámbar" }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "brandy-sour",
+    "name": "Brandy Sour",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "brandy",
+    "profile": ["sour", "citrus"],
+    "difficulty": 2,
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/316/brandy-sour" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cognac", "amount": 50, "unit": "ml", "role": "base", "published": { "amount": 50, "unit": "ml" }, "note": "VSOP" },
+          { "ingredientId": "lemon", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml", "role": "sweetener", "published": { "amount": 15, "unit": "ml", "as": "jarabe 2:1" } },
+          { "ingredientId": "egg-white", "amount": 15, "unit": "ml", "role": "texture", "published": { "amount": 15, "unit": "ml" }, "note": "La fuente admite un sustituto vegano" },
+          { "ingredientId": "angostura", "amount": 3, "unit": "dash", "role": "bitters", "published": { "amount": 3, "unit": "dash" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Piel de limón exprimida y descartada; rodaja de limón y cereza marrasquino en brocheta",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }, { "item": "lemon", "form": "wheel" }, { "item": "cherry", "form": "skewer" }],
+        "batch": "sour",
+        "specNote": "Primero se agita con hielo y después en seco."
+      }
+    ]
+  },
+  {
+    "id": "brandy-daisy",
+    "name": "Brandy Daisy",
+    "family": "Daisy",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "brandy",
+    "profile": ["sour", "herbal", "citrus"],
+    "difficulty": 1,
+    "origin": { "text": "Figura en la segunda edición del manual de Harry Johnson, de 1888, que es la versión que prefiere la fuente.", "year": 1888 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/2319/brandy-daisy" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cognac", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "VSOP" },
+          { "ingredientId": "yellow-chartreuse", "amount": 20, "unit": "ml", "role": "modifier", "published": { "amount": 20, "unit": "ml" } },
+          { "ingredientId": "lemon", "amount": 15, "unit": "ml", "role": "acid", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml", "role": "sweetener", "published": { "amount": 10, "unit": "ml", "as": "jarabe 2:1" } },
+          { "ingredientId": "soda", "amount": 15, "unit": "ml", "role": "mixer", "published": { "amount": 1, "unit": "splash" }, "top": true, "note": "La fuente pide un chorro, sin cifra; se carga como 15 ml" }
+        ],
+        "method": "stir",
+        "ice": { "serve": "crushed" },
+        "glass": "Copa de vino",
+        "glassId": "vino",
+        "garnish": "Bayas de temporada y ramita de menta",
+        "garnishItems": [{ "item": "berries" }, { "item": "mint", "form": "sprig" }],
+        "specNote": "Se revuelven los cuatro primeros ingredientes y se cuelan sobre hielo picado; la soda va al final."
+      }
+    ]
+  },
+  {
+    "id": "star",
+    "name": "Star",
+    "family": "Manhattan",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "brandy",
+    "profile": ["spirit-forward", "fruity", "sweet"],
+    "difficulty": 1,
+    "origin": { "text": "Se atribuye a un barman del Manhattan Club de Nueva York, en la década de 1870. La receta se adapta del libro de George J. Kappeler de 1895.", "year": 1895 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/1868/star" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "apple-brandy", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "Calvados, brandy de manzana o applejack sin mezcla" },
+          { "ingredientId": "sweet-vermouth", "amount": 45, "unit": "ml", "role": "modifier", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 2.5, "unit": "ml", "role": "sweetener", "published": { "amount": 2.5, "unit": "ml" }, "note": "La fuente pide jarabe de goma, sin indicar la proporción" },
+          { "ingredientId": "peychauds", "amount": 3, "unit": "dash", "role": "bitters", "published": { "amount": 3, "unit": "dash" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Cereza marrasquino en brocheta",
+        "garnishItems": [{ "item": "cherry", "form": "skewer" }]
+      }
+    ]
+  },
+  {
+    "id": "tantris-sidecar-no-1",
+    "name": "Tantris Sidecar No.1",
+    "parentId": "sidecar",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "brandy",
+    "profile": ["sour", "herbal", "fruity"],
+    "difficulty": 2,
+    "origin": { "text": "Audrey Saunders, Beacon, Nueva York, 2000.", "year": 2000 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/1918/tantris-sidecar-no1" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cognac", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" }, "note": "VSOP" },
+          { "ingredientId": "apple-brandy", "amount": 15, "unit": "ml", "role": "base", "published": { "amount": 15, "unit": "ml" }, "note": "Calvados, brandy de manzana o applejack sin mezcla" },
+          { "ingredientId": "cointreau", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" }, "note": "De 40 % de alcohol" },
+          { "ingredientId": "green-chartreuse", "amount": 7.5, "unit": "ml", "role": "modifier", "published": { "amount": 7.5, "unit": "ml" } },
+          { "ingredientId": "pineapple", "amount": 7.5, "unit": "ml", "role": "mixer", "published": { "amount": 7.5, "unit": "ml" } },
+          { "ingredientId": "lemon", "amount": 15, "unit": "ml", "role": "acid", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 10, "unit": "ml", "role": "sweetener", "published": { "amount": 7.5, "unit": "ml", "as": "jarabe 2:1" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "deauville",
+    "name": "Deauville",
+    "parentId": "sidecar",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "brandy",
+    "profile": ["sour", "fruity", "citrus"],
+    "difficulty": 1,
+    "origin": { "text": "Adaptado del libro del Savoy de Harry Craddock, 1930, donde va en cuatro partes iguales y sin jarabe.", "year": 1930 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/2625/deauville" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "apple-brandy", "amount": 22.5, "unit": "ml", "role": "base", "published": { "amount": 22.5, "unit": "ml" }, "note": "Calvados, brandy de manzana o applejack sin mezcla" },
+          { "ingredientId": "cognac", "amount": 22.5, "unit": "ml", "role": "base", "published": { "amount": 22.5, "unit": "ml" }, "note": "VSOP" },
+          { "ingredientId": "cointreau", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" }, "note": "De 40 % de alcohol" },
+          { "ingredientId": "lemon", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 7.5, "unit": "ml", "role": "sweetener", "published": { "amount": 5, "unit": "ml", "as": "jarabe 2:1" }, "optional": true }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "montgomery-smith",
+    "name": "Montgomery Smith",
+    "family": "Digestivo",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "brandy",
+    "profile": ["spirit-forward", "herbal", "bitter"],
+    "difficulty": 1,
+    "origin": { "text": "Nate Dumas, PDT, Nueva York." },
+    "references": [{ "source": "punch", "url": "https://punchdrink.com/recipes/montgomery-smith/" }],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cognac", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 2, "unit": "oz" } },
+          { "ingredientId": "benedictine", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 0.5, "unit": "oz" } },
+          { "ingredientId": "fernet", "amount": 7.5, "unit": "ml", "role": "modifier", "published": { "amount": 0.25, "unit": "oz" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé o copa cóctel",
+        "glassId": "coupe",
+        "garnish": "Piel de limón",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }]
+      }
+    ]
+  }
+]

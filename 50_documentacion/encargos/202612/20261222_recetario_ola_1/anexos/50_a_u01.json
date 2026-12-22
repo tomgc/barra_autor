@@ -1,0 +1,669 @@
+[
+  {
+    "id": "left-bank-martini",
+    "name": "Left Bank Martini",
+    "family": "Martini",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["gin", "martini-specs"],
+    "baseSpirit": "gin",
+    "profile": ["spirit-forward", "dry", "herbal"],
+    "difficulty": 1,
+    "origin": { "text": "Simon Difford, The Cabinet Room, Londres, 2006.", "year": 2006 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/2464/left-bank-martini" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "gin-london-dry", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" } },
+          { "ingredientId": "st-germain", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "dry-white-wine", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" }, "note": "La fuente pide Chardonnay tipo Chablis." },
+          { "ingredientId": "dry-vermouth", "amount": 7.5, "unit": "ml", "role": "modifier", "published": { "amount": 7.5, "unit": "ml" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de lima",
+        "garnishItems": [{ "item": "lime", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "sunflower",
+    "name": "Sunflower",
+    "family": "Sour",
+    "source": "riff",
+    "validation": "verified",
+    "parentId": "corpse-reviver-2",
+    "collections": ["gin", "sours"],
+    "baseSpirit": "gin",
+    "profile": ["sour", "citrus", "herbal"],
+    "difficulty": 2,
+    "origin": { "text": "Sam Ross, Milk & Honey, Nueva York, 2008.", "year": 2008 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/5807/sunflower" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "absinthe", "amount": 2.5, "unit": "ml", "role": "modifier", "stage": "rinse", "published": { "amount": 2.5, "unit": "ml" } },
+          { "ingredientId": "gin-london-dry", "amount": 22.5, "unit": "ml", "role": "base", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "cointreau", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "st-germain", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "lemon", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }],
+        "specNote": "La absenta solo enjuaga la copa fría; el exceso se descarta."
+      }
+    ]
+  },
+  {
+    "id": "devils-soul",
+    "name": "Devil's Soul",
+    "family": "Manhattan",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["whiskey"],
+    "baseSpirit": "whiskey",
+    "profile": ["spirit-forward", "bitter", "herbal"],
+    "difficulty": 1,
+    "origin": { "text": "Ted Kilgore, Taste, San Luis (Misuri), 2012.", "year": 2012 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/6127/devils-soul" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "rye", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "La fuente pide un rye de 50 %." },
+          { "ingredientId": "mezcal", "amount": 15, "unit": "ml", "role": "base", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "averna", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "aperol", "amount": 7.5, "unit": "ml", "role": "modifier", "published": { "amount": 7.5, "unit": "ml" } },
+          { "ingredientId": "st-germain", "amount": 7.5, "unit": "ml", "role": "modifier", "published": { "amount": 7.5, "unit": "ml" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja",
+        "garnishItems": [{ "item": "orange", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "old-friend",
+    "name": "Old Friend",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["gin"],
+    "baseSpirit": "gin",
+    "profile": ["sour", "bitter", "citrus"],
+    "difficulty": 1,
+    "origin": { "text": "Jim Meehan, Chefs Club, Aspen (Colorado), 2012.", "year": 2012 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/4258/old-friend" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "gin-london-dry", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "grapefruit", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" }, "note": "La fuente pide pomelo rosado." },
+          { "ingredientId": "campari", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "st-germain", "amount": 10, "unit": "ml", "role": "modifier", "published": { "amount": 10, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de pomelo",
+        "garnishItems": [{ "item": "grapefruit", "form": "peel" }],
+        "specNote": "El original de Meehan lleva 7,5 ml de licor de flor de saúco; la fuente lo ajustó a 10 ml."
+      }
+    ]
+  },
+  {
+    "id": "ruby",
+    "name": "Ruby",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "vodka",
+    "profile": ["sour", "citrus", "bitter"],
+    "difficulty": 2,
+    "origin": { "text": "Tony Abou-Ganim, Las Vegas, 2016.", "year": 2016 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/6392/ruby" }],
+    "omitted": [{ "text": "solución salina (opcional)", "amount": 2, "unit": "drop" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "vodka", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "st-germain", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "aperol", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "grapefruit", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" }, "note": "La fuente pide pomelo rojo." },
+          { "ingredientId": "lemon", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "egg-white", "amount": 15, "unit": "ml", "role": "texture", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "grapefruit-bitters", "amount": 6, "unit": "drop", "role": "bitters", "published": { "amount": 6, "unit": "drop" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "batch": "sour",
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de pomelo",
+        "garnishItems": [{ "item": "grapefruit", "form": "peel" }],
+        "specNote": "Se agita con hielo, se cuela y se agita otra vez en seco antes de servir."
+      }
+    ]
+  },
+  {
+    "id": "maximilian-affair",
+    "name": "Maximilian Affair",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "mezcal",
+    "profile": ["sour", "herbal", "bitter"],
+    "difficulty": 1,
+    "origin": { "text": "Misty Kalkofen, Green Street Grill, Boston, 2008.", "year": 2008 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/14827/maximilian-affair" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "mezcal", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "st-germain", "amount": 30, "unit": "ml", "role": "modifier", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "vermouth-amaro", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "lemon", "amount": 7.5, "unit": "ml", "role": "acid", "published": { "amount": 7.5, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "irish-maid",
+    "name": "Irish Maid",
+    "family": "Smash",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["whiskey", "sours"],
+    "baseSpirit": "whiskey",
+    "profile": ["sour", "citrus", "herbal"],
+    "difficulty": 2,
+    "origin": { "text": "Jack McGarry, The Dead Rabbit, Nueva York; deriva del Kentucky Maid de Sam Ross." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/3646/irish-maid" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cucumber", "amount": 2, "unit": "unit", "role": "texture", "stage": "muddle", "published": { "amount": 2, "unit": "unit" }, "note": "Son rodajas, mejor sin cáscara." },
+          { "ingredientId": "irish-whiskey", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" } },
+          { "ingredientId": "st-germain", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "lemon", "amount": 20, "unit": "ml", "role": "acid", "published": { "amount": 20, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml", "role": "sweetener", "published": { "amount": 10, "unit": "ml", "as": "jarabe 2:1" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Rodaja de pepino",
+        "garnishItems": []
+      }
+    ]
+  },
+  {
+    "id": "comte-de-sureau",
+    "name": "Comte de Sureau",
+    "family": "Negroni",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["gin", "negroni-variations"],
+    "baseSpirit": "gin",
+    "profile": ["spirit-forward", "bitter", "herbal"],
+    "difficulty": 1,
+    "origin": { "text": "Gonçalo de Sousa Monteiro, Le Lion, Hamburgo, entre 2007 y 2008.", "year": 2007 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/7257/comte-de-sureau" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "gin-london-dry", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "st-germain", "amount": 25, "unit": "ml", "role": "modifier", "published": { "amount": 25, "unit": "ml" } },
+          { "ingredientId": "campari", "amount": 7.5, "unit": "ml", "role": "modifier", "published": { "amount": 7.5, "unit": "ml" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "large-cube" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Pieles de naranja y de limón",
+        "garnishItems": [{ "item": "orange", "form": "peel" }, { "item": "lemon", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "in-seine",
+    "name": "In-Seine",
+    "family": "Old Fashioned",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["whiskey"],
+    "baseSpirit": "brandy",
+    "profile": ["spirit-forward", "sweet", "herbal"],
+    "difficulty": 1,
+    "origin": { "text": "Simon Difford, The Cabinet Room, Londres, 2006.", "year": 2006 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/2451/in-seine" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cognac", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" }, "note": "La fuente pide coñac VSOP." },
+          { "ingredientId": "bourbon", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "st-germain", "amount": 30, "unit": "ml", "role": "modifier", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "absinthe", "amount": 3, "unit": "dash", "role": "bitters", "published": { "amount": 3, "unit": "dash" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "large-cube" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Brocheta de uvas blancas",
+        "garnishItems": [{ "item": "grapes", "form": "skewer" }]
+      }
+    ]
+  },
+  {
+    "id": "gypsy-no-1",
+    "name": "Gypsy No. 1",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["gin", "sours"],
+    "baseSpirit": "gin",
+    "profile": ["sour", "herbal", "citrus"],
+    "difficulty": 1,
+    "origin": { "text": "Dominic Venegas, Bourbon & Branch, San Francisco, 2007.", "year": 2007 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/2681/gypsy-no-1" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "gin-london-dry", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "st-germain", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "green-chartreuse", "amount": 7.5, "unit": "ml", "role": "modifier", "published": { "amount": 7.5, "unit": "ml" } },
+          { "ingredientId": "lime", "amount": 15, "unit": "ml", "role": "acid", "published": { "amount": 15, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de lima",
+        "garnishItems": [{ "item": "lime", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "part-time-lover",
+    "name": "Part-time Lover",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "tequila",
+    "profile": ["sour", "citrus", "bitter"],
+    "difficulty": 1,
+    "origin": { "text": "Jon Weimorts, Idle Hour, Los Ángeles, 2016.", "year": 2016 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/10381/part-time-lover" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "tequila", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "La fuente pide tequila reposado." },
+          { "ingredientId": "aperol", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "st-germain", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "lemon", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "angostura", "amount": 2, "unit": "dash", "role": "bitters", "published": { "amount": 2, "unit": "dash" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Piel de pomelo",
+        "garnishItems": [{ "item": "grapefruit", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "white-linen",
+    "name": "White Linen",
+    "family": "Collins",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["gin", "highballs", "verano"],
+    "baseSpirit": "gin",
+    "profile": ["highball", "citrus", "sparkling"],
+    "difficulty": 2,
+    "origin": { "text": "Rene Dominguez, Ella Dining Room, Sacramento, 2008.", "year": 2008 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/21466/white-linen" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cucumber", "amount": 6, "unit": "unit", "role": "texture", "stage": "muddle", "published": { "amount": 6, "unit": "unit" }, "note": "Son rodajas." },
+          { "ingredientId": "gin-london-dry", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "Según la fuente, el original usaba un gin con notas de pepino; la receta publicada pide London Dry." },
+          { "ingredientId": "st-germain", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "lime", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml", "role": "sweetener", "published": { "amount": 10, "unit": "ml", "as": "jarabe 2:1" } },
+          { "ingredientId": "soda", "amount": 60, "unit": "ml", "role": "mixer", "top": true, "published": { "amount": 60, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Cinta de pepino enrollada en brocheta",
+        "garnishItems": []
+      }
+    ]
+  },
+  {
+    "id": "eastside-gimlet",
+    "name": "Eastside Gimlet",
+    "family": "Sour",
+    "source": "riff",
+    "validation": "verified",
+    "parentId": "south-side",
+    "collections": ["gin", "sours", "verano"],
+    "baseSpirit": "gin",
+    "profile": ["sour", "citrus", "herbal"],
+    "difficulty": 2,
+    "origin": { "text": "George Delgado, Libation, Nueva York, 2004, como trago largo. Christy Pope lo llevó a Milk & Honey, donde pasó a servirse sin hielo.", "year": 2004 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/3628/eastside-gimlet" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "cucumber", "amount": 2, "unit": "unit", "role": "texture", "stage": "muddle", "published": { "amount": 2, "unit": "unit" }, "note": "Son rodajas, mejor sin cáscara." },
+          { "ingredientId": "mint", "amount": 8, "unit": "leaf", "role": "texture", "stage": "muddle", "published": { "amount": 8, "unit": "leaf" } },
+          { "ingredientId": "gin-london-dry", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" } },
+          { "ingredientId": "lime", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml", "role": "sweetener", "published": { "amount": 15, "unit": "ml", "as": "jarabe 2:1" } },
+          { "ingredientId": "soda", "amount": 15, "unit": "ml", "role": "mixer", "top": true, "published": { "amount": 15, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Hoja de menta en el borde y rodaja de pepino flotando",
+        "garnishItems": [{ "item": "mint", "form": "leaf" }],
+        "specNote": "El pepino se incluyó por influencia de un gin escocés con ese aroma; la receta publicada pide London Dry."
+      }
+    ]
+  },
+  {
+    "id": "hugo-spritz",
+    "name": "Hugo Spritz",
+    "family": "Highball",
+    "source": "author",
+    "validation": "verified",
+    "parentId": "spritz",
+    "collections": ["low-abv", "verano", "highballs"],
+    "baseSpirit": "liqueur",
+    "profile": ["low-abv", "sparkling", "herbal", "sweet"],
+    "difficulty": 1,
+    "origin": { "text": "Roland Gruber, Naturno, Tirol del Sur (Italia), 2005.", "year": 2005 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/5039/hugo-spritz" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "mint", "amount": 8, "unit": "leaf", "role": "texture", "published": { "amount": 8, "unit": "leaf" } },
+          { "ingredientId": "st-germain", "amount": 40, "unit": "ml", "role": "base", "published": { "amount": 40, "unit": "ml" } },
+          { "ingredientId": "soda", "amount": 60, "unit": "ml", "role": "mixer", "published": { "amount": 60, "unit": "ml" } },
+          { "ingredientId": "sparkling-wine", "amount": 60, "unit": "ml", "role": "mixer", "published": { "amount": 60, "unit": "ml" }, "note": "La fuente pide prosecco extra dry, algo más dulce que un brut." }
+        ],
+        "method": "build",
+        "ice": { "serve": "cubes" },
+        "glass": "Copa de vino",
+        "glassId": "vino",
+        "garnish": "Gajo de lima y ramitas de menta",
+        "garnishItems": [{ "item": "lime", "form": "wedge" }, { "item": "mint", "form": "sprig" }]
+      }
+    ]
+  },
+  {
+    "id": "yellow-jacket",
+    "name": "Yellow Jacket",
+    "family": "Martini",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "tequila",
+    "profile": ["spirit-forward", "herbal", "sweet"],
+    "difficulty": 1,
+    "origin": { "text": "Equipo de Employees Only, Nueva York." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/9782/yellow-jacket-tequila-based" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "tequila", "amount": 40, "unit": "ml", "role": "base", "published": { "amount": 40, "unit": "ml" }, "note": "La fuente pide tequila reposado." },
+          { "ingredientId": "st-germain", "amount": 20, "unit": "ml", "role": "modifier", "published": { "amount": 20, "unit": "ml" } },
+          { "ingredientId": "yellow-chartreuse", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "orange-bitters", "amount": 1, "unit": "dash", "role": "bitters", "published": { "amount": 1, "unit": "dash" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Copa Nick & Nora",
+        "glassId": "nick-and-nora",
+        "garnish": "Piel de limón",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "artichoke-hold",
+    "name": "Artichoke Hold",
+    "family": "Tiki",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "rum",
+    "profile": ["sour", "bitter", "herbal"],
+    "difficulty": 1,
+    "origin": { "text": "Jeremy Oertel, Donna, Brooklyn (Nueva York)." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/6586/artichoke-hold" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "rum-jamaican", "amount": 22.5, "unit": "ml", "role": "base", "published": { "amount": 22.5, "unit": "ml" }, "note": "La fuente pide un ron añejo de alambique, de alta graduación y alto en ésteres." },
+          { "ingredientId": "cynar", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "st-germain", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "lemon", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "orgeat", "amount": 15, "unit": "ml", "role": "sweetener", "published": { "amount": 15, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "crushed" },
+        "glass": "Vaso Old Fashioned doble",
+        "glassId": "old-fashioned-doble",
+        "garnish": "Ramitas de menta",
+        "garnishItems": [{ "item": "mint", "form": "sprig" }]
+      }
+    ]
+  },
+  {
+    "id": "glasgow-mule",
+    "name": "Glasgow Mule",
+    "family": "Mule",
+    "source": "riff",
+    "validation": "verified",
+    "parentId": "moscow-mule",
+    "collections": ["whiskey", "highballs"],
+    "baseSpirit": "whiskey",
+    "profile": ["highball", "spiced", "citrus"],
+    "difficulty": 1,
+    "origin": { "text": "Damon Boelte, Prime Meats, Brooklyn (Nueva York)." },
+    "references": [{ "source": "punch", "url": "https://punchdrink.com/recipes/glasgow-mule/" }],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "scotch", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 1.5, "unit": "oz" }, "note": "La fuente pide un blended." },
+          { "ingredientId": "st-germain", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 0.5, "unit": "oz" } },
+          { "ingredientId": "lemon", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 0.75, "unit": "oz" } },
+          { "ingredientId": "angostura", "amount": 1, "unit": "dash", "role": "bitters", "published": { "amount": 1, "unit": "dash" } },
+          { "ingredientId": "ginger-beer", "amount": 120, "unit": "ml", "role": "mixer", "published": { "amount": 4, "unit": "oz" } }
+        ],
+        "method": "build",
+        "ice": { "serve": "crushed" },
+        "glass": "Taza mule grande o vaso Collins",
+        "glassId": "mule",
+        "garnish": "Rodaja de limón y jengibre confitado",
+        "garnishItems": [{ "item": "lemon", "form": "wheel" }, { "item": "candied-ginger" }]
+      }
+    ]
+  },
+  {
+    "id": "jessica-collins",
+    "name": "Jessica Collins",
+    "family": "Collins",
+    "source": "author",
+    "validation": "verified",
+    "parentId": "tom-collins",
+    "collections": ["gin", "highballs", "verano"],
+    "baseSpirit": "gin",
+    "profile": ["highball", "citrus", "bitter", "sparkling"],
+    "difficulty": 2,
+    "origin": { "text": "Leslie Pariseau, Brooklyn (Nueva York)." },
+    "references": [{ "source": "punch", "url": "https://punchdrink.com/recipes/jessica-collins/" }],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "gin-pajarillo", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 2, "unit": "oz" }, "note": "La fuente prefiere un gin con notas de pepino y rosa." },
+          { "ingredientId": "aperol", "amount": 7.5, "unit": "ml", "role": "modifier", "published": { "amount": 0.25, "unit": "oz" } },
+          { "ingredientId": "grapefruit", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 0.75, "unit": "oz" }, "note": "La fuente pide pomelo rojo." },
+          { "ingredientId": "lime", "amount": 7.5, "unit": "ml", "role": "acid", "published": { "amount": 0.25, "unit": "oz" } },
+          { "ingredientId": "grapefruit-syrup", "amount": 7.5, "unit": "ml", "role": "sweetener", "published": { "amount": 0.25, "unit": "oz" }, "note": "Casero: azúcar aromatizada con piel de pomelo, disuelta en el mismo volumen de agua." },
+          { "ingredientId": "rhubarb-bitters", "amount": 2, "unit": "dash", "role": "bitters", "published": { "amount": 2, "unit": "dash" } },
+          { "ingredientId": "soda", "amount": 60, "unit": "ml", "role": "mixer", "top": true, "note": "La fuente no da la cantidad; 60 ml como volumen nominal." }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Piel larga de pomelo",
+        "garnishItems": [{ "item": "grapefruit", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "long-hello",
+    "name": "The Long Hello",
+    "family": "Champagne Cocktail",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "brandy",
+    "profile": ["sparkling", "fruity", "spiced"],
+    "difficulty": 1,
+    "origin": { "text": "Damon Boelte, Prime Meats, Brooklyn (Nueva York), para una edición de bodas de invierno de la revista New York." },
+    "references": [{ "source": "punch", "url": "https://punchdrink.com/recipes/long-hello/" }],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "apple-brandy", "amount": 22.5, "unit": "ml", "role": "base", "published": { "amount": 0.75, "unit": "oz" } },
+          { "ingredientId": "st-germain", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 0.75, "unit": "oz" } },
+          { "ingredientId": "angostura", "amount": 1, "unit": "dash", "role": "bitters", "published": { "amount": 1, "unit": "dash" }, "note": "La fuente pide un amargo aromático estilo old fashioned o añejado en barril de whiskey." },
+          { "ingredientId": "sparkling-wine", "amount": 90, "unit": "ml", "role": "mixer", "top": true, "note": "Champaña u otro espumante seco. La fuente no da la cantidad; 90 ml como volumen nominal." }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé o flauta",
+        "glassId": "coupe",
+        "garnish": "Nuez moscada rallada",
+        "garnishItems": [{ "item": "nutmeg", "form": "grated" }]
+      }
+    ]
+  },
+  {
+    "id": "ernest-rita",
+    "name": "Ernest + Rita",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "tequila",
+    "profile": ["sour", "citrus"],
+    "difficulty": 1,
+    "origin": { "text": "Jamie Lewis, Bath & Bottle, Douglas (Isla de Man), 2014.", "year": 2014 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/9418/ernest-rita" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "tequila", "amount": 35, "unit": "ml", "role": "base", "published": { "amount": 35, "unit": "ml" }, "note": "La fuente pide tequila blanco." },
+          { "ingredientId": "st-germain", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "grapefruit", "amount": 35, "unit": "ml", "role": "acid", "published": { "amount": 35, "unit": "ml" }, "note": "La fuente pide pomelo rosado." },
+          { "ingredientId": "lime", "amount": 25, "unit": "ml", "role": "acid", "published": { "amount": 25, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml", "role": "sweetener", "published": { "amount": 10, "unit": "ml", "as": "jarabe 2:1" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de pomelo rosado",
+        "garnishItems": [{ "item": "grapefruit", "form": "peel" }]
+      }
+    ]
+  }
+]

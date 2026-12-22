@@ -1,0 +1,109 @@
+[
+  { "id": "coronation", "method": "stir", "lines": [
+    { "text": "Lustau Jarana Fino Sherry (chilled)", "amount": 45, "unit": "ml" },
+    { "text": "Strucchi Dry Vermouth (chilled)", "amount": 45, "unit": "ml" },
+    { "text": "Luxardo Maraschino liqueur", "amount": 5, "unit": "ml" },
+    { "text": "Orange Bitters by Angostura", "amount": 2, "unit": "dash" }
+  ] },
+  { "id": "coffee-cocktail", "method": "shake", "lines": [
+    { "text": "Cockburn's Tawny Eyes Tawny Port", "amount": 60, "unit": "ml" },
+    { "text": "V.S.O.P Cognac (brandy)", "amount": 30, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 15, "unit": "ml" },
+    { "text": "Egg (white & yolk)", "amount": 1, "unit": "unit" }
+  ] },
+  { "id": "port-wine-cocktail", "method": "stir", "lines": [
+    { "text": "Cockburn's Tawny Eyes Tawny Port", "amount": 75, "unit": "ml" },
+    { "text": "V.S.O.P Cognac (brandy)", "amount": 37.5, "unit": "ml" },
+    { "text": "Angostura Aromatic Bitters", "amount": 2, "unit": "dash" },
+    { "text": "Orange Bitters by Angostura", "amount": 1, "unit": "dash" }
+  ] },
+  { "id": "port-no-2", "method": "stir", "lines": [
+    { "text": "Cockburn's Tawny Eyes Tawny Port", "amount": 60, "unit": "ml" },
+    { "text": "Ferrand Dry Curaçao liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Orange Bitters by Angostura", "amount": 2, "unit": "dash" },
+    { "text": "Angostura Aromatic Bitters", "amount": 1, "unit": "dash" }
+  ] },
+  { "id": "port-sangaree", "method": "shake", "lines": [
+    { "text": "Cockburn's Tawny Eyes Tawny Port (chilled)", "amount": 75, "unit": "ml" },
+    { "text": "Powdered sugar (white sugar ground in mortar and pestle)", "amount": 3, "unit": "barspoon" }
+  ] },
+  { "id": "porto-tonico-white-port-and-tonic", "method": "build", "lines": [
+    { "text": "Cockburn's White Heights Port (chilled)", "amount": 45, "unit": "ml" },
+    { "text": "Thomas Henry Tonic Water (chilled)", "amount": 105, "unit": "ml" }
+  ] },
+  { "id": "belafonte", "method": "build", "lines": [
+    { "text": "Strucchi Red Bitter (Campari-style liqueur)", "amount": 30, "unit": "ml" },
+    { "text": "Cockburn's White Heights Port", "amount": 30, "unit": "ml" },
+    { "text": "Thomas Henry Tonic Water", "amount": 90, "unit": "ml" }
+  ] },
+  { "id": "rebujito", "method": "build", "lines": [
+    { "text": "Lemon-lime soda (Sprite/7-Up)", "amount": 105, "unit": "ml" },
+    { "text": "Lustau Jarana Fino Sherry", "amount": 75, "unit": "ml" }
+  ] },
+  { "id": "sherry-flip", "method": "shake", "lines": [
+    { "text": "oloroso sherry", "amount": 2, "unit": "oz" },
+    { "text": "simple syrup (1:1, sugar:water)", "amount": 0.5, "unit": "oz" },
+    { "text": "egg", "amount": 1, "unit": "unit" }
+  ] },
+  { "id": "flor-de-jerez", "method": "shake", "lines": [
+    { "text": "Lustau Amontillado Los Arcos Sherry", "amount": 45, "unit": "ml" },
+    { "text": "Crossfire Hurricane Jamaican Rum", "amount": 15, "unit": "ml" },
+    { "text": "Luxardo Apricot Albicocca Liqueur", "amount": 7.5, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 22.5, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 15, "unit": "ml" },
+    { "text": "Angostura Aromatic Bitters", "amount": 1, "unit": "dash" }
+  ] },
+  { "id": "sketches-of-spain", "method": "stir", "lines": [
+    { "text": "Lustau Oloroso Don Nuño Sherry", "amount": 30, "unit": "ml" },
+    { "text": "Strucchi Rosso Vermouth", "amount": 22.5, "unit": "ml" },
+    { "text": "Spanish brandy", "amount": 15, "unit": "ml" },
+    { "text": "Honey syrup (3 parts honey to 1 water by weight)", "amount": 5, "unit": "ml" }
+  ] },
+  { "id": "king-neptunes-tonic", "method": "stir", "lines": [
+    { "text": "oloroso sherry", "amount": 1.5, "unit": "oz" },
+    { "text": "dark rum", "amount": 0.75, "unit": "oz" },
+    { "text": "coffee liqueur, preferably Galliano Ristretto", "amount": 0.75, "unit": "oz" },
+    { "text": "tonic water", "amount": 0.5, "unit": "oz" }
+  ] },
+  { "id": "tinto-de-verano", "method": "shake", "lines": [
+    { "text": "red wine (full-bodied and dry)", "amount": 3, "unit": "oz" },
+    { "text": "lemon syrup (see Editor's Note)", "amount": 1, "unit": "oz" },
+    { "text": "Soda, to top", "amount": null, "unit": null }
+  ] },
+  { "id": "vive-laperitif", "method": "build", "lines": [
+    { "text": "Light white aromatised wine (e.g. Lillet Blanc)", "amount": 50, "unit": "ml" },
+    { "text": "Thomas Henry Tonic Water", "amount": 100, "unit": "ml" }
+  ] },
+  { "id": "dubonnet-cocktail-no-1", "method": "stir", "lines": [
+    { "text": "Hayman's London Dry Gin", "amount": 45, "unit": "ml" },
+    { "text": "Dubonnet, Byrrh etc. rouge light quinquina", "amount": 45, "unit": "ml" }
+  ] },
+  { "id": "shakerato", "method": "shake", "lines": [
+    { "text": "Strucchi Red Bitter (Campari-style liqueur)", "amount": 45, "unit": "ml" }
+  ] },
+  { "id": "teresa", "method": "shake", "lines": [
+    { "text": "Strucchi Red Bitter (Campari-style liqueur)", "amount": 60, "unit": "ml" },
+    { "text": "Crème de cassis liqueur", "amount": 22.5, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 30, "unit": "ml" },
+    { "text": "Saline solution (20g sea salt to 80g water) or pinch of salt (optional)", "amount": 4, "unit": "drop" }
+  ] },
+  { "id": "angostura-sour", "method": "shake", "lines": [
+    { "text": "Angostura Aromatic Bitters", "amount": 45, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 30, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 15, "unit": "ml" },
+    { "text": "Egg white (pasteurised) or Vegg White vegan egg white alternative or 3 dash Fee Brothers Fee Foam cocktail foamer", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "aperol-sour", "method": "shake", "lines": [
+    { "text": "Aperol", "amount": 2, "unit": "oz" },
+    { "text": "gin", "amount": 0.5, "unit": "oz" },
+    { "text": "fresh lemon juice", "amount": 0.75, "unit": "oz" },
+    { "text": "simple syrup", "amount": 0.5, "unit": "oz" },
+    { "text": "egg white", "amount": 1, "unit": "unit" },
+    { "text": "Angostura bitters or grapefruit bitters (optional)", "amount": 2, "unit": "dash" }
+  ] },
+  { "id": "limoncello-spritz", "method": "build", "lines": [
+    { "text": "Fiol Extra Dry Prosecco (chilled)", "amount": 75, "unit": "ml" },
+    { "text": "Pallini Limoncello liqueur", "amount": 50, "unit": "ml" },
+    { "text": "Thomas Henry Soda Water (chilled)", "amount": 30, "unit": "ml" }
+  ] }
+]

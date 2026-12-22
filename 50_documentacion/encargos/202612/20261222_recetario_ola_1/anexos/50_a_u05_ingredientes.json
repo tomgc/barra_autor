@@ -1,0 +1,25 @@
+[
+  {
+    "id": "blanc-vermouth",
+    "name": "Vermut Blanco",
+    "category": "modifier",
+    "spiritFamily": "vermouth",
+    "abv": 16,
+    "abvNote": "Valor supuesto, varía por marca (15 a 18 %)",
+    "balanceClass": "sweet-vermouth",
+    "aliases": ["vermut bianco", "vermouth blanc", "vermouth bianco"],
+    "brands": ["Contratto Bianco", "Dolin Blanc"],
+    "substitutes": [{ "id": "lillet-blanc", "note": "Más amargo y con más cítrico" }],
+    "inInitialInventory": false
+  },
+  {
+    "id": "red-grape",
+    "name": "Uva roja",
+    "category": "fresh",
+    "abv": 0,
+    "aliases": ["uva roja sin semillas", "uvas rojas", "red grape"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  }
+]

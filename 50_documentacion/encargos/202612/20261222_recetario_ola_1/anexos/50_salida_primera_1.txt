@@ -1,0 +1,13 @@
+u02 the-crossing-currents: usa un ingrediente nuevo con problemas: blanc-vermouth
+u02 orange-wine: usa un ingrediente nuevo con problemas: blanc-vermouth
+u03 fernando: usa un ingrediente nuevo con problemas: blanc-vermouth
+u03 shady-grove: usa un ingrediente nuevo con problemas: blanc-vermouth
+u05 pichuncho-cocktail: usa un ingrediente nuevo con problemas: blanc-vermouth
+u05 yellow-negroni: usa un ingrediente nuevo con problemas: blanc-vermouth
+u08 eeyores-requiem: usa un ingrediente nuevo con problemas: blanc-vermouth
+u10 japanese-cocktail: deja fuera una cantidad importante: 2 unit tiras de piel de limón, que se revuelven con el hielo
+ingrediente blanc-vermouth: mismo id con otra definición en otra unidad
+ingrediente blanc-vermouth: mismo id con otra definición en otra unidad
+ingrediente blanc-vermouth: mismo id con otra definición en otra unidad
+ingrediente blanc-vermouth: mismo id con otra definición en otra unidad
+resumen primera | unidades 10 | recetas 200 | con problemas 8 | mal formadas 0 | ingredientes nuevos 33 | ingredientes con problemas 4

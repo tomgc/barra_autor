@@ -1,0 +1,306 @@
+[
+  { "id": "mary-pickford", "readings": [
+    { "source": "iba", "method": "shake", "lines": [
+      { "text": "White Rum", "amount": 45, "unit": "ml" },
+      { "text": "Fresh Pineapple Juice", "amount": 45, "unit": "ml" },
+      { "text": "Maraschino Luxardo", "amount": 7.5, "unit": "ml" },
+      { "text": "Grenadine Syrup", "amount": 5, "unit": "ml" }
+    ] },
+    { "source": "diffords", "method": "shake", "lines": [
+      { "text": "Light gold rum (1-3 year old, from molasses & column)", "amount": 60, "unit": "ml" },
+      { "text": "Pineapple juice", "amount": 45, "unit": "ml" },
+      { "text": "Luxardo Maraschino liqueur", "amount": 5, "unit": "ml" },
+      { "text": "Grenadine/pomegranate syrup", "amount": 5, "unit": "ml" }
+    ] }
+  ] },
+  { "id": "missionarys-downfall", "readings": [
+    { "source": "iba", "method": "blend", "lines": [
+      { "text": "White rum", "amount": 30, "unit": "ml" },
+      { "text": "Peach Brandy", "amount": 15, "unit": "ml" },
+      { "text": "Fresh lime juice", "amount": 15, "unit": "ml" },
+      { "text": "Honey Mix", "amount": 30, "unit": "ml" },
+      { "text": "Mint Leaves", "amount": 10, "unit": "leaf" },
+      { "text": "Pineapple Chunks", "amount": 3, "unit": "unit" }
+    ] },
+    { "source": "diffords", "method": "shake", "lines": [
+      { "text": "Mint leaves", "amount": 15, "unit": "leaf" },
+      { "text": "Light gold rum (1-3 year old, from molasses & column)", "amount": 30, "unit": "ml" },
+      { "text": "Peach schnapps liqueur", "amount": 15, "unit": "ml" },
+      { "text": "Honey syrup (3 parts honey to 1 water by weight)", "amount": 10, "unit": "ml" },
+      { "text": "Pineapple juice", "amount": 15, "unit": "ml" },
+      { "text": "Lime juice (freshly squeezed)", "amount": 15, "unit": "ml" }
+    ] }
+  ] },
+  { "id": "monte-carlo", "readings": [
+    { "source": "diffords", "method": "stir", "lines": [
+      { "text": "Straight rye whiskey (100 proof /50% alc./vol.)", "amount": 60, "unit": "ml" },
+      { "text": "Bénédictine D.O.M. liqueur", "amount": 15, "unit": "ml" },
+      { "text": "Angostura Aromatic Bitters", "amount": 1, "unit": "dash" }
+    ] },
+    { "source": "vinepair", "method": "build", "lines": [
+      { "text": "Angostura bitters", "amount": 2, "unit": "dash" },
+      { "text": "Bénédictine", "amount": 0.5, "unit": "oz" },
+      { "text": "Old Forester rye", "amount": 2, "unit": "oz" }
+    ] }
+  ] },
+  { "id": "naked-and-famous", "readings": [
+    { "source": "iba", "method": "shake", "lines": [
+      { "text": "Mezcal", "amount": 22.5, "unit": "ml" },
+      { "text": "Yellow Chartreuse", "amount": 22.5, "unit": "ml" },
+      { "text": "Aperol", "amount": 22.5, "unit": "ml" },
+      { "text": "Fresh Lime Juice", "amount": 22.5, "unit": "ml" }
+    ] },
+    { "source": "diffords", "method": "shake", "lines": [
+      { "text": "Del Maguey Vida Clásico Mezcal", "amount": 22.5, "unit": "ml" },
+      { "text": "Aperitivo Luxardo (Aperol-style liqueur)", "amount": 22.5, "unit": "ml" },
+      { "text": "Yellow Chartreuse (or génépy liqueur)", "amount": 22.5, "unit": "ml" },
+      { "text": "Lime juice (freshly squeezed)", "amount": 22.5, "unit": "ml" }
+    ] }
+  ] },
+  { "id": "new-york-sour", "readings": [
+    { "source": "iba", "method": "shake", "lines": [
+      { "text": "Rye Whiskey or Bourbon", "amount": 60, "unit": "ml" },
+      { "text": "Simple syrup", "amount": 22.5, "unit": "ml" },
+      { "text": "Fresh lemon juice", "amount": 30, "unit": "ml" },
+      { "text": "Few Drops of Egg White", "amount": null, "unit": null },
+      { "text": "Red wine (Shiraz or Malbech)", "amount": 15, "unit": "ml" }
+    ] },
+    { "source": "diffords", "method": "shake", "lines": [
+      { "text": "Bourbon whiskey", "amount": 60, "unit": "ml" },
+      { "text": "Lemon juice (freshly squeezed)", "amount": 30, "unit": "ml" },
+      { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 15, "unit": "ml" },
+      { "text": "Angostura Aromatic Bitters", "amount": 1, "unit": "dash" },
+      { "text": "Egg white (pasteurised) or Vegg White vegan egg white alternative or 3 dash Fee Brothers Fee Foam cocktail foamer (optional)", "amount": 15, "unit": "ml" },
+      { "text": "Claret wine (Bordeaux red) (chilled)", "amount": 15, "unit": "ml" }
+    ] }
+  ] },
+  { "id": "old-cuban", "readings": [
+    { "source": "iba", "method": "shake", "lines": [
+      { "text": "Mint Leaves", "amount": 6, "unit": "leaf" },
+      { "text": "Aged Rum", "amount": 45, "unit": "ml" },
+      { "text": "Fresh Lime Juice", "amount": 22.5, "unit": "ml" },
+      { "text": "Simple Syrup", "amount": 30, "unit": "ml" },
+      { "text": "Angostura Bitters", "amount": 2, "unit": "dash" },
+      { "text": "Brut Champagne or Prosecco", "amount": 60, "unit": "ml" }
+    ] },
+    { "source": "diffords", "method": "shake", "lines": [
+      { "text": "Mint leaves", "amount": 6, "unit": "leaf" },
+      { "text": "Caribbean blended rum aged 6-10 years", "amount": 45, "unit": "ml" },
+      { "text": "Lime juice (freshly squeezed)", "amount": 22.5, "unit": "ml" },
+      { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 15, "unit": "ml" },
+      { "text": "Angostura Aromatic Bitters", "amount": 2, "unit": "dash" },
+      { "text": "Brut champagne/sparkling wine", "amount": 22.5, "unit": "ml" }
+    ] }
+  ] },
+  { "id": "old-pal", "readings": [
+    { "source": "campari-academy", "method": "stir", "lines": [
+      { "text": "Campari", "amount": 1, "unit": "oz" },
+      { "text": "1757 Vermouth di Torino Extra Dry", "amount": 1, "unit": "oz" },
+      { "text": "Wild Turkey Rye Whiskey", "amount": 1, "unit": "oz" }
+    ] },
+    { "source": "wikipedia", "method": "stir", "lines": [
+      { "text": "rye whiskey", "amount": 1, "unit": "part" },
+      { "text": "dry vermouth", "amount": 1, "unit": "part" },
+      { "text": "Campari", "amount": 1, "unit": "part" }
+    ] }
+  ] },
+  { "id": "painkiller", "readings": [
+    { "source": "diffords", "method": "shake", "lines": [
+      { "text": "Navy rum (ideally circa 55% alc./vol.)", "amount": 45, "unit": "ml" },
+      { "text": "Pineapple juice", "amount": 90, "unit": "ml" },
+      { "text": "Orange juice (freshly squeezed)", "amount": 22.5, "unit": "ml" },
+      { "text": "Cream of coconut (e.g. Coco Lopez, Re'al etc.)", "amount": 15, "unit": "ml" },
+      { "text": "Difford's Daiquiri Bitters (optional)", "amount": 4, "unit": "drop" }
+    ] },
+    { "source": "punch", "method": "shake", "lines": [
+      { "text": "Virgin Islands rum", "amount": 1.5, "unit": "oz" },
+      { "text": "pineapple juice, fresh", "amount": 1.5, "unit": "oz" },
+      { "text": "orange juice, fresh", "amount": 0.5, "unit": "oz" },
+      { "text": "cream of coconut", "amount": 0.75, "unit": "oz" }
+    ] }
+  ] },
+  { "id": "paloma", "readings": [
+    { "source": "iba", "method": "build", "lines": [
+      { "text": "100% Agave Tequila", "amount": 50, "unit": "ml" },
+      { "text": "Fresh lime", "amount": 5, "unit": "ml" },
+      { "text": "Salt", "amount": 1, "unit": "pinch" },
+      { "text": "Pink Grapefruit Soda", "amount": 100, "unit": "ml" }
+    ] },
+    { "source": "punch", "method": "shake", "lines": [
+      { "text": "tequila", "amount": 2, "unit": "oz" },
+      { "text": "grapefruit juice", "amount": 1, "unit": "oz" },
+      { "text": "lime juice", "amount": 0.75, "unit": "oz" },
+      { "text": "simple syrup (1:1, sugar:water)", "amount": 0.75, "unit": "oz" },
+      { "text": "grapefruit bitters (optional)", "amount": 2, "unit": "dash" },
+      { "text": "soda water", "amount": null, "unit": null }
+    ] }
+  ] },
+  { "id": "paradise", "readings": [
+    { "source": "iba", "method": "shake", "lines": [
+      { "text": "Gin", "amount": 30, "unit": "ml" },
+      { "text": "Apricot Brandy", "amount": 20, "unit": "ml" },
+      { "text": "Fresh Orange Juice", "amount": 15, "unit": "ml" }
+    ] },
+    { "source": "diffords", "method": "shake", "lines": [
+      { "text": "Hayman's London Dry Gin", "amount": 45, "unit": "ml" },
+      { "text": "Luxardo Apricot Albicocca Liqueur", "amount": 22.5, "unit": "ml" },
+      { "text": "Orange juice (freshly squeezed)", "amount": 22.5, "unit": "ml" },
+      { "text": "Lemon juice (freshly squeezed)", "amount": 7.5, "unit": "ml" },
+      { "text": "Orange Bitters by Angostura", "amount": 2, "unit": "dash" }
+    ] }
+  ] },
+  { "id": "pisco-punch", "readings": [
+    { "source": "iba", "method": "shake", "lines": [
+      { "text": "Pisco", "amount": 60, "unit": "ml" },
+      { "text": "Fresh Pineapple Juice", "amount": 22.5, "unit": "ml" },
+      { "text": "Simple Syrup", "amount": 15, "unit": "ml" },
+      { "text": "Fresh Lemon Juice", "amount": 15, "unit": "ml" },
+      { "text": "Dry White Wine", "amount": 30, "unit": "ml" },
+      { "text": "Cloves", "amount": 3, "unit": "unit" }
+    ] },
+    { "source": "diffords", "method": "shake", "lines": [
+      { "text": "Clove (dried)", "amount": 2, "unit": "unit" },
+      { "text": "Pisco", "amount": 50, "unit": "ml" },
+      { "text": "Pineapple juice (chilled)", "amount": 30, "unit": "ml" },
+      { "text": "Orange juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+      { "text": "Lemon juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+      { "text": "Gomme syrup", "amount": 15, "unit": "ml" },
+      { "text": "Brut champagne/sparkling wine (chilled)", "amount": 20, "unit": "ml" }
+    ] }
+  ] },
+  { "id": "porn-star-martini", "readings": [
+    { "source": "iba", "method": "shake", "lines": [
+      { "text": "Vanilla Vodka", "amount": 50, "unit": "ml" },
+      { "text": "Passion Fruit Liqueur", "amount": 20, "unit": "ml" },
+      { "text": "Passion Fruit Puree", "amount": 50, "unit": "ml" },
+      { "text": "Vanilla Sugar", "amount": 2, "unit": "barspoon" },
+      { "text": "Champagne to serve on the side", "amount": 50, "unit": "ml" }
+    ] },
+    { "source": "diffords", "method": "shake", "lines": [
+      { "text": "Passion fruit (fresh)", "amount": 1.5, "unit": "unit" },
+      { "text": "Absolut Vanilia Vodka", "amount": 60, "unit": "ml" },
+      { "text": "Passoã passion fruit liqueur", "amount": 15, "unit": "ml" },
+      { "text": "Vanilla sugar syrup", "amount": 15, "unit": "ml" },
+      { "text": "Lime juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+      { "text": "Brut champagne/sparkling wine (optional)", "amount": 60, "unit": "ml" }
+    ] }
+  ] },
+  { "id": "porto-flip", "readings": [
+    { "source": "iba", "method": "shake", "lines": [
+      { "text": "Brandy", "amount": 15, "unit": "ml" },
+      { "text": "Red Tawny Port Wine", "amount": 45, "unit": "ml" },
+      { "text": "Egg Yolk", "amount": 10, "unit": "ml" }
+    ] },
+    { "source": "diffords", "method": "shake", "lines": [
+      { "text": "V.S.O.P Cognac (brandy)", "amount": 30, "unit": "ml" },
+      { "text": "Cockburn's Tawny Eyes Tawny Port", "amount": 45, "unit": "ml" },
+      { "text": "Sugar syrup 'rich' (2 sugar to 1 water) 65.0°Brix", "amount": 5, "unit": "ml" },
+      { "text": "Egg (white & yolk)", "amount": 1, "unit": "unit" }
+    ] }
+  ] },
+  { "id": "rabo-de-galo", "readings": [
+    { "source": "iba", "method": "build", "lines": [
+      { "text": "Cachaca", "amount": 60, "unit": "ml" },
+      { "text": "Sweet Vermouth Cinzano Rosso", "amount": 20, "unit": "ml" },
+      { "text": "Cynar", "amount": 15, "unit": "ml" },
+      { "text": "Angostura (Optional)", "amount": 2, "unit": "drop" }
+    ] },
+    { "source": "diffords", "method": "stir", "lines": [
+      { "text": "Cachaça (unaged)", "amount": 50, "unit": "ml" },
+      { "text": "Strucchi Rosso Vermouth", "amount": 15, "unit": "ml" },
+      { "text": "Cynar or other carciofo amaro", "amount": 15, "unit": "ml" },
+      { "text": "Hopped grapefruit bitters (optional)", "amount": 1, "unit": "dash" }
+    ] }
+  ] },
+  { "id": "ramos-fizz", "readings": [
+    { "source": "iba", "method": "shake", "lines": [
+      { "text": "Gin", "amount": 45, "unit": "ml" },
+      { "text": "Fresh Lime Juice", "amount": 15, "unit": "ml" },
+      { "text": "Fresh Lemon Juice", "amount": 15, "unit": "ml" },
+      { "text": "Sugar Syrup", "amount": 30, "unit": "ml" },
+      { "text": "Cream", "amount": 60, "unit": "ml" },
+      { "text": "Egg white", "amount": 30, "unit": "ml" },
+      { "text": "Orange Flower Water", "amount": 3, "unit": "dash" },
+      { "text": "Vanilla Extract", "amount": 2, "unit": "drop" },
+      { "text": "Soda Water", "amount": null, "unit": null }
+    ] },
+    { "source": "punch", "method": "shake", "lines": [
+      { "text": "gin", "amount": 2, "unit": "oz" },
+      { "text": "lemon juice", "amount": 0.5, "unit": "oz" },
+      { "text": "lime juice", "amount": 0.5, "unit": "oz" },
+      { "text": "simple syrup (1:1, sugar:water)", "amount": 0.5, "unit": "oz" },
+      { "text": "orange flower water", "amount": 3, "unit": "dash" },
+      { "text": "cream", "amount": 1, "unit": "oz" },
+      { "text": "egg white", "amount": 1, "unit": "unit" },
+      { "text": "soda water", "amount": 2, "unit": "oz" }
+    ] }
+  ] },
+  { "id": "red-hook", "readings": [
+    { "source": "diffords", "method": "stir", "lines": [
+      { "text": "Straight rye whiskey (100 proof /50% alc./vol.)", "amount": 50, "unit": "ml" },
+      { "text": "Punt E Mes vermouth amaro", "amount": 15, "unit": "ml" },
+      { "text": "Luxardo Maraschino liqueur", "amount": 10, "unit": "ml" }
+    ] },
+    { "source": "punch", "method": "stir", "lines": [
+      { "text": "rye whiskey", "amount": 2, "unit": "oz" },
+      { "text": "sweet vermouth, Punt e Mes", "amount": 0.5, "unit": "oz" },
+      { "text": "maraschino liqueur, to taste", "amount": 0.25, "unit": "oz" }
+    ] }
+  ] },
+  { "id": "remember-the-maine", "readings": [
+    { "source": "iba", "method": "stir", "lines": [
+      { "text": "Rye Whiskey", "amount": 60, "unit": "ml" },
+      { "text": "Sweet Vermouth", "amount": 22.5, "unit": "ml" },
+      { "text": "Cherry Brandy Luxardo", "amount": 15, "unit": "ml" },
+      { "text": "Absinthe", "amount": 7.5, "unit": "ml" }
+    ] },
+    { "source": "punch", "method": "stir", "lines": [
+      { "text": "rye", "amount": 2, "unit": "oz" },
+      { "text": "sweet vermouth", "amount": 0.75, "unit": "oz" },
+      { "text": "Cherry Heering", "amount": 2, "unit": "tsp" },
+      { "text": "absinthe", "amount": 1, "unit": "dash" }
+    ] }
+  ] },
+  { "id": "rusty-nail", "readings": [
+    { "source": "iba", "method": "build", "lines": [
+      { "text": "Scotch Whisky", "amount": 45, "unit": "ml" },
+      { "text": "Drambuie", "amount": 25, "unit": "ml" }
+    ] },
+    { "source": "diffords", "method": "stir", "lines": [
+      { "text": "Blended Scotch whisky", "amount": 60, "unit": "ml" },
+      { "text": "Honey herbal whisk(e)y liqueur (e.g. Drambuie & Glayva)", "amount": 20, "unit": "ml" },
+      { "text": "Angostura Aromatic Bitters", "amount": 2, "unit": "dash" }
+    ] }
+  ] },
+  { "id": "saturn", "readings": [
+    { "source": "diffords", "method": "blend", "lines": [
+      { "text": "Hayman's London Dry Gin", "amount": 75, "unit": "ml" },
+      { "text": "Difford's Falernum liqueur", "amount": 15, "unit": "ml" },
+      { "text": "Orgeat (almond) sugar syrup (2:1)", "amount": 15, "unit": "ml" },
+      { "text": "Passion fruit syrup", "amount": 15, "unit": "ml" },
+      { "text": "Lemon juice (freshly squeezed)", "amount": 30, "unit": "ml" },
+      { "text": "Xanthan gum (E415)", "amount": 0.25, "unit": "barspoon" }
+    ] },
+    { "source": "punch", "method": "blend", "lines": [
+      { "text": "gin, such as Jensen's", "amount": 1.5, "unit": "oz" },
+      { "text": "lemon juice", "amount": 0.5, "unit": "oz" },
+      { "text": "orgeat, such as Latitude 29", "amount": 0.5, "unit": "oz" },
+      { "text": "passion fruit purée", "amount": 0.25, "unit": "oz" },
+      { "text": "Velvet Falernum", "amount": 0.25, "unit": "oz" }
+    ] }
+  ] },
+  { "id": "sazerac", "readings": [
+    { "source": "iba", "method": "stir", "lines": [
+      { "text": "Cognac", "amount": 50, "unit": "ml" },
+      { "text": "Absinthe", "amount": 10, "unit": "ml" },
+      { "text": "Sugar Cube", "amount": 1, "unit": "cube" },
+      { "text": "Peychaud's Bitters", "amount": 2, "unit": "dash" }
+    ] },
+    { "source": "punch", "method": "stir", "lines": [
+      { "text": "rye", "amount": 2, "unit": "oz" },
+      { "text": "simple syrup, (1:1, sugar:water)", "amount": 0.5, "unit": "oz" },
+      { "text": "Peychaud's bitters", "amount": 2, "unit": "dash" },
+      { "text": "absinthe", "amount": 1, "unit": "barspoon" }
+    ] }
+  ] }
+]

@@ -1,0 +1,640 @@
+[
+  {
+    "id": "coronation",
+    "name": "Coronation",
+    "family": "Martini",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["low-abv"],
+    "baseSpirit": "wine",
+    "profile": ["low-abv", "dry", "herbal"],
+    "difficulty": 1,
+    "origin": { "text": "Joseph Rose, Murray Bros.' Café, Newark, en honor a la coronación de Eduardo VII. Segundo premio de un concurso de 1903; la fuente adapta la versión de The Savoy Cocktail Book, de 1930.", "year": 1903 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/470/coronation" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "fino-sherry", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "Frío de refrigerador" },
+          { "ingredientId": "dry-vermouth", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "Frío de refrigerador" },
+          { "ingredientId": "maraschino", "amount": 5, "unit": "ml", "role": "modifier", "published": { "amount": 5, "unit": "ml" } },
+          { "ingredientId": "orange-bitters", "amount": 2, "unit": "dash", "role": "bitters", "published": { "amount": 2, "unit": "dash" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón (o de naranja) exprimida y descartada; aceituna verde en brocheta",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }, { "item": "olive", "form": "skewer" }]
+      }
+    ]
+  },
+  {
+    "id": "coffee-cocktail",
+    "name": "Coffee Cocktail",
+    "family": "Flip",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "wine",
+    "profile": ["sweet", "fruity"],
+    "difficulty": 2,
+    "origin": { "text": "Adaptado de la guía de Jerry Thomas publicada en 1887, después de su muerte. No lleva café, pese al nombre.", "year": 1887 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/2350/coffee-cocktail" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "tawny-port", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" } },
+          { "ingredientId": "cognac", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" }, "note": "VSOP" },
+          { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml", "role": "sweetener", "published": { "amount": 15, "unit": "ml", "as": "jarabe 2:1" } },
+          { "ingredientId": "whole-egg", "amount": 1, "unit": "unit", "role": "texture", "published": { "amount": 1, "unit": "unit" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa de vino",
+        "glassId": "vino",
+        "garnish": "Nuez moscada recién rallada",
+        "garnishItems": [{ "item": "nutmeg", "form": "grated" }],
+        "specNote": "Se agita con hielo, se cuela y se agita otra vez en seco antes de servir."
+      }
+    ]
+  },
+  {
+    "id": "port-wine-cocktail",
+    "name": "Port Wine Cocktail",
+    "family": "Manhattan",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "wine",
+    "profile": ["spirit-forward", "fruity", "spiced"],
+    "difficulty": 1,
+    "origin": { "text": "Frank Newman publicó en 1900, en un recetario francés, un cóctel de este nombre con oporto, angostura y amargo de naranja.", "year": 1900 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/1593/port-wine-cocktail" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "tawny-port", "amount": 75, "unit": "ml", "role": "base", "published": { "amount": 75, "unit": "ml" } },
+          { "ingredientId": "cognac", "amount": 37.5, "unit": "ml", "role": "modifier", "published": { "amount": 37.5, "unit": "ml" }, "note": "VSOP" },
+          { "ingredientId": "angostura", "amount": 2, "unit": "dash", "role": "bitters", "published": { "amount": 2, "unit": "dash" } },
+          { "ingredientId": "orange-bitters", "amount": 1, "unit": "dash", "role": "bitters", "published": { "amount": 1, "unit": "dash" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja exprimida sobre el trago",
+        "garnishItems": [{ "item": "orange", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "port-no-2",
+    "name": "Port No.2",
+    "family": "Manhattan",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["low-abv"],
+    "baseSpirit": "wine",
+    "profile": ["sweet", "fruity"],
+    "difficulty": 1,
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/2545/port-no2" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "tawny-port", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" } },
+          { "ingredientId": "cointreau", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" }, "note": "La fuente pide curaçao seco" },
+          { "ingredientId": "orange-bitters", "amount": 2, "unit": "dash", "role": "bitters", "published": { "amount": 2, "unit": "dash" } },
+          { "ingredientId": "angostura", "amount": 1, "unit": "dash", "role": "bitters", "published": { "amount": 1, "unit": "dash" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Copa Martini",
+        "glassId": "martini",
+        "garnish": "Piel de naranja exprimida sobre el trago",
+        "garnishItems": [{ "item": "orange", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "port-sangaree",
+    "name": "Port Sangaree",
+    "family": "Cobbler",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["low-abv"],
+    "baseSpirit": "wine",
+    "profile": ["low-abv", "sweet", "spiced"],
+    "difficulty": 1,
+    "origin": { "text": "Jerry Thomas incluyó un Port Wine Sangaree en su guía de 1862, junto a otros cinco sangarees.", "year": 1862 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/2547/port-sangaree" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "tawny-port", "amount": 75, "unit": "ml", "role": "base", "published": { "amount": 75, "unit": "ml" }, "note": "Frío" },
+          { "ingredientId": "sugar", "amount": 3, "unit": "barspoon", "role": "sweetener", "published": { "amount": 3, "unit": "barspoon" }, "note": "Azúcar blanca molida fina en mortero" }
+        ],
+        "method": "shake",
+        "ice": { "serve": "crushed" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Nuez moscada recién rallada",
+        "garnishItems": [{ "item": "nutmeg", "form": "grated" }],
+        "specNote": "Primero se disuelve el azúcar en el oporto, sin hielo; después se agita."
+      }
+    ]
+  },
+  {
+    "id": "porto-tonico-white-port-and-tonic",
+    "name": "Porto Tónico (White Port & Tonic)",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["low-abv", "highballs", "verano"],
+    "baseSpirit": "wine",
+    "profile": ["low-abv", "highball", "bitter", "sparkling"],
+    "difficulty": 1,
+    "origin": { "text": "Aperitivo tradicional de Portugal, muy pedido en verano." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/10509/porto-tonico-white-port-and-tonic" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "white-port", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "Frío" },
+          { "ingredientId": "tonic", "amount": 105, "unit": "ml", "role": "mixer", "published": { "amount": 105, "unit": "ml" }, "note": "Bien fría" }
+        ],
+        "method": "build",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Highball",
+        "glassId": "highball",
+        "garnish": "Rodaja de limón",
+        "garnishItems": [{ "item": "lemon", "form": "wheel" }]
+      }
+    ]
+  },
+  {
+    "id": "belafonte",
+    "name": "Belafonte",
+    "family": "Highball",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["low-abv", "highballs", "verano"],
+    "baseSpirit": "bitter",
+    "profile": ["low-abv", "highball", "bitter", "sparkling"],
+    "difficulty": 1,
+    "origin": { "text": "Cas Oh, Londres, 2014; publicado en su libro Co-Specs, de 2020. El nombre viene del barco de la película The Life Aquatic.", "year": 2014 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/10508/belafonte" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "campari", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "white-port", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "tonic", "amount": 90, "unit": "ml", "role": "mixer", "published": { "amount": 90, "unit": "ml" } }
+        ],
+        "method": "build",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Highball",
+        "glassId": "highball",
+        "garnish": "Rodaja de naranja",
+        "garnishItems": [{ "item": "orange", "form": "wheel" }],
+        "specNote": "Los líquidos van primero y el hielo después."
+      }
+    ]
+  },
+  {
+    "id": "rebujito",
+    "name": "Rebujito",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["low-abv", "highballs", "verano"],
+    "baseSpirit": "wine",
+    "profile": ["low-abv", "highball", "citrus", "sparkling"],
+    "difficulty": 1,
+    "origin": { "text": "Bebida de la feria de abril de Sevilla. El nombre viene de arrebujar, en el sentido de mezclar, y la receta cambia según la región." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/3508/rebujito-cocktail" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "lemon-lime-soda", "amount": 105, "unit": "ml", "role": "mixer", "published": { "amount": 105, "unit": "ml" } },
+          { "ingredientId": "fino-sherry", "amount": 75, "unit": "ml", "role": "base", "published": { "amount": 75, "unit": "ml" } }
+        ],
+        "method": "build",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodajas de limón y de lima",
+        "garnishItems": [{ "item": "lemon", "form": "wheel" }, { "item": "lime", "form": "wheel" }]
+      }
+    ]
+  },
+  {
+    "id": "sherry-flip",
+    "name": "Sherry Flip",
+    "family": "Flip",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["low-abv"],
+    "baseSpirit": "wine",
+    "profile": ["low-abv", "sweet"],
+    "difficulty": 2,
+    "origin": { "text": "Los flips nacen a fines del siglo XVII como mezcla caliente de cerveza, ron y azúcar; en el siglo XIX pasan a agitarse con huevo entero. Jerry Thomas menciona el de jerez en su libro de 1887." },
+    "references": [{ "source": "punch", "url": "https://punchdrink.com/recipes/sherry-flip/" }],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "oloroso-sherry", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 2, "unit": "oz" } },
+          { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml", "role": "sweetener", "published": { "amount": 0.5, "unit": "oz" } },
+          { "ingredientId": "whole-egg", "amount": 1, "unit": "unit", "role": "texture", "published": { "amount": 1, "unit": "unit" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copita de jerez o copa de vino pequeña",
+        "glassId": "vino",
+        "garnish": "Nuez moscada recién rallada",
+        "garnishItems": [{ "item": "nutmeg", "form": "grated" }],
+        "specNote": "Se agita 30 segundos sin hielo y otros 30 con hielo."
+      }
+    ]
+  },
+  {
+    "id": "flor-de-jerez",
+    "name": "Flor de Jerez",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["low-abv", "sours"],
+    "baseSpirit": "wine",
+    "profile": ["low-abv", "sour", "fruity"],
+    "difficulty": 1,
+    "origin": { "text": "Joaquín Simó, Death & Company, Nueva York, 2009.", "year": 2009 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/8406/flor-de-jerez" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "amontillado-sherry", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "rum-jamaican", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" }, "note": "La fuente pide un ron dorado" },
+          { "ingredientId": "apricot-liqueur", "amount": 7.5, "unit": "ml", "role": "modifier", "published": { "amount": 7.5, "unit": "ml" } },
+          { "ingredientId": "lemon", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml", "role": "sweetener", "published": { "amount": 15, "unit": "ml", "as": "jarabe 2:1" } },
+          { "ingredientId": "angostura", "amount": 1, "unit": "dash", "role": "bitters", "published": { "amount": 1, "unit": "dash" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "sketches-of-spain",
+    "name": "Sketches of Spain",
+    "family": "Manhattan",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["low-abv"],
+    "baseSpirit": "wine",
+    "profile": ["low-abv", "sweet", "herbal"],
+    "difficulty": 1,
+    "origin": { "text": "Kellie Thorn, Atlanta. El original usaba solo ingredientes españoles, incluido el vermut." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/13402/sketches-of-spain" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "oloroso-sherry", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "sweet-vermouth", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "cognac", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" }, "note": "La fuente pide brandy español" },
+          { "ingredientId": "honey-syrup", "amount": 5, "unit": "ml", "role": "sweetener", "published": { "amount": 5, "unit": "ml" }, "note": "Tres partes de miel por una de agua, en peso" }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Copa Nick & Nora",
+        "glassId": "nick-and-nora",
+        "garnish": "Piel de naranja exprimida sobre el trago",
+        "garnishItems": [{ "item": "orange", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "king-neptunes-tonic",
+    "name": "King Neptune's Tonic",
+    "family": "Old Fashioned",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["low-abv"],
+    "baseSpirit": "wine",
+    "profile": ["low-abv", "sweet", "bitter"],
+    "difficulty": 1,
+    "origin": { "text": "Karen Fu, Brooklyn; publicado en el libro Winter Drinks, de 2018. La fuente lo presenta como un spritz de invierno." },
+    "references": [{ "source": "punch", "url": "https://punchdrink.com/recipes/king-neptunes-tonic/" }],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "oloroso-sherry", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 1.5, "unit": "oz" } },
+          { "ingredientId": "rum", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 0.75, "unit": "oz" }, "note": "La fuente pide ron oscuro" },
+          { "ingredientId": "coffee-liqueur", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 0.75, "unit": "oz" }, "note": "La fuente prefiere uno de espresso" },
+          { "ingredientId": "tonic", "amount": 15, "unit": "ml", "role": "mixer", "published": { "amount": 0.5, "unit": "oz" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "large-cube" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Piel de pomelo",
+        "garnishItems": [{ "item": "grapefruit", "form": "peel" }],
+        "specNote": "La tónica se agrega en el vaso, sin revolverla con hielo."
+      }
+    ]
+  },
+  {
+    "id": "tinto-de-verano",
+    "name": "Tinto de Verano",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["low-abv", "highballs", "verano"],
+    "baseSpirit": "wine",
+    "profile": ["low-abv", "citrus", "sparkling", "fruity"],
+    "difficulty": 2,
+    "origin": { "text": "Bebida española de vino tinto, que suele alargarse con gaseosa. La receta es del libro Spritz, de Talia Baiocchi y Leslie Pariseau, 2016." },
+    "references": [{ "source": "punch", "url": "https://punchdrink.com/recipes/tinto-de-verano/" }],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "red-wine", "amount": 90, "unit": "ml", "role": "base", "published": { "amount": 3, "unit": "oz" }, "note": "Seco y con cuerpo" },
+          { "ingredientId": "lemon-syrup", "amount": 30, "unit": "ml", "role": "sweetener", "published": { "amount": 1, "unit": "oz" }, "note": "Partes iguales de jugo de limón y azúcar, a fuego muy bajo hasta disolver" },
+          { "ingredientId": "soda", "amount": 60, "unit": "ml", "role": "mixer", "top": true, "note": "La fuente no da la cantidad; 60 ml como volumen nominal" }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Tumbler o copa de vino",
+        "glassId": "vino",
+        "garnish": "Limón, naranja u otra fruta de estación",
+        "garnishItems": [{ "item": "fruit" }],
+        "specNote": "El vino y el jarabe se agitan con suavidad; la soda se agrega al final, en la copa."
+      }
+    ]
+  },
+  {
+    "id": "vive-laperitif",
+    "name": "Vive l'apéritif",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["low-abv", "highballs", "verano"],
+    "baseSpirit": "wine",
+    "profile": ["low-abv", "highball", "bitter", "sparkling"],
+    "difficulty": 1,
+    "origin": { "text": "Adaptación de un trago que promocionó una casa francesa de vino aperitivo. El nombre juega con la expresión que significa viva el aperitivo." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/4626/vive-laperitif" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "lillet-blanc", "amount": 50, "unit": "ml", "role": "base", "published": { "amount": 50, "unit": "ml" } },
+          { "ingredientId": "tonic", "amount": 100, "unit": "ml", "role": "mixer", "published": { "amount": 100, "unit": "ml" } }
+        ],
+        "method": "build",
+        "ice": { "serve": "cubes" },
+        "glass": "Copa de vino",
+        "glassId": "vino",
+        "garnish": "Rodaja de pepino y, de preferencia, frutilla y ramitas de menta",
+        "garnishItems": [{ "item": "mint", "form": "sprig" }]
+      }
+    ]
+  },
+  {
+    "id": "dubonnet-cocktail-no-1",
+    "name": "Dubonnet Cocktail No.1",
+    "family": "Martini",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["gin"],
+    "baseSpirit": "gin",
+    "profile": ["spirit-forward", "fruity", "herbal"],
+    "difficulty": 1,
+    "origin": { "text": "Popular en Gran Bretaña en la década de 1920. The Savoy Cocktail Book, de 1930, lo publica en partes iguales.", "year": 1930 },
+    "references": [{ "source": "diffords", "url": "https://diffordsguide.com/cocktails/recipe/2387/the-dubonnet-cocktail-1" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "gin-london-dry", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "dubonnet", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "shakerato",
+    "name": "Shakerato",
+    "family": "Negroni",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["low-abv"],
+    "baseSpirit": "bitter",
+    "profile": ["low-abv", "bitter"],
+    "difficulty": 1,
+    "origin": { "text": "Aperitivo tradicional de Italia, sobre todo de Milán." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/1769/shakerato" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "campari", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa Martini",
+        "glassId": "martini",
+        "garnish": "Piel de naranja exprimida sobre el trago",
+        "garnishItems": [{ "item": "orange", "form": "peel" }],
+        "specNote": "Es un solo ingrediente: la textura y la dilución dependen de la agitación."
+      }
+    ]
+  },
+  {
+    "id": "teresa",
+    "name": "Teresa",
+    "family": "Daisy",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["low-abv", "sours"],
+    "baseSpirit": "bitter",
+    "profile": ["sour", "bitter", "fruity"],
+    "difficulty": 1,
+    "origin": { "text": "Rafael Ballesteros, España. Se dio a conocer con el libro The Joy of Mixology, de Gary Regan, en 2003." },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/2754/teresa" }],
+    "omitted": [{ "text": "solución salina (opcional)", "amount": 4, "unit": "drop" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "campari", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" } },
+          { "ingredientId": "cassis", "amount": 22.5, "unit": "ml", "role": "sweetener", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "lime", "amount": 30, "unit": "ml", "role": "acid", "published": { "amount": 30, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Gajo de lima",
+        "garnishItems": [{ "item": "lime", "form": "wedge" }]
+      }
+    ]
+  },
+  {
+    "id": "angostura-sour",
+    "name": "Angostura Sour",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["sours"],
+    "baseSpirit": "bitter",
+    "profile": ["sour", "bitter", "spiced"],
+    "difficulty": 2,
+    "origin": { "text": "Maks Pazuniak y Kirk Estopinal, 2009, a partir del Angostura Fizz que Charles H. Baker publicó en 1939.", "year": 2009 },
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/4815/angostura-sour" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "angostura", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" }, "note": "Es la base del trago, no un toque" },
+          { "ingredientId": "lime", "amount": 30, "unit": "ml", "role": "acid", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml", "role": "sweetener", "published": { "amount": 15, "unit": "ml", "as": "jarabe 2:1" } },
+          { "ingredientId": "egg-white", "amount": 15, "unit": "ml", "role": "texture", "published": { "amount": 15, "unit": "ml" }, "note": "La fuente admite un sustituto vegano o un espumante de barra" }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "batch": "sour",
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Gotas de amargo aromático",
+        "garnishItems": [{ "item": "angostura" }],
+        "specNote": "Se agita con hielo, se cuela y se agita otra vez en seco antes de servir."
+      }
+    ]
+  },
+  {
+    "id": "aperol-sour",
+    "name": "Aperol Sour",
+    "family": "Sour",
+    "source": "riff",
+    "validation": "verified",
+    "parentId": "whiskey-sour",
+    "collections": ["low-abv", "sours"],
+    "baseSpirit": "bitter",
+    "profile": ["low-abv", "sour", "bitter", "citrus"],
+    "difficulty": 2,
+    "origin": { "text": "La fuente no le conoce un origen documentado y lo emparenta con el Paper Plane y el Whiskey Sour." },
+    "references": [{ "source": "vinepair", "url": "https://vinepair.com/cocktail-recipe/aperol-sour/" }],
+    "specs": [
+      {
+        "id": "vinepair",
+        "source": "vinepair",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "aperol", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 2, "unit": "oz" } },
+          { "ingredientId": "gin-london-dry", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 0.5, "unit": "oz" }, "note": "La fuente pide gin, sin indicar el estilo" },
+          { "ingredientId": "lemon", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 0.75, "unit": "oz" } },
+          { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml", "role": "sweetener", "published": { "amount": 0.5, "unit": "oz" } },
+          { "ingredientId": "egg-white", "amount": 1, "unit": "unit", "role": "texture", "published": { "amount": 1, "unit": "unit" } },
+          { "ingredientId": "angostura", "amount": 2, "unit": "dash", "role": "bitters", "optional": true, "published": { "amount": 2, "unit": "dash" }, "note": "La fuente admite también amargo de pomelo" }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "batch": "sour",
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }],
+        "specNote": "Se agita unos 30 segundos sin hielo y después entre uno y dos minutos con hielo."
+      }
+    ]
+  },
+  {
+    "id": "limoncello-spritz",
+    "name": "Limoncello Spritz",
+    "family": "Highball",
+    "source": "riff",
+    "validation": "verified",
+    "parentId": "spritz",
+    "collections": ["low-abv", "highballs", "verano"],
+    "baseSpirit": "wine",
+    "profile": ["low-abv", "citrus", "sweet", "sparkling"],
+    "difficulty": 1,
+    "references": [{ "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/4242/limoncello-spritz" }],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "sparkling-wine", "amount": 75, "unit": "ml", "role": "base", "published": { "amount": 75, "unit": "ml" }, "note": "La fuente pide prosecco, frío" },
+          { "ingredientId": "limoncello", "amount": 50, "unit": "ml", "role": "modifier", "published": { "amount": 50, "unit": "ml" } },
+          { "ingredientId": "soda", "amount": 30, "unit": "ml", "role": "mixer", "published": { "amount": 30, "unit": "ml" }, "note": "Bien fría" }
+        ],
+        "method": "build",
+        "ice": { "serve": "cubes" },
+        "glass": "Copa de vino",
+        "glassId": "vino",
+        "garnish": "Rodaja de naranja",
+        "garnishItems": [{ "item": "orange", "form": "wheel" }]
+      }
+    ]
+  }
+]

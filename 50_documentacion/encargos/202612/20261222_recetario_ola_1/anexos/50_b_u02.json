@@ -1,0 +1,146 @@
+[
+  { "id": "goombay-smash", "method": "shake", "lines": [
+    { "text": "Crossfire Hurricane Jamaican Rum", "amount": 30, "unit": "ml" },
+    { "text": "Coconut rum liqueur (35-40% alc./vol.)", "amount": 30, "unit": "ml" },
+    { "text": "Luxardo Apricot Albicocca Liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Pineapple juice", "amount": 45, "unit": "ml" },
+    { "text": "Orange juice (freshly squeezed)", "amount": 30, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 10, "unit": "ml" },
+    { "text": "Angostura Aromatic Bitters", "amount": 2, "unit": "dash" }
+  ] },
+  { "id": "bahama-mama", "method": "shake", "lines": [
+    { "text": "Crossfire Hurricane Jamaican Rum", "amount": 15, "unit": "ml" },
+    { "text": "Overproof aged pot still rum (high-ester 4-6 years old)", "amount": 7.5, "unit": "ml" },
+    { "text": "Coconut rum liqueur (35-40% alc./vol.)", "amount": 7.5, "unit": "ml" },
+    { "text": "Malibu Original coconut rum liqueur", "amount": 7.5, "unit": "ml" },
+    { "text": "Galliano Espresso Coffee liqueur", "amount": 7.5, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Pineapple juice", "amount": 90, "unit": "ml" }
+  ] },
+  { "id": "cocogroni", "method": "stir", "lines": [
+    { "text": "Coconut rum liqueur (35-40% alc./vol.)", "amount": 30, "unit": "ml" },
+    { "text": "Strucchi Red Bitter (Campari-style liqueur)", "amount": 30, "unit": "ml" },
+    { "text": "Strucchi Rosso Vermouth", "amount": 30, "unit": "ml" }
+  ] },
+  { "id": "coconut-mojito", "method": "build", "lines": [
+    { "text": "Mint leaves", "amount": 14, "unit": "leaf" },
+    { "text": "Light gold rum (1-3 year old, from molasses & column)", "amount": 60, "unit": "ml" },
+    { "text": "Malibu Original coconut rum liqueur", "amount": 22.5, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Thomas Henry Soda Water (chilled)", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "donna-reed", "method": "stir", "lines": [
+    { "text": "Campari", "amount": 1, "unit": "oz" },
+    { "text": "gin, preferably Plymouth", "amount": 1, "unit": "oz" },
+    { "text": "sweet vermouth, preferably Carpano Antica", "amount": 0.25, "unit": "oz" },
+    { "text": "coconut liqueur, preferably Kalani", "amount": 0.25, "unit": "oz" },
+    { "text": "Champagne, to serve as a sidecar", "amount": null, "unit": null }
+  ] },
+  { "id": "the-crossing-currents", "method": "stir", "lines": [
+    { "text": "Irish whiskey, such as Knappogue Castle 12 Year Old", "amount": 2, "unit": "oz" },
+    { "text": "white vermouth, such as Contratto Bianco", "amount": 0.75, "unit": "oz" },
+    { "text": "Kalani Coconut Liqueur", "amount": 1, "unit": "tsp" },
+    { "text": "Angostura Bitters", "amount": 1, "unit": "dash" }
+  ] },
+  { "id": "poinciana", "method": "shake", "lines": [
+    { "text": "Raspberries", "amount": 4, "unit": "unit" },
+    { "text": "Single malt Scotch whisky (Speyside)", "amount": 60, "unit": "ml" },
+    { "text": "Coconut rum liqueur (35-40% alc./vol.)", "amount": 15, "unit": "ml" },
+    { "text": "Strucchi Red Bitter (Campari-style liqueur)", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "tropical-caipirinha", "method": "build", "lines": [
+    { "text": "Lime (fresh) (chopped)", "amount": 0.5, "unit": "unit" },
+    { "text": "Powdered sugar (white sugar ground in mortar and pestle)", "amount": 3, "unit": "barspoon" },
+    { "text": "Cachaça (unaged) (from freezer)", "amount": 45, "unit": "ml" },
+    { "text": "Coconut rum liqueur (35-40% alc./vol.)", "amount": 15, "unit": "ml" },
+    { "text": "Pineapple juice", "amount": 22.5, "unit": "ml" }
+  ] },
+  { "id": "improved-bronx", "method": "shake", "lines": [
+    { "text": "Hayman's London Dry Gin", "amount": 45, "unit": "ml" },
+    { "text": "Strucchi Rosso Vermouth", "amount": 22.5, "unit": "ml" },
+    { "text": "Strucchi Dry Vermouth", "amount": 15, "unit": "ml" },
+    { "text": "Tangerine / Mandarin / Clementine juice", "amount": 30, "unit": "ml" },
+    { "text": "Orange Bitters by Angostura", "amount": 1, "unit": "dash" }
+  ] },
+  { "id": "macca-margarita", "method": "shake", "lines": [
+    { "text": "Olmeca Altos Reposado Tequila", "amount": 45, "unit": "ml" },
+    { "text": "Triple sec liqueur (40% alc./vol.)", "amount": 15, "unit": "ml" },
+    { "text": "Mandarin liqueur", "amount": 10, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 22.5, "unit": "ml" },
+    { "text": "Tangerine / Mandarin / Clementine juice", "amount": 22.5, "unit": "ml" }
+  ] },
+  { "id": "the-monarch", "method": "shake", "lines": [
+    { "text": "Light white rum (charcoal-filtered 1-4 years old)", "amount": 45, "unit": "ml" },
+    { "text": "Bénédictine D.O.M. liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Tangerine / Mandarin / Clementine (fresh fruit)", "amount": 30, "unit": "ml" },
+    { "text": "Special ingredient #1 (peel of one mandarin orange)", "amount": 1, "unit": "unit" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 20, "unit": "ml" },
+    { "text": "Basil leaves", "amount": 8, "unit": "leaf" }
+  ] },
+  { "id": "orange-wine", "method": "build", "lines": [
+    { "text": "Contratto Bianco", "amount": 1, "unit": "oz" },
+    { "text": "Strega", "amount": 0.5, "unit": "oz" },
+    { "text": "Carpano Antica", "amount": 0.25, "unit": "oz" },
+    { "text": "tangerine juice", "amount": 0.75, "unit": "oz" },
+    { "text": "prosecco", "amount": 3, "unit": "oz" }
+  ] },
+  { "id": "la-mandarina", "method": "shake", "lines": [
+    { "text": "blanco tequila, such as Tres Agaves", "amount": 2, "unit": "oz" },
+    { "text": "fresh-squeezed tangerine juice", "amount": 2, "unit": "oz" },
+    { "text": "fresh-squeezed lime juice", "amount": 1, "unit": "oz" }
+  ] },
+  { "id": "mandarin-lemon-drop", "method": "shake", "lines": [
+    { "text": "vodka", "amount": 1.5, "unit": "oz" },
+    { "text": "triple sec", "amount": 0.5, "unit": "oz" },
+    { "text": "lemon juice", "amount": 0.75, "unit": "oz" },
+    { "text": "mandarin juice", "amount": 1, "unit": "oz" }
+  ] },
+  { "id": "libra", "method": "shake", "lines": [
+    { "text": "tequila (preferably Tequila Ocho Plata)", "amount": 2, "unit": "oz" },
+    { "text": "dill syrup", "amount": 0.75, "unit": "oz" },
+    { "text": "tangerine juice", "amount": 1, "unit": "oz" },
+    { "text": "lime juice", "amount": 0.5, "unit": "oz" },
+    { "text": "egg white", "amount": 0.75, "unit": "oz" }
+  ] },
+  { "id": "the-grasshopper-lies-heavy", "method": "shake", "lines": [
+    { "text": "VSOP brandy, preferably St-Rémy", "amount": 1.5, "unit": "oz" },
+    { "text": "mint liqueur, preferably Giffard Menthe-Pastille", "amount": 0.5, "unit": "oz" },
+    { "text": "Crème de Cacao, preferably Giffard", "amount": 0.5, "unit": "oz" },
+    { "text": "oat milk, preferably Oatly Full Fat Oatmilk", "amount": 0.75, "unit": "oz" },
+    { "text": "Coco Lopez coconut cream", "amount": 0.25, "unit": "oz" },
+    { "text": "aquafaba", "amount": 0.5, "unit": "oz" },
+    { "text": "Angostura Cocoa Bitters", "amount": 2, "unit": "dash" }
+  ] },
+  { "id": "hibiscus-gin-sour-2-0", "method": "shake", "lines": [
+    { "text": "gin", "amount": 1.5, "unit": "oz" },
+    { "text": "hibiscus syrup", "amount": 2, "unit": "oz" },
+    { "text": "lime juice", "amount": 0.75, "unit": "oz" },
+    { "text": "aquafaba", "amount": 0.25, "unit": "oz" },
+    { "text": "Peychaud's bitters", "amount": 2, "unit": "dash" }
+  ] },
+  { "id": "expect-the-unexpected", "method": "shake", "lines": [
+    { "text": "reposado tequila", "amount": 2, "unit": "oz" },
+    { "text": "lime juice", "amount": 0.5, "unit": "oz" },
+    { "text": "grapefruit juice", "amount": 0.5, "unit": "oz" },
+    { "text": "aquafaba", "amount": 1, "unit": "oz" },
+    { "text": "cayenne-cilantro syrup", "amount": 0.5, "unit": "oz" }
+  ] },
+  { "id": "the-yuzu-fizz", "method": "shake", "lines": [
+    { "text": "London dry gin, such as Hayman’s London Dry", "amount": 2, "unit": "oz" },
+    { "text": "yuzu juice", "amount": 0.5, "unit": "oz" },
+    { "text": "simple syrup", "amount": 0.75, "unit": "oz" },
+    { "text": "aquafaba (or egg whites)", "amount": 1, "unit": "oz" },
+    { "text": "Thai basil leaves", "amount": 4, "unit": "leaf" },
+    { "text": "Peychaud’s bitters", "amount": null, "unit": null },
+    { "text": "soda (only in the method, to top)", "amount": null, "unit": null }
+  ] },
+  { "id": "wild-amargo", "method": "shake", "lines": [
+    { "text": "lemon juice", "amount": 1, "unit": "oz" },
+    { "text": "gin", "amount": 0.75, "unit": "oz" },
+    { "text": "Salers Aperitif", "amount": 0.75, "unit": "oz" },
+    { "text": "fino sherry", "amount": 0.75, "unit": "oz" },
+    { "text": "gooseberry syrup (see Editor's Note)", "amount": 0.75, "unit": "oz" },
+    { "text": "Chinola pineapple liqueur", "amount": 0.5, "unit": "oz" },
+    { "text": "aquafaba", "amount": 0.5, "unit": "oz" }
+  ] }
+]

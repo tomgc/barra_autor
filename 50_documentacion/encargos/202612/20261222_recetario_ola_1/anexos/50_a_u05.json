@@ -1,0 +1,766 @@
+[
+  {
+    "id": "el-capitan",
+    "name": "El Capitán",
+    "family": "Manhattan",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["pisco"],
+    "baseSpirit": "pisco",
+    "profile": ["spirit-forward", "sweet", "herbal"],
+    "difficulty": 1,
+    "origin": {
+      "text": "Perú. Se atribuye a la llegada del vermut con inmigrantes italianos en el siglo XIX; el nombre quizá venga de los capitanes del ejército en Puno, en la década de 1920."
+    },
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/19910/el-capitan" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "pisco", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "sweet-vermouth", "amount": 45, "unit": "ml", "role": "modifier", "published": { "amount": 45, "unit": "ml" }, "note": "Frío de refrigerador" },
+          { "ingredientId": "angostura", "amount": 1, "unit": "dash", "role": "bitters", "published": { "amount": 1, "unit": "dash" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Coupe",
+        "glassId": "coupe",
+        "garnish": "Aceitunas verdes en brocheta",
+        "garnishItems": [{ "item": "olive", "form": "skewer" }]
+      }
+    ]
+  },
+  {
+    "id": "pichuncho-cocktail",
+    "name": "Pichuncho Cocktail",
+    "family": "Manhattan",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["pisco"],
+    "baseSpirit": "pisco",
+    "profile": ["spirit-forward", "sweet", "herbal"],
+    "difficulty": 1,
+    "origin": {
+      "text": "Parte del trago tradicional chileno de pisco con vermut."
+    },
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/1519/pichuncho-cocktail" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "pisco", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" } },
+          { "ingredientId": "sweet-vermouth", "amount": 20, "unit": "ml", "role": "modifier", "published": { "amount": 20, "unit": "ml" } },
+          { "ingredientId": "blanc-vermouth", "amount": 20, "unit": "ml", "role": "modifier", "published": { "amount": 20, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 2.5, "unit": "ml", "role": "sweetener", "published": { "amount": 2.5, "unit": "ml", "as": "jarabe 2:1" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Piel de naranja exprimida sobre el trago",
+        "garnishItems": [{ "item": "orange", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "pisco-naranja",
+    "name": "Pisco Naranja",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["pisco", "highballs", "verano"],
+    "baseSpirit": "pisco",
+    "profile": ["highball", "citrus", "fruity"],
+    "difficulty": 1,
+    "origin": {
+      "text": "Parte de la mezcla tradicional chilena de pisco con jugo de naranja."
+    },
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/1561/pisco-naranja" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "pisco", "amount": 40, "unit": "ml", "role": "base", "published": { "amount": 40, "unit": "ml" } },
+          { "ingredientId": "cointreau", "amount": 20, "unit": "ml", "role": "sweetener", "published": { "amount": 20, "unit": "ml" }, "note": "La fuente pide curaçao seco de naranja" },
+          { "ingredientId": "orange", "amount": 90, "unit": "ml", "role": "mixer", "published": { "amount": 90, "unit": "ml" }, "note": "Jugo recién exprimido" }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodaja de naranja",
+        "garnishItems": [{ "item": "orange", "form": "wheel" }]
+      }
+    ]
+  },
+  {
+    "id": "pisco-collins",
+    "name": "Pisco Collins",
+    "family": "Collins",
+    "source": "riff",
+    "validation": "verified",
+    "parentId": "tom-collins",
+    "collections": ["pisco", "highballs", "verano"],
+    "baseSpirit": "pisco",
+    "profile": ["highball", "citrus", "sparkling"],
+    "difficulty": 1,
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/1556/pisco-collins" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "pisco", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" } },
+          { "ingredientId": "lime", "amount": 25, "unit": "ml", "role": "acid", "published": { "amount": 25, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml", "role": "sweetener", "published": { "amount": 15, "unit": "ml", "as": "jarabe 2:1" } },
+          { "ingredientId": "soda", "amount": 50, "unit": "ml", "role": "mixer", "published": { "amount": 50, "unit": "ml" }, "top": true }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodaja de naranja y cereza en brocheta",
+        "garnishItems": [
+          { "item": "orange", "form": "wheel" },
+          { "item": "cherry", "form": "skewer" }
+        ],
+        "specNote": "La soda se agrega al final, sin agitar."
+      }
+    ]
+  },
+  {
+    "id": "mosquito",
+    "name": "Mosquito",
+    "family": "Smash",
+    "source": "author",
+    "validation": "verified",
+    "parentId": "mojito",
+    "collections": ["pisco", "sours", "verano"],
+    "baseSpirit": "pisco",
+    "profile": ["sour", "citrus", "herbal"],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de Hans Hilburg, El Pisquerito, Cusco, 2008. Lleva el Mojito al pisco, en vaso corto y sin soda.",
+      "year": 2008
+    },
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/2511/mosquito" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "mint", "amount": 6, "unit": "leaf", "role": "modifier", "published": { "amount": 6, "unit": "leaf" } },
+          { "ingredientId": "pisco", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" } },
+          { "ingredientId": "lime", "amount": 30, "unit": "ml", "role": "acid", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 32.5, "unit": "ml", "role": "sweetener", "published": { "amount": 22.5, "unit": "ml", "as": "jarabe 2:1" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Ramillete de menta",
+        "garnishItems": [{ "item": "mint", "form": "sprig" }],
+        "specNote": "La menta se agita con el resto, sin machacarla, y el trago se cuela fino. La fuente agrega de forma opcional unas gotas de un amargo para daiquiri."
+      }
+    ],
+    "omitted": [{ "text": "amargo para daiquiri (opcional)", "amount": 4, "unit": "drop" }]
+  },
+  {
+    "id": "chirulin",
+    "name": "Chirulín",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["pisco", "verano"],
+    "baseSpirit": "pisco",
+    "profile": ["citrus", "fruity", "spiced"],
+    "difficulty": 2,
+    "origin": {
+      "text": "Trago peruano de las comunidades afroperuanas de El Ingenio, provincia de Nasca. La versión tradicional lleva pampelmusa en lugar de pomelo."
+    },
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/24542/chirulin" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "pisco", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" } },
+          { "ingredientId": "grapefruit", "amount": 30, "unit": "ml", "role": "acid", "published": { "amount": 30, "unit": "ml" }, "note": "Pomelo rosado recién exprimido" },
+          { "ingredientId": "cinnamon-syrup", "amount": 15, "unit": "ml", "role": "sweetener", "published": { "amount": 15, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Gajo de pomelo rosado",
+        "garnishItems": [{ "item": "grapefruit", "form": "wedge" }],
+        "specNote": "La fuente suma unas gotas de solución salina o una pizca de sal."
+      }
+    ],
+    "omitted": [{ "text": "solución salina", "amount": 3, "unit": "drop" }]
+  },
+  {
+    "id": "dulchin",
+    "name": "Dulchin",
+    "family": "Daisy",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["pisco"],
+    "baseSpirit": "pisco",
+    "profile": ["fruity", "sweet", "citrus"],
+    "difficulty": 1,
+    "origin": {
+      "text": "Según David Wondrich, se creó para el heredero de una empresa ferretera de Nueva York, de quien toma el nombre, que no podía beber destilados de grano."
+    },
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/679/dulchin" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "pisco", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 60, "unit": "ml" } },
+          { "ingredientId": "orange-cognac-liqueur", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "apricot-liqueur", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "lime-cordial", "amount": 7.5, "unit": "ml", "role": "acid", "published": { "amount": 7.5, "unit": "ml" } },
+          { "ingredientId": "grenadine", "amount": 7.5, "unit": "ml", "role": "sweetener", "published": { "amount": 7.5, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Coupe",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja exprimida sobre el trago",
+        "garnishItems": [{ "item": "orange", "form": "peel" }],
+        "specNote": "La fuente agrega un poco de agua fría si el hielo está seco; se omite."
+      }
+    ],
+    "omitted": [{ "text": "agua fría, si el hielo está seco", "amount": 15, "unit": "ml" }]
+  },
+  {
+    "id": "double-grape",
+    "name": "Double Grape",
+    "family": "Manhattan",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["pisco"],
+    "baseSpirit": "pisco",
+    "profile": ["spirit-forward", "fruity", "bitter"],
+    "difficulty": 1,
+    "origin": {
+      "text": "Simon Difford, Cabinet Room, Londres."
+    },
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/3472/double-grape" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "pisco", "amount": 52.5, "unit": "ml", "role": "base", "published": { "amount": 52.5, "unit": "ml" } },
+          { "ingredientId": "dubonnet", "amount": 52.5, "unit": "ml", "role": "modifier", "published": { "amount": 52.5, "unit": "ml" }, "note": "La fuente usa Byrrh y admite Dubonnet" },
+          { "ingredientId": "grapefruit-bitters", "amount": 1, "unit": "dash", "role": "bitters", "published": { "amount": 1, "unit": "dash" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Coupe",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja exprimida y descartada; dos uvas rojas",
+        "garnishItems": [
+          { "item": "orange", "form": "peel" },
+          { "item": "grapes" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "andean-dusk",
+    "name": "Andean Dusk",
+    "family": "Champagne Cocktail",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["pisco"],
+    "baseSpirit": "pisco",
+    "profile": ["fruity", "citrus", "sparkling"],
+    "difficulty": 2,
+    "origin": {
+      "text": "Adaptado de una receta de Meaghan Dorman, Raines Law Room, Nueva York, hacia 2011. El nombre alude al pisco peruano y al color del espumante rosado.",
+      "year": 2011
+    },
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/3600/andean-dusk-cocktail" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "red-grape", "amount": 3, "unit": "unit", "role": "modifier", "published": { "amount": 3, "unit": "unit" }, "stage": "muddle", "note": "Sin semillas; se machacan en la coctelera" },
+          { "ingredientId": "pisco", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "lemon", "amount": 15, "unit": "ml", "role": "acid", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 10, "unit": "ml", "role": "sweetener", "published": { "amount": 7.5, "unit": "ml", "as": "jarabe 2:1" } },
+          { "ingredientId": "sparkling-wine", "amount": 75, "unit": "ml", "role": "mixer", "top": true, "note": "La fuente pide champaña rosada para completar y no da la cantidad; 75 ml es un valor nominal" }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Copa flauta",
+        "glassId": "flauta",
+        "garnish": "Uva roja fría dentro de la copa",
+        "garnishItems": [{ "item": "grapes" }],
+        "specNote": "El espumante se agrega al final, en la copa."
+      }
+    ]
+  },
+  {
+    "id": "pini",
+    "name": "Pini",
+    "family": "Digestivo",
+    "source": "classic",
+    "validation": "verified",
+    "collections": ["pisco"],
+    "baseSpirit": "pisco",
+    "profile": ["spirit-forward", "sweet"],
+    "difficulty": 1,
+    "origin": {
+      "text": "Londres, comienzos de la década de 2000. La fuente no nombra a su creador."
+    },
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/1539/pini" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "pisco", "amount": 50, "unit": "ml", "role": "base", "published": { "amount": 50, "unit": "ml" } },
+          { "ingredientId": "cognac", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" }, "note": "VSOP" },
+          { "ingredientId": "creme-de-cacao-white", "amount": 7.5, "unit": "ml", "role": "modifier", "published": { "amount": 7.5, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 7.5, "unit": "ml", "role": "sweetener", "published": { "amount": 5, "unit": "ml", "as": "jarabe 2:1" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Coupe",
+        "glassId": "coupe",
+        "garnish": "Cereza marrasquino",
+        "garnishItems": [{ "item": "cherry" }],
+        "specNote": "La fuente agrega un poco de agua fría si el hielo está seco; se omite."
+      }
+    ],
+    "omitted": [{ "text": "agua fría, si el hielo está seco", "amount": 7.5, "unit": "ml" }]
+  },
+  {
+    "id": "pisco-kid",
+    "name": "Pisco Kid",
+    "family": "Digestivo",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["pisco"],
+    "baseSpirit": "pisco",
+    "profile": ["spirit-forward", "sweet"],
+    "difficulty": 1,
+    "origin": {
+      "text": "Simon Difford, Cabinet Room, Londres, hacia 2012. Se inspira en una barra de chocolate blanco y en su publicidad de los años ochenta.",
+      "year": 2012
+    },
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/3491/pisco-kid" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "pisco", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "creme-de-cacao-white", "amount": 22.5, "unit": "ml", "role": "modifier", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "dry-white-wine", "amount": 10, "unit": "ml", "role": "modifier", "published": { "amount": 10, "unit": "ml" }, "note": "Sauvignon Blanc, frío" },
+          { "ingredientId": "fino-sherry", "amount": 10, "unit": "ml", "role": "modifier", "published": { "amount": 10, "unit": "ml" }, "note": "Frío" }
+        ],
+        "method": "stir",
+        "ice": { "serve": "none" },
+        "glass": "Coupe",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja exprimida y descartada; chocolate blanco",
+        "garnishItems": [{ "item": "orange", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "suzie-cocktail",
+    "name": "Suzie Cocktail",
+    "family": "Smash",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["pisco", "verano"],
+    "baseSpirit": "pisco",
+    "profile": ["fruity", "bitter", "herbal"],
+    "difficulty": 1,
+    "origin": {
+      "text": "Simon Difford, Cabinet Room, Londres, agosto de 2015.",
+      "year": 2015
+    },
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/3583/suzie-cocktail" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "pisco", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "gentian-liqueur", "amount": 10, "unit": "ml", "role": "modifier", "published": { "amount": 10, "unit": "ml" } },
+          { "ingredientId": "pineapple", "amount": 37.5, "unit": "ml", "role": "mixer", "published": { "amount": 37.5, "unit": "ml" }, "note": "Jugo" },
+          { "ingredientId": "dry-white-wine", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" }, "note": "Sauvignon Blanc" },
+          { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml", "role": "sweetener", "published": { "amount": 10, "unit": "ml", "as": "jarabe 2:1" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Gajo de piña en el borde",
+        "garnishItems": [{ "item": "pineapple", "form": "wedge" }]
+      }
+    ]
+  },
+  {
+    "id": "pisco-fruit-cup-diffords-cup-no9",
+    "name": "Pisco Fruit Cup (Difford's Cup No.9)",
+    "family": "Highball",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["pisco", "highballs", "verano"],
+    "baseSpirit": "pisco",
+    "profile": ["highball", "fruity", "sparkling"],
+    "difficulty": 2,
+    "origin": {
+      "text": "Simon Difford, Cabinet Room, Londres, junio de 2017. Pertenece a los fruit cups, la familia inglesa del Pimm's.",
+      "year": 2017
+    },
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/4212/pisco-fruit-cup-diffords-cup-no9" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "pisco", "amount": 25, "unit": "ml", "role": "base", "published": { "amount": 25, "unit": "ml" } },
+          { "ingredientId": "cointreau", "amount": 25, "unit": "ml", "role": "modifier", "published": { "amount": 25, "unit": "ml" }, "note": "La fuente pide curaçao seco de naranja" },
+          { "ingredientId": "sweet-vermouth", "amount": 25, "unit": "ml", "role": "modifier", "published": { "amount": 25, "unit": "ml" } },
+          { "ingredientId": "angostura", "amount": 2, "unit": "dash", "role": "bitters", "published": { "amount": 2, "unit": "dash" }, "note": "La fuente pide amargo peruano Chuncho" },
+          { "ingredientId": "ginger-ale", "amount": 50, "unit": "ml", "role": "mixer", "published": { "amount": 50, "unit": "ml" } },
+          { "ingredientId": "cola", "amount": 50, "unit": "ml", "role": "mixer", "published": { "amount": 50, "unit": "ml" } }
+        ],
+        "method": "build",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodajas de limón, naranja y frutilla, ramita de menta y borraja",
+        "garnishItems": [
+          { "item": "lemon", "form": "wheel" },
+          { "item": "orange", "form": "wheel" },
+          { "item": "mint", "form": "sprig" }
+        ],
+        "specNote": "Parte de la fruta y de la menta va entre el hielo, y el resto encima."
+      }
+    ]
+  },
+  {
+    "id": "picasso-sour",
+    "name": "Picasso Sour",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["pisco", "sours"],
+    "baseSpirit": "pisco",
+    "profile": ["sour", "citrus", "herbal"],
+    "difficulty": 2,
+    "origin": {
+      "text": "Adaptado de una receta de Sean Halse, Gold On 27, Burj Al Arab, Dubái, 2016.",
+      "year": 2016
+    },
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/3946/picasso-sour" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "pisco", "amount": 45, "unit": "ml", "role": "base", "published": { "amount": 45, "unit": "ml" } },
+          { "ingredientId": "cointreau", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" } },
+          { "ingredientId": "lemon", "amount": 25, "unit": "ml", "role": "acid", "published": { "amount": 25, "unit": "ml" } },
+          { "ingredientId": "egg-white", "amount": 20, "unit": "ml", "role": "texture", "published": { "amount": 20, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml", "role": "sweetener", "published": { "amount": 10, "unit": "ml", "as": "jarabe 2:1" } },
+          { "ingredientId": "absinthe", "amount": 4, "unit": "dash", "role": "modifier", "published": { "amount": 4, "unit": "dash" } }
+        ],
+        "method": "shake",
+        "batch": "sour",
+        "ice": { "serve": "none" },
+        "glass": "Coupe",
+        "glassId": "coupe",
+        "garnish": "Amargo aromático sobre la espuma, con plantilla o en gotas",
+        "garnishItems": [{ "item": "angostura" }],
+        "specNote": "Se agita primero con hielo y después sin hielo, para levantar la espuma."
+      }
+    ]
+  },
+  {
+    "id": "the-artists-muse",
+    "name": "The Artist's Muse",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": ["pisco", "sours"],
+    "baseSpirit": "pisco",
+    "profile": ["sour", "bitter", "fruity"],
+    "difficulty": 2,
+    "origin": {
+      "text": "Maggie Eckl, The Dead Rabbit, Nueva York, 2016. El nombre alude a Suze, la genciana de la versión original, que Picasso llevó a un cuadro.",
+      "year": 2016
+    },
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/4122/the-artists-muse" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "pisco", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "gentian-liqueur", "amount": 30, "unit": "ml", "role": "modifier", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "peach-liqueur", "amount": 15, "unit": "ml", "role": "modifier", "published": { "amount": 15, "unit": "ml" }, "note": "La fuente pide crema de durazno de viña" },
+          { "ingredientId": "lemon", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 22.5, "unit": "ml" } },
+          { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml", "role": "sweetener", "published": { "amount": 10, "unit": "ml", "as": "jarabe 2:1" } },
+          { "ingredientId": "egg-white", "amount": 15, "unit": "ml", "role": "texture", "published": { "amount": 15, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "batch": "sour",
+        "ice": { "serve": "none" },
+        "glass": "Coupe",
+        "glassId": "coupe",
+        "garnish": "Absenta atomizada sobre el trago",
+        "garnishItems": [],
+        "specNote": "Se agita primero con hielo y después sin hielo, para levantar la espuma."
+      }
+    ]
+  },
+  {
+    "id": "yellow-negroni",
+    "name": "Yellow Negroni",
+    "family": "Negroni",
+    "source": "author",
+    "validation": "verified",
+    "parentId": "negroni",
+    "collections": ["pisco", "negroni-variations"],
+    "baseSpirit": "pisco",
+    "profile": ["bitter", "herbal", "sweet"],
+    "difficulty": 1,
+    "origin": {
+      "text": "Simon Difford, Cabinet Room, Londres, enero de 2017. Aperitivo en partes iguales con tres licores amarillos.",
+      "year": 2017
+    },
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/4057/yellow-negroni" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "pisco", "amount": 20, "unit": "ml", "role": "base", "published": { "amount": 20, "unit": "ml" } },
+          { "ingredientId": "limoncello", "amount": 20, "unit": "ml", "role": "modifier", "published": { "amount": 20, "unit": "ml" } },
+          { "ingredientId": "gentian-liqueur", "amount": 20, "unit": "ml", "role": "modifier", "published": { "amount": 20, "unit": "ml" } },
+          { "ingredientId": "yellow-chartreuse", "amount": 20, "unit": "ml", "role": "modifier", "published": { "amount": 20, "unit": "ml" }, "note": "La fuente admite génépy" },
+          { "ingredientId": "blanc-vermouth", "amount": 20, "unit": "ml", "role": "modifier", "published": { "amount": 20, "unit": "ml" }, "note": "Frío de refrigerador" }
+        ],
+        "method": "build",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [{ "item": "lemon", "form": "peel" }]
+      }
+    ]
+  },
+  {
+    "id": "south-pacific-contessa",
+    "name": "South Pacific Contessa",
+    "family": "Negroni",
+    "source": "riff",
+    "validation": "verified",
+    "parentId": "contessa",
+    "collections": ["pisco", "negroni-variations"],
+    "baseSpirit": "pisco",
+    "profile": ["spirit-forward", "bitter", "citrus"],
+    "difficulty": 1,
+    "origin": {
+      "text": "Lleva al pisco la Contessa de John Gertsen, que va con gin; la idea viene de una versión brasileña de Tiago Carpenedo."
+    },
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/33304/south-pacific-contessa" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "pisco", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "aperol", "amount": 30, "unit": "ml", "role": "modifier", "published": { "amount": 30, "unit": "ml" }, "note": "La fuente pide Aperitivo Luxardo, de estilo Aperol" },
+          { "ingredientId": "dry-vermouth", "amount": 30, "unit": "ml", "role": "modifier", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "orange-bitters", "amount": 1, "unit": "dash", "role": "bitters", "published": { "amount": 1, "unit": "dash" } }
+        ],
+        "method": "stir",
+        "ice": { "serve": "large-cube" },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Rodaja de naranja",
+        "garnishItems": [{ "item": "orange", "form": "wheel" }]
+      }
+    ]
+  },
+  {
+    "id": "yes-dear",
+    "name": "Yes Dear!",
+    "family": "Daisy",
+    "source": "riff",
+    "validation": "verified",
+    "parentId": "last-word",
+    "collections": ["pisco", "sours"],
+    "baseSpirit": "pisco",
+    "profile": ["sour", "herbal", "citrus"],
+    "difficulty": 1,
+    "origin": {
+      "text": "Variación del Last Word con pisco en lugar de gin."
+    },
+    "references": [
+      { "source": "diffords", "url": "https://www.diffordsguide.com/cocktails/recipe/19909/yes-dear" }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "pisco", "amount": 30, "unit": "ml", "role": "base", "published": { "amount": 30, "unit": "ml" } },
+          { "ingredientId": "green-chartreuse", "amount": 20, "unit": "ml", "role": "modifier", "published": { "amount": 20, "unit": "ml" } },
+          { "ingredientId": "maraschino", "amount": 20, "unit": "ml", "role": "modifier", "published": { "amount": 20, "unit": "ml" } },
+          { "ingredientId": "lime", "amount": 20, "unit": "ml", "role": "acid", "published": { "amount": 20, "unit": "ml" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Coupe",
+        "glassId": "coupe",
+        "garnish": "Cereza marrasquino en brocheta",
+        "garnishItems": [{ "item": "cherry", "form": "skewer" }],
+        "specNote": "Lleva un poco más de pisco que las partes iguales habituales. La fuente agrega un poco de agua fría; se omite."
+      }
+    ],
+    "omitted": [{ "text": "agua fría", "amount": 10, "unit": "ml" }]
+  },
+  {
+    "id": "pisco-bees-knees",
+    "name": "Pisco Bee's Knees",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "parentId": "bees-knees",
+    "collections": ["pisco", "sours"],
+    "baseSpirit": "pisco",
+    "profile": ["sour", "citrus"],
+    "difficulty": 1,
+    "origin": {
+      "text": "Leishla Maldonado, Loma, Providence (Rhode Island)."
+    },
+    "references": [
+      { "source": "punch", "url": "https://punchdrink.com/recipes/pisco-bees-knees/" }
+    ],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "pisco", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 2, "unit": "oz" }, "note": "La fuente pide un pisco de uva Italia, floral" },
+          { "ingredientId": "honey-syrup", "amount": 22.5, "unit": "ml", "role": "sweetener", "published": { "amount": 0.75, "unit": "oz" }, "note": "La fuente lo prepara 2:1, con dos partes de miel por una de agua" },
+          { "ingredientId": "lemon", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 0.75, "unit": "oz" } }
+        ],
+        "method": "shake",
+        "ice": { "serve": "none" },
+        "glass": "Coupe",
+        "glassId": "coupe",
+        "garnish": "Rodaja de limón sin semillas",
+        "garnishItems": [{ "item": "lemon", "form": "wheel" }],
+        "specNote": "Con el jarabe de miel 3:1 del catálogo queda algo más dulce que en la fuente."
+      }
+    ]
+  },
+  {
+    "id": "the-peruvian-paloma",
+    "name": "The Peruvian Paloma",
+    "family": "Highball",
+    "source": "author",
+    "validation": "verified",
+    "parentId": "paloma",
+    "collections": ["pisco", "highballs", "verano"],
+    "baseSpirit": "pisco",
+    "profile": ["highball", "citrus", "sparkling"],
+    "difficulty": 1,
+    "origin": {
+      "text": "Natalie Migliarini. Una Paloma con pisco en lugar de tequila."
+    },
+    "references": [
+      { "source": "vinepair", "url": "https://vinepair.com/cocktail-recipe/the-peruvian-paloma-recipe/" }
+    ],
+    "specs": [
+      {
+        "id": "vinepair",
+        "source": "vinepair",
+        "accessed": "2026-12-22",
+        "ingredients": [
+          { "ingredientId": "pisco", "amount": 60, "unit": "ml", "role": "base", "published": { "amount": 2, "unit": "oz" } },
+          { "ingredientId": "lime", "amount": 22.5, "unit": "ml", "role": "acid", "published": { "amount": 0.75, "unit": "oz" } },
+          { "ingredientId": "grapefruit-soda", "amount": 60, "unit": "ml", "role": "mixer", "published": { "amount": 2, "unit": "oz" }, "top": true }
+        ],
+        "method": "build",
+        "ice": { "serve": "cubes" },
+        "glass": "Vaso Old Fashioned o Collins",
+        "glassId": "collins",
+        "garnish": "Borde de sal",
+        "garnishItems": [{ "item": "salt", "form": "rim" }]
+      }
+    ]
+  }
+]

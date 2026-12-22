@@ -1,0 +1,136 @@
+[
+  { "id": "macunaima", "method": "shake", "lines": [
+    { "text": "Cachaça (unaged)", "amount": 50, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 20, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water)", "amount": 15, "unit": "ml" },
+    { "text": "Fernet Branca liqueur", "amount": 7.5, "unit": "ml" }
+  ] },
+  { "id": "bitter-in-brazil", "method": "stir", "lines": [
+    { "text": "Cachaça (unaged)", "amount": 45, "unit": "ml" },
+    { "text": "Ferrand Dry Curaçao liqueur", "amount": 22.5, "unit": "ml" },
+    { "text": "Punt E Mes vermouth amaro", "amount": 22.5, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water)", "amount": 5, "unit": "ml" },
+    { "text": "Fernet Branca liqueur", "amount": 0.5, "unit": "barspoon" },
+    { "text": "Chilled water/mineral water", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "brazil-66", "method": "shake", "lines": [
+    { "text": "Cachaça (unaged)", "amount": 45, "unit": "ml" },
+    { "text": "Triple sec liqueur (40% alc./vol.)", "amount": 15, "unit": "ml" },
+    { "text": "Orange juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water)", "amount": 7.5, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "brazil-basil-smash", "method": "shake", "lines": [
+    { "text": "Basil leaves (fresh)", "amount": 12, "unit": "leaf" },
+    { "text": "Cachaça (unaged)", "amount": 60, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 22.5, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water)", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "brazilian-contessa", "method": "stir", "lines": [
+    { "text": "Cachaça (unaged)", "amount": 30, "unit": "ml" },
+    { "text": "Aperitivo Luxardo (Aperol-style liqueur)", "amount": 30, "unit": "ml" },
+    { "text": "Strucchi Dry Vermouth", "amount": 30, "unit": "ml" },
+    { "text": "Orange Bitters by Angostura", "amount": 1, "unit": "dash" }
+  ] },
+  { "id": "cachaca-fruit-cup", "method": "build", "lines": [
+    { "text": "Cachaça (unaged)", "amount": 25, "unit": "ml" },
+    { "text": "Ferrand Dry Curaçao liqueur", "amount": 25, "unit": "ml" },
+    { "text": "Strucchi Rosso Vermouth", "amount": 25, "unit": "ml" },
+    { "text": "Angostura Aromatic Bitters", "amount": 2, "unit": "dash" },
+    { "text": "Thomas Henry Ginger Ale", "amount": 50, "unit": "ml" },
+    { "text": "Cola", "amount": 50, "unit": "ml" }
+  ] },
+  { "id": "edisons-medicine", "method": "shake", "lines": [
+    { "text": "Basil leaves (fresh)", "amount": 6, "unit": "leaf" },
+    { "text": "Cachaça (unaged)", "amount": 45, "unit": "ml" },
+    { "text": "Yellow Chartreuse (or génépy liqueur)", "amount": 15, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 22.5, "unit": "ml" },
+    { "text": "Agave syrup (agave nectar)", "amount": 15, "unit": "ml" },
+    { "text": "Chilled water/mineral water (omit if using wet ice)", "amount": 10, "unit": "ml" }
+  ] },
+  { "id": "lavarello", "method": "stir", "lines": [
+    { "text": "Cachaça (unaged)", "amount": 40, "unit": "ml" },
+    { "text": "Aperitivo Luxardo (Aperol-style liqueur)", "amount": 20, "unit": "ml" },
+    { "text": "Cynar or other carciofo amaro", "amount": 10, "unit": "ml" },
+    { "text": "Bob's Chocolate bitters", "amount": 1, "unit": "dash" },
+    { "text": "Chilled water/mineral water", "amount": 10, "unit": "ml" }
+  ] },
+  { "id": "lemon-beat", "method": "shake", "lines": [
+    { "text": "Cachaça (unaged)", "amount": 60, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 30, "unit": "ml" },
+    { "text": "Honey syrup (3 honey to 1 water, by weight)", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "orinoco", "method": "shake", "lines": [
+    { "text": "Cachaça (unaged)", "amount": 60, "unit": "ml" },
+    { "text": "Apple juice/apple cider (cloudy & unsweetened)", "amount": 45, "unit": "ml" },
+    { "text": "Lustau Jarana Fino Sherry", "amount": 10, "unit": "ml" },
+    { "text": "Giffard White Crème de Cacao Liqueur", "amount": 7.5, "unit": "ml" },
+    { "text": "Orgeat (almond) sugar syrup (2:1)", "amount": 10, "unit": "ml" }
+  ] },
+  { "id": "pineapple-and-mint-caipirinha", "method": "build", "lines": [
+    { "text": "Lime (fresh), chopped", "amount": 0.5, "unit": "unit" },
+    { "text": "Powdered sugar (white sugar ground in a mortar and pestle)", "amount": 3, "unit": "barspoon" },
+    { "text": "Pineapple (fresh)", "amount": 4, "unit": "cube" },
+    { "text": "Mint leaves (fresh)", "amount": 2, "unit": "leaf" },
+    { "text": "Cachaça (unaged), from the freezer", "amount": 60, "unit": "ml" }
+  ] },
+  { "id": "ironbound", "method": "stir", "lines": [
+    { "text": "Cachaça (unaged)", "amount": 30, "unit": "ml" },
+    { "text": "Calvados / apple brandy / straight applejack", "amount": 30, "unit": "ml" },
+    { "text": "Bénédictine D.O.M. liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Demerara/Muscovado/brown sugar syrup (2 sugar to 1 water)", "amount": 5, "unit": "ml" },
+    { "text": "Peychaud's or other Creole-style bitters", "amount": 2, "unit": "dash" }
+  ] },
+  { "id": "brasil", "method": "shake", "lines": [
+    { "text": "Cachaça (unaged)", "amount": 40, "unit": "ml" },
+    { "text": "Yellow Chartreuse (or génépy liqueur)", "amount": 20, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 25, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water)", "amount": 10, "unit": "ml" }
+  ] },
+  { "id": "batida-rosa", "method": "shake", "lines": [
+    { "text": "Thomas Henry Soda Water", "amount": 45, "unit": "ml" },
+    { "text": "Cachaça (unaged)", "amount": 45, "unit": "ml" },
+    { "text": "Pineapple juice", "amount": 22.5, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 22.5, "unit": "ml" },
+    { "text": "Grenadine/pomegranate syrup", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "batida-de-coco", "method": "blend", "lines": [
+    { "text": "Cachaça (unaged)", "amount": 60, "unit": "ml" },
+    { "text": "Cream of coconut (e.g. Coco Lopez, Re'al etc.)", "amount": 60, "unit": "ml" },
+    { "text": "Condensed milk", "amount": 30, "unit": "ml" }
+  ] },
+  { "id": "floripa", "method": "shake", "lines": [
+    { "text": "Cachaça (unaged)", "amount": 45, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 22.5, "unit": "ml" },
+    { "text": "Aperitivo Luxardo (Aperol-style liqueur)", "amount": 15, "unit": "ml" },
+    { "text": "Passion fruit syrup", "amount": 10, "unit": "ml" },
+    { "text": "Saline solution (20g sea salt to 80g water) or pinch of salt", "amount": 3, "unit": "drop" }
+  ] },
+  { "id": "brazilian-cosmopolitan", "method": "shake", "lines": [
+    { "text": "Cachaça (unaged)", "amount": 30, "unit": "ml" },
+    { "text": "Triple sec liqueur (40% alc./vol.)", "amount": 25, "unit": "ml" },
+    { "text": "Cranberry juice (sweetened)", "amount": 40, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Saline solution (20g sea salt to 80g water) or pinch of salt", "amount": 2, "unit": "drop" }
+  ] },
+  { "id": "brazilian-nail", "method": "stir", "lines": [
+    { "text": "Cachaça (unaged)", "amount": 45, "unit": "ml" },
+    { "text": "Blended Scotch whisky", "amount": 15, "unit": "ml" },
+    { "text": "Honey herbal whisk(e)y liqueur (e.g. Drambuie & Glayva)", "amount": 22.5, "unit": "ml" }
+  ] },
+  { "id": "brazuca-remedy", "method": "shake", "lines": [
+    { "text": "Basil leaves (fresh)", "amount": 3, "unit": "leaf" },
+    { "text": "Cachaça (unaged)", "amount": 45, "unit": "ml" },
+    { "text": "Pallini Limoncello", "amount": 20, "unit": "ml" },
+    { "text": "Aperitivo Luxardo (Aperol-style liqueur)", "amount": 20, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 10, "unit": "ml" },
+    { "text": "Honey syrup (3 honey to 1 water, by weight)", "amount": 5, "unit": "ml" },
+    { "text": "Egg white (pasteurised), or Vegg White vegan egg white alternative, or 3 dashes Fee Brothers Fee Foam", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "iz-bananaz", "method": "shake", "lines": [
+    { "text": "Cachaça (unaged)", "amount": 45, "unit": "ml" },
+    { "text": "Amaro (e.g. Montenegro)", "amount": 30, "unit": "ml" },
+    { "text": "Giffard Banane du Brésil liqueur", "amount": 22.5, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 22.5, "unit": "ml" }
+  ] }
+]
