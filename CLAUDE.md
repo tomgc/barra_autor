@@ -17,6 +17,7 @@ Cocktail manager personal (PWA sin servidor): inventario de barra, recetas dispo
 - `index.html`, `app.js`, `styles.css`: interfaz y rutas.
 - `catalogo/`: fuente del catálogo (un archivo por receta en `catalogo/recetas/`, más ingredientes, vasos, fuentes y vocabularios). Se edita aquí.
 - `R/31_revisar_candidatas.R`: revisa las recetas candidatas de un encargo (validación, doble lectura, duplicados y tabla para validar); su prueba es `R/32_probar_revision.R`. Los chequeos del catálogo viven en `10_utils/20_catalogo.R`.
+- `R/34_cargar_candidatas.R`: carga al catálogo las candidatas que Tomás validó, menos las que deja fuera (`--ensayo` no escribe).
 - `R/30_compilar_catalogo.R`: valida `catalogo/` y genera `data/recipes.js`, `data/ingredients.js` y `data/collections.js`. Esos tres no se editan a mano.
 - `R/11_componer_ilustraciones.R`: compone la ilustración de las recetas sin una a mano (D23), con `10_utils/30_color.R`, `10_utils/31_ilustracion.R`, `catalogo/colores.json`, `catalogo/piezas.json` y `assets/cocktails/piezas/`; su prueba es `R/33_probar_ilustraciones.R`.
 - `js/engine/`: motores puros (disponibilidad, escalado, ajuste, búsqueda, comparación, descubrimiento, estado de las botellas y noche en casa).
@@ -41,6 +42,7 @@ Cocktail manager personal (PWA sin servidor): inventario de barra, recetas dispo
 
 ## Últimos cambios
 
+- 2026-12-22: primera ola del recetario evaluada y lista para validar (200 candidatas); 70 specs con la fuente confirmada; unidades rodaja y gajo, media unidad se muestra como media y las piezas sin jugo dejan de sumar 30 ml; `R/34_cargar_candidatas.R`; 113 pruebas; caché `mba-v13`.
 - 2026-12-22: Noche en casa (N4), estado de las botellas y lista de compras (N5, D24), esquema de datos 2 con migración; ilustraciones compuestas desde los datos (D23); 110 pruebas de la app y 23 del compositor; caché `mba-v12`.
 - 2026-12-22: catálogo v2 (D22): fuente en `catalogo/`, compilador en R, 7 recetas con dos specs; Modo Barra paso a paso, spec por fuente y página de ingrediente; Saturn como copa sling; 94 pruebas; caché `mba-v10`.
 - 2026-12-22: auditoría de arquitectura y propuesta (`50_documentacion/activa/50_propuesta_arquitectura.md`); etapa 1 aplicada: índices en memoria, tarjetas por tandas y caché de ilustraciones separada; 88 pruebas; caché `mba-v9`.

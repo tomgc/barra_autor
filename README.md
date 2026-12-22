@@ -59,6 +59,8 @@ Los valores permitidos están en `catalogo/vocabularios.json`; las fuentes, en `
 
 Para cargas grandes, `R/31_revisar_candidatas.R` revisa recetas candidatas antes de validarlas: les aplica los mismos chequeos del catálogo, compara dos lecturas independientes de cada página, avisa repetidas y arma la tabla de validación. Se prueba con `Rscript R/32_probar_revision.R`.
 
+Las validadas se cargan con `R/34_cargar_candidatas.R`: recibe las candidatas, los ingredientes nuevos y la lista de las que quedan fuera, valida todo y escribe solo si no hay errores (`--ensayo` dice qué haría sin escribir). Después se corren `R/11`, `R/10 --solo-nuevas` y `R/30`, y se sube `CACHE_VERSION`.
+
 ## 5. Agregar ingredientes
 
 Agrega el ingrediente en `catalogo/ingredientes.json` y compila igual que una receta. Se nombra por su tipo, nunca por la marca (la marca va en `brands`). `substitutes` lista sustituciones aceptables. `kindOf` indica que es un tipo de otro más general: un ron jamaicano sirve cuando la receta pide ron, pero no al revés. `abv` es una graduación de referencia y `balanceClass` indica si lo mueve el ajuste dulce/seco.
@@ -116,7 +118,9 @@ Para dibujar una a mano, el flujo es SVG → WebP:
 source(here::here("R", "10_ilustraciones_a_webp.R"))
 ```
 
-   El script (paquetes `here`, `rsvg`, `webp` y `magick`) escribe `assets/cocktails/<id>.webp` (512 px) y `<id>-256.webp` (256 px), la hoja de contacto `assets/cocktails/_hoja_contacto.png` para revisar la coherencia del set, y **falla con `stop()` si alguna receta del catálogo queda sin SVG o sin WebP**. Los WebP existen porque los filtros SVG son caros de pintar en el teléfono con muchas tarjetas a la vez.
+   Con `Rscript R/10_ilustraciones_a_webp.R --solo-nuevas` convierte solo las que no tienen WebP.
+
+   El script (paquetes `here`, `rsvg`, `webp` y `magick`) escribe `assets/cocktails/<id>.webp` (512 px) y `<id>-256.webp` (256 px), la hoja de contacto `assets/cocktails/_hoja_contacto.jpg` para revisar la coherencia del set, y **falla con `stop()` si alguna receta del catálogo queda sin SVG o sin WebP**. Los WebP existen porque los filtros SVG son caros de pintar en el teléfono con muchas tarjetas a la vez.
 3. **Compila el catálogo** (sección 4): el script conecta la ilustración con su receta y avisa si falta. La app las guarda para usarlas sin red; no van en `PRECACHE`.
 
 Recetas sin imagen (personales, Laboratorio) usan la genérica (`assets/cocktails/src/_generica.svg` → `_generica.webp`), igual que cualquier ilustración que no cargue. El Modo Barra no muestra ilustración. La cristalería vacía está en `assets/glassware/` (SVG, de referencia para dibujar nuevas recetas). La guía de estilo está en `PLAN.md` (§8) y la referencia visual en `assets/reference/`.

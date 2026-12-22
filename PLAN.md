@@ -1,6 +1,6 @@
 # barra de autor: plan de proyecto
 
-Versión 21 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
+Versión 22 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
 
 ## 1. Decisiones tomadas
 
@@ -29,6 +29,7 @@ Versión 21 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ]
 | D22 | Catálogo v2: la fuente es `catalogo/` (un archivo por receta) y `R/30_compilar_catalogo.R` valida y genera `data/recipes.js`, `data/ingredients.js` y `data/collections.js`, que ya no se editan. Una receta puede tener varias specs, una por fuente; la primera es la que se muestra por defecto | Aprobado por Tomás el 2026-12-22. Permite crecer sin duplicar recetas y sin tocar favoritos, notas ni historial |
 | D23 | Las recetas sin ilustración a mano llevan una compuesta desde sus datos (vaso, color de la mezcla, hielo y garnish), con piezas sacadas de las dibujadas. Las 196 a mano se conservan | Estilo aprobado por Tomás el 2026-12-22 con la hoja `hoja_ilustraciones_compuestas` (60 recetas nuevas y 10 pares); con cientos de recetas no se dibuja una por una |
 | D24 | El nivel de las botellas es aproximado, en cuatro estados y sin descontar mililitros. Lo que está por acabarse o se acabó entra solo a la lista de compras; lo que nunca fue de la barra, no | Indicación de Tomás (2026-12-22): no usará la app para todo lo que prepara |
+| D25 | Unidades `slice` (rodaja) y `wedge` (gajo). Una `unit` suma volumen solo si es líquida o rinde jugo en el vaso (clara, yema, huevo, espresso, lima machacada): `PIECE_ML` en `js/units.js` | Toda `unit` sumaba 30 ml, también un clavo o una rodaja de pepino, y eso bajaba el ABV estimado |
 | D8 | `validation` en cada receta: owner / verified / approved (desde D20 el catálogo solo admite verified) | Trazabilidad de cada spec: entregada por Tomás, contrastada con la referencia, o propuesta y aprobada. |
 
 ## 2. Modelo de datos (corrección clave de la spec)
@@ -122,11 +123,11 @@ Ruta aprobada el 2026-12-22 (sesión 3):
 
 Pedidos de Tomás del 2026-12-22, desarrollados en `50_documentacion/activa/50_propuesta_arquitectura.md`:
 
-- [~] P11: revisión web de recetas nuevas para un recetario muchísimo más amplio (etapa 3 de la propuesta). Primera ola: encargo listo para correr en `50_documentacion/encargos/202612/20261222_recetario_ola_1/`; sus candidatas esperan después la validación de Tomás.
+- [~] P11: revisión web de recetas nuevas para un recetario muchísimo más amplio (etapa 3 de la propuesta). Primera ola: encargo ejecutado y evaluado en `50_documentacion/encargos/202612/20261222_recetario_ola_1/`; 200 candidatas esperan la validación de Tomás (`anexos/50_candidatas_ajustadas.json`, con los cambios en `anexos/50_ajustes.md`). La carga está ensayada con `R/34_cargar_candidatas.R`. Para la próxima ola: vaso de shot, Caneflower, Esmeralda y calafate en otras fuentes; sin Imbibe, Liquor.com ni Saveur, que no se dejan leer.
 - [x] P12: arquitectura de datos auditada y mejorada (etapas 1 y 2 de la propuesta; caché `mba-v10`).
 - [~] P13: funcionalidades nuevas. Hechas: N1 Modo Barra paso a paso, N2 spec por fuente, N3 página de ingrediente, N4 Noche en casa y N5 estado de las botellas (D24). Siguen N6 a N8.
-- [x] P15: ilustraciones compuestas desde los datos (etapa 4, D23). Al cargar la primera ola: sumar los colores de los ingredientes nuevos y los garnish que falten en el vocabulario (pepino, albahaca, flores, chocolate, coco).
-- [~] P14: confirmar la fuente de las 77 specs con `sourceInferred` (tarea T3 del encargo de P11).
+- [x] P15: ilustraciones compuestas desde los datos (etapa 4, D23). Los colores de los ingredientes nuevos y los garnish que faltaban para la primera ola ya están.
+- [~] P14: confirmar la fuente de las 77 specs con `sourceInferred`: 70 confirmadas contra su página. Quedan 7 para decidir con Tomás: Clover Club, Greenpoint, Missionary's Downfall, New York Sour y Zombie no calzan con ninguna de sus fuentes; Gold Rush calza con Punch y no con Difford's; Italian Sidecar cita una página que no se pudo leer.
 - [ ] P4 suma los desvíos del eco de `/apertura`: 3 archivos de datos de encargos sin autorización registrada, y `index.html` y `tests.html` alcanzados por `/*.html` del `.gitignore`.
 
 ### Ruta anterior
