@@ -1,6 +1,6 @@
 # barra de autor: plan de proyecto
 
-Versión 24 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
+Versión 25 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
 
 ## 1. Decisiones tomadas
 
@@ -33,6 +33,8 @@ Versión 24 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ]
 | D26 | Las recetas de una ola se cargan todas, sin validación una por una: las respalda la doble lectura y una auditoría externa. La que no guste se quita después | Decisión de Tomás (2026-12-22); reemplaza la validación previa de D19 y P11 |
 | D27 | Un sustituto no vale si la receta ya lleva ese ingrediente, ni se declara si quita el sabor que da nombre al trago | Auditoría externa: la app daba por posibles un Episcopal de un solo licor y un Hibiscus Gin Sour sin hibisco |
 | D28 | En el ingrediente principal (`role: "base"`) solo se acepta otra versión de lo mismo, marcada con `base: true` en `substitutes`: gin por gin, whiskey por whiskey americano, ron por ron, jerez por jerez. Tequila por mezcal, ron por cachaça, pisco por grappa o coñac por brandy de manzana ya no: la receta aparece como incompleta | Decisión de Tomás (2026-12-22): "un cocktail al que falta su ingrediente principal ya no es ese cocktail" |
+| D29 | Correcciones contra la fuente en recetas anteriores: Greenpoint, Tom Collins, Vodka Martini, Canchánchara, Whiskey Sour, y la sal opcional en El Claridge, Rosita y Martinez | Tomás pidió resolver toda duda antes de cerrar (2026-12-22); detalle en `50_documentacion/encargos/202612/20261222_recetario_ola_1/anexos/50_auditoria_externa.md` |
+| D30 | El agua está siempre disponible: no falta, no se compra ni aparece en Mi barra (`ALWAYS_THERE` en `js/engine/matching.js`) | Duchess aparecía incompleta por "Agua fría" |
 | D8 | `validation` en cada receta: owner / verified / approved (desde D20 el catálogo solo admite verified) | Trazabilidad de cada spec: entregada por Tomás, contrastada con la referencia, o propuesta y aprobada. |
 
 ## 2. Modelo de datos (corrección clave de la spec)
@@ -130,7 +132,7 @@ Pedidos de Tomás del 2026-12-22, desarrollados en `50_documentacion/activa/50_p
 - [x] P12: arquitectura de datos auditada y mejorada (etapas 1 y 2 de la propuesta; caché `mba-v10`).
 - [~] P13: funcionalidades nuevas. Hechas: N1 Modo Barra paso a paso, N2 spec por fuente, N3 página de ingrediente, N4 Noche en casa y N5 estado de las botellas (D24). Siguen N6 a N8.
 - [x] P15: ilustraciones compuestas desde los datos (etapa 4, D23). Los colores de los ingredientes nuevos y los garnish que faltaban para la primera ola ya están.
-- [~] P14: confirmar la fuente de las 77 specs con `sourceInferred`: 70 confirmadas contra su página. Quedan 7 para decidir con Tomás: Clover Club, Greenpoint, Missionary's Downfall, New York Sour y Zombie no calzan con ninguna de sus fuentes; Gold Rush calza con Punch y no con Difford's; Italian Sidecar cita una página que no se pudo leer.
+- [x] P14: ninguna spec queda con la fuente por confirmar. Además se releyeron las 126 specs anteriores que nadie había contrastado en la sesión 3; con Greenpoint, 8 se corrigieron (D29).
 - [ ] P4 suma los desvíos del eco de `/apertura`: 3 archivos de datos de encargos sin autorización registrada, y `index.html` y `tests.html` alcanzados por `/*.html` del `.gitignore`.
 
 ### Ruta anterior

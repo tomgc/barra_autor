@@ -32,3 +32,15 @@ Las 200 páginas abrieron. Ninguna cantidad de licor, jugo o jarabe estaba mal; 
 - Recetas casi iguales: Improved Bronx y Bronx, Reverse Martini y Astoria, los dos Fruit Cup.
 - Nombres del mismo garnish escritos de varias maneras en las 196 recetas anteriores, y "Orange Bitters" en inglés.
 - El papel de la piña, la naranja y el marrasquino en el comparador, y el tope de Low ABV.
+
+## Las recetas que ya estaban (mismo día)
+
+Antes de cerrar la sesión se releyeron las 126 specs anteriores que ninguna revisión de esta sesión había mirado (`50_relectura_anteriores.json`, seis lectores que no vieron lo cargado) y se compararon con un guion. En 119 la receta cargada corresponde a su página o la nota ya explica la diferencia. Se corrigieron:
+
+- **Tom Collins:** 52,5 ml de gin, 22,5 de limón, 22,5 de jarabe y 52,5 de soda (antes 60, 25, 20 y 50).
+- **Vodka Martini:** 62,5 ml de vodka y 12,5 de vermut (antes 75 y 15, la misma proporción).
+- **Canchánchara:** se arma en el vaso con hielo picado y lleva 50 ml de agua (antes, agitada y sin agua).
+- **Whiskey Sour:** unas gotas de clara, no una clara entera.
+- **El Claridge, Rosita y Martinez:** la pizca de sal de la fuente, como opcional.
+
+De las 7 specs que quedaban con la fuente en duda, 6 coinciden con la fuente que citan (Clover Club, New York Sour, Zombie, Missionary's Downfall, Gold Rush e Italian Sidecar): el revisor no reconocía "unas gotas de clara", la mezcla de Donn separada en sus partes ni la miel convertida, y Saveur sí se pudo leer. En **Greenpoint** la cantidad estaba mal: 60 ml de rye y 2 dashes de amargo aromático (antes 50 y 1). No queda ninguna spec con la fuente por confirmar.

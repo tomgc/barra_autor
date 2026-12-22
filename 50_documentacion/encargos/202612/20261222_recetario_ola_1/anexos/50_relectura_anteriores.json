@@ -1,0 +1,4484 @@
+[
+ {
+  "id": "adonis",
+  "spec": "punch",
+  "titulo": "Adonis",
+  "lineas": [
+   {
+    "texto": "Fino sherry",
+    "cantidad": 2,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Sweet vermouth",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Orange bitters, preferably Regans'",
+    "cantidad": 2,
+    "unidad": "dash",
+    "opcional": false
+   }
+  ],
+  "metodo": "stir",
+  "vaso": "Coupe or cocktail glass, chilled",
+  "garnish": "Orange peel",
+  "otras_formulas": null
+ },
+ {
+  "id": "affinity",
+  "spec": "diffords",
+  "titulo": "Affinity",
+  "lineas": [
+   {
+    "texto": "Blended Scotch whisky",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Vermouth amaro, medium (e.g. Cocchi Vermouth Amaro)",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Dry vermouth (Strucchi)",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Angostura Aromatic Bitters",
+    "cantidad": 1,
+    "unidad": "dash",
+    "opcional": false
+   }
+  ],
+  "metodo": "stir",
+  "vaso": "Coupe, pre-chilled",
+  "garnish": "Lemon zest twist, expressed and used as garnish",
+  "otras_formulas": "Históricas: Didier 1909 y Ensslin 1917, tercios iguales de Scotch, vermut francés e italiano con 2 dashes de aromatic bitters; New York Sun 1907, agitada, con 1 jigger de Scotch, 1/2 jigger de vermut italiano, 1 cucharadita de azúcar y 1 dash de orange bitters."
+ },
+ {
+  "id": "alexander",
+  "spec": "iba",
+  "titulo": "Alexander",
+  "lineas": [
+   {
+    "texto": "Cognac",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Crème de Cacao (Brown)",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Fresh Cream",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Cocktail glass, chilled",
+  "garnish": "Freshly ground nutmeg on top",
+  "otras_formulas": null
+ },
+ {
+  "id": "amaretto-sour",
+  "spec": "diffords",
+  "titulo": "Amaretto Sour (by Jeffrey Morgenthaler)",
+  "lineas": [
+   {
+    "texto": "Amaretto liqueur (Adriatico)",
+    "cantidad": 1.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Bourbon whiskey",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Lemon juice, freshly squeezed",
+    "cantidad": 0.75,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Demerara/Muscovado/brown sugar syrup (2:1)",
+    "cantidad": 0.1667,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Egg white, pasteurised (or 3 dashes Fee Foam cocktail foamer)",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Old-fashioned glass, pre-chilled, ice-filled",
+  "garnish": "Lemon zest twist (expressed and discarded) and skewered Luxardo Maraschino cherry",
+  "otras_formulas": "Historia, original de Morgenthaler: 45 ml amaretto, 22.5 ml bourbon cask-strength, 30 ml limón, 5 ml jarabe 2:1, 15 ml clara de huevo."
+ },
+ {
+  "id": "americano",
+  "spec": "iba",
+  "titulo": "Americano",
+  "lineas": [
+   {
+    "texto": "Bitter Campari",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Sweet Red Vermouth",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Soda Water (a splash)",
+    "cantidad": null,
+    "unidad": "splash",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Old fashioned glass",
+  "garnish": "Half orange slice and lemon zest",
+  "otras_formulas": null
+ },
+ {
+  "id": "angel-face",
+  "spec": "iba",
+  "titulo": "Angel Face",
+  "lineas": [
+   {
+    "texto": "Gin",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Apricot Brandy",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Calvados",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Cocktail glass, chilled",
+  "garnish": "N/A",
+  "otras_formulas": null
+ },
+ {
+  "id": "bamboo",
+  "spec": "diffords",
+  "titulo": "Bamboo (Savoy's 1930 recipe)",
+  "lineas": [
+   {
+    "texto": "Fino sherry (Lustau Jarana)",
+    "cantidad": 1.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Dry vermouth (Strucchi)",
+    "cantidad": 0.75,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Rosso vermouth (Strucchi)",
+    "cantidad": 0.75,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "stir",
+  "vaso": "Coupe",
+  "garnish": "Toasted almonds",
+  "otras_formulas": "Cita de Craddock 1930 en partes: 1/4 vermut francés, 1/4 vermut italiano, 1/2 jerez seco (misma proporción); enlaza otras variantes de Bamboo con otros nombres."
+ },
+ {
+  "id": "bees-knees",
+  "spec": "iba",
+  "titulo": "Bee's Knees",
+  "lineas": [
+   {
+    "texto": "Dry Gin",
+    "cantidad": 52.5,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Honey Syrup",
+    "cantidad": 2,
+    "unidad": "tsp",
+    "opcional": false
+   },
+   {
+    "texto": "Fresh Lemon Juice",
+    "cantidad": 22.5,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Fresh Orange Juice",
+    "cantidad": 22.5,
+    "unidad": "ml",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Cocktail glass, chilled",
+  "garnish": "Lemon or orange zest (optional)",
+  "otras_formulas": null
+ },
+ {
+  "id": "bellini",
+  "spec": "iba",
+  "titulo": "Bellini",
+  "lineas": [
+   {
+    "texto": "Prosecco",
+    "cantidad": 100,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "White Peach Puree",
+    "cantidad": 50,
+    "unidad": "ml",
+    "opcional": false
+   }
+  ],
+  "metodo": "stir",
+  "vaso": "Flute, chilled",
+  "garnish": "N/A",
+  "otras_formulas": null
+ },
+ {
+  "id": "bicicletta",
+  "spec": "punch",
+  "titulo": "Bicicletta",
+  "lineas": [
+   {
+    "texto": "Campari",
+    "cantidad": 2,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "White wine, Italian and dry",
+    "cantidad": 2,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Soda water, to top",
+    "cantidad": null,
+    "unidad": "top",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Wine glass",
+  "garnish": "Orange wheel",
+  "otras_formulas": null
+ },
+ {
+  "id": "black-russian",
+  "spec": "iba",
+  "titulo": "Black Russian",
+  "lineas": [
+   {
+    "texto": "Vodka",
+    "cantidad": 50,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Coffee Liqueur",
+    "cantidad": 20,
+    "unidad": "ml",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Old fashioned glass",
+  "garnish": "N/A",
+  "otras_formulas": null
+ },
+ {
+  "id": "bloody-maria",
+  "spec": "diffords",
+  "titulo": "Bloody Maria",
+  "lineas": [
+   {
+    "texto": "Reposado tequila (100% agave)",
+    "cantidad": 2,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Tomato juice",
+    "cantidad": 4,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Lemon juice, freshly squeezed",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Hot pepper sauce (red, vinegar-based, e.g. Tabasco)",
+    "cantidad": 8,
+    "unidad": "drop",
+    "opcional": false
+   },
+   {
+    "texto": "Worcestershire sauce",
+    "cantidad": 4,
+    "unidad": "dash",
+    "opcional": false
+   },
+   {
+    "texto": "Horseradish sauce",
+    "cantidad": 0.5,
+    "unidad": "barspoon",
+    "opcional": false
+   },
+   {
+    "texto": "Tawny port (Cockburn's Tawny Eyes)",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Celery salt",
+    "cantidad": 2,
+    "unidad": "pinch",
+    "opcional": false
+   },
+   {
+    "texto": "Black pepper",
+    "cantidad": 2,
+    "unidad": "grind",
+    "opcional": false
+   }
+  ],
+  "metodo": "stir",
+  "vaso": "Collins glass, pre-chilled, ice-filled",
+  "garnish": "Salt and cracked black pepper rim, lime wedge, coriander sprigs and celery stalk",
+  "otras_formulas": null
+ },
+ {
+  "id": "bloody-mary",
+  "spec": "iba",
+  "titulo": "Bloody Mary",
+  "lineas": [
+   {
+    "texto": "Vodka",
+    "cantidad": 45,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Tomato Juice",
+    "cantidad": 90,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Fresh Lemon Juice",
+    "cantidad": 15,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Worcestershire Sauce",
+    "cantidad": 2,
+    "unidad": "dash",
+    "opcional": false
+   },
+   {
+    "texto": "Tabasco (up to taste)",
+    "cantidad": null,
+    "unidad": "to taste",
+    "opcional": false
+   },
+   {
+    "texto": "Celery Salt (up to taste)",
+    "cantidad": null,
+    "unidad": "to taste",
+    "opcional": false
+   },
+   {
+    "texto": "Pepper (up to taste)",
+    "cantidad": null,
+    "unidad": "to taste",
+    "opcional": false
+   }
+  ],
+  "metodo": "stir",
+  "vaso": "Rocks glass (highball if served with ice)",
+  "garnish": "Celery and lemon wedge (optional)",
+  "otras_formulas": null
+ },
+ {
+  "id": "boulevardier",
+  "spec": "iba",
+  "titulo": "Boulevardier",
+  "lineas": [
+   {
+    "texto": "Bourbon or Rye Whiskey",
+    "cantidad": 45,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Bitter Campari",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Sweet Red Vermouth",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   }
+  ],
+  "metodo": "stir",
+  "vaso": "Cocktail glass, chilled",
+  "garnish": "Orange zest, optionally lemon zest",
+  "otras_formulas": null
+ },
+ {
+  "id": "bramble",
+  "spec": "iba",
+  "titulo": "Bramble",
+  "lineas": [
+   {
+    "texto": "Gin",
+    "cantidad": 50,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Fresh Lemon Juice",
+    "cantidad": 25,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Sugar Syrup",
+    "cantidad": 12.5,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Crème de Mûre (poured over the top)",
+    "cantidad": 15,
+    "unidad": "ml",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Old fashioned glass, chilled, filled with crushed ice",
+  "garnish": "Lemon slice and blackberries (optional)",
+  "otras_formulas": null
+ },
+ {
+  "id": "brandy-smash",
+  "spec": "diffords",
+  "titulo": "Brandy Smash",
+  "lineas": [
+   {
+    "texto": "Mint leaves, fresh",
+    "cantidad": 7,
+    "unidad": "leaf",
+    "opcional": false
+   },
+   {
+    "texto": "Cognac (brandy)",
+    "cantidad": 2,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Sugar syrup 'rich' (2:1)",
+    "cantidad": 0.25,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Old-fashioned glass, pre-chilled, ice-filled",
+  "garnish": "Bouquet of mint sprigs",
+  "otras_formulas": "Históricas de Jerry Thomas: 1862, 1/2 tbsp de azúcar, 1 tbsp de agua, 1 wine-glass de brandy, 2 ramitas de menta; 1887, 1 tsp de azúcar, 2 tbsp de agua, 3 o 4 ramitas de menta, 1 wine-glass de brandy, revuelta."
+ },
+ {
+  "id": "caipirinha",
+  "spec": "iba",
+  "titulo": "Caipirinha",
+  "lineas": [
+   {
+    "texto": "Cachaça",
+    "cantidad": 60,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Lime, cut into small wedges",
+    "cantidad": 1,
+    "unidad": "unit",
+    "opcional": false
+   },
+   {
+    "texto": "White Cane Sugar",
+    "cantidad": 4,
+    "unidad": "tsp",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Double old fashioned glass",
+  "garnish": "N/A",
+  "otras_formulas": null
+ },
+ {
+  "id": "campari-soda",
+  "spec": "punch",
+  "titulo": "Campari & Soda",
+  "lineas": [
+   {
+    "texto": "Campari (from the freezer)",
+    "cantidad": 2,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Seltzer or club soda, ice-cold",
+    "cantidad": 6,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Highball glass, frozen",
+  "garnish": "Orange slice (optional)",
+  "otras_formulas": null
+ },
+ {
+  "id": "canchanchara",
+  "spec": "iba",
+  "titulo": "Canchánchara",
+  "lineas": [
+   {
+    "texto": "Cuban Aguardiente",
+    "cantidad": 60,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Fresh Lime Juice",
+    "cantidad": 15,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Raw Honey",
+    "cantidad": 15,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Water",
+    "cantidad": 50,
+    "unidad": "ml",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "No especificado (\"the glass\")",
+  "garnish": "Lime wedge",
+  "otras_formulas": null
+ },
+ {
+  "id": "carajillo",
+  "spec": "punch",
+  "titulo": "Carajillo",
+  "lineas": [
+   {
+    "texto": "Licor 43",
+    "cantidad": 2,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Espresso, freshly pulled",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Old-Fashioned glass, large ice cube",
+  "garnish": null,
+  "otras_formulas": null
+ },
+ {
+  "id": "chilcano",
+  "spec": "diffords",
+  "titulo": "Chilcano de Pisco",
+  "lineas": [
+   {
+    "texto": "Pisco",
+    "cantidad": 2,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Lime juice, freshly squeezed",
+    "cantidad": 0.25,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Amargo Chuncho bitters",
+    "cantidad": 3,
+    "unidad": "dash",
+    "opcional": false
+   },
+   {
+    "texto": "Ginger ale (Thomas Henry)",
+    "cantidad": 3.5,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Collins glass, pre-chilled, ice-filled",
+  "garnish": "Lime wedge",
+  "otras_formulas": "Comentario de un usuario (no la receta de la página): 2 oz pisco, 3/4 oz lima (o 1/2 oz), 2 dashes de Angostura, completar con ginger ale."
+ },
+ {
+  "id": "contessa",
+  "spec": "diffords",
+  "titulo": "Contessa",
+  "lineas": [
+   {
+    "texto": "Hayman's London Dry Gin",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Bittersweet orange-red aperitivo (Luxardo Aperitivo)",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Strucchi Dry Vermouth",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "stir",
+  "vaso": "Old-fashioned",
+  "garnish": "Orange zest twist",
+  "otras_formulas": null
+ },
+ {
+  "id": "corpse-reviver-2",
+  "spec": "iba",
+  "titulo": "Corpse Reviver #2",
+  "lineas": [
+   {
+    "texto": "Gin",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Cointreau",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Lillet Blanc",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Fresh Lemon Juice",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Absinthe",
+    "cantidad": 1,
+    "unidad": "dash",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Cocktail glass",
+  "garnish": "Orange zest",
+  "otras_formulas": null
+ },
+ {
+  "id": "cuba-libre",
+  "spec": "iba",
+  "titulo": "Cuba Libre",
+  "lineas": [
+   {
+    "texto": "White Rum",
+    "cantidad": 50,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Cola",
+    "cantidad": 120,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Fresh Lime Juice",
+    "cantidad": 10,
+    "unidad": "ml",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Highball",
+  "garnish": "Lime wedge",
+  "otras_formulas": null
+ },
+ {
+  "id": "cynar-julep",
+  "spec": "saveur",
+  "titulo": "Cynar Julep",
+  "lineas": [
+   {
+    "texto": "Fresh lemon juice",
+    "cantidad": 0.25,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Mint sprigs, divided (2 muddled, 1 garnish)",
+    "cantidad": 3,
+    "unidad": "sprig",
+    "opcional": false
+   },
+   {
+    "texto": "Cynar",
+    "cantidad": 2,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Simple syrup",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Grapefruit soda",
+    "cantidad": 2,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Pink grapefruit slice, for garnish",
+    "cantidad": 1,
+    "unidad": "slice",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Old-fashioned or other cocktail glass",
+  "garnish": "Pink grapefruit slice and mint sprig",
+  "otras_formulas": null
+ },
+ {
+  "id": "cynar-spritz",
+  "spec": "appetito",
+  "titulo": "Cynar Spritz",
+  "lineas": [
+   {
+    "texto": "Cinzano Prosecco",
+    "cantidad": 3,
+    "unidad": "part",
+    "opcional": false
+   },
+   {
+    "texto": "Cynar",
+    "cantidad": 2,
+    "unidad": "part",
+    "opcional": false
+   },
+   {
+    "texto": "Soda (ingredients: a splash; directions: 1 part or a splash)",
+    "cantidad": 1,
+    "unidad": "splash",
+    "opcional": false
+   },
+   {
+    "texto": "Orange slice",
+    "cantidad": 1,
+    "unidad": "slice",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Wine glass",
+  "garnish": "Orange slice in the ingredient list; grapefruit slice in the directions",
+  "otras_formulas": null
+ },
+ {
+  "id": "daiquiri",
+  "spec": "iba",
+  "titulo": "Daiquiri",
+  "lineas": [
+   {
+    "texto": "White Cuban Ron",
+    "cantidad": 60,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Fresh Lime Juice",
+    "cantidad": 20,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Superfine Sugar",
+    "cantidad": 2,
+    "unidad": "barspoon",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Cocktail glass",
+  "garnish": null,
+  "otras_formulas": null
+ },
+ {
+  "id": "dark-n-stormy",
+  "spec": "iba",
+  "titulo": "Dark 'n' Stormy",
+  "lineas": [
+   {
+    "texto": "Goslings Rum",
+    "cantidad": 60,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Ginger Beer",
+    "cantidad": 100,
+    "unidad": "ml",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Highball",
+  "garnish": "Lime wedge or slice",
+  "otras_formulas": null
+ },
+ {
+  "id": "dirty-martini",
+  "spec": "diffords",
+  "titulo": "Dirty Martini",
+  "lineas": [
+   {
+    "texto": "Hayman's London Dry Gin",
+    "cantidad": 2,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Strucchi Dry Vermouth",
+    "cantidad": 0.75,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Green olive brine",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Bob's Ginseng Bitters",
+    "cantidad": 8,
+    "unidad": "drop",
+    "opcional": true
+   }
+  ],
+  "metodo": "stir",
+  "vaso": "Martini glass",
+  "garnish": "Skewered green olives",
+  "otras_formulas": "La reseña comenta un rango de salmuera de 5 a 22.5 ml, con preferencia por 10 a 15 ml; no es una fórmula aparte."
+ },
+ {
+  "id": "dry-martini",
+  "spec": "iba",
+  "titulo": "Dry Martini",
+  "lineas": [
+   {
+    "texto": "Gin",
+    "cantidad": 60,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Dry Vermouth",
+    "cantidad": 10,
+    "unidad": "ml",
+    "opcional": false
+   }
+  ],
+  "metodo": "stir",
+  "vaso": "Martini cocktail glass",
+  "garnish": "Lemon peel oil expressed; green olive if requested",
+  "otras_formulas": null
+ },
+ {
+  "id": "el-alfonso",
+  "spec": "diffords",
+  "titulo": "Alfonso",
+  "lineas": [
+   {
+    "texto": "Sugar cube",
+    "cantidad": 1,
+    "unidad": "unit",
+    "opcional": false
+   },
+   {
+    "texto": "Angostura Aromatic Bitters",
+    "cantidad": 4,
+    "unidad": "dash",
+    "opcional": false
+   },
+   {
+    "texto": "Dubonnet, Byrrh or other light red quinquina",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Brut champagne/sparkling wine (top up)",
+    "cantidad": null,
+    "unidad": "top",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Flute",
+  "garnish": "Lemon zest twist",
+  "otras_formulas": null
+ },
+ {
+  "id": "el-cardinale",
+  "spec": "iba",
+  "titulo": "Cardinale",
+  "lineas": [
+   {
+    "texto": "Gin",
+    "cantidad": 40,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Dry Vermouth",
+    "cantidad": 20,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Bitter Campari",
+    "cantidad": 10,
+    "unidad": "ml",
+    "opcional": false
+   }
+  ],
+  "metodo": "stir",
+  "vaso": "Cocktail glass",
+  "garnish": "Lemon zest",
+  "otras_formulas": null
+ },
+ {
+  "id": "el-cardinale",
+  "spec": "diffords",
+  "titulo": "Cardinale",
+  "lineas": [
+   {
+    "texto": "Hayman's London Dry Gin",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Italian red bitter liqueur (Campari)",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Strucchi Dry Vermouth",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "stir",
+  "vaso": "Old-fashioned",
+  "garnish": "Orange slice wheel or wedge",
+  "otras_formulas": "IBA 2024: 40 ml gin, 20 ml vermut seco, 10 ml Campari; original de Roma (años 50): 3 partes gin, 2 partes Riesling, 1 parte Campari."
+ },
+ {
+  "id": "el-claridge",
+  "spec": "diffords",
+  "titulo": "Claridge Cocktail",
+  "lineas": [
+   {
+    "texto": "Hayman's London Dry Gin",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Strucchi Dry Vermouth",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Cointreau triple sec",
+    "cantidad": 0.333,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Luxardo Apricot Albicocca Liqueur",
+    "cantidad": 0.333,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Saline solution 4:1 (or merest pinch of salt)",
+    "cantidad": 3,
+    "unidad": "drop",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Nick & Nora",
+  "garnish": "Lemon zest twist",
+  "otras_formulas": "Versión histórica (McElhone 1922, Craddock 1930): 1/3 gin, 1/3 vermut francés, 1/6 apricot brandy, 1/6 Cointreau, agitada."
+ },
+ {
+  "id": "espresso-martini",
+  "spec": "iba",
+  "titulo": "Espresso Martini",
+  "lineas": [
+   {
+    "texto": "Vodka",
+    "cantidad": 50,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Kahlúa",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Sugar Syrup",
+    "cantidad": 10,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Strong Espresso",
+    "cantidad": 1,
+    "unidad": "unit",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Cocktail glass",
+  "garnish": "3 coffee beans",
+  "otras_formulas": null
+ },
+ {
+  "id": "fernandito",
+  "spec": "iba",
+  "titulo": "Fernandito",
+  "lineas": [
+   {
+    "texto": "Fernet Branca",
+    "cantidad": 50,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Cola (fill up)",
+    "cantidad": null,
+    "unidad": "top",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Double old-fashioned",
+  "garnish": null,
+  "otras_formulas": null
+ },
+ {
+  "id": "fifty-fifty-martini",
+  "spec": "diffords",
+  "titulo": "Fifty-Fifty Dry Martini",
+  "lineas": [
+   {
+    "texto": "Hayman's London Dry Gin",
+    "cantidad": 1.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Strucchi Dry Vermouth",
+    "cantidad": 1.5,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "stir",
+  "vaso": "Coupe",
+  "garnish": "Skewered green olive",
+  "otras_formulas": "Craddock 1930 (Dry Martini): 1/2 vermut francés, 1/2 gin, 1 dash orange bitters, agitado; Ensslin 1917 (Fifty-Fifty): 1/2 gin, 1/2 vermut francés, revuelto."
+ },
+ {
+  "id": "foghorn",
+  "spec": "diffords",
+  "titulo": "Foghorn",
+  "lineas": [
+   {
+    "texto": "Hayman's London Dry Gin",
+    "cantidad": 2,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Lime cordial",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Thomas Henry Ginger Ale (top up)",
+    "cantidad": null,
+    "unidad": "top",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Old-fashioned",
+  "garnish": "Lime wedge",
+  "otras_formulas": null
+ },
+ {
+  "id": "french-75",
+  "spec": "iba",
+  "titulo": "French 75",
+  "lineas": [
+   {
+    "texto": "Gin",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Fresh Lemon Juice",
+    "cantidad": 15,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Sugar Syrup",
+    "cantidad": 15,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Champagne",
+    "cantidad": 60,
+    "unidad": "ml",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Champagne flute",
+  "garnish": null,
+  "otras_formulas": null
+ },
+ {
+  "id": "garibaldi",
+  "spec": "iba",
+  "titulo": "Garibaldi",
+  "lineas": [
+   {
+    "texto": "Bitter Campari",
+    "cantidad": 45,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Freshly Squeezed Orange Juice",
+    "cantidad": 120,
+    "unidad": "ml",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Highball",
+  "garnish": "Orange wedge",
+  "otras_formulas": null
+ },
+ {
+  "id": "gennaros-sidecar",
+  "spec": "diffords",
+  "titulo": "Gennaro's Sidecar",
+  "lineas": [
+   {
+    "texto": "V.S.O.P. Cognac",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Cointreau triple sec",
+    "cantidad": 0.75,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Pallini Limoncello",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Lemon juice (freshly squeezed)",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Chilled water (omit if using wet ice)",
+    "cantidad": 0.333,
+    "unidad": "oz",
+    "opcional": true
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Coupe",
+  "garnish": "Orange zest twist",
+  "otras_formulas": null
+ },
+ {
+  "id": "georgia-mint-julep",
+  "spec": "diffords",
+  "titulo": "Georgia Mint Julep",
+  "lineas": [
+   {
+    "texto": "Fresh mint leaves",
+    "cantidad": 12,
+    "unidad": "leaf",
+    "opcional": false
+   },
+   {
+    "texto": "Bourbon whiskey",
+    "cantidad": 2,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Peach schnapps liqueur",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Rich sugar syrup 2:1",
+    "cantidad": 0.167,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Angostura Aromatic Bitters",
+    "cantidad": 2,
+    "unidad": "dash",
+    "opcional": false
+   },
+   {
+    "texto": "Thomas Henry Soda Water",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Collins",
+  "garnish": "Mint sprig bouquet",
+  "otras_formulas": "La historia dice que el original llevaba peach brandy (a veces apricot brandy) en vez de licor de durazno; sin cantidades."
+ },
+ {
+  "id": "gibson",
+  "spec": "diffords",
+  "titulo": "Gibson Dry Martini",
+  "lineas": [
+   {
+    "texto": "2 1/12 fl oz London dry gin",
+    "cantidad": 2.0833,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "5/12 fl oz dry vermouth",
+    "cantidad": 0.4167,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "stir",
+  "vaso": "Coupe",
+  "garnish": "Two skewered pickled cocktail onions",
+  "otras_formulas": "Cita versiones históricas: Boothby 1908 a partes iguales de vermut francés y ginebra seca, y Bullock 1917 con 1 jigger de ginebra y 1 pony de vermut francés."
+ },
+ {
+  "id": "gimlet",
+  "spec": "diffords",
+  "titulo": "Gimlet (Sour, Classic)",
+  "lineas": [
+   {
+    "texto": "2 fl oz gin",
+    "cantidad": 2,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "3/4 fl oz simple syrup (1:1)",
+    "cantidad": 0.75,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "3/4 fl oz lime juice, freshly squeezed",
+    "cantidad": 0.75,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": null,
+  "vaso": "Nick & Nora",
+  "garnish": null,
+  "otras_formulas": null
+ },
+ {
+  "id": "gin-basil-smash",
+  "spec": "iba",
+  "titulo": "Gin Basil Smash",
+  "lineas": [
+   {
+    "texto": "60 ml Gin",
+    "cantidad": 60,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "22.5 ml Freshly squeezed lemon juice",
+    "cantidad": 22.5,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "22.5 ml Sugar syrup",
+    "cantidad": 22.5,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "10 pcs Italian basil leaves",
+    "cantidad": 10,
+    "unidad": "leaf",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Chilled cocktail glass",
+  "garnish": "N/A",
+  "otras_formulas": null
+ },
+ {
+  "id": "gin-buck",
+  "spec": "diffords",
+  "titulo": "The Buck (Gin Buck)",
+  "lineas": [
+   {
+    "texto": "2 fl oz London dry gin",
+    "cantidad": 2,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1/2 fl oz lemon juice, freshly squeezed",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "3 fl oz ginger ale",
+    "cantidad": 3,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Collins",
+  "garnish": "Lemon wedge",
+  "otras_formulas": null
+ },
+ {
+  "id": "gin-fizz",
+  "spec": "iba",
+  "titulo": "Gin Fizz",
+  "lineas": [
+   {
+    "texto": "45 ml Gin",
+    "cantidad": 45,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "30 ml Fresh Lemon Juice",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "10 ml Simple Syrup",
+    "cantidad": 10,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Splash of Soda Water",
+    "cantidad": 1,
+    "unidad": "splash",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Thin tall tumbler, served without ice",
+  "garnish": "Lemon slice, optional lemon zest",
+  "otras_formulas": null
+ },
+ {
+  "id": "gin-gin-mule",
+  "spec": "punch",
+  "titulo": "Gin-Gin Mule",
+  "lineas": [
+   {
+    "texto": "3/4 ounce fresh lime juice",
+    "cantidad": 0.75,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1 ounce simple syrup",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "6 sprigs of mint, some leaves reserved for garnish",
+    "cantidad": 6,
+    "unidad": "sprig",
+    "opcional": false
+   },
+   {
+    "texto": "1 1/2 ounces gin (Tanqueray)",
+    "cantidad": 1.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1 ounce ginger beer",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Highball, ice-filled",
+  "garnish": "Mint leaves",
+  "otras_formulas": null
+ },
+ {
+  "id": "gin-rickey",
+  "spec": "punch",
+  "titulo": "Gin Rickey",
+  "lineas": [
+   {
+    "texto": "2 ounces gin, preferably London dry",
+    "cantidad": 2,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1/2 - 3/4 ounce lime juice",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "soda water (sin cantidad, to top)",
+    "cantidad": null,
+    "unidad": "top",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Collins",
+  "garnish": "Lime wheel",
+  "otras_formulas": null
+ },
+ {
+  "id": "gin-tonic",
+  "spec": "diffords",
+  "titulo": "Gin and Tonic",
+  "lineas": [
+   {
+    "texto": "1 2/3 fl oz London dry gin",
+    "cantidad": 1.6667,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "4 fl oz tonic water",
+    "cantidad": 4,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Collins",
+  "garnish": "Lime wedge",
+  "otras_formulas": "Versión en highball de 10 oz: 45 ml de ginebra y 90 ml de tónica."
+ },
+ {
+  "id": "godfather",
+  "spec": "diffords",
+  "titulo": "Godfather",
+  "lineas": [
+   {
+    "texto": "2 fl oz blended Scotch whisky",
+    "cantidad": 2,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "2/3 fl oz amaretto liqueur",
+    "cantidad": 0.6667,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "2 drop Boker's style bitters (optional)",
+    "cantidad": 2,
+    "unidad": "drop",
+    "opcional": true
+   }
+  ],
+  "metodo": "stir",
+  "vaso": "Old-fashioned",
+  "garnish": "Orange zest twist",
+  "otras_formulas": "Cita 1 oz de amaretto con 1 1/2 oz de Scotch (Rea, 1976), partes iguales de 1 oz (Jones, 1977) y 60 ml de Scotch con 20 ml de amaretto como preferencia del reseñador."
+ },
+ {
+  "id": "greyhound",
+  "spec": "diffords",
+  "titulo": "Greyhound",
+  "lineas": [
+   {
+    "texto": "1 1/2 fl oz vodka",
+    "cantidad": 1.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1 1/2 fl oz pink grapefruit juice, freshly squeezed",
+    "cantidad": 1.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1/6 fl oz rich sugar syrup (2:1)",
+    "cantidad": 0.1667,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "4 drop grapefruit bitters",
+    "cantidad": 4,
+    "unidad": "drop",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Old-fashioned, ice-filled",
+  "garnish": "Grapefruit slice wheel",
+  "otras_formulas": "Versiones de 1976 y 1977: 1 1/2 oz de vodka en vaso con hielo, completado con jugo de pomelo."
+ },
+ {
+  "id": "hanky-panky",
+  "spec": "diffords",
+  "titulo": "Hanky Panky",
+  "lineas": [
+   {
+    "texto": "1 1/2 fl oz London dry gin",
+    "cantidad": 1.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1 1/2 fl oz rosso vermouth",
+    "cantidad": 1.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1/6 fl oz Fernet Branca",
+    "cantidad": 0.1667,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "2 drop saline solution (20g salt to 80g water) or pinch of salt (optional)",
+    "cantidad": 2,
+    "unidad": "drop",
+    "opcional": true
+   }
+  ],
+  "metodo": "stir",
+  "vaso": "Coupe",
+  "garnish": "Orange zest twist, expressed",
+  "otras_formulas": "Savoy 1930: mitad de vermut italiano, mitad de ginebra seca y 2 dashes de Fernet Branca, agitado."
+ },
+ {
+  "id": "horses-neck",
+  "spec": "iba",
+  "titulo": "Horse's Neck",
+  "lineas": [
+   {
+    "texto": "40 ml Cognac",
+    "cantidad": 40,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "120 ml Ginger Ale",
+    "cantidad": 120,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Dash of Angostura Bitters (optional)",
+    "cantidad": 1,
+    "unidad": "dash",
+    "opcional": true
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Highball",
+  "garnish": "Rind of one lemon spiral",
+  "otras_formulas": null
+ },
+ {
+  "id": "hurricane",
+  "spec": "diffords",
+  "titulo": "Hurricane",
+  "lineas": [
+   {
+    "texto": "1 1/2 fl oz light gold rum (1-3 year old)",
+    "cantidad": 1.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "5/6 fl oz navy rum (circa 55%)",
+    "cantidad": 0.8333,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "5/6 fl oz pineapple juice",
+    "cantidad": 0.8333,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1/2 fl oz orange juice, freshly squeezed",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1/2 fl oz lime juice, freshly squeezed",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1/3 fl oz lime cordial",
+    "cantidad": 0.3333,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1/4 fl oz rich sugar syrup (2:1)",
+    "cantidad": 0.25,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1/6 fl oz passion fruit syrup",
+    "cantidad": 0.1667,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Hurricane, crushed ice",
+  "garnish": "Pineapple wedge and maraschino cherry",
+  "otras_formulas": "Menciona sin cantidades un Hurricane antiguo con coñac, absenta y vodka."
+ },
+ {
+  "id": "iba-tiki",
+  "spec": "iba",
+  "titulo": "IBA Tiki",
+  "lineas": [
+   {
+    "texto": "30 ml Ron Profundo Havana Club",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "30 ml Ron Smoky Havana Club",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "15 ml Licor Amaretto",
+    "cantidad": 15,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "5 ml Licor Frangelico",
+    "cantidad": 5,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "5 drops Maraschino Luxardo",
+    "cantidad": 5,
+    "unidad": "drop",
+    "opcional": false
+   },
+   {
+    "texto": "30 ml Passion Fruit Puree",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "90 Fresh Pineapple Juice (la página omite la unidad)",
+    "cantidad": 90,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "30 Fresh Lime Juice (la página omite la unidad)",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "1 pc Gengibre Slice",
+    "cantidad": 1,
+    "unidad": "slice",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Chilled Tiki glass, pebbled ice",
+  "garnish": "Citrus and dehydrated pineapple slice",
+  "otras_formulas": null
+ },
+ {
+  "id": "illegal",
+  "spec": "iba",
+  "titulo": "Illegal",
+  "lineas": [
+   {
+    "texto": "30 ml Espadin Mezcal",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "15 ml Jamaica Overproof White Rum",
+    "cantidad": 15,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "15 ml Falernum",
+    "cantidad": 15,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "1 Bar Spoon Maraschino Luxardo",
+    "cantidad": 1,
+    "unidad": "barspoon",
+    "opcional": false
+   },
+   {
+    "texto": "22.5 ml Fresh Lime Juice",
+    "cantidad": 22.5,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "15 ml Simple Syrup",
+    "cantidad": 15,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Few Drops of Egg White (Optional)",
+    "cantidad": null,
+    "unidad": "drop",
+    "opcional": true
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Chilled cocktail glass, or on the rocks in a clay or terracotta mug",
+  "garnish": "N/A",
+  "otras_formulas": null
+ },
+ {
+  "id": "improved-whiskey-cocktail",
+  "spec": "diffords",
+  "titulo": "Improved Whiskey Cocktail",
+  "lineas": [
+   {
+    "texto": "1 fl oz straight rye whiskey (100 proof)",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1 fl oz bourbon whiskey",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1/6 fl oz maraschino liqueur",
+    "cantidad": 0.1667,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1/12 fl oz absinthe",
+    "cantidad": 0.0833,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1/4 fl oz gomme syrup",
+    "cantidad": 0.25,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1 dash Boker's style bitters",
+    "cantidad": 1,
+    "unidad": "dash",
+    "opcional": false
+   }
+  ],
+  "metodo": "stir",
+  "vaso": "Old-fashioned, ice-filled",
+  "garnish": "Lemon zest twist",
+  "otras_formulas": "Base de Jerry Thomas 1876 (Improved Brandy Cocktail con whiskey): 1 copa pequeña de destilado, 2 dashes de Boker's, 3 de goma, 2 de marrasquino y 1 de absenta."
+ },
+ {
+  "id": "irish-coffee",
+  "spec": "iba",
+  "titulo": "Irish Coffee",
+  "lineas": [
+   {
+    "texto": "50 ml Irish Whiskey",
+    "cantidad": 50,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "120 ml Hot coffee",
+    "cantidad": 120,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "50 ml Fresh cream (Chilled)",
+    "cantidad": 50,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "1 teaspoon Sugar",
+    "cantidad": 1,
+    "unidad": "tsp",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Preheated Irish coffee glass",
+  "garnish": "N/A",
+  "otras_formulas": null
+ },
+ {
+  "id": "jack-rose",
+  "spec": "diffords",
+  "titulo": "Jack Rose",
+  "lineas": [
+   {
+    "texto": "1 fl oz applejack bottled-in-bond (50%)",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "2/3 fl oz calvados / apple brandy / straight applejack",
+    "cantidad": 0.6667,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1/3 fl oz lemon juice, freshly squeezed",
+    "cantidad": 0.3333,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1/6 fl oz lime juice, freshly squeezed",
+    "cantidad": 0.1667,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1/6 fl oz rich sugar syrup (2:1)",
+    "cantidad": 0.1667,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1/12 fl oz raspberry syrup",
+    "cantidad": 0.0833,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1/12 fl oz grenadine syrup",
+    "cantidad": 0.0833,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1 dash orange bitters",
+    "cantidad": 1,
+    "unidad": "dash",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Nick & Nora",
+  "garnish": "Lemon zest twist",
+  "otras_formulas": "La reseña da otra fórmula: 45 ml de calvados o applejack, 22,5 ml de jugo de lima o limón y 15 ml de granadina."
+ },
+ {
+  "id": "john-collins",
+  "spec": "iba",
+  "titulo": "John Collins",
+  "lineas": [
+   {
+    "texto": "45 ml Gin",
+    "cantidad": 45,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "30 ml Fresh Lemon Juice",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "15 ml Simple Syrup",
+    "cantidad": 15,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "60 ml Soda Water",
+    "cantidad": 60,
+    "unidad": "ml",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Highball",
+  "garnish": "Lemon slice and maraschino cherry",
+  "otras_formulas": null
+ },
+ {
+  "id": "jungle-bird",
+  "spec": "iba",
+  "titulo": "Jungle Bird",
+  "lineas": [
+   {
+    "texto": "45 ml Blackstrap rum",
+    "cantidad": 45,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "22.5 ml Campari",
+    "cantidad": 22.5,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "45 ml Pineapple juice",
+    "cantidad": 45,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "15 ml Freshly Squeezed Lime juice",
+    "cantidad": 15,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "15 ml Demerara sugar syrup",
+    "cantidad": 15,
+    "unidad": "ml",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Rocks, ice-filled",
+  "garnish": "Pineapple wedge",
+  "otras_formulas": null
+ },
+ {
+  "id": "kir-royale",
+  "spec": "diffords",
+  "titulo": "Kir Royale",
+  "lineas": [
+   {
+    "texto": "1/2 fl oz crème de cassis liqueur",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "4 fl oz brut champagne/sparkling wine, chilled",
+    "cantidad": 4,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Flute",
+  "garnish": "Seasonal berry (e.g. blackcurrant)",
+  "otras_formulas": null
+ },
+ {
+  "id": "kir",
+  "spec": "iba",
+  "titulo": "Kir",
+  "lineas": [
+   {
+    "texto": "Dry white wine",
+    "cantidad": 90,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Crème de cassis",
+    "cantidad": 10,
+    "unidad": "ml",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": null,
+  "garnish": null,
+  "otras_formulas": "Kir Royal: Champagne en vez de vino blanco."
+ },
+ {
+  "id": "last-word",
+  "spec": "diffords",
+  "titulo": "Last Word",
+  "lineas": [
+   {
+    "texto": "Hayman's London Dry Gin",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Green Chartreuse (or alternative herbal liqueur)",
+    "cantidad": 0.667,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Luxardo Maraschino liqueur",
+    "cantidad": 0.667,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Lime juice (freshly squeezed)",
+    "cantidad": 0.667,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Chilled water (omit if using wet ice)",
+    "cantidad": 0.25,
+    "unidad": "oz",
+    "opcional": true
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Coupe",
+  "garnish": "Lime zest twist (expresado y descartado) y cerezas Luxardo en pincho",
+  "otras_formulas": "Ted Saucier 1951: partes iguales (1/4 cada uno) de gin, maraschino, Chartreuse y lima; el texto dice que la versión tradicional es a partes iguales."
+ },
+ {
+  "id": "lemon-drop-martini",
+  "spec": "iba",
+  "titulo": "Lemon Drop Martini",
+  "lineas": [
+   {
+    "texto": "Vodka",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Triple Sec",
+    "cantidad": 20,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Fresh squeezed lemon juice",
+    "cantidad": 15,
+    "unidad": "ml",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Chilled cocktail glass",
+  "garnish": null,
+  "otras_formulas": null
+ },
+ {
+  "id": "london-mule",
+  "spec": "fine-dining-lovers",
+  "titulo": "London Mule",
+  "lineas": [
+   {
+    "texto": "Gin",
+    "cantidad": 2,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Lime juice, freshly squeezed",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Ginger beer",
+    "cantidad": 3,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Copper mug",
+  "garnish": "Lime wheel",
+  "otras_formulas": null
+ },
+ {
+  "id": "long-island-iced-tea",
+  "spec": "iba",
+  "titulo": "Long Island Iced Tea",
+  "lineas": [
+   {
+    "texto": "Vodka",
+    "cantidad": 15,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Tequila",
+    "cantidad": 15,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "White rum",
+    "cantidad": 15,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Gin",
+    "cantidad": 15,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Cointreau",
+    "cantidad": 15,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Lemon juice",
+    "cantidad": 25,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Simple syrup",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Top with Cola",
+    "cantidad": null,
+    "unidad": "top",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Highball",
+  "garnish": "Lemon slice (optional)",
+  "otras_formulas": null
+ },
+ {
+  "id": "lucien-gaudin",
+  "spec": "diffords",
+  "titulo": "Lucien Gaudin",
+  "lineas": [
+   {
+    "texto": "Hayman's London Dry Gin",
+    "cantidad": 1.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Cointreau triple sec",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Italian red bitter liqueur (Campari)",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Strucchi Dry Vermouth",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "stir",
+  "vaso": "Coupe",
+  "garnish": "Orange zest twist",
+  "otras_formulas": "Cocktails de Paris 1929: 1/2 gin, 1/6 Campari, 1/6 Cointreau, 1/6 vermut francés (mismas proporciones)."
+ },
+ {
+  "id": "mai-tai",
+  "spec": "iba",
+  "titulo": "Mai Tai",
+  "lineas": [
+   {
+    "texto": "Amber Jamaican rum",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Martinique molasses rhum",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Orange curaçao",
+    "cantidad": 15,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Orgeat syrup (almond)",
+    "cantidad": 15,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Fresh squeezed lime juice",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Simple syrup",
+    "cantidad": 7.5,
+    "unidad": "ml",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Double rocks o highball",
+  "garnish": "Pineapple spear, mint leaves, lime peel",
+  "otras_formulas": null
+ },
+ {
+  "id": "mai-tai",
+  "spec": "punch",
+  "titulo": "Mai Tai",
+  "lineas": [
+   {
+    "texto": "White rum, agricole",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Gold rum (Hamilton Jamaican gold)",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Aged rum (El Dorado 15)",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Aged rum (Appleton 12 o Plantation Jamaica 2001)",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Clement Creole Shrubb (u orange curaçao)",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Lime juice",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Orgeat",
+    "cantidad": 0.75,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Rocks glass (crushed ice)",
+  "garnish": "Umbrella, lime wheel o spent lime shell, sprig of mint (optional)",
+  "otras_formulas": null
+ },
+ {
+  "id": "mamie-taylor",
+  "spec": "punch",
+  "titulo": "Mamie Taylor",
+  "lineas": [
+   {
+    "texto": "Scotch",
+    "cantidad": 2,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Lime juice",
+    "cantidad": 0.75,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Ginger beer",
+    "cantidad": 4,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Highball",
+  "garnish": null,
+  "otras_formulas": null
+ },
+ {
+  "id": "manhattan",
+  "spec": "iba",
+  "titulo": "Manhattan",
+  "lineas": [
+   {
+    "texto": "Rye Whiskey",
+    "cantidad": 50,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Sweet Red Vermouth",
+    "cantidad": 20,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Angostura Bitters",
+    "cantidad": 1,
+    "unidad": "dash",
+    "opcional": false
+   }
+  ],
+  "metodo": "stir",
+  "vaso": "Chilled cocktail glass",
+  "garnish": "Cocktail cherry",
+  "otras_formulas": null
+ },
+ {
+  "id": "margarita",
+  "spec": "iba",
+  "titulo": "Margarita",
+  "lineas": [
+   {
+    "texto": "Tequila 100% Agave",
+    "cantidad": 50,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Triple Sec",
+    "cantidad": 20,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Freshly squeezed lime juice",
+    "cantidad": 15,
+    "unidad": "ml",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Chilled cocktail glass",
+  "garnish": "Half salt rim (optional)",
+  "otras_formulas": null
+ },
+ {
+  "id": "martinez",
+  "spec": "diffords",
+  "titulo": "Martinez (with London dry gin)",
+  "lineas": [
+   {
+    "texto": "Hayman's London Dry Gin",
+    "cantidad": 1.667,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Strucchi Rosso Vermouth",
+    "cantidad": 0.75,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Luxardo Maraschino liqueur",
+    "cantidad": 0.25,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Angostura Aromatic Bitters",
+    "cantidad": 1,
+    "unidad": "dash",
+    "opcional": false
+   },
+   {
+    "texto": "Saline solution (or pinch of salt)",
+    "cantidad": 1,
+    "unidad": "drop",
+    "opcional": false
+   }
+  ],
+  "metodo": "stir",
+  "vaso": "Nick & Nora",
+  "garnish": "Orange zest twist",
+  "otras_formulas": "Receta anterior de la propia página: 60 ml gin, 15 ml rosso, 7.5 ml vermut seco, 5 ml maraschino, 1 dash bitters; enlaza otras versiones (old tom, genever)."
+ },
+ {
+  "id": "mexican-mule",
+  "spec": "diffords",
+  "titulo": "Mexican Mule",
+  "lineas": [
+   {
+    "texto": "Reposado tequila",
+    "cantidad": 2,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Lime juice (freshly squeezed)",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Sugar syrup 'rich' (2:1)",
+    "cantidad": 0.333,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Thomas Henry Ginger Beer",
+    "cantidad": 3,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Copper mug o Collins",
+  "garnish": "Lime slice wheel, mint sprigs",
+  "otras_formulas": null
+ },
+ {
+  "id": "mezcal-negroni",
+  "spec": "diffords",
+  "titulo": "Mezcal Negroni",
+  "lineas": [
+   {
+    "texto": "Del Maguey Vida Clásico Mezcal",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Italian red bitter liqueur (Campari)",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Strucchi Rosso Vermouth",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Old-fashioned",
+  "garnish": "Orange zest twist (o, opcional, aceituna verde en pincho)",
+  "otras_formulas": null
+ },
+ {
+  "id": "milano-torino",
+  "spec": "diffords",
+  "titulo": "Milano-Torino (Mi-To)",
+  "lineas": [
+   {
+    "texto": "Italian red bitter liqueur (Campari)",
+    "cantidad": 1.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Strucchi Rosso Vermouth",
+    "cantidad": 1.5,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "stir",
+  "vaso": "Old-fashioned",
+  "garnish": "Orange slice o wedge",
+  "otras_formulas": null
+ },
+ {
+  "id": "mimosa",
+  "spec": "iba",
+  "titulo": "Mimosa",
+  "lineas": [
+   {
+    "texto": "Freshly squeezed orange juice",
+    "cantidad": 75,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Prosecco",
+    "cantidad": 75,
+    "unidad": "ml",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Flute",
+  "garnish": "Orange twist (optional)",
+  "otras_formulas": null
+ },
+ {
+  "id": "mint-julep",
+  "spec": "iba",
+  "titulo": "Mint Julep",
+  "lineas": [
+   {
+    "texto": "Bourbon Whiskey",
+    "cantidad": 60,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Fresh mint sprigs",
+    "cantidad": 4,
+    "unidad": "sprig",
+    "opcional": false
+   },
+   {
+    "texto": "Powdered sugar",
+    "cantidad": 1,
+    "unidad": "tsp",
+    "opcional": false
+   },
+   {
+    "texto": "Water",
+    "cantidad": 2,
+    "unidad": "tsp",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Julep stainless steel cup",
+  "garnish": "Mint sprig",
+  "otras_formulas": null
+ },
+ {
+  "id": "mojito",
+  "spec": "iba",
+  "titulo": "Mojito",
+  "lineas": [
+   {
+    "texto": "White Cuban Ron",
+    "cantidad": 45,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Fresh lime juice",
+    "cantidad": 20,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Mint sprigs (6 pcs)",
+    "cantidad": 6,
+    "unidad": "sprig",
+    "opcional": false
+   },
+   {
+    "texto": "White cane sugar",
+    "cantidad": 2,
+    "unidad": "tsp",
+    "opcional": false
+   },
+   {
+    "texto": "Soda water (splash y luego top)",
+    "cantidad": null,
+    "unidad": "top",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": null,
+  "garnish": "Sprigs of mint and slice of lime",
+  "otras_formulas": null
+ },
+ {
+  "id": "monkey-gland",
+  "spec": "iba",
+  "titulo": "Monkey Gland",
+  "lineas": [
+   {
+    "texto": "Dry Gin",
+    "cantidad": 45,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Fresh orange juice",
+    "cantidad": 45,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Absinthe",
+    "cantidad": 1,
+    "unidad": "tbsp",
+    "opcional": false
+   },
+   {
+    "texto": "Grenadine syrup",
+    "cantidad": 1,
+    "unidad": "tbsp",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Chilled cocktail glass",
+  "garnish": null,
+  "otras_formulas": null
+ },
+ {
+  "id": "morning-glory-fizz",
+  "spec": "diffords",
+  "titulo": "Morning Glory Fizz",
+  "lineas": [
+   {
+    "texto": "Single malt Scotch whisky (Speyside)",
+    "cantidad": 2,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "La Fée Parisienne absinthe",
+    "cantidad": 0.083,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Lemon juice (freshly squeezed)",
+    "cantidad": 0.667,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Lime juice (freshly squeezed)",
+    "cantidad": 0.333,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Sugar syrup 'rich' (2:1)",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Egg white",
+    "cantidad": 0.667,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Top up with Thomas Henry Soda Water",
+    "cantidad": null,
+    "unidad": "top",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Highball (max 10 oz)",
+  "garnish": "Lime slice wheel",
+  "otras_formulas": null
+ },
+ {
+  "id": "moscow-mule",
+  "spec": "iba",
+  "titulo": "Moscow Mule",
+  "lineas": [
+   {
+    "texto": "Smirnoff Vodka",
+    "cantidad": 45,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Ginger Beer",
+    "cantidad": 120,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Fresh lime juice",
+    "cantidad": 10,
+    "unidad": "ml",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Mule cup o rocks glass",
+  "garnish": "Lime slice",
+  "otras_formulas": null
+ },
+ {
+  "id": "navy-grog",
+  "spec": "diffords",
+  "titulo": "Navy Grog",
+  "lineas": [
+   {
+    "texto": "Light white rum (charcoal-filtered, 1-4 years old)",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Caribbean blended rum aged 6-10 years",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Navy rum (ideally circa 55% ABV)",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "St. Elizabeth Allspice Dram liqueur",
+    "cantidad": 0.25,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Demerara/muscovado/brown sugar syrup (2:1)",
+    "cantidad": 0.25,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Honey syrup (3 honey : 1 water, by weight)",
+    "cantidad": 0.25,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Pink grapefruit juice (freshly squeezed)",
+    "cantidad": 0.75,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Lime juice (freshly squeezed)",
+    "cantidad": 0.75,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Xanthan gum (E415)",
+    "cantidad": 0.25,
+    "unidad": "barspoon",
+    "opcional": true
+   }
+  ],
+  "metodo": "blend",
+  "vaso": "Double old-fashioned",
+  "garnish": "Cono de hielo con pajita, gajo de lima, ramitas de menta y banderilla",
+  "otras_formulas": "La sección de historia da la versión de Beachbum Berry (3/4 oz lima, 3/4 oz pomelo blanco, 3/4 oz soda, 1 oz mezcla de miel 1:1, 1 oz de cada ron: ligero portorriqueño, oscuro jamaicano, demerara; agitado) y la de Trader Vic 1974 (3 oz de Navy Grog mix y 1 oz de cada ron)."
+ },
+ {
+  "id": "negroni-sbagliato",
+  "spec": "diffords",
+  "titulo": "Negroni Sbagliato",
+  "lineas": [
+   {
+    "texto": "Strucchi Rosso Vermouth",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Italian red bitter liqueur (Campari)",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Extra dry prosecco",
+    "cantidad": 2,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Old-fashioned",
+  "garnish": "Rueda de naranja",
+  "otras_formulas": null
+ },
+ {
+  "id": "negroni",
+  "spec": "iba",
+  "titulo": "Negroni",
+  "lineas": [
+   {
+    "texto": "Gin",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Bitter Campari",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Sweet Red Vermouth",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Old-fashioned",
+  "garnish": "Media rodaja de naranja",
+  "otras_formulas": null
+ },
+ {
+  "id": "oaxaca-old-fashioned",
+  "spec": "diffords",
+  "titulo": "Oaxaca Old-Fashioned",
+  "lineas": [
+   {
+    "texto": "Reposado tequila (100% agave)",
+    "cantidad": 1.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Del Maguey Vida Clásico Mezcal",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Agave syrup (agave nectar)",
+    "cantidad": 0.25,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Angostura Cocoa Bitters",
+    "cantidad": 4,
+    "unidad": "drop",
+    "opcional": false
+   }
+  ],
+  "metodo": "stir",
+  "vaso": "Old-fashioned",
+  "garnish": "Twist de piel de cítrico flameado (la página se contradice: naranja en la preparación, limón en el paso de garnish)",
+  "otras_formulas": "La reseña da el original de Philip Ward: 45 ml reposado, 15 ml mezcal, 7,5 ml sirope de agave y 1 dash de Angostura aromático."
+ },
+ {
+  "id": "old-fashioned",
+  "spec": "iba",
+  "titulo": "Old Fashioned",
+  "lineas": [
+   {
+    "texto": "Bourbon or Rye Whiskey",
+    "cantidad": 45,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Sugar cube",
+    "cantidad": 1,
+    "unidad": "unit",
+    "opcional": false
+   },
+   {
+    "texto": "Angostura Bitters (few dashes)",
+    "cantidad": null,
+    "unidad": "dash",
+    "opcional": false
+   },
+   {
+    "texto": "Plain water (few dashes)",
+    "cantidad": null,
+    "unidad": "dash",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Old-fashioned",
+  "garnish": "Rodaja o piel de naranja y cereza de cóctel",
+  "otras_formulas": null
+ },
+ {
+  "id": "paper-plane",
+  "spec": "wikipedia",
+  "titulo": "Paper Plane",
+  "lineas": [
+   {
+    "texto": "Bourbon whiskey",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Amaro (sin especificar cuál)",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Aperol",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Fresh lemon juice",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Copa de cóctel",
+  "garnish": "Ninguno según la IBA; Difford's y Esquire sugieren twist de limón",
+  "otras_formulas": "Menciona, sin cantidades, que la versión original de Sam Ross llevaba Campari en lugar de Aperol."
+ },
+ {
+  "id": "pegu-club",
+  "spec": "punch",
+  "titulo": "Pegu Club",
+  "lineas": [
+   {
+    "texto": "Gin, London dry",
+    "cantidad": 2,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Dry Curaçao (preferably Pierre Ferrand)",
+    "cantidad": 0.75,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Lime juice",
+    "cantidad": 0.75,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Angostura bitters",
+    "cantidad": 1,
+    "unidad": "dash",
+    "opcional": false
+   },
+   {
+    "texto": "Orange bitters",
+    "cantidad": 1,
+    "unidad": "dash",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Coupe o copa de cóctel",
+  "garnish": "Piel de lima",
+  "otras_formulas": "La nota editorial sugiere, si se quiere más dulce, uno o dos dashes de jarabe simple 1:1 (no está en la lista de ingredientes)."
+ },
+ {
+  "id": "penicillin",
+  "spec": "iba",
+  "titulo": "Penicillin",
+  "lineas": [
+   {
+    "texto": "Blended Scotch Whisky",
+    "cantidad": 60,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Lagavulin 16y (Islay single malt, float)",
+    "cantidad": 7.5,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Fresh Lemon Juice",
+    "cantidad": 22.5,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Honey Syrup",
+    "cantidad": 22.5,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Fresh ginger, quarter-size slices (2-3, muddled)",
+    "cantidad": null,
+    "unidad": "slice",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Old-fashioned",
+  "garnish": "Láminas de jengibre confitado",
+  "otras_formulas": null
+ },
+ {
+  "id": "perfect-negroni",
+  "spec": "ruhlman",
+  "titulo": "Perfect Negroni",
+  "lineas": [
+   {
+    "texto": "Gin (cantidad impresa para 2 porciones)",
+    "cantidad": 2,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Dry vermouth (para 2 porciones)",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Sweet vermouth (para 2 porciones)",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Campari (para 2 porciones)",
+    "cantidad": 2,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Double old-fashioned (o coupe si se revuelve y cuela)",
+  "garnish": "Twist de naranja o de limón",
+  "otras_formulas": "RECETA PARA 2 PORCIONES: por copa son 1 oz gin, 1/2 oz vermut seco, 1/2 oz vermut dulce y 1 oz Campari; el autor suele doblar el gin a 2 oz por copa."
+ },
+ {
+  "id": "pina-colada",
+  "spec": "iba",
+  "titulo": "Piña Colada",
+  "lineas": [
+   {
+    "texto": "White Rum",
+    "cantidad": 50,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Coconut Cream",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Fresh Pineapple Juice",
+    "cantidad": 50,
+    "unidad": "ml",
+    "opcional": false
+   }
+  ],
+  "metodo": "blend",
+  "vaso": "Vaso grande",
+  "garnish": "Rodaja de piña con cereza de cóctel",
+  "otras_formulas": "Sin otra fórmula; una nota dice que históricamente se añadían unas gotas de lima al gusto y que 4 rodajas de piña fresca pueden reemplazar el jugo."
+ },
+ {
+  "id": "pink-lady",
+  "spec": "diffords",
+  "titulo": "Pink Lady",
+  "lineas": [
+   {
+    "texto": "Hayman's London Dry Gin",
+    "cantidad": 1.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Applejack brandy, bottled-in-bond",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Lemon juice (freshly squeezed)",
+    "cantidad": 0.75,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Sugar syrup rich (2:1)",
+    "cantidad": 0.4167,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Monin Grenadine Syrup",
+    "cantidad": 0.1667,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Egg white (pasteurised)",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": true
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Coupe",
+  "garnish": "Cereza marrasquino Luxardo",
+  "otras_formulas": "Cita la de Straub 1913: 1/2 jigger lima, 1/2 jigger gin, 1/2 jigger applejack y 5 dashes de granadina, sin clara."
+ },
+ {
+  "id": "pisco-sour",
+  "spec": "iba",
+  "titulo": "Pisco Sour",
+  "lineas": [
+   {
+    "texto": "Pisco",
+    "cantidad": 60,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Fresh Lemon Juice",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Simple Syrup",
+    "cantidad": 20,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Raw whole egg white",
+    "cantidad": 1,
+    "unidad": "unit",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Goblet",
+  "garnish": "Unos dashes de amargo (Amargo bitters) por encima",
+  "otras_formulas": null
+ },
+ {
+  "id": "piscola",
+  "spec": "diffords",
+  "titulo": "Piscola",
+  "lineas": [
+   {
+    "texto": "Pisco",
+    "cantidad": 2,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Angostura Aromatic Bitters",
+    "cantidad": 2,
+    "unidad": "dash",
+    "opcional": true
+   },
+   {
+    "texto": "Cola",
+    "cantidad": 3.6667,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Collins",
+  "garnish": "Gajo de lima exprimido y dejado caer",
+  "otras_formulas": "Menciona, sin cantidades, variantes con ginger ale, tónica o soda de lima-limón."
+ },
+ {
+  "id": "planters-punch",
+  "spec": "iba",
+  "titulo": "Planter's Punch",
+  "lineas": [
+   {
+    "texto": "Jamaican Rum",
+    "cantidad": 45,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Lime Juice",
+    "cantidad": 15,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Sugar Cane Juice",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Vaso bajo pequeño o vaso de terracota",
+  "garnish": "Piel de naranja",
+  "otras_formulas": "Sin otra fórmula; una nota permite añadir dilución (agua, hielo o jugos frescos) al gusto."
+ },
+ {
+  "id": "polynesian-pearl-diver",
+  "spec": "punch",
+  "titulo": "Polynesian Pearl Diver",
+  "lineas": [
+   {
+    "texto": "Puerto Rican rum",
+    "cantidad": 1.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Demerara rum",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Jamaican rum",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Velvet falernum",
+    "cantidad": 1,
+    "unidad": "barspoon",
+    "opcional": false
+   },
+   {
+    "texto": "Orange juice",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Lime juice",
+    "cantidad": 0.75,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Pearl Diver's Mix (1 oz mantequilla, 1 oz miel, 1 tsp jarabe simple, 1 dash canela, 1/2 tsp jarabe de vainilla, 1/2 tsp allspice dram)",
+    "cantidad": 0.75,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Crushed ice",
+    "cantidad": 6,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "blend",
+  "vaso": "Taza tiki o coco",
+  "garnish": "Orquídea",
+  "otras_formulas": null
+ },
+ {
+  "id": "port-cobbler",
+  "spec": "australian-bartender",
+  "titulo": "Port Cobbler",
+  "lineas": [
+   {
+    "texto": "Ruby port",
+    "cantidad": 90,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Maple syrup (cut 1:1 with water)",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Lemon wedges",
+    "cantidad": 2,
+    "unidad": "wedge",
+    "opcional": false
+   },
+   {
+    "texto": "Pineapple chunks",
+    "cantidad": 2,
+    "unidad": "chunk",
+    "opcional": false
+   },
+   {
+    "texto": "Orange wedge",
+    "cantidad": 1,
+    "unidad": "wedge",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": null,
+  "garnish": null,
+  "otras_formulas": "Una sola fórmula de Port Cobbler; la página trae además Pineapple Cobbler y Sherry Cobbler."
+ },
+ {
+  "id": "prescription-julep",
+  "spec": "diffords",
+  "titulo": "Prescription Julep",
+  "lineas": [
+   {
+    "texto": "Mint leaves (fresh)",
+    "cantidad": 7,
+    "unidad": "leaf",
+    "opcional": false
+   },
+   {
+    "texto": "V.S.O.P. Cognac",
+    "cantidad": 1.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Straight rye whiskey (50% ABV)",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Demerara/muscovado/brown sugar syrup (2:1)",
+    "cantidad": 0.25,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Angostura orange bitters",
+    "cantidad": 2,
+    "unidad": "dash",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Vaso julep",
+  "garnish": "Piel de naranja exprimida y descartada; ramo de menta con azúcar glas",
+  "otras_formulas": null
+ },
+ {
+  "id": "queens-park-swizzle",
+  "spec": "diffords",
+  "titulo": "Queen's Park Swizzle",
+  "lineas": [
+   {
+    "texto": "Mint leaves (fresh)",
+    "cantidad": 8,
+    "unidad": "leaf",
+    "opcional": false
+   },
+   {
+    "texto": "Light gold rum (1-3 year old, molasses column)",
+    "cantidad": 2,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Lime juice (freshly squeezed)",
+    "cantidad": 0.75,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Demerara/muscovado/brown sugar syrup (2:1)",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Angostura Aromatic Bitters",
+    "cantidad": 2,
+    "unidad": "dash",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Collins",
+  "garnish": "Gajo de lima y ramo de menta",
+  "otras_formulas": "Cita dos de Trader Vic: 1947 (media lima, menta, 3 oz ron demerara, 2 dashes Angostura, 1/2 oz jarabe) y 1972 (media lima, 1 dash Angostura, 1 dash rock candy syrup, 1 oz de cada ron: ligero, oscuro jamaicano, demerara 151)."
+ },
+ {
+  "id": "rob-roy",
+  "spec": "diffords",
+  "titulo": "Rob Roy Cocktail",
+  "lineas": [
+   {
+    "texto": "Blended Scotch whisky",
+    "cantidad": 2,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Strucchi Rosso vermouth",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Bob's Abbotts bitters",
+    "cantidad": 8,
+    "unidad": "drop",
+    "opcional": false
+   }
+  ],
+  "metodo": "stir",
+  "vaso": "Coupe",
+  "garnish": "Piel de naranja exprimida y descartada; cereza marrasquino en brocheta",
+  "otras_formulas": "Cita varias históricas (1900-1909), en general 2/3 scotch y 1/3 vermut italiano con 1-3 dashes de bitters de naranja o Angostura."
+ },
+ {
+  "id": "rosita",
+  "spec": "diffords",
+  "titulo": "Rosita",
+  "lineas": [
+   {
+    "texto": "Reposado tequila",
+    "cantidad": 1.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Italian red bitter liqueur",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Strucchi Dry Vermouth",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Strucchi Rosso Vermouth",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Angostura Aromatic Bitters",
+    "cantidad": 1,
+    "unidad": "dash",
+    "opcional": true
+   },
+   {
+    "texto": "Saline solution 20:80 (or pinch of salt)",
+    "cantidad": 2,
+    "unidad": "drop",
+    "opcional": false
+   }
+  ],
+  "metodo": "stir",
+  "vaso": "Old-fashioned",
+  "garnish": "Twist de piel de pomelo",
+  "otras_formulas": "Cita la de Mr. Boston 1978: 1 oz tequila, 1/2 oz vermut seco, 1/2 oz vermut dulce y 1 oz Campari, con twist de limón."
+ },
+ {
+  "id": "russian-spring-punch",
+  "spec": "iba",
+  "titulo": "Russian Spring Punch",
+  "lineas": [
+   {
+    "texto": "Vodka",
+    "cantidad": 25,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Fresh Lemon Juice",
+    "cantidad": 25,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Crème de Cassis",
+    "cantidad": 15,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Sugar Syrup",
+    "cantidad": 10,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Sparkling wine (top up)",
+    "cantidad": null,
+    "unidad": "top",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Vaso alto",
+  "garnish": "Moras; rodaja de limón opcional",
+  "otras_formulas": null
+ },
+ {
+  "id": "salty-dog",
+  "spec": "diffords",
+  "titulo": "Salty Dog",
+  "lineas": [
+   {
+    "texto": "1 2/3 fl oz Ketel One Vodka",
+    "cantidad": 1.6667,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1 2/3 fl oz pink grapefruit juice (freshly squeezed)",
+    "cantidad": 1.6667,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1/6 fl oz sugar syrup 'rich' (2:1)",
+    "cantidad": 0.1667,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "4 drops grapefruit bitters (optional)",
+    "cantidad": 4,
+    "unidad": "drop",
+    "opcional": true
+   },
+   {
+    "texto": "4 drops saline solution (20g sea salt to 80g water) or a pinch of salt",
+    "cantidad": 4,
+    "unidad": "drop",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Fizz o highball (8-10 oz), con hielo",
+  "garnish": "Borde de sal; rueda de pomelo",
+  "otras_formulas": "Receta anterior de la página: 50 ml vodka, 15 ml maraschino, 50 ml jugo de pomelo; además cita versiones históricas de 1962, 1971, 1976 y 1987."
+ },
+ {
+  "id": "scotch-highball",
+  "spec": "diffords",
+  "titulo": "Scotch Whisky Highball",
+  "lineas": [
+   {
+    "texto": "1 1/2 fl oz blended Scotch whisky",
+    "cantidad": 1.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "3 fl oz soda water",
+    "cantidad": 3,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Highball (máx. 10 oz), con hielo",
+  "garnish": "Rueda de limón (lemon)",
+  "otras_formulas": null
+ },
+ {
+  "id": "seelbach",
+  "spec": "diffords",
+  "titulo": "Seelbach",
+  "lineas": [
+   {
+    "texto": "1 fl oz bourbon whiskey",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1/2 fl oz Cointreau triple sec",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "2 dash Peychaud's or other Creole-style bitters",
+    "cantidad": 2,
+    "unidad": "dash",
+    "opcional": false
+   },
+   {
+    "texto": "2 dash Angostura Aromatic Bitters",
+    "cantidad": 2,
+    "unidad": "dash",
+    "opcional": false
+   },
+   {
+    "texto": "Top up with brut champagne/sparkling wine",
+    "cantidad": null,
+    "unidad": "top",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Flauta",
+  "garnish": "Twist de naranja",
+  "otras_formulas": null
+ },
+ {
+  "id": "sidecar",
+  "spec": "iba",
+  "titulo": "Sidecar",
+  "lineas": [
+   {
+    "texto": "50 ml Cognac",
+    "cantidad": 50,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "20 ml Triple Sec",
+    "cantidad": 20,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "20 ml Fresh Lemon Juice",
+    "cantidad": 20,
+    "unidad": "ml",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Copa de cóctel fría",
+  "garnish": "N/A",
+  "otras_formulas": null
+ },
+ {
+  "id": "silver-fizz",
+  "spec": "diffords",
+  "titulo": "Silver Fizz",
+  "lineas": [
+   {
+    "texto": "2 fl oz London Dry Gin",
+    "cantidad": 2,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1 fl oz lemon or lime juice (freshly squeezed)",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "2/3 fl oz sugar syrup 'rich' (2:1)",
+    "cantidad": 0.6667,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "2/3 fl oz egg white",
+    "cantidad": 0.6667,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "8 drops Bob's Ginseng Bitters (optional)",
+    "cantidad": 8,
+    "unidad": "drop",
+    "opcional": true
+   },
+   {
+    "texto": "2 fl oz soda water, chilled",
+    "cantidad": 2,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Fizz o highball (8-10 oz), sin hielo",
+  "garnish": "Cuarto de rueda de limón (lemon) en el borde",
+  "otras_formulas": null
+ },
+ {
+  "id": "singapore-sling",
+  "spec": "iba",
+  "titulo": "Singapore Sling",
+  "lineas": [
+   {
+    "texto": "30 ml Gin",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "15 ml Cherry Sangue Morlacco",
+    "cantidad": 15,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "7.5 ml Cointreau",
+    "cantidad": 7.5,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "7.5 ml DOM Bénédictine",
+    "cantidad": 7.5,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "120 ml fresh pineapple juice",
+    "cantidad": 120,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "15 ml fresh lime juice",
+    "cantidad": 15,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "10 ml grenadine syrup",
+    "cantidad": 10,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "A dash of Angostura bitters",
+    "cantidad": 1,
+    "unidad": "dash",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Hurricane",
+  "garnish": "Piña y cereza marrasquino",
+  "otras_formulas": null
+ },
+ {
+  "id": "south-side",
+  "spec": "iba",
+  "titulo": "South Side",
+  "lineas": [
+   {
+    "texto": "60 ml London dry Gin",
+    "cantidad": 60,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "30 ml Fresh Lemon Juice",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "15 ml Simple syrup",
+    "cantidad": 15,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "5/6 Mint leaves (5 a 6)",
+    "cantidad": 5,
+    "unidad": "leaf",
+    "opcional": false
+   },
+   {
+    "texto": "Few drops Egg white (optional)",
+    "cantidad": null,
+    "unidad": "drop",
+    "opcional": true
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Copa de cóctel fría (doble colado)",
+  "garnish": "Ramitas de menta",
+  "otras_formulas": null
+ },
+ {
+  "id": "spritz",
+  "spec": "iba",
+  "titulo": "Spritz",
+  "lineas": [
+   {
+    "texto": "90 ml Prosecco",
+    "cantidad": 90,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "60 ml Aperol",
+    "cantidad": 60,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Splash of Soda water",
+    "cantidad": 1,
+    "unidad": "splash",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Copa de vino, con hielo",
+  "garnish": "Rodaja de naranja",
+  "otras_formulas": "Menciona versiones con Campari, Cynar o Select en lugar de Aperol, sin cantidades."
+ },
+ {
+  "id": "suffering-bastard",
+  "spec": "iba",
+  "titulo": "Suffering Bastard",
+  "lineas": [
+   {
+    "texto": "30 ml Cognac or Brandy",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "30 ml Gin",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "15 ml Fresh Lime Juice",
+    "cantidad": 15,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "2 dashes Angostura Bitters",
+    "cantidad": 2,
+    "unidad": "dash",
+    "opcional": false
+   },
+   {
+    "texto": "Top up Ginger beer",
+    "cantidad": null,
+    "unidad": "top",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Collins o el mug original S. Bastard (se vierte sin colar)",
+  "garnish": "Ramita de menta; rodaja de naranja opcional",
+  "otras_formulas": null
+ },
+ {
+  "id": "tennessee-mule",
+  "spec": "jack-daniels",
+  "titulo": "Tennessee Mule",
+  "lineas": [
+   {
+    "texto": "2 oz Jack Daniel's Old No. 7",
+    "cantidad": 2,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "Ginger beer (sin cantidad; el método dice completar)",
+    "cantidad": null,
+    "unidad": "top",
+    "opcional": false
+   },
+   {
+    "texto": "Lime (sin cantidad; solo gajo de garnish)",
+    "cantidad": null,
+    "unidad": "wedge",
+    "opcional": false
+   }
+  ],
+  "metodo": "build",
+  "vaso": "Highball, 3/4 de hielo en cubos",
+  "garnish": "Gajo de lima",
+  "otras_formulas": "Sugiere ginger ale en lugar de ginger beer, sin cantidades."
+ },
+ {
+  "id": "tom-collins",
+  "spec": "diffords",
+  "titulo": "Tom Collins",
+  "lineas": [
+   {
+    "texto": "1 3/4 fl oz Old Tom Gin",
+    "cantidad": 1.75,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "3/4 fl oz lemon juice (fresh)",
+    "cantidad": 0.75,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1/2 fl oz sugar syrup 'rich' (2:1)",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1 3/4 fl oz soda water, chilled",
+    "cantidad": 1.75,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Collins, con hielo",
+  "garnish": "Rueda de naranja y cereza marrasquino en brocheta",
+  "otras_formulas": "Cita versiones históricas de Harry Johnson (1882) y Thos. Stuart (1904), ambas con Old Tom, azúcar y soda."
+ },
+ {
+  "id": "ve-n-to",
+  "spec": "iba",
+  "titulo": "Ve.N.To",
+  "lineas": [
+   {
+    "texto": "45 ml White Smooth Grappa",
+    "cantidad": 45,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "22.5 ml Fresh lemon juice",
+    "cantidad": 22.5,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "15 ml Honey mix (el agua puede reemplazarse por infusión de manzanilla)",
+    "cantidad": 15,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "15 ml Chamomile cordial",
+    "cantidad": 15,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Few drops of egg white (optional)",
+    "cantidad": null,
+    "unidad": "drop",
+    "opcional": true
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Vaso bajo (small tumbler) frío, con hielo",
+  "garnish": "Zest de limón (lemon) y uvas blancas",
+  "otras_formulas": null
+ },
+ {
+  "id": "vesper",
+  "spec": "iba",
+  "titulo": "Vesper",
+  "lineas": [
+   {
+    "texto": "45 ml Gin",
+    "cantidad": 45,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "15 ml Vodka",
+    "cantidad": 15,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "7.5 ml Lillet Blanc",
+    "cantidad": 7.5,
+    "unidad": "ml",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Copa de cóctel fría",
+  "garnish": "Zest de limón (lemon)",
+  "otras_formulas": null
+ },
+ {
+  "id": "vieux-carre",
+  "spec": "diffords",
+  "titulo": "Vieux Carré",
+  "lineas": [
+   {
+    "texto": "3/4 fl oz straight rye whiskey (100 proof)",
+    "cantidad": 0.75,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "3/4 fl oz V.S.O.P. cognac",
+    "cantidad": 0.75,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "3/4 fl oz Rosso vermouth",
+    "cantidad": 0.75,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1/3 fl oz Bénédictine D.O.M.",
+    "cantidad": 0.3333,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "2 dash Peychaud's or other Creole-style bitters",
+    "cantidad": 2,
+    "unidad": "dash",
+    "opcional": false
+   },
+   {
+    "texto": "1 dash Angostura Aromatic Bitters",
+    "cantidad": 1,
+    "unidad": "dash",
+    "opcional": false
+   }
+  ],
+  "metodo": "stir",
+  "vaso": "Old-fashioned, con hielo",
+  "garnish": "Twist de limón (lemon)",
+  "otras_formulas": "Receta anterior del autor: 30 ml bourbon, 30 ml cognac, 30 ml vermut rosso, 10 ml Bénédictine, 1 dash de cada bitter; original de 1938: 1/3 jigger de rye, cognac y vermut, 1/2 tsp Bénédictine, 1 dash de cada bitter."
+ },
+ {
+  "id": "vodka-martini",
+  "spec": "diffords",
+  "titulo": "Vodka Martini",
+  "lineas": [
+   {
+    "texto": "2 1/12 fl oz Ketel One Vodka (from freezer)",
+    "cantidad": 2.0833,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "5/12 fl oz dry vermouth (chilled)",
+    "cantidad": 0.4167,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1 dash Bob's Ginseng Bitters (optional)",
+    "cantidad": 1,
+    "unidad": "dash",
+    "opcional": true
+   }
+  ],
+  "metodo": "stir",
+  "vaso": "Copa martini fría",
+  "garnish": "Twist de limón (lemon) y/o aceituna verde",
+  "otras_formulas": "Variante agitada: 75 ml vodka y 7,5 ml vermut seco; históricas de 1935 (3:1), 1946 (3 oz y 1 oz) y 1952 (4:1)."
+ },
+ {
+  "id": "ward-eight",
+  "spec": "diffords",
+  "titulo": "Ward Eight",
+  "lineas": [
+   {
+    "texto": "2 fl oz straight rye whiskey (100 proof)",
+    "cantidad": 2,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "3/4 fl oz lemon juice (fresh)",
+    "cantidad": 0.75,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "3/4 fl oz orange juice (fresh)",
+    "cantidad": 0.75,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1/4 fl oz sugar syrup 'rich' (2:1)",
+    "cantidad": 0.25,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1/6 fl oz Monin Grenadine Syrup",
+    "cantidad": 0.1667,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Coupe fría",
+  "garnish": "Cuarto de rueda de naranja y cereza marrasquino en brocheta",
+  "otras_formulas": "Históricas: 1913 (azúcar, medio limón, 1 tbsp granadina, rye, soda) y Vermeire 1922 (1/4 gill rye, 1/8 gill limón, 1/8 gill naranja, 1 tsp granadina)."
+ },
+ {
+  "id": "whiskey-smash",
+  "spec": "diffords",
+  "titulo": "Whiskey Smash",
+  "lineas": [
+   {
+    "texto": "8 fresh mint leaves",
+    "cantidad": 8,
+    "unidad": "leaf",
+    "opcional": false
+   },
+   {
+    "texto": "2 fl oz bourbon whiskey",
+    "cantidad": 2,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "3/4 fl oz lemon juice (freshly squeezed)",
+    "cantidad": 0.75,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1/2 fl oz sugar syrup 'rich' (2:1)",
+    "cantidad": 0.5,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Old-fashioned, con hielo",
+  "garnish": "Rueda de limón (lemon) y ramillete de menta",
+  "otras_formulas": "Históricas: Jerry Thomas 1862 y 1887 (azúcar, agua, whisky, menta) y DeGroff 2005 (1/2 limón, 2-3 hojas de menta, 3/4 oz jarabe simple, 2 oz bourbon)."
+ },
+ {
+  "id": "whiskey-sour",
+  "spec": "iba",
+  "titulo": "Whiskey Sour",
+  "lineas": [
+   {
+    "texto": "45 ml Bourbon Whiskey",
+    "cantidad": 45,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "25 ml Fresh Lemon Juice",
+    "cantidad": 25,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "20 ml Sugar Syrup",
+    "cantidad": 20,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "Few drops of Egg White (optional)",
+    "cantidad": null,
+    "unidad": "drop",
+    "opcional": true
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Copa cobbler (old fashioned con hielo si es on the rocks)",
+  "garnish": "Media rodaja de naranja y cereza marrasquino; zest de naranja opcional",
+  "otras_formulas": null
+ },
+ {
+  "id": "whisky-cobbler",
+  "spec": "diffords",
+  "titulo": "Whisky Cobbler",
+  "lineas": [
+   {
+    "texto": "1 1/2 fl oz blended Scotch whisky",
+    "cantidad": 1.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1/4 fl oz Ferrand Dry Curaçao",
+    "cantidad": 0.25,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1/4 fl oz Giffard Crème de Pêche de Vigne",
+    "cantidad": 0.25,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1/4 fl oz Giffard Caribbean Pineapple liqueur",
+    "cantidad": 0.25,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Highball (máx. 10 oz), con hielo picado",
+  "garnish": "Ramillete de menta, rueda de naranja deshidratada y nuez moscada rallada",
+  "otras_formulas": null
+ },
+ {
+  "id": "white-lady",
+  "spec": "iba",
+  "titulo": "White Lady",
+  "lineas": [
+   {
+    "texto": "40 ml Gin",
+    "cantidad": 40,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "30 ml Triple Sec",
+    "cantidad": 30,
+    "unidad": "ml",
+    "opcional": false
+   },
+   {
+    "texto": "20 ml Fresh Lemon Juice",
+    "cantidad": 20,
+    "unidad": "ml",
+    "opcional": false
+   }
+  ],
+  "metodo": "shake",
+  "vaso": "Copa de cóctel fría",
+  "garnish": "N/A",
+  "otras_formulas": null
+ },
+ {
+  "id": "white-negroni",
+  "spec": "punch",
+  "titulo": "White Negroni",
+  "lineas": [
+   {
+    "texto": "1 1/2 ounces gin",
+    "cantidad": 1.5,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "3/4 ounce Suze",
+    "cantidad": 0.75,
+    "unidad": "oz",
+    "opcional": false
+   },
+   {
+    "texto": "1 ounce Lillet Blanc",
+    "cantidad": 1,
+    "unidad": "oz",
+    "opcional": false
+   }
+  ],
+  "metodo": "stir",
+  "vaso": "Coupe o copa de cóctel fría; rocks con hielo si se prefiere",
+  "garnish": "Piel de limón (lemon)",
+  "otras_formulas": null
+ }
+]
