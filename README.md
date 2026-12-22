@@ -67,21 +67,27 @@ Agrega el ingrediente en `catalogo/ingredientes.json` y compila igual que una re
 
 En la pestaña Respaldo:
 
-- **Exportar** descarga `barra-de-autor-backup-AAAA-MM-DD.json` con inventario, precios, favoritos, ratings, notas, recetas personales y variantes, historial, laboratorio, preferencias y `schemaVersion`.
+- **Exportar** descarga `barra-de-autor-backup-AAAA-MM-DD.json` con inventario, precios, favoritos, ratings, notas, recetas personales y variantes, historial, laboratorio, lista de compras, noches, preferencias y `schemaVersion`.
 - **Importar** valida el archivo (JSON, schema, IDs, estructura, duplicados, campos desconocidos) y muestra un resumen antes de aplicar. "Combinar" agrega lo nuevo y, ante un conflicto, conserva lo actual y guarda la receta entrante como copia `-importada`. "Reemplazar todo" exige confirmación.
 - Los respaldos de versiones anteriores se migran con `migrateState()` (`js/storage.js`).
 
 ## 7. Cómo funciona el inventario
 
-Cada ingrediente está en uno de tres estados: **Hay**, **Poco** o **No**. "Poco" cuenta como disponible y la receta muestra un aviso. El inventario se guarda en el navegador (`localStorage`, clave `mba_inventory`). Si el navegador bloquea el almacenamiento (modo privado), la app sigue funcionando en memoria y lo avisa.
+Se marca a ojo cuánto queda: **Más de la mitad**, **Menos de la mitad**, **Por acabarse** o **Se acabó** (en frutas, hierbas y latas: Hay, Queda poco o Se acabó). Mientras quede algo, el ingrediente cuenta como disponible; con "Por acabarse", la receta avisa. Lo que está por acabarse o se acabó entra solo a la lista de compras, y al marcarlo como listo vuelve a la barra. Lo que no es de tu barra no se repone solo: se agrega desde el final de Mi barra. Al registrar una preparación en el Modo Barra se puede ajustar cuánto quedó de lo que se usó. La lógica está en `js/engine/stock.js`. El inventario se guarda en el navegador (`localStorage`, clave `mba_inventory`). Si el navegador bloquea el almacenamiento (modo privado), la app sigue funcionando en memoria y lo avisa.
 
 Precios (opcionales): en Mi barra → Precios, anota el precio del envase y su contenido en ml. Se usan para el costo por cóctel y para ordenar las compras.
+
+### Noche en casa
+
+Propone una carta corta para un número de personas con lo que hay en la barra: tragos distintos entre sí, algo liviano para empezar y lo de postre al final. Cada cóctel se puede cambiar, quitar o agregar. Calcula cantidades, compras, hielo y qué dejar listo; lo que se revuelve y no lleva frescos se embotella con el agua de su dilución. "Ver la carta para mostrar" abre una versión para los invitados. La lógica está en `js/engine/night.js`.
+
+Lo que no sale de la receta es un supuesto grueso: 30 ml de jugo por lima, 45 por limón, 40 por mandarina, 75 por naranja y 150 por pomelo; hasta 350 g de hielo por trago, más un quinto de margen; y de una botella "más de la mitad" se cuenta con la mitad.
 
 ## 8. Cómo funciona el motor de disponibilidad
 
 `js/engine/matching.js` evalúa cada ingrediente de la receta contra el inventario, en este orden:
 
-1. **Coincidencia exacta**: el ingrediente está (Hay o Poco).
+1. **Coincidencia exacta**: el ingrediente está (queda algo).
 2. **Alternativa con cantidad propia** definida en la receta (p. ej. 1 terrón → 10 ml de jarabe de goma).
 3. **Tipo más específico** (`kindOf`): la receta pide ron y tienes ron jamaicano.
 4. **Sustitución aceptable** del ingrediente (p. ej. Rye → Bourbon).
@@ -93,7 +99,15 @@ Otros motores: escala y regla de juguera (`scaling.js`), ajustes de intensidad y
 
 ## 9. Agregar ilustraciones
 
-Cada receta del catálogo tiene una ilustración en lápiz de colores. El flujo es SVG → WebP:
+Cada receta del catálogo tiene una ilustración en lápiz de colores. Las que no tienen una dibujada a mano se componen desde sus datos:
+
+```r
+source(here::here("R", "11_componer_ilustraciones.R"))
+```
+
+Escribe el SVG de las recetas que no tienen uno a mano (los compuestos llevan `data-origen="compuesta"` y se rehacen en cada corrida; los dibujados a mano no se tocan). El color se calcula mezclando los de `catalogo/colores.json` según el volumen de cada ingrediente; un ingrediente nuevo toma el de su tipo (`kindOf`) o avisa que le falta. Los vasos y garnish son SVG editables en `assets/cocktails/piezas/`, con su índice en `catalogo/piezas.json`. Para comparar el estilo: `Rscript R/11_componer_ilustraciones.R --muestra=muestra.png`. Su prueba es `R/33_probar_ilustraciones.R`.
+
+Para dibujar una a mano, el flujo es SVG → WebP:
 
 1. **Dibuja el SVG** en `assets/cocktails/src/<id-de-la-receta>.svg`. Parte de una de las plantillas aprobadas (`el-cardinale`, `pisco-sour`, `gin-tonic`): lienzo 512×512, mismos `<defs>` (filtros `paper`, `pencil`, `line` y patrones), contorno `#3B332C`, sin texto dentro de la imagen y con `role="img"` y un `aria-label` en español. Vaso, hielo y garnish salen de la receta en `catalogo/recetas/`.
 2. **Genera los WebP** desde la consola de R, con el proyecto abierto:

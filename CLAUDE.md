@@ -18,7 +18,8 @@ Cocktail manager personal (PWA sin servidor): inventario de barra, recetas dispo
 - `catalogo/`: fuente del catálogo (un archivo por receta en `catalogo/recetas/`, más ingredientes, vasos, fuentes y vocabularios). Se edita aquí.
 - `R/31_revisar_candidatas.R`: revisa las recetas candidatas de un encargo (validación, doble lectura, duplicados y tabla para validar); su prueba es `R/32_probar_revision.R`. Los chequeos del catálogo viven en `10_utils/20_catalogo.R`.
 - `R/30_compilar_catalogo.R`: valida `catalogo/` y genera `data/recipes.js`, `data/ingredients.js` y `data/collections.js`. Esos tres no se editan a mano.
-- `js/engine/`: motores puros (disponibilidad, escalado, ajuste, búsqueda, comparación, descubrimiento).
+- `R/11_componer_ilustraciones.R`: compone la ilustración de las recetas sin una a mano (D23), con `10_utils/30_color.R`, `10_utils/31_ilustracion.R`, `catalogo/colores.json`, `catalogo/piezas.json` y `assets/cocktails/piezas/`; su prueba es `R/33_probar_ilustraciones.R`.
+- `js/engine/`: motores puros (disponibilidad, escalado, ajuste, búsqueda, comparación, descubrimiento, estado de las botellas y noche en casa).
 - `js/tests.js`: pruebas (se ven en `tests.html`).
 - `assets/cocktails/src/`: SVG fuente de cada ilustración (plantilla de estilo aprobada: `pisco-sour`; El Cardinale y Gin Tonic se redibujaron el 2026-10-14 y esperan la revisión de Tomás).
 - `assets/cocktails/`: WebP generados (`<id>.webp` 512 px, `<id>-256.webp`).
@@ -40,6 +41,7 @@ Cocktail manager personal (PWA sin servidor): inventario de barra, recetas dispo
 
 ## Últimos cambios
 
+- 2026-12-22: Noche en casa (N4), estado de las botellas y lista de compras (N5, D24), esquema de datos 2 con migración; ilustraciones compuestas desde los datos (D23); 110 pruebas de la app y 23 del compositor; caché `mba-v12`.
 - 2026-12-22: catálogo v2 (D22): fuente en `catalogo/`, compilador en R, 7 recetas con dos specs; Modo Barra paso a paso, spec por fuente y página de ingrediente; Saturn como copa sling; 94 pruebas; caché `mba-v10`.
 - 2026-12-22: auditoría de arquitectura y propuesta (`50_documentacion/activa/50_propuesta_arquitectura.md`); etapa 1 aplicada: índices en memoria, tarjetas por tandas y caché de ilustraciones separada; 88 pruebas; caché `mba-v9`.
 - 2026-10-14: las 196 recetas con ilustración propia (SVG y WebP), íconos de la PWA derivados de El Cardinale con `R/20_iconos_pwa.R` y caché `mba-v8` (encargo `20261014_ilustraciones_almanaque`). Pendiente: redibujar Saturn como copa sling.

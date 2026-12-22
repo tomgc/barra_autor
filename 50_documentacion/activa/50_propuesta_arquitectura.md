@@ -97,8 +97,8 @@ Con cientos de recetas no se dibuja una por una. Las ilustraciones actuales ya s
 | N1 | Modo Barra guiado | Paso a paso, con las manos ocupadas: agregar, agitar, colar, decorar | Pasos (etapa 2) |
 | N2 | Specs por fuente | Ver el mismo cóctel según la IBA, Difford's o Punch, y elegir la propia | Varias specs (etapa 2) |
 | N3 | Qué hago con esta botella | Página por ingrediente: recetas, sustitutos y qué más comprar para aprovecharlo | Jerarquía (etapa 2) |
-| N4 | Noche en casa | Elegir invitados y armar una carta corta, con lista de compras y preparación previa | Etapa 1 |
-| N5 | Nivel de las botellas | Cada preparación descuenta mililitros y avisa cuando queda para pocas copas | Etapa 1 |
+| N4 (hecha) | Noche en casa | Elegir invitados y armar una carta corta, con lista de compras y preparación previa | Etapa 1 |
+| N5 (hecha) | Nivel de las botellas | Cuatro estados a ojo, sin descontar mililitros (D24); lo que se acaba entra a la lista de compras | Etapa 1 |
 | N6 | Mi paladar | Aprende de las calificaciones qué bases, familias y perfiles gustan más, y explica cada sugerencia | Historial con uso |
 | N7 | Árbol de familias | Recorrer de la receta madre a sus variaciones, como ruta de aprendizaje | Hoy 49 recetas con `parentId`; crece con la etapa 3 |
 | N8 | Conversar sobre la barra | Exportar un resumen de la barra y los gustos para pedirle ideas a Claude, e importar la receta que resulte al Laboratorio | Etapa 1; la importación ya existe |
@@ -112,7 +112,7 @@ Orden sugerido: N1, N2 y N3 con la etapa 2; N4 y N5 después; N6 a N8 al final.
 | 1. Cimientos (aplicada) | Índices en memoria, tarjetas por tandas, caché de ilustraciones separada | 88 pruebas sin fallas; mismas vistas que antes; sin red funciona |
 | 2. Catálogo v2 (aplicada) | Archivos por receta, vocabularios, specs múltiples, pasos, script R | Las 196 recetas sin cambios de cantidades, comprobado receta por receta |
 | 3. Recetario | Olas de unas 200 recetas | Cada spec con fuente y doble lectura |
-| 4. Ilustraciones compuestas | Generador en R | Hoja de contacto aprobada |
+| 4. Ilustraciones compuestas (generador aplicado) | Generador en R | Hoja de contacto aprobada (2026-12-22) |
 | 5. Funcionalidades | N1 a N8, en ese orden | Una prueba por motor nuevo |
 | 6. Sincronización (opcional) | Worker y D1 | Dos equipos con la misma barra |
 
