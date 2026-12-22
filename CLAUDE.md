@@ -16,6 +16,7 @@ Cocktail manager personal (PWA sin servidor): inventario de barra, recetas dispo
 
 - `index.html`, `app.js`, `styles.css`: interfaz y rutas.
 - `catalogo/`: fuente del catálogo (un archivo por receta en `catalogo/recetas/`, más ingredientes, vasos, fuentes y vocabularios). Se edita aquí.
+- `R/31_revisar_candidatas.R`: revisa las recetas candidatas de un encargo (validación, doble lectura, duplicados y tabla para validar); su prueba es `R/32_probar_revision.R`. Los chequeos del catálogo viven en `10_utils/20_catalogo.R`.
 - `R/30_compilar_catalogo.R`: valida `catalogo/` y genera `data/recipes.js`, `data/ingredients.js` y `data/collections.js`. Esos tres no se editan a mano.
 - `js/engine/`: motores puros (disponibilidad, escalado, ajuste, búsqueda, comparación, descubrimiento).
 - `js/tests.js`: pruebas (se ven en `tests.html`).

@@ -16,128 +16,42 @@ asegurar_locale_utf8()
 library(here)
 library(jsonlite)
 
+source(here("10_utils", "20_catalogo.R"))
+
 ruta <- list(
-  recetas = here("catalogo", "recetas"),
-  ingredientes = here("catalogo", "ingredientes.json"),
-  vasos = here("catalogo", "vasos.json"),
-  fuentes = here("catalogo", "fuentes.json"),
-  vocabularios = here("catalogo", "vocabularios.json"),
   imagenes = here("assets", "cocktails"),
   salida = here("data")
 )
 
-patron_id <- "^[a-z0-9]+(-[a-z0-9]+)*$"
 # Campos de la spec que la app espera en el primer nivel de la receta.
 campos_spec <- c("ingredients", "method", "ice", "glass", "glassId", "garnish", "garnishItems", "batch", "strain", "specNote")
 
-`%||%` <- function(a, b) if (is.null(a)) b else a
+# ---- Lectura y validación ----------------------------------------------------
 
-# ---- Lectura -----------------------------------------------------------------
+catalogo <- leer_catalogo(here("catalogo"))
+recetas <- catalogo$recetas
+ingredientes <- catalogo$ingredientes
+vasos <- catalogo$vasos
+vocab <- catalogo$vocab
 
-leer <- function(archivo) {
-  tryCatch(
-    read_json(archivo, simplifyVector = FALSE),
-    error = \(e) stop("JSON inválido en ", basename(archivo), ": ", conditionMessage(e), call. = FALSE)
-  )
+revisar_archivo <- function(archivo, r) {
+  imagenes <- file.path(ruta$imagenes, paste0(archivo, c(".webp", "-256.webp")))
+  sin_imagen <- basename(imagenes[!file.exists(imagenes)])
+  con_nombre(archivo, c(
+    if (!identical(r$id, archivo)) paste0("el id (", r$id, ") no coincide con el nombre del archivo"),
+    validar_receta(r, catalogo),
+    if (length(sin_imagen) > 0) paste("falta la ilustración", sin_imagen)
+  ))
 }
-ids_de <- function(lista) vapply(lista, \(x) x$id %||% NA_character_, character(1))
 
-ingredientes <- leer(ruta$ingredientes)
-vasos <- leer(ruta$vasos)
-fuentes <- leer(ruta$fuentes)
-vocab <- leer(ruta$vocabularios)
-archivos <- list.files(ruta$recetas, pattern = "\\.json$", full.names = TRUE)
-recetas <- lapply(archivos, leer)
-names(recetas) <- tools::file_path_sans_ext(basename(archivos))
-
-validos <- list(
-  ingrediente = ids_de(ingredientes),
-  vaso = ids_de(vasos),
-  fuente = ids_de(fuentes),
-  receta = names(recetas),
-  coleccion = ids_de(vocab$collections),
-  tag = ids_de(c(vocab$profileTags$structure, vocab$profileTags$flavor)),
-  categoria = ids_de(vocab$ingredientCategories)
+errores <- c(
+  if (length(recetas) == 0) "catalogo/recetas: no hay recetas",
+  con_nombre("ingredientes.json", repetidos(ids_de(ingredientes))),
+  con_nombre("vasos.json", repetidos(ids_de(vasos))),
+  con_nombre("fuentes.json", repetidos(ids_de(catalogo$fuentes))),
+  unlist(lapply(ingredientes, \(i) con_nombre(paste0("ingredientes.json/", i$id), validar_ingrediente(i, catalogo)))),
+  unlist(Map(revisar_archivo, names(recetas), recetas))
 )
-
-# ---- Validación --------------------------------------------------------------
-
-errores <- character()
-anotar <- function(donde, ...) errores <<- c(errores, paste0(donde, ": ", ...))
-exigir <- function(donde, valores, permitidos, que) {
-  fuera <- setdiff(unlist(valores), unlist(permitidos))
-  if (length(fuera) > 0) anotar(donde, que, " fuera del vocabulario: ", paste(fuera, collapse = ", "))
-}
-sin_repetir <- function(donde, ids) {
-  if (anyDuplicated(ids) > 0) anotar(donde, "id repetido: ", paste(unique(ids[duplicated(ids)]), collapse = ", "))
-}
-
-validar_linea <- function(donde, l) {
-  exigir(donde, l$ingredientId %||% "(vacío)", validos$ingrediente, "ingrediente")
-  exigir(donde, l$unit %||% "(vacía)", vocab$units, "unidad")
-  exigir(donde, l$role %||% "(vacío)", vocab$roles, "rol")
-  exigir(donde, l$stage, vocab$stages, "momento (stage)")
-  if (!is.numeric(l$amount) || l$amount <= 0) anotar(donde, "cantidad inválida en ", l$ingredientId)
-  if (!is.null(l$published)) {
-    exigir(donde, l$published$unit, vocab$units, "unidad publicada")
-    if (!is.numeric(l$published$amount) || l$published$amount <= 0) anotar(donde, "cantidad publicada inválida en ", l$ingredientId)
-  }
-  for (a in l$alternatives) {
-    exigir(donde, a$ingredientId, validos$ingrediente, "ingrediente alternativo")
-    exigir(donde, a$unit, vocab$units, "unidad alternativa")
-  }
-}
-
-validar_spec <- function(donde, s, r) {
-  if (!grepl(patron_id, s$id %||% "")) anotar(donde, "id de spec inválido")
-  exigir(donde, s$source %||% "(vacía)", vapply(r$references, \(x) x$source, character(1)), "fuente de la spec (debe estar en references)")
-  if (length(s$ingredients) == 0) anotar(donde, "sin ingredientes")
-  for (l in s$ingredients) validar_linea(donde, l)
-  exigir(donde, s$method %||% "(vacío)", vocab$methods, "método")
-  exigir(donde, s$ice$serve %||% "(vacío)", vocab$iceServes, "hielo")
-  exigir(donde, s$glassId %||% "(vacío)", validos$vaso, "vaso")
-  for (g in s$garnishItems) {
-    exigir(donde, g$item, vocab$garnishItems, "garnish")
-    exigir(donde, g$form, vocab$garnishForms, "forma del garnish")
-  }
-}
-
-validar_receta <- function(archivo, r) {
-  if (!identical(r$id, archivo)) anotar(archivo, "el id (", r$id, ") no coincide con el nombre del archivo")
-  if (!grepl(patron_id, archivo)) anotar(archivo, "id con formato inválido")
-  faltan <- setdiff(c("name", "family", "source", "validation", "collections", "baseSpirit", "profile", "difficulty", "references", "specs"), names(r))
-  if (length(faltan) > 0) anotar(archivo, "faltan campos: ", paste(faltan, collapse = ", "))
-  exigir(archivo, r$source, vocab$sources, "origen")
-  exigir(archivo, r$collections, validos$coleccion, "colección")
-  exigir(archivo, r$profile, validos$tag, "perfil")
-  exigir(archivo, r$parentId, validos$receta, "parentId")
-  # D20: solo recetas verificadas y con fuente.
-  if (!identical(r$validation, "verified")) anotar(archivo, "validation distinta de verified (D20)")
-  if (length(r$references) == 0) anotar(archivo, "sin references (D20)")
-  for (ref in r$references) {
-    exigir(archivo, ref$source, validos$fuente, "fuente")
-    if (!grepl("^https?://", ref$url %||% "")) anotar(archivo, "referencia sin url: ", ref$source)
-  }
-  if (length(r$specs) == 0) anotar(archivo, "sin specs")
-  sin_repetir(paste0(archivo, "/specs"), ids_de(r$specs))
-  for (s in r$specs) validar_spec(paste0(archivo, "/", s$id), s, r)
-  for (sufijo in c(".webp", "-256.webp")) {
-    if (!file.exists(file.path(ruta$imagenes, paste0(archivo, sufijo)))) anotar(archivo, "falta la ilustración ", archivo, sufijo)
-  }
-}
-
-if (length(recetas) == 0) anotar("catalogo/recetas", "no hay recetas")
-sin_repetir("ingredientes.json", validos$ingrediente)
-sin_repetir("vasos.json", validos$vaso)
-sin_repetir("fuentes.json", validos$fuente)
-for (i in ingredientes) {
-  donde <- paste0("ingredientes.json/", i$id)
-  exigir(donde, i$category, validos$categoria, "categoría")
-  exigir(donde, lapply(i$substitutes, \(s) s$id), validos$ingrediente, "sustituto")
-  exigir(donde, i$kindOf, validos$ingrediente, "kindOf")
-  if (identical(i$kindOf, i$id)) anotar(donde, "kindOf apunta a sí mismo")
-}
-for (archivo in names(recetas)) validar_receta(archivo, recetas[[archivo]])
 
 if (length(errores) > 0) {
   stop("El catálogo no valida (", length(errores), " errores). No se escribió nada.\n  ", paste(errores, collapse = "\n  "), call. = FALSE)
@@ -145,7 +59,7 @@ if (length(errores) > 0) {
 
 # ---- Transformación ----------------------------------------------------------
 
-nombre_fuente <- vapply(fuentes, \(f) f$name, character(1)) |> setNames(validos$fuente)
+nombre_fuente <- vapply(catalogo$fuentes, \(f) f$name, character(1)) |> setNames(ids_de(catalogo$fuentes))
 
 # La primera spec es la que se muestra por defecto: sus campos suben al primer nivel, como espera la app.
 # "specs" viaja solo si hay más de una, para no duplicar datos.

@@ -57,6 +57,8 @@ Cada receta tiene una o más **specs**, una por fuente. La primera es la que se 
 
 Los valores permitidos están en `catalogo/vocabularios.json`; las fuentes, en `catalogo/fuentes.json`.
 
+Para cargas grandes, `R/31_revisar_candidatas.R` revisa recetas candidatas antes de validarlas: les aplica los mismos chequeos del catálogo, compara dos lecturas independientes de cada página, avisa repetidas y arma la tabla de validación. Se prueba con `Rscript R/32_probar_revision.R`.
+
 ## 5. Agregar ingredientes
 
 Agrega el ingrediente en `catalogo/ingredientes.json` y compila igual que una receta. Se nombra por su tipo, nunca por la marca (la marca va en `brands`). `substitutes` lista sustituciones aceptables. `kindOf` indica que es un tipo de otro más general: un ron jamaicano sirve cuando la receta pide ron, pero no al revés. `abv` es una graduación de referencia y `balanceClass` indica si lo mueve el ajuste dulce/seco.

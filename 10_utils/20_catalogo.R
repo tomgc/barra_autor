@@ -1,0 +1,131 @@
+# Lectura y validación del catálogo v2 (catalogo/). La usan R/30_compilar_catalogo.R y R/31_revisar_candidatas.R,
+# para que una receta candidata pase exactamente los mismos chequeos que una del catálogo.
+# Solo define funciones: no lee ni escribe nada al cargarse.
+
+`%||%` <- function(a, b) if (is.null(a)) b else a
+
+patron_id <- "^[a-z0-9]+(-[a-z0-9]+)*$"
+
+leer_json <- function(archivo) {
+  tryCatch(
+    jsonlite::read_json(archivo, simplifyVector = FALSE),
+    error = \(e) stop("JSON inválido en ", basename(archivo), ": ", conditionMessage(e), call. = FALSE)
+  )
+}
+
+ids_de <- function(lista) vapply(lista, \(x) x$id %||% NA_character_, character(1))
+
+leer_catalogo <- function(dir) {
+  archivos <- list.files(file.path(dir, "recetas"), pattern = "\\.json$", full.names = TRUE)
+  recetas <- lapply(archivos, leer_json)
+  names(recetas) <- tools::file_path_sans_ext(basename(archivos))
+  list(
+    recetas = recetas,
+    ingredientes = leer_json(file.path(dir, "ingredientes.json")),
+    vasos = leer_json(file.path(dir, "vasos.json")),
+    fuentes = leer_json(file.path(dir, "fuentes.json")),
+    vocab = leer_json(file.path(dir, "vocabularios.json"))
+  )
+}
+
+# ---- Chequeos: cada función devuelve un vector de errores, vacío si no hay ----
+
+fuera_de <- function(valores, permitidos, que) {
+  fuera <- setdiff(unlist(valores), unlist(permitidos))
+  if (length(fuera) == 0) return(character())
+  paste0(que, " fuera del vocabulario: ", paste(fuera, collapse = ", "))
+}
+
+repetidos <- function(ids) {
+  if (anyDuplicated(ids) == 0) return(character())
+  paste0("id repetido: ", paste(unique(ids[duplicated(ids)]), collapse = ", "))
+}
+
+cantidad_valida <- function(x) is.numeric(x) && length(x) == 1 && x > 0
+
+validar_linea <- function(l, cat) {
+  ids <- ids_de(cat$ingredientes)
+  c(
+    fuera_de(l$ingredientId %||% "(vacío)", ids, "ingrediente"),
+    fuera_de(l$unit %||% "(vacía)", cat$vocab$units, "unidad"),
+    fuera_de(l$role %||% "(vacío)", cat$vocab$roles, "rol"),
+    fuera_de(l$stage, cat$vocab$stages, "momento (stage)"),
+    if (!cantidad_valida(l$amount)) paste("cantidad inválida en", l$ingredientId),
+    if (!is.null(l$published)) c(
+      fuera_de(l$published$unit %||% "(vacía)", cat$vocab$publishedUnits, "unidad publicada"),
+      if (!cantidad_valida(l$published$amount)) paste("cantidad publicada inválida en", l$ingredientId)
+    ),
+    unlist(lapply(l$alternatives, \(a) c(
+      fuera_de(a$ingredientId, ids, "ingrediente alternativo"),
+      fuera_de(a$unit, cat$vocab$units, "unidad alternativa")
+    )))
+  )
+}
+
+validar_spec <- function(s, r, cat) {
+  errores <- c(
+    if (!grepl(patron_id, s$id %||% "")) "id de spec inválido",
+    fuera_de(s$source %||% "(vacía)", lapply(r$references, \(x) x$source), "fuente de la spec (debe estar en references)"),
+    if (length(s$ingredients) == 0) "sin ingredientes",
+    unlist(lapply(s$ingredients, validar_linea, cat = cat)),
+    fuera_de(s$method %||% "(vacío)", cat$vocab$methods, "método"),
+    fuera_de(s$ice$serve %||% "(vacío)", cat$vocab$iceServes, "hielo"),
+    fuera_de(s$glassId %||% "(vacío)", ids_de(cat$vasos), "vaso"),
+    unlist(lapply(s$garnishItems, \(g) c(
+      fuera_de(g$item, cat$vocab$garnishItems, "garnish"),
+      fuera_de(g$form, cat$vocab$garnishForms, "forma del garnish")
+    )))
+  )
+  if (length(errores) == 0) character() else paste0(s$id %||% "(sin id)", ": ", errores)
+}
+
+# La url debe ser del sitio de la fuente (con o sin www).
+url_de_fuente <- function(url, fuente, fuentes) {
+  dominio <- unlist(lapply(fuentes, \(f) if (identical(f$id, fuente)) f$domain))
+  sitio <- sub("^https?://(www\\.)?([^/]+)/.*$", "\\2", paste0(url, "/"))
+  length(dominio) == 1 && grepl("^https?://", url) && identical(sitio, dominio)
+}
+
+validar_receta <- function(r, cat) {
+  campos <- c("id", "name", "family", "source", "validation", "collections", "baseSpirit", "profile", "difficulty", "references", "specs")
+  faltan <- setdiff(campos, names(r))
+  c(
+    if (!grepl(patron_id, r$id %||% "")) "id con formato inválido",
+    if (length(faltan) > 0) paste0("faltan campos: ", paste(faltan, collapse = ", ")),
+    fuera_de(r$family, cat$vocab$families, "familia"),
+    fuera_de(r$source, cat$vocab$sources, "origen"),
+    fuera_de(r$baseSpirit, cat$vocab$baseSpirits, "base"),
+    fuera_de(r$collections, ids_de(cat$vocab$collections), "colección"),
+    fuera_de(r$profile, ids_de(c(cat$vocab$profileTags$structure, cat$vocab$profileTags$flavor)), "perfil"),
+    fuera_de(r$parentId, names(cat$recetas), "parentId"),
+    if (!isTRUE(r$difficulty %in% 1:3)) "difficulty fuera de 1 a 3",
+    # D20: solo recetas verificadas y con fuente.
+    if (!identical(r$validation, "verified")) "validation distinta de verified (D20)",
+    if (length(r$references) == 0) "sin references (D20)",
+    unlist(lapply(r$references, \(x) c(
+      fuera_de(x$source %||% "(vacía)", ids_de(cat$fuentes), "fuente"),
+      if (!url_de_fuente(x$url %||% "", x$source, cat$fuentes)) paste("la url no es de la fuente", x$source)
+    ))),
+    if (length(r$specs) == 0) "sin specs",
+    repetidos(ids_de(r$specs)),
+    unlist(lapply(r$specs, validar_spec, r = r, cat = cat))
+  )
+}
+
+validar_ingrediente <- function(i, cat) {
+  ids <- ids_de(cat$ingredientes)
+  marcas <- Filter(\(b) grepl(tolower(b), tolower(i$name %||% ""), fixed = TRUE), unlist(i$brands))
+  c(
+    if (!grepl(patron_id, i$id %||% "")) "id con formato inválido",
+    if (!nzchar(i$name %||% "")) "sin nombre",
+    fuera_de(i$category %||% "(vacía)", ids_de(cat$vocab$ingredientCategories), "categoría"),
+    if (!is.numeric(i$abv)) "sin abv",
+    fuera_de(lapply(i$substitutes, \(s) s$id), ids, "sustituto"),
+    fuera_de(i$kindOf, ids, "kindOf"),
+    if (identical(i$kindOf, i$id)) "kindOf apunta a sí mismo",
+    # D17: el ingrediente se nombra por su tipo; la marca va en brands.
+    if (length(marcas) > 0) paste("nombrado por la marca:", paste(marcas, collapse = ", "))
+  )
+}
+
+con_nombre <- function(donde, errores) if (length(errores) == 0) character() else paste0(donde, ": ", errores)

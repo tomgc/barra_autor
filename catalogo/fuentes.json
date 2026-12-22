@@ -1,66 +1,92 @@
 [
   {
     "id": "appetito",
-    "name": "Appetito"
+    "name": "Appetito",
+    "domain": "appetitomagazine.com"
   },
   {
     "id": "art-of-drink",
-    "name": "Art of Drink"
+    "name": "Art of Drink",
+    "domain": "artofdrink.com"
   },
   {
     "id": "australian-bartender",
-    "name": "Australian Bartender"
+    "name": "Australian Bartender",
+    "domain": "australianbartender.com.au"
   },
   {
     "id": "campari-academy",
-    "name": "Campari Academy"
+    "name": "Campari Academy",
+    "domain": "campariacademy.com"
   },
   {
     "id": "cocktailmag",
-    "name": "Cocktailmag"
+    "name": "Cocktailmag",
+    "domain": "cocktailmag.fr"
   },
   {
     "id": "diffords",
-    "name": "Difford's Guide"
+    "name": "Difford's Guide",
+    "domain": "diffordsguide.com"
   },
   {
     "id": "fine-dining-lovers",
-    "name": "Fine Dining Lovers"
+    "name": "Fine Dining Lovers",
+    "domain": "finedininglovers.com"
   },
   {
     "id": "iannetelli",
-    "name": "Iannetelli"
+    "name": "Iannetelli",
+    "domain": "iannetelli.com"
   },
   {
     "id": "iba",
-    "name": "IBA"
+    "name": "IBA",
+    "domain": "iba-world.com"
+  },
+  {
+    "id": "imbibe",
+    "name": "Imbibe",
+    "domain": "imbibemagazine.com"
   },
   {
     "id": "jack-daniels",
-    "name": "Jack Daniel's"
+    "name": "Jack Daniel's",
+    "domain": "jackdaniels.com"
   },
   {
     "id": "kindred-cocktails",
-    "name": "Kindred Cocktails"
+    "name": "Kindred Cocktails",
+    "domain": "kindredcocktails.com"
+  },
+  {
+    "id": "liquor-com",
+    "name": "Liquor.com",
+    "domain": "liquor.com"
   },
   {
     "id": "punch",
-    "name": "Punch"
+    "name": "Punch",
+    "domain": "punchdrink.com"
   },
   {
     "id": "ruhlman",
-    "name": "Ruhlman"
+    "name": "Ruhlman",
+    "domain": "ruhlman.com"
   },
   {
     "id": "saveur",
-    "name": "Saveur"
+    "name": "Saveur",
+    "domain": "saveur.com"
   },
   {
     "id": "vinepair",
-    "name": "VinePair"
+    "name": "VinePair",
+    "domain": "vinepair.com"
   },
   {
     "id": "wikipedia",
-    "name": "Wikipedia"
+    "name": "Wikipedia",
+    "domain": "en.wikipedia.org"
   }
 ]

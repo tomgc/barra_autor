@@ -100,7 +100,7 @@ export function runTests() {
     eq([formatAmount({ amount: 2, unit: "drop" }), formatAmount({ amount: 1, unit: "pinch" }), toMl(1, "pinch")], ["2 gotas", "1 pizca", null], "unidades");
   });
   test("Toda base tiene etiqueta y toda receta no personal cita una referencia", () => {
-    const bases = new Set(["gin", "vodka", "whiskey", "pisco", "rum", "tequila", "brandy", "vermouth", "bitter", "wine", "liqueur", "mezcal", "cachaca"]);
+    const bases = new Set(["gin", "vodka", "whiskey", "pisco", "rum", "tequila", "brandy", "vermouth", "bitter", "wine", "liqueur", "mezcal", "cachaca", "none"]);
     eq(RECIPES.filter((r) => !bases.has(r.baseSpirit)).map((r) => r.id), [], "bases sin etiqueta");
     eq(RECIPES.filter((r) => r.validation === "verified" && !(r.references?.length)).map((r) => r.id), [], "sin referencia");
   });
