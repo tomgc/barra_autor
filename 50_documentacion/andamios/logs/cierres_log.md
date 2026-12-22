@@ -100,3 +100,108 @@ Hash de trabajo: ninguno (árbol limpio al abrir el cierre).
 Hash de documentación: df383ef.
 Commit de estado: no aplica (ESTADO no adoptado).
 Push: retenido (push_autorizado: no).
+
+## v03 — 2026-12-22
+
+Instrumento: cierre_sesion_autonomo_cc_v20.md | kit b54b96c
+
+- kit: sincronizado (fetch y merge fast-forward sin cambios; 0 0 respecto de upstream)
+- normativos: actualizados desde el kit (SETTINGS_Y_PROMPTS_OPERACIONALES.md 56 → 57); POLITICA_PROYECTO.md al día (6.9)
+
+| condicion | severidad | resultado |
+|---|---|---|
+| F0.0a kit definido, sin divergencia ni trackeados sucios | BLOQUEA | pasa |
+| F0.0b normativo del proyecto más nuevo que el kit | BLOQUEA | pasa |
+| F0.0b normativo del kit más nuevo que activa/ | REPARA | reparada: SETTINGS 56 → 57 |
+| F0.1 repositorio git, carpeta traspasos/ y alias de estación | BLOQUEA | pasa |
+| F0.2 paquete único, front matter, delimitadores, placeholders | BLOQUEA | pasa |
+| F0.2 campo derivado con valor o raiz_proyecto | ADVIERTE | pasa |
+| F0.3 guardia de repo (proyecto = remoto origin = barra_autor) | BLOQUEA | pasa |
+| F0.4 correlativo (v02 + 1 = v03) | BLOQUEA | pasa |
+| Matriz §2 sello_escaner y escáner existe | BLOQUEA | pasa |
+| Matriz §2 push_autorizado legal | BLOQUEA | pasa (no) |
+| F0.5 n = backlog_entradas_nuevas (13 = 13) | BLOQUEA | pasa |
+| F0.5 numeración provisional contigua | BLOQUEA | pasa |
+| F0.5 desplazamiento k | REPARA | pasa (k = 0) |
+| F0.5 referencias cruzadas al rango provisional | ADVIERTE | pasa (k = 0, no aplica) |
+| F0.5 sesion_nueva (2 + 1 = 3) | ADVIERTE | pasa |
+| F0.5 fecha_cierre = fecha de la máquina | ADVIERTE | pasa |
+| F0.5bis reparto contra disco | BLOQUEA | pasa |
+| F0.5ter recuento_tematico diferido que cuadra | REPARA | pasa (vigente) |
+| F0.6 settings_version contra el kit | BLOQUEA | pasa |
+| F0.6 sección de compuerta de dudas presente | BLOQUEA | pasa |
+| F0.6 N de la compuerta de dudas (3 = 3) | ADVIERTE | pasa |
+| F0.6 campo y sección "Fuera del repositorio" presentes | BLOQUEA | pasa |
+| F0.6 N de "Fuera del repositorio" (3 = 3) | ADVIERTE | pasa |
+| F0.7 árbol limpio en lo que el cierre escribe | BLOQUEA | pasa |
+| F0.7bis archivo > 50 MB o dato sensible | BLOQUEA | pasa (lista vacía) |
+| F0.8 marcadores del bloque ESTADO | BLOQUEA | pasa (no adoptado, no aplica) |
+| F2 encabezados estructurales únicos | BLOQUEA | pasa |
+| F2 Detalle con encabezado de sesión reconocible | BLOQUEA | pasa |
+| F2 fila del paquete normalizada | REPARA | pasa (las filas las compuso el ejecutor) |
+| F2 fila del delta | ADVIERTE | advertencia: "Delta del backlog" es una lista, no una tabla; la fila se compuso como viñeta con el formato de las anteriores |
+| F3 rótulo del catálogo aplicable sin disparo | ADVIERTE | pasa (R6, R12 y R13 dispararon) |
+| F3 cifras sin rótulo | ADVIERTE | advertencia: "Fuentes del conteo: la conversación de la sesión 1" (Nota metodológica) reaparece; la aclara la entrada 43 y el texto no se edita |
+| I1 numeración 1→43 | BLOQUEA | pasa |
+| I2 cuadratura (suma 43) | BLOQUEA | pasa |
+| I2bis cuadratura temática (N = 43, % = 99 por redondeo) | BLOQUEA | pasa |
+| I3 filas del resumen (2 + 1 = 3) | BLOQUEA | pasa |
+| I4 magnitudes viejas sobrevivientes | ADVIERTE | pasa (6 apariciones, todas históricas; abajo) |
+| I5 autorreferencias de cifras | ADVIERTE | pasa |
+| I6 gobernanza | BLOQUEA | pasa |
+| I7 un solo traspaso vigente | BLOQUEA | pasa |
+| IE1 encargos fuera de expediente | — | informativo: 0 (sin migración previa) |
+| IE2 fichas válidas | ADVIERTE | advertencia: invalida 20261014_ilustraciones_almanaque: invariantes |
+| IE4 raíz de andamios/ sin encargos | — | informativo: 0 |
+| F6 orden del escáner | ADVIERTE | advertencia: el instrumento (F6) lo pone primero y SETTINGS §2.1 lo pide como último acto sobre el árbol; se siguió SETTINGS |
+| F6 retrato de estructura | ADVIERTE | advertencia: estructura_actual lista paquete_cierre_v03.md, que F8 elimina después |
+| Compuerta de repositorio (95_verificar_cierre.R) | ADVIERTE | advertencia: el traspaso dice que la corre /cierre; el instrumento v20 no la incluye y no se corrió |
+| IE3 índice de encargos | REPARA | reparada: indice regenerado (1 fila cambiada; 20261222_recetario_ola_1 auditado → cerrado) |
+| F7.1 staging sin rutas excluidas | BLOQUEA | pasa (sin commit de trabajo) |
+| F8 diff de distribución | BLOQUEA | pasa |
+
+renumeracion: sin desplazamiento (patrón de entrada `^[0-9]+\. `)
+
+Disparos por patrón del catálogo:
+
+| rotulo | disparos |
+|---|---|
+| R6 cabecera y total del Resumen estadístico | 1 |
+| R12 recuento temático (N y %) | 1 |
+| R13 nota de cobertura del recuento temático | 1 |
+| R1, R2, R3, R4, R5, R7, R8, R9, R10, R11 | 0 |
+
+catalogo no aplicable: R1, R2, R3, R4, R5, R7, R8, R9, R10, R11 (10 de 13).
+
+Fila del resumen: el modelo sale del traspaso (§1, "Modelo al cierre").
+
+Expediente de encargo: adopto si; migrado no; script si; fuera 0. fichas: 3 | validas: 2 | invalidas: 1 | interrumpidas: 0. indice: regenerado (1 fila cambiada).
+
+Clasificación temática resultante:
+
+| Categoría | N° | % |
+|---|---|---|
+| Planificación y gobernanza | 6 | 14 |
+| Catálogo de recetas | 7 | 16 |
+| Motores de cálculo | 4 | 9 |
+| Ajustes de spec | 1 | 2 |
+| Interfaz y experiencia | 5 | 12 |
+| Experimentación | 2 | 5 |
+| Identidad visual e iconografía | 7 | 16 |
+| Publicación y repositorio | 3 | 7 |
+| Almanaque y fuentes | 7 | 16 |
+| Arquitectura de datos | 1 | 2 |
+
+Apariciones en I4 (magnitud vieja 30, sesión 2), todas históricas legítimas:
+
+- `| 2 | v02 | 10 | …` (Resumen).
+- `**Sesión 2 (2026-10-14)**` (Detalle).
+- Entrada 30, por su propio número (Detalle).
+- Entrada 32, que cita #30 (Detalle).
+- Entrada 43, que aclara el modelo de la sesión 2 (Detalle).
+- `- Sesión 2: 10 entradas nuevas; …` (Delta).
+
+Hash de trabajo: ninguno (árbol limpio al abrir el cierre).
+Hash de documentación: 75ca47d.
+Commit de estado: no aplica (ESTADO no adoptado).
+Push: retenido (push_autorizado: no).
