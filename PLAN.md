@@ -1,6 +1,6 @@
 # barra de autor: plan de proyecto
 
-Versión 33 (2026-12-23). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
+Versión 34 (2026-12-23). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
 
 ## 1. Decisiones tomadas
 
@@ -144,6 +144,7 @@ Ruta aprobada el 2026-12-22 (sesión 3):
 
 Pedidos de Tomás del 2026-12-22, desarrollados en `50_documentacion/activa/50_propuesta_arquitectura.md`:
 
+- [ ] P11, tercera ola: encargo redactado y revisado, por ejecutar (`50_documentacion/encargos/202612/20261223_recetario_ola_3/`): shots y capas, gin, whiskey, tequila y mezcal, brandy, pisco y cachaça, calientes, espumantes, y vermut, jerez, oporto y amargos. `R/31` comprueba ahora el revuelto final, el agua caliente, el vaso precalentado y las capas.
 - [~] P11: revisión web de recetas nuevas para un recetario muchísimo más amplio (etapa 3 de la propuesta). Primera ola cargada: 200 recetas, 396 en total (`50_documentacion/encargos/202612/20261222_recetario_ola_1/`). Tomás decidió cargarlas todas y quitar después la que no le guste; antes pasaron una auditoría externa (`anexos/50_auditoria_externa.md`, con lo que queda a su criterio). Para la próxima ola: vaso de shot, Caneflower, Esmeralda y calafate en otras fuentes; sin Imbibe, Liquor.com ni Saveur, que no se dejan leer.
 - [x] P12: arquitectura de datos auditada y mejorada (etapas 1 y 2 de la propuesta; caché `mba-v10`).
 - [~] P13: funcionalidades nuevas. Hechas: N1 Modo Barra paso a paso, N2 spec por fuente, N3 página de ingrediente, N4 Noche en casa y N5 estado de las botellas (D24). También N7 (D33) y N8 (D34). Sigue N6, cuando haya calificaciones.
