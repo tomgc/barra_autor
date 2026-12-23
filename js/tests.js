@@ -21,6 +21,7 @@ import { levelsFor, needsRestock, safeMl, shoppingList } from "./engine/stock.js
 import { batchAmounts, batchPlan, nightMoment, nightNeeds, nightShopping, planMenu, sortMenu, splitServings } from "./engine/night.js";
 import { similarRecipes, whatToDrink, shoppingSuggestions, ingredientReport } from "./engine/discovery.js";
 import { applySpec } from "./engine/specs.js";
+import { familyChanges, familyList, familyRoot, familyTree, FAMILY_STAGES } from "./engine/families.js";
 import { buildSteps, lineStage } from "./engine/steps.js";
 import { TECHNIQUES, techniqueFor, techniqueSvg } from "./techniques.js";
 
@@ -693,6 +694,48 @@ export function runTests() {
       assert(/role="img" aria-label="[^"]{20,}"/.test(svg) && !/filter|undefined|@@/.test(svg), t);
     }
     eq(techniqueSvg("otra"), "", "desconocida");
+  });
+
+  test("Familias: lo que sale y lo que entra en el mismo lugar es un solo cambio", () => {
+    const mk = (lines) => ({ ingredients: lines.map(([ingredientId, role, optional]) => ({ ingredientId, role, optional })) });
+    const negroni = mk([["gin", "base"], ["campari", "modifier"], ["sweet-vermouth", "modifier"]]);
+    const text = (c) => c.map((x) => [x.type, x.id, x.from].filter(Boolean).join(" "));
+    eq(text(familyChanges(negroni, mk([["mezcal", "base"], ["campari", "modifier"], ["sweet-vermouth", "modifier"]]), ingById)), ["swap mezcal gin"], "cambia la base");
+    eq(text(familyChanges(negroni, mk([["gin", "base"], ["campari", "modifier"]]), ingById)), ["remove sweet-vermouth"], "quita");
+    eq(text(familyChanges(negroni, mk([["gin", "base"], ["campari", "modifier"], ["sweet-vermouth", "modifier"], ["soda", "mixer"], ["water", "mixer", true]]), ingById)), ["add soda"], "suma, sin contar lo opcional");
+    eq(familyChanges(negroni, negroni, ingById), [], "iguales");
+  });
+  test("Familias: cada receta con madre está una sola vez en el árbol de su familia", () => {
+    const list = familyList(RECIPES, recById);
+    const seen = [];
+    const walk = (n) => { seen.push(n.recipe.id); n.children.forEach(walk); };
+    for (const f of list) {
+      const before = seen.length;
+      walk(familyTree(f.root, RECIPES, ingById));
+      eq(seen.length - before, f.count, f.root.id);
+      assert(!f.root.parentId, `${f.root.id}: la raíz no tiene madre`);
+    }
+    eq(new Set(seen).size, seen.length, "sin repetidas");
+    eq(RECIPES.filter((r) => r.parentId && !seen.includes(r.id)).map((r) => r.id), [], "ninguna queda fuera");
+  });
+  test("Familias: las hijas van de la que menos cambia a la que más, y todas caen en un tramo", () => {
+    for (const f of familyList(RECIPES, recById)) {
+      const n = familyTree(f.root, RECIPES, ingById).children.map((c) => c.changes.length);
+      eq(n, [...n].sort((a, b) => a - b), f.root.id);
+      for (const x of n) eq(FAMILY_STAGES.filter((s) => s.test(x)).length, 1, `${f.root.id}: ${x} cambios`);
+    }
+  });
+  test("Familias: una madre borrada o un ciclo entre recetas personales no cuelga la app", () => {
+    const base = { ingredients: [{ ingredientId: "gin", role: "base" }] };
+    const mine = [{ ...base, id: "a", name: "A", parentId: "b" }, { ...base, id: "b", name: "B", parentId: "a" }, { ...base, id: "c", name: "C", parentId: "borrada" }];
+    const byId = indexById(mine);
+    eq(familyRoot(byId.c, byId).id, "c", "madre borrada");
+    familyList(mine, byId);
+    eq(familyTree(familyRoot(byId.a, byId), mine, ingById).children.length, 1, "ciclo");
+  });
+  test("Elegir otra spec también cambia el revuelto final", () => {
+    const r = { id: "x", specId: "a", finalStir: true, specs: [{ id: "a", finalStir: true }, { id: "b", ingredients: [] }] };
+    eq(applySpec(r, "b").finalStir, undefined, "no se arrastra");
   });
 
   return results;

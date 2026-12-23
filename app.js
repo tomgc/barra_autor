@@ -15,6 +15,7 @@ import { newDraft, duplicateDraft, validateDraft, draftToRecipe, suggestVariantN
 import { scaleRecipe, SERVING_OPTIONS } from "./js/engine/scaling.js";
 import { searchRecipes, filterByProfile } from "./js/engine/search.js";
 import { applySpec } from "./js/engine/specs.js";
+import { familyList, familyRoot, familyTree, FAMILY_STAGES } from "./js/engine/families.js";
 import { buildSteps } from "./js/engine/steps.js";
 import { techniqueFor, techniqueSvg } from "./js/techniques.js";
 import { levelsFor, levelLabel, isMine, shoppingList } from "./js/engine/stock.js";
@@ -56,7 +57,7 @@ const collectionsById = indexById(COLLECTIONS);
 const app = {
   state: null,
   storageMode: "local",
-  ui: { query: "", pendingImport: null, confirmReset: false, bar: null, adjust: {}, confirmDelete: null, labErrors: [], todayProfile: [], todayOffset: 0, todaySeen: [], showPrices: false, recipeLimit: PAGE_SIZE, invQuery: "", night: null }
+  ui: { query: "", pendingImport: null, confirmReset: false, bar: null, adjust: {}, confirmDelete: null, labErrors: [], todayProfile: [], todayOffset: 0, todaySeen: [], showPrices: false, recipeLimit: PAGE_SIZE, invQuery: "", night: null, family: null }
 };
 
 // Ajustes de intensidad y dulce/seco por receta (efímeros: la spec original nunca cambia).
@@ -362,6 +363,7 @@ function viewRecipes(params) {
         </div>
       </details>
     </div>
+    <p><a href="#/familias">Explorar por familias</a></p>
     <p class="muted small" aria-live="polite">${shown.length} de ${allRecipes().length} recetas</p>
     <div class="recipe-grid">
       ${shown.length ? visible.map((r) => recipeCard(r, evById[r.id])).join("") : `<p class="empty">Sin resultados con estos filtros.</p>`}
@@ -761,6 +763,7 @@ function fmtDate(iso) {
 
 function variantsBlock(recipe) {
   const children = allRecipes().filter((r) => r.parentId === recipe.id);
+  const hasFamily = children.length || recipesById()[recipe.parentId];
   const isPersonal = app.state.recipes.some((r) => r.id === recipe.id);
   const list = children.length
     ? `<ul class="hist-list">${children.map((r) => `<li class="hist-row"><div><a href="#/receta/${esc(r.id)}">${esc(r.name)}</a> <span class="muted small">${esc(SOURCE_LABELS[r.source] ?? r.source)}${r.createdAt ? ` · ${fmtDate(r.createdAt)}` : ""}</span></div>${userEntry(r.id).rating ? `<span class="st-low">${"★".repeat(userEntry(r.id).rating)}</span>` : ""}</li>`).join("")}</ul>`
@@ -773,6 +776,7 @@ function variantsBlock(recipe) {
   return `<div class="card">
     ${list}
     <div class="btn-row" style="margin-top:8px">
+      ${hasFamily ? `<a class="btn" href="#/familias/${encodeURIComponent(recipe.id)}">Ver su familia</a>` : ""}
       <button class="btn" data-action="variant-create" data-id="${esc(recipe.id)}">Crear variante en el Laboratorio</button>
       <a class="btn" href="#/comparar?ids=${encodeURIComponent(defaultComparison(recipe, allRecipes()).join(","))}">Comparar specs</a>
       ${del}
@@ -948,6 +952,108 @@ function viewCompare(params) {
       </div>
     </div>
     ${table}`;
+}
+
+// ───────── FAMILIAS (N7) ─────────
+
+const FAMILY_CHIPS = 12;
+
+function changeText(c) {
+  if (c.type === "swap") return `${ingredientName(c.id)} en vez de ${ingredientName(c.from)}`;
+  return c.type === "add" ? `Suma ${ingredientName(c.id)}` : `Sin ${ingredientName(c.id)}`;
+}
+
+function familySpec(recipe, parent) {
+  const known = new Set((parent?.ingredients ?? []).map((l) => l.ingredientId));
+  return recipe.ingredients.map((l) => `<li${parent && !known.has(l.ingredientId) ? ' class="new"' : ""}>
+    <span class="amt">${esc(formatAmount(practicalAmount(l.amount, l.unit, app.state.preferences.unit)))}</span>
+    <span>${esc(ingredientName(l.ingredientId))}</span></li>`).join("");
+}
+
+function familyAvailability(recipe) {
+  const ev = evaluateRecipe(recipe, app.state.inventory, ingredientsById());
+  if (ev.canMake) return ev.usesSubstitutes ? `<span class="fam-av st-sub">Sale con sustitución</span>` : `<span class="fam-av st-ok">Sale con tu barra</span>`;
+  return `<span class="fam-av muted">${ev.missingCount === 1 ? "Te falta 1" : `Te faltan ${ev.missingCount}`}</span>`;
+}
+
+function familyNode(node, parent) {
+  const { recipe, changes, children } = node;
+  const open = app.ui.family.open === recipe.id;
+  const texts = changes.length ? changes.map(changeText) : ["Mismos ingredientes, otras proporciones"];
+  const shown = open ? texts : texts.slice(0, 2);
+  const rest = texts.length - shown.length;
+  return `
+    <div class="fam-node">
+      <button class="fam-card" data-action="fam-open" data-id="${esc(recipe.id)}" aria-expanded="${open}">
+        <img src="${esc(imageOf(recipe).thumb)}" width="62" height="62" alt="" loading="lazy" decoding="async" data-fallback="${GENERIC_IMAGE.thumb}">
+        <span>
+          <span class="fam-name"><b>${esc(recipe.name)}</b><span class="muted small">${esc(recipe.origin?.year ?? (recipe.source === "personal" ? "Personal" : ""))}</span></span>
+          ${shown.map((t) => `<span class="fam-change">${esc(t)}</span>`).join("")}
+          ${rest ? `<span class="fam-av muted">y ${rest} ${rest === 1 ? "cambio" : "cambios"} más</span>` : ""}
+          ${familyAvailability(recipe)}
+        </span>
+      </button>
+      ${open ? `<div class="fam-detail">
+        <ul class="fam-spec">${familySpec(recipe, parent)}</ul>
+        <div class="fam-actions">
+          <a class="btn" href="#/comparar?ids=${encodeURIComponent(`${parent.id},${recipe.id}`)}">Comparar</a>
+          <a class="btn" href="#/receta/${encodeURIComponent(recipe.id)}">Ver receta</a>
+        </div>
+      </div>` : ""}
+    </div>
+    ${children.length ? `<div class="fam-sub"><p class="muted small">De aquí salen</p>${children.map((c) => familyNode(c, recipe)).join("")}</div>` : ""}`;
+}
+
+// #/familias muestra la más grande; #/familias/<receta>, la familia de esa receta con ella abierta.
+function viewFamilies(id) {
+  const byId = recipesById();
+  const list = familyList(allRecipes(), byId);
+  const asked = byId[id];
+  const root = asked ? familyRoot(asked, byId) : list[0]?.root;
+  if (app.ui.family?.route !== (id ?? "")) app.ui.family = { route: id ?? "", open: asked && asked !== root ? asked.id : null };
+  const tree = root ? familyTree(root, allRecipes(), ingredientsById()) : null;
+  const chips = list.slice(0, FAMILY_CHIPS);
+  const more = list.slice(FAMILY_CHIPS).sort((a, b) => a.root.name.localeCompare(b.root.name, "es"));
+  const inMore = more.some((f) => f.root.id === root?.id);
+  return `
+    ${storageBanner()}
+    <p><a href="#/recetas">← Recetas</a></p>
+    <h2>Familias</h2>
+    <p class="muted">De una receta madre a todo lo que salió de ella.</p>
+    ${id && !asked ? `<p class="banner">No existe la receta “${esc(id)}”.</p>` : ""}
+    <nav class="fam-chips" aria-label="Familias más grandes">
+      ${chips.map((f) => `<a class="chip" href="#/familias/${encodeURIComponent(f.root.id)}"${f.root === root ? ' aria-current="true"' : ""}>${esc(f.root.name)} ${f.count}</a>`).join("")}
+    </nav>
+    ${more.length ? `<label class="visually-hidden" for="fam-more">Más familias</label>
+    <select id="fam-more" data-action="family-pick">
+      <option value="">Más familias (${more.length})</option>
+      ${more.map((f) => `<option value="${esc(f.root.id)}"${inMore && f.root === root ? " selected" : ""}>${esc(f.root.name)} (${f.count})</option>`).join("")}
+    </select>` : ""}
+    ${tree ? `
+    <div class="fam-root">
+      <img src="${esc(imageOf(root).thumb)}" width="104" height="104" alt="" decoding="async" data-fallback="${GENERIC_IMAGE.thumb}">
+      <div>
+        <span class="muted small">Receta madre${root.origin?.year ? `, ${esc(root.origin.year)}` : ""}</span>
+        <a class="fam-title" href="#/receta/${encodeURIComponent(root.id)}">${esc(root.name)}</a>
+        <ul class="fam-spec">${familySpec(root)}</ul>
+        ${familyAvailability(root)}
+      </div>
+    </div>
+    ${tree.children.length ? `<div class="fam-branch">
+      ${FAMILY_STAGES.map((s) => {
+        const nodes = tree.children.filter((n) => s.test(n.changes.length));
+        return nodes.length ? `<h3 class="fam-stage">${s.label}<small>${s.hint}</small></h3>${nodes.map((n) => familyNode(n, root)).join("")}` : "";
+      }).join("")}
+    </div>` : `<p class="muted">Todavía no hay recetas que salgan de esta.</p>`}` : `<p class="empty">Todavía no hay familias.</p>`}
+  `;
+}
+
+// La tira queda siempre con la familia actual a la vista; la receta abierta se centra solo al llegar, no al abrirla.
+function settleFamily(arriving) {
+  const strip = document.querySelector(".fam-chips");
+  const chip = strip?.querySelector("[aria-current]");
+  if (chip) strip.scrollLeft = chip.offsetLeft - strip.offsetLeft - 16;
+  if (arriving) document.querySelector('.fam-card[aria-expanded="true"]')?.scrollIntoView({ block: "center" });
 }
 
 // ───────── COMPRAS ─────────
@@ -1221,6 +1327,11 @@ function render({ focus = false } = {}) {
     html = viewBar(id); nav = "recipes";
     title = "Modo Barra · " + (recipesById()[id]?.name ?? "");
   }
+  else if (parts[0] === "familias") {
+    const id = parts[1] ? decodeURIComponent(parts[1]) : undefined;
+    html = viewFamilies(id); nav = "recipes";
+    title = "Familias, " + title;
+  }
   else if (parts[0] === "comparar") { html = viewCompare(params); nav = "recipes"; title = "Comparar specs · " + title; }
   else if (parts[0] === "lab" && parts[1]) { html = viewLabEditor(decodeURIComponent(parts[1])); nav = "lab"; title = "Borrador · " + title; }
   else if (parts[0] === "lab") { html = viewLab(); nav = "lab"; title = "Laboratorio · " + title; }
@@ -1250,6 +1361,7 @@ function render({ focus = false } = {}) {
     else a.removeAttribute("aria-current");
   });
   if (focus) { main.focus({ preventScroll: true }); window.scrollTo(0, 0); }
+  if (parts[0] === "familias") settleFamily(focus);
 }
 
 // Re-render conservando el foco del buscador.
@@ -1300,6 +1412,10 @@ function onClick(e) {
     case "more-recipes":
       app.ui.recipeLimit += PAGE_SIZE;
       render();
+      break;
+    case "fam-open":
+      app.ui.family.open = app.ui.family.open === id ? null : id;
+      rerenderKeepingFocus(el);
       break;
     case "avail":
       app.ui.recipeLimit = PAGE_SIZE;
@@ -1732,6 +1848,10 @@ function onChange(e) {
     touchDraft(d);
     return;
   }
+  if (action === "family-pick") {
+    if (el.value) location.hash = `#/familias/${encodeURIComponent(el.value)}`;
+    return;
+  }
   if (action === "compare-pick") {
     const { params } = parseRoute();
     const ids = (params.get("ids") ?? "").split(",");
@@ -1825,6 +1945,7 @@ function init() {
   }, true);
   window.addEventListener("hashchange", () => { app.ui.confirmReset = false; app.ui.confirmDelete = null; app.ui.labErrors = []; render({ focus: true }); });
   render();
+  settleFamily(true);
   registerServiceWorker();
 }
 

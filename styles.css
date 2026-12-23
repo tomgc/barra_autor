@@ -434,3 +434,53 @@ body.menu-mode main { max-width: 900px; padding: calc(24px + env(safe-area-inset
   .menu-paper ul { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 32px; }
 }
 @media print { .menu-tools { display: none; } }
+
+/* ── N7: árbol de familias. El tronco va a la izquierda y cada receta cuelga de él ── */
+.fam-chips { display: flex; gap: 8px; overflow-x: auto; margin: 0 -16px 10px; padding: 2px 16px 4px; scrollbar-width: none; }
+.fam-chips::-webkit-scrollbar { display: none; }
+.fam-chips .chip { flex: none; min-height: var(--tap); padding: 0 14px; color: var(--text); text-decoration: none; }
+.fam-chips .chip[aria-current] { background: var(--accent); border-color: var(--accent); color: #111; }
+.fam-root {
+  display: grid; grid-template-columns: 104px 1fr; gap: 14px; align-items: center; position: relative; z-index: 1;
+  margin-top: 16px; padding: 12px; background: var(--surface); border: 1px solid var(--accent); border-radius: 14px;
+}
+.fam-root img { width: 104px; height: 104px; border-radius: 10px; background: #F3EBDD; }
+.fam-title { display: block; font-size: 1.25rem; font-weight: 600; color: inherit; text-decoration-color: var(--accent); text-underline-offset: 4px; }
+.fam-branch { --trunk: #5B3A12; position: relative; }
+.fam-branch::before { content: ""; position: absolute; left: 21px; top: 0; bottom: 0; width: 2px; background: var(--trunk); }
+.fam-stage { position: relative; margin: 0; padding: 18px 0 8px 44px; font-size: 1.05rem; font-weight: 600; color: var(--text); }
+.fam-stage::before { content: ""; position: absolute; left: 14px; top: 23px; width: 16px; height: 16px; border-radius: 50%; background: var(--bg); border: 3px solid var(--accent); }
+.fam-stage small { display: block; font-weight: 400; font-size: 0.88rem; color: var(--muted); }
+.fam-node { position: relative; margin: 0 0 8px 44px; }
+.fam-node::before { content: ""; position: absolute; left: -22px; top: 42px; width: 22px; height: 2px; background: var(--trunk); }
+.fam-card {
+  width: 100%; display: grid; grid-template-columns: 62px 1fr; gap: 12px; align-items: center; text-align: left; padding: 10px;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 12px; cursor: pointer;
+}
+.fam-card[aria-expanded="true"] { border-color: var(--accent); border-radius: 12px 12px 0 0; }
+.fam-card img { width: 62px; height: 62px; border-radius: 8px; background: #F3EBDD; }
+.fam-name { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.fam-name b { font-weight: 600; }
+.fam-change { display: block; margin-bottom: 2px; font-size: 0.92rem; line-height: 1.35; color: var(--accent-text); }
+.fam-av { display: block; font-size: 0.85rem; }
+.fam-detail { padding: 12px; background: var(--surface-2); border: 1px solid var(--accent); border-top: 0; border-radius: 0 0 12px 12px; }
+.fam-spec { list-style: none; margin: 4px 0; padding: 0; font-size: 0.92rem; }
+.fam-spec li { display: grid; grid-template-columns: 5.2em 1fr; gap: 8px; }
+.fam-spec .amt { color: var(--muted); font-variant-numeric: tabular-nums; }
+.fam-detail .fam-spec { margin: 0 0 12px; font-size: 1rem; }
+.fam-detail .fam-spec li { grid-template-columns: 6em 1fr; padding: 3px 0; }
+.fam-detail .fam-spec .amt { text-align: right; }
+.fam-spec .new span:last-child { color: var(--accent-text); }
+.fam-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.fam-actions .btn { background: var(--surface); padding: 0 8px; }
+.fam-sub { position: relative; margin: -2px 0 8px 66px; padding-top: 2px; }
+.fam-sub::before { content: ""; position: absolute; left: -1px; top: -6px; bottom: 0; width: 2px; background: var(--trunk); }
+/* El tronco termina en la última receta: lo que sobra se tapa con el fondo. */
+.fam-node:last-child::after { content: ""; position: absolute; left: -24px; top: 44px; bottom: -10px; width: 4px; background: var(--bg); }
+.fam-sub .fam-node:last-child::after { left: -16px; top: 36px; }
+.fam-sub > p { margin: 4px 0 6px 14px; }
+.fam-sub .fam-node { margin-left: 14px; }
+.fam-sub .fam-node::before { left: -15px; width: 15px; top: 34px; }
+.fam-sub .fam-card { grid-template-columns: 46px 1fr; padding: 9px; }
+.fam-sub .fam-card img { width: 46px; height: 46px; }
+@media (min-width: 640px) { .fam-root, .fam-branch { max-width: 620px; } }

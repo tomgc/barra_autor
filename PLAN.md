@@ -1,6 +1,6 @@
 # barra de autor: plan de proyecto
 
-Versión 29 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
+Versión 30 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
 
 ## 1. Decisiones tomadas
 
@@ -37,6 +37,7 @@ Versión 29 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ]
 | D30 | El agua está siempre disponible: no falta, no se compra ni aparece en Mi barra (`ALWAYS_THERE` en `js/engine/matching.js`) | Duchess aparecía incompleta por "Agua fría" |
 | D31 | El Modo Barra paso a paso ofrece "Ver cómo se hace" en agitar, agitar sin hielo, revolver, colar y exprimir una piel: un dibujo animado que se abre a pedido y sigue abierto hasta ocultarlo (`js/techniques.js`). La piel se dibuja solo si la receta dice que se exprime | Aprobado por Tomás el 2026-12-22 con maqueta. A pedido, para que las cantidades sigan a la vista; "Piel de limón" a secas no pide exprimirla y no se agrega lo que la fuente no dice |
 | D32 | Lo que la preparación pide va como paso y no solo en la nota: vaso precalentado (`ice.warmGlass`), un revuelto después de completar (`finalStir`) y colar un licuado (`strain: true`). El agua caliente es un ingrediente propio (`hot-water`) y nunca falta, igual que el agua fría (D30) | La segunda ola trajo tragos calientes, y el Modo Barra decía "Agua fría" en tres que van con agua hirviendo |
+| D33 | Árbol de familias (N7): sale de `parentId` y de los ingredientes, sin datos nuevos. Un ingrediente que entra en el lugar de otro cuenta como un solo cambio, siempre respecto de la madre inmediata, y las líneas opcionales no cuentan. Las 12 familias más grandes van en la tira y las demás en una lista | Maqueta aprobada por Tomás (2026-12-22); las recetas nuevas y las variantes propias entran solas |
 | D8 | `validation` en cada receta: owner / verified / approved (desde D20 el catálogo solo admite verified) | Trazabilidad de cada spec: entregada por Tomás, contrastada con la referencia, o propuesta y aprobada. |
 
 ## 2. Modelo de datos (corrección clave de la spec)
@@ -126,7 +127,7 @@ Ruta de la sesión 4 (2026-12-22). Tomás postergó para el final todas las revi
 - [x] P17: `R/31` distingue "a mano" de "ninguna" cuando la página trae una línea sin cifra, un rango, una mezcla o un jarabe convertido, y dice qué cantidad no calza. Con las lecturas de la primera ola, las cuatro recetas que daba por malas sin serlo pasan a "a mano" y Greenpoint sigue en "ninguna".
 - [x] P13, primera parte: técnicas animadas en el Modo Barra (D31, caché `mba-v17`). Siguen pendientes N6 a N8.
 - [x] P11, segunda ola: 210 recetas y 22 ingredientes cargados, 606 recetas en total (`50_documentacion/encargos/202612/20261222_recetario_ola_2/`, con su evaluación; caché `mba-v18`). Fuera: vaso de shot y tragos en capas (la app no sabe armar sus pasos) y calafate (ninguna fuente admitida tiene recetas). Nueve son casi iguales a otra; están listadas en el log, por si Tomás quiere quitar alguna.
-- [~] N7, árbol de familias: maqueta mostrada (de lo más cercano a lo más lejano de la receta madre). Falta el visto bueno de Tomás.
+- [x] N7, árbol de familias: `js/engine/families.js` y la vista `#/familias`, con entrada desde Recetas y desde cada receta con parientes (D33; caché `mba-v19`).
 
 Ruta aprobada el 2026-12-22 (sesión 3):
 
@@ -184,6 +185,7 @@ Ruta acordada el 2026-10-14 (después de D20):
 | 2026-10-07 | Repo local configurado con el correo personal como autor de los commits; GitHub rechazó el push (GH007, correo privado) | Correo de autor cambiado a la dirección noreply de GitHub (`10123542+tomgc@users.noreply.github.com`) y commits reescritos antes del primer push |
 | 2026-12-22 | La primera maqueta de técnicas animadas (P13) dibujó mal tres: colaba de lado, exprimía la piel lejos de la copa y revolvía por el centro. Se dibujaron sin contrastar la técnica | Tomás lo corrigió: se cuela desde arriba hacia abajo, la piel se exprime tocando el borde o muy cerca, y la cuchara recorre el borde del vaso mezclador |
 | 2026-12-22 | Se commiteó `f0528f3` en el mismo segundo en que partía el encargo de la segunda ola, que pedía que nadie más escribiera en el repositorio. No tuvo efecto, porque solo tocaba `CLAUDE.md` | Con un encargo ya entregado, no se escribe en el repositorio hasta que llegue su reporte |
+| 2026-12-22 | `finalStir` se publicó en `mba-v18` sin agregarlo a los campos que cambian al elegir otra spec (`SPEC_FIELDS`): el paso se habría arrastrado a una spec que no lo pide. Ninguna receta con dos specs lo usa todavía | Agregado, con una prueba. Un campo nuevo de la spec se agrega en `R/30_compilar_catalogo.R` y también en `js/engine/specs.js` |
 
 ## 10. Validación final (§49 de la spec), 2026-10-07
 

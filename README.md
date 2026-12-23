@@ -58,6 +58,10 @@ Cada receta tiene una o más **specs**, una por fuente. La primera es la que se 
 | `finalStir: true` | Se revuelve apenas después de completar el vaso |
 | `batch: "sour"` | Habilita la regla de juguera para 5 o más porciones |
 
+Un campo nuevo de la spec se agrega en `campos_spec` de `R/30_compilar_catalogo.R` y en `SPEC_FIELDS` de `js/engine/specs.js`.
+
+`parentId` arma el árbol de familias (Recetas, "Explorar por familias"): la app calcula sola qué cambia cada receta respecto de su madre.
+
 Los valores permitidos están en `catalogo/vocabularios.json`; las fuentes, en `catalogo/fuentes.json`.
 
 Para cargas grandes, `R/31_revisar_candidatas.R` revisa recetas candidatas antes de validarlas: les aplica los mismos chequeos del catálogo, compara dos lecturas independientes de cada página, rechaza los datos que darían pasos malos (una bebida con gas en la mezcla, un agitado sin hielo que solo está en la nota), avisa repetidas y arma la tabla de validación. En el modo `fuentes`, "a mano" quiere decir que la página hay que leerla: la diferencia puede ser una línea sin cifra, un rango, una mezcla o un jarabe convertido. Se prueba con `Rscript R/32_probar_revision.R`.

@@ -5,7 +5,7 @@
 // - IMG_CACHE: ilustraciones (.webp). Sobrevive a los cambios de versión. La app manda la lista tras instalar
 //   y se guardan de a pocas; si una falla, se reintenta en la próxima visita.
 
-const CACHE_VERSION = "mba-v18";
+const CACHE_VERSION = "mba-v19";
 const APP_CACHE = CACHE_VERSION;
 const IMG_CACHE = "mba-ilustraciones";
 const IMG_BATCH = 6;
@@ -26,6 +26,7 @@ const PRECACHE = [
   "./js/engine/compare.js",
   "./js/engine/discovery.js",
   "./js/engine/estimates.js",
+  "./js/engine/families.js",
   "./js/engine/matching.js",
   "./js/engine/night.js",
   "./js/engine/scaling.js",
