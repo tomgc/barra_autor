@@ -1,0 +1,68 @@
+{
+  "id": "mandarina-mule",
+  "name": "Mandarina Mule",
+  "parentId": "moscow-mule",
+  "family": "Mule",
+  "source": "personal",
+  "validation": "owner",
+  "order": 6,
+  "collections": [
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "vodka",
+  "profile": [
+    "highball",
+    "citrus",
+    "fruity",
+    "spiced",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "specs": [
+    {
+      "id": "casa",
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 2,
+          "unit": "oz",
+          "role": "base"
+        },
+        {
+          "ingredientId": "mandarin",
+          "amount": 1,
+          "unit": "oz",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 0.5,
+          "unit": "oz",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "ginger-beer",
+          "amount": 3,
+          "unit": "oz",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "crushed"
+      },
+      "glass": "Highball o taza Mule",
+      "glassId": "highball",
+      "garnish": "Rodaja de mandarina",
+      "garnishItems": [
+        {
+          "item": "mandarin",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "Spec de la casa: la base se bate con hielo, se sirve sobre hielo picado y se completa con ginger beer (3 oz nominales)."
+    }
+  ]
+}

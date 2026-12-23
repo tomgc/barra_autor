@@ -1,8 +1,9 @@
 # Compila el catálogo: valida las fuentes de catalogo/ y genera los módulos de data/ que lee la app.
 #
 # Entrada : catalogo/recetas/<id>.json   una receta por archivo, con una o más specs
+#           catalogo/propias/<id>.json   las recetas de la casa, sin fuente (D36)
 #           catalogo/ingredientes.json, vasos.json, fuentes.json, vocabularios.json
-# Salida  : data/recipes.js, data/ingredients.js, data/collections.js (no se editan a mano)
+# Salida  : data/recipes.js, data/recetas-propias.js, data/ingredients.js, data/collections.js (no se editan a mano)
 #
 # Si algo no valida, lista todos los errores y no escribe nada. Con la misma entrada, la salida es
 # idéntica byte a byte.
@@ -30,16 +31,17 @@ campos_spec <- c("ingredients", "method", "ice", "glass", "glassId", "garnish", 
 
 catalogo <- leer_catalogo(here("catalogo"))
 recetas <- catalogo$recetas
+propias <- catalogo$propias
 ingredientes <- catalogo$ingredientes
 vasos <- catalogo$vasos
 vocab <- catalogo$vocab
 
-revisar_archivo <- function(archivo, r) {
+revisar_archivo <- function(archivo, r, propia = FALSE) {
   imagenes <- file.path(ruta$imagenes, paste0(archivo, c(".webp", "-256.webp")))
   sin_imagen <- basename(imagenes[!file.exists(imagenes)])
   con_nombre(archivo, c(
     if (!identical(r$id, archivo)) paste0("el id (", r$id, ") no coincide con el nombre del archivo"),
-    validar_receta(r, catalogo),
+    validar_receta(r, catalogo, propia),
     if (length(sin_imagen) > 0) paste("falta la ilustración", sin_imagen)
   ))
 }
@@ -50,7 +52,8 @@ errores <- c(
   con_nombre("vasos.json", repetidos(ids_de(vasos))),
   con_nombre("fuentes.json", repetidos(ids_de(catalogo$fuentes))),
   unlist(lapply(ingredientes, \(i) con_nombre(paste0("ingredientes.json/", i$id), validar_ingrediente(i, catalogo)))),
-  unlist(Map(revisar_archivo, names(recetas), recetas))
+  unlist(Map(revisar_archivo, names(recetas), recetas)),
+  unlist(Map(revisar_archivo, names(propias), propias, propia = TRUE))
 )
 
 if (length(errores) > 0) {
@@ -84,10 +87,8 @@ compilar_receta <- function(r) {
       style = "colored-pencil"
     )),
     principal[intersect(campos_spec, names(principal))],
-    list(
-      specId = principal$id,
-      references = lapply(r$references, \(x) list(label = x$label %||% nombre_fuente[[x$source]], url = x$url))
-    )
+    list(specId = principal$id),
+    if (length(r$references) > 0) list(references = lapply(r$references, \(x) list(label = x$label %||% nombre_fuente[[x$source]], url = x$url)))
   )
   if (length(r$specs) > 1) {
     salida$specs <- lapply(r$specs, \(s) c(
@@ -99,8 +100,8 @@ compilar_receta <- function(r) {
 }
 
 # "order" conserva el orden histórico; una receta sin él va al final, por id.
-orden <- order(vapply(recetas, \(r) as.numeric(r$order %||% Inf), numeric(1)), names(recetas), method = "radix")
-compiladas <- lapply(recetas[orden], compilar_receta) |> unname()
+en_orden <- \(x) x[order(vapply(x, \(r) as.numeric(r$order %||% Inf), numeric(1)), names(x), method = "radix")]
+compiladas <- lapply(en_orden(recetas), compilar_receta) |> unname()
 
 # ---- Escritura ---------------------------------------------------------------
 
@@ -118,6 +119,7 @@ escribir <- function(nombre, ...) {
 }
 
 escribir("recipes.js", "", paste0("export const RECIPES = ", lista_js(compiladas), ";"))
+escribir("recetas-propias.js", "", paste0("export const RECETAS_PROPIAS = ", lista_js(lapply(en_orden(propias), compilar_receta) |> unname()), ";"))
 escribir(
   "ingredients.js", "",
   paste0("export const INGREDIENT_CATEGORIES = ", lista_js(vocab$ingredientCategories), ";"), "",
@@ -134,6 +136,6 @@ escribir(
 n_specs <- vapply(recetas, \(r) length(r$specs), integer(1))
 inferidas <- vapply(recetas, \(r) isTRUE(r$specs[[1]]$sourceInferred), logical(1))
 message(
-  "OK: ", length(recetas), " recetas, ", sum(n_specs), " specs y ", length(ingredientes), " ingredientes compilados. ",
+  "OK: ", length(recetas), " recetas, ", length(propias), " propias, ", sum(n_specs), " specs y ", length(ingredientes), " ingredientes compilados. ",
   "Recetas con más de una spec: ", sum(n_specs > 1), ". Specs con fuente por confirmar: ", sum(inferidas), "."
 )

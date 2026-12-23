@@ -27,7 +27,7 @@ import { buildSteps, lineStage } from "./engine/steps.js";
 import { TECHNIQUES, techniqueFor, techniqueSvg } from "./techniques.js";
 
 // Spec v1 §4. Desde D20 (2026-10-14) el catálogo solo muestra recetas del almanaque con fuente:
-// las 9 obligatorias de la casa quedan archivadas en data/recetas-propias.js (ARCHIVED).
+// las 9 obligatorias de la casa viven aparte, en data/recetas-propias.js (ARCHIVED).
 const MANDATORY = ["el-cardinale", "dry-martini", "vodka-martini", "lucien-gaudin", "perfect-negroni",
   "vesper", "pisco-sour", "el-claridge", "el-alfonso"];
 const ARCHIVED = ["satans-tarde", "negroni-pajarillo", "elderflower-martini", "boulevardier-seco", "paper-plane-casa",
@@ -61,9 +61,29 @@ export function runTests() {
     const mal = RECIPES.filter((r) => r.source === "personal" || r.validation !== "verified" || !r.references?.length).map((r) => r.id);
     eq(mal, [], "sin fuente");
   });
-  test("Recetas de la casa archivadas, fuera del catálogo (D20)", () => {
+  test("Recetas propias: ids y nombres que no chocan con el almanaque, datos completos y clásico de origen (D36)", () => {
+    const names = new Set(RECIPES.map((r) => normalizeText(r.name)));
+    const glasses = new Set(GLASSES.map((g) => g.id));
+    const mal = RECETAS_PROPIAS.filter((r) => recById[r.id] || names.has(normalizeText(r.name)) || r.source !== "personal" || r.validation !== "owner"
+      || !glasses.has(r.glassId) || !r.image?.src?.endsWith(`/${r.id}.webp`)
+      || (r.versionOf && (!recById[r.versionOf] || r.parentId !== r.versionOf)) || (r.parentId && !recById[r.parentId])
+      || r.ingredients.some((l) => !ingById[l.ingredientId] || !(l.amount > 0))).map((r) => r.id);
+    eq(mal, [], "propias con problemas");
+    eq([RECETAS_PROPIAS.length, new Set(RECETAS_PROPIAS.map((r) => r.id)).size], [26, 26], "cantidad");
+  });
+  test("Recetas propias: cada línea aparece en un paso y solo en uno, y el amargo de la espuma va al final", () => {
+    const mal = RECETAS_PROPIAS.filter((r) => {
+      const used = buildSteps(r).flatMap((s) => s.lines).sort((a, b) => a - b);
+      return JSON.stringify(used) !== JSON.stringify(r.ingredients.map((_, i) => i));
+    }).map((r) => r.id);
+    eq(mal, [], "líneas fuera de los pasos");
+    const sour = RECETAS_PROPIAS.find((r) => r.id === "pisco-sour-casa");
+    const shaken = buildSteps(sour).find((s) => s.action === "add").lines.map((i) => sour.ingredients[i].ingredientId);
+    eq(shaken.includes("angostura"), false, "amargo en la coctelera");
+  });
+  test("Recetas de la casa fuera del almanaque (D20)", () => {
     const propias = new Set(RECETAS_PROPIAS.map((r) => r.id));
-    eq(ARCHIVED.filter((id) => !propias.has(id)), [], "no archivadas");
+    eq(ARCHIVED.filter((id) => !propias.has(id)), [], "no están entre las propias");
     eq(ARCHIVED.filter((id) => recById[id]), [], "aún en catálogo");
   });
   test("IDs únicos (recetas e ingredientes)", () => {

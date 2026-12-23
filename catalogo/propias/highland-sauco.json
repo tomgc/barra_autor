@@ -1,0 +1,64 @@
+{
+  "id": "highland-sauco",
+  "name": "Highland Saúco",
+  "family": "Martini",
+  "source": "personal",
+  "validation": "owner",
+  "order": 7,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "spirit-forward",
+    "herbal",
+    "dry"
+  ],
+  "difficulty": 1,
+  "specs": [
+    {
+      "id": "casa",
+      "ingredients": [
+        {
+          "ingredientId": "scotch",
+          "amount": 1.5,
+          "unit": "oz",
+          "role": "base"
+        },
+        {
+          "ingredientId": "st-germain",
+          "amount": 0.5,
+          "unit": "oz",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 0.5,
+          "unit": "oz",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Coupe",
+      "glassId": "coupe",
+      "garnish": "Piel de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Spec de la casa: 30 segundos en vaso mezclador. Recomendado: blended malt escocés (p. ej. Johnnie Walker Green Label)."
+    }
+  ]
+}

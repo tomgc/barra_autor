@@ -3,6 +3,7 @@
 
 import { INGREDIENTS, INGREDIENT_CATEGORIES } from "./data/ingredients.js";
 import { RECIPES } from "./data/recipes.js";
+import { RECETAS_PROPIAS } from "./data/recetas-propias.js";
 import { COLLECTIONS, PROFILE_TAGS } from "./data/collections.js";
 import { DEMO_USER_STATE } from "./data/demo-user-state.js";
 import { indexById, clone, normalizeText } from "./js/util.js";
@@ -37,7 +38,7 @@ const TAG_NAMES = {
 };
 const BASE_LABELS = { gin: "Gin", vodka: "Vodka", whiskey: "Whiskey", pisco: "Pisco", rum: "Ron", vermouth: "Vermut", wine: "Vino", tequila: "Tequila", bitter: "Bitter", brandy: "Brandy", liqueur: "Licor", mezcal: "Mezcal", cachaca: "Cachaça", none: "Sin alcohol" };
 const baseLabel = (b) => BASE_LABELS[b] ?? b ?? "";
-const SOURCE_LABELS = { classic: "Clásico", riff: "Riff", author: "Autor", personal: "Personal" };
+const SOURCE_LABELS = { classic: "Clásico", riff: "Riff", author: "Autor", personal: "Propia" };
 const METHOD_LABELS = { stir: "Revolver (stir)", shake: "Agitar (shake)", build: "Construir en vaso (build)", blend: "Licuar (blend)" };
 const ICE_LABELS = { none: "Sin hielo", rocks: "Rocas", cubes: "Cubos", "large-cube": "Cubo grande", crushed: "Picado" };
 const DILUTION_LABELS = { low: "Baja", medium: "Media", high: "Alta" };
@@ -52,7 +53,7 @@ const AVAIL_FILTERS = [
 const PAGE_SIZE = 60;
 const HOME_LIMIT = 6;
 
-const catalog = { ingredients: INGREDIENTS, recipes: RECIPES };
+const catalog = { ingredients: INGREDIENTS, recipes: [...RECIPES, ...RECETAS_PROPIAS] };
 const collectionsById = indexById(COLLECTIONS);
 
 const app = {
@@ -158,8 +159,12 @@ function catalogIndex() {
   const key = [customIngredients, customIngredients.length, recipes, recipes.length, userState];
   if (!indexCache || key.some((v, i) => v !== indexCache.key[i])) {
     const allIng = [...INGREDIENTS, ...customIngredients];
-    const allRec = [...RECIPES.map((r) => applySpec(r, userState[r.id]?.specId)), ...recipes];
-    indexCache = { key, ingredients: allIng, ingredientsById: indexById(allIng), recipes: allRec, recipesById: indexById(allRec) };
+    const almanac = RECIPES.map((r) => applySpec(r, userState[r.id]?.specId));
+    // Si alguien ya guardó desde el Laboratorio una receta con el mismo id que una de la casa, vale la suya.
+    const taken = new Set(recipes.map((r) => r.id));
+    const own = [...RECETAS_PROPIAS.filter((r) => !taken.has(r.id)), ...recipes];
+    const allRec = [...almanac, ...own];
+    indexCache = { key, ingredients: allIng, ingredientsById: indexById(allIng), recipes: allRec, recipesById: indexById(allRec), almanac, own };
   }
   return indexCache;
 }
@@ -167,6 +172,10 @@ const allIngredients = () => catalogIndex().ingredients;
 const ingredientsById = () => catalogIndex().ingredientsById;
 const allRecipes = () => catalogIndex().recipes;
 const recipesById = () => catalogIndex().recipesById;
+// D36: el almanaque (con fuente) y las recetas propias se listan aparte; las sugerencias, las familias y las noches usan todas.
+const almanacRecipes = () => catalogIndex().almanac;
+const ownRecipes = () => catalogIndex().own;
+const isOwn = (recipe) => recipe.source === "personal";
 function userEntry(recipeId) {
   return app.state.userState[recipeId] ?? { favorite: false, rating: 0, status: "pending", notes: "" };
 }
@@ -246,13 +255,13 @@ function thumbHtml(recipe) {
   return `<img class="thumb" src="${esc(imageOf(recipe).thumb)}" width="56" height="56" alt="" loading="lazy" decoding="async" data-fallback="${GENERIC_IMAGE.thumb}">`;
 }
 
-function recipeCard(recipe, ev) {
+function recipeCard(recipe, ev, { badge = true } = {}) {
   const u = userEntry(recipe.id);
   return `
     <a class="card recipe-card has-thumb" href="#/receta/${esc(recipe.id)}">
       ${thumbHtml(recipe)}
       <span class="title">${esc(recipe.name)}${u.favorite ? ` <span class="st-low" aria-label="Favorito">★</span>` : ""}</span>
-      <span class="badge">${esc(SOURCE_LABELS[recipe.source] ?? recipe.source)}</span>
+      ${badge ? `<span class="badge">${esc(SOURCE_LABELS[recipe.source] ?? recipe.source)}</span>` : ""}
       <span class="meta">${esc(recipe.family ?? "")} · ${esc(baseLabel(recipe.baseSpirit))}${u.status === "tested" ? " · Probado" : ""}${u.rating ? ` · ${"★".repeat(u.rating)}` : ""}</span>
       <span class="avail">${availabilityText(ev)}</span>
     </a>`;
@@ -269,8 +278,10 @@ function storageBanner() {
 function viewHome() {
   const evs = evaluateAll(allRecipes(), app.state.inventory, ingredientsById());
   const byId = recipesById();
-  const now = filterByAvailability(evs, "now");
-  const one = filterByAvailability(evs, "missing1");
+  const inAlmanac = evs.filter((e) => !isOwn(byId[e.recipeId]));
+  const now = filterByAvailability(inAlmanac, "now");
+  const one = filterByAvailability(inAlmanac, "missing1");
+  const ownNow = filterByAvailability(evs, "now").length - now.length;
   const favs = allRecipes().filter((r) => userEntry(r.id).favorite);
   const pending = allRecipes().filter((r) => userEntry(r.id).status !== "tested");
   const availableIngredients = Object.keys(app.state.inventory).filter((id) => !ALWAYS_THERE.has(id) && isAvailable(app.state.inventory, id)).length;
@@ -314,6 +325,11 @@ function viewHome() {
       <span class="muted small">${nextNight() ? `Próxima: ${esc(nextNight().name)}${nextNight().date ? `, ${esc(fmtDay(nextNight().date).toLowerCase())}` : ""}` : "Arma una carta corta para tus invitados, con compras y preparación previa."}</span>
     </a>
 
+    <a class="card night-entry" href="#/mias">
+      <span class="title">Mis recetas</span>
+      <span class="muted small">${ownRecipes().length} tragos propios, ${ownNow === 1 ? "1 sale" : `${ownNow} salen`} con tu barra.</span>
+    </a>
+
     <h3>Tus favoritos</h3>
     ${favs.length ? `<div class="recipe-grid">${favs.map((r) => recipeCard(r, evById[r.id])).join("")}</div>` : `<p class="muted">Marca recetas con ★ para verlas aquí.</p>`}
 
@@ -333,12 +349,38 @@ function viewHome() {
   `;
 }
 
+const sourceTabs = (current) => `
+    <nav class="segmented tabs" aria-label="Recetario">
+      ${[["#/recetas", "almanac", "Almanaque", almanacRecipes()], ["#/mias", "own", "Mis recetas", ownRecipes()]].map(([href, id, label, list]) => `<a href="${href}"${id === current ? ' aria-current="page"' : ""}>${label} <span class="small">${list.length}</span></a>`).join("")}
+    </nav>`;
+
+// #/mias: creaciones de la casa, versiones propias de clásicos y lo guardado desde el Laboratorio.
+function viewOwn() {
+  const evs = Object.fromEntries(evaluateAll(ownRecipes(), app.state.inventory, ingredientsById()).map((e) => [e.recipeId, e]));
+  const saved = new Set(app.state.recipes.map((r) => r.id));
+  const rows = [...ownRecipes()].sort((a, b) => evs[a.id].missingCount - evs[b.id].missingCount || a.name.localeCompare(b.name, "es"));
+  const groups = [
+    ["Creaciones", "", rows.filter((r) => !saved.has(r.id) && !r.versionOf)],
+    ["Versiones de clásicos", "Clásicos del almanaque, a la manera de la casa.", rows.filter((r) => !saved.has(r.id) && r.versionOf)],
+    ["Del Laboratorio", "", rows.filter((r) => saved.has(r.id))]
+  ].filter(([, , list]) => list.length);
+  return `
+    ${storageBanner()}
+    <h2>Recetas</h2>
+    ${sourceTabs("own")}
+    ${groups.map(([title, hint, list]) => `<h3>${title}</h3>${hint ? `<p class="muted small">${hint}</p>` : ""}
+    <div class="recipe-grid">${list.map((r) => recipeCard(r, evs[r.id], { badge: false })).join("")}</div>`).join("")}
+    <a class="btn wide" href="#/lab">Crear otra en el Laboratorio</a>
+  `;
+}
+
 function viewRecipes(params) {
   const prefs = app.state.preferences;
   if (params.get("f")) prefs.availabilityFilter = params.get("f");
   const ingById = ingredientsById();
   const ctx = { ingredientsById: ingById, collectionsById, tagNames: TAG_NAMES };
-  let list = searchRecipes(allRecipes(), app.ui.query, ctx);
+  let list = searchRecipes(almanacRecipes(), app.ui.query, ctx);
+  const ownHits = app.ui.query.trim() ? searchRecipes(ownRecipes(), app.ui.query, ctx) : [];
   list = filterByProfile(list, prefs.profileFilter);
   const evs = evaluateAll(list, app.state.inventory, ingById);
   const evById = Object.fromEntries(evs.map((e) => [e.recipeId, e]));
@@ -351,6 +393,7 @@ function viewRecipes(params) {
   return `
     ${storageBanner()}
     <h2>Recetas</h2>
+    ${sourceTabs("almanac")}
     <div class="toolbar">
       <label class="visually-hidden" for="q">Buscar recetas</label>
       <input id="q" class="search" type="search" placeholder="Buscar por nombre, ingrediente, colección…" value="${esc(app.ui.query)}" autocomplete="off" data-action="search">
@@ -365,7 +408,8 @@ function viewRecipes(params) {
       </details>
     </div>
     <p><a href="#/familias">Explorar por familias</a></p>
-    <p class="muted small" aria-live="polite">${shown.length} de ${allRecipes().length} recetas</p>
+    <p class="muted small" aria-live="polite">${shown.length} de ${almanacRecipes().length} recetas</p>
+    ${ownHits.length ? `<p class="small">También en Mis recetas: ${ownHits.slice(0, 4).map((r) => `<a href="#/receta/${esc(r.id)}">${esc(r.name)}</a>`).join(", ")}${ownHits.length > 4 ? ` y <a href="#/mias">${ownHits.length - 4} más</a>` : ""}.</p>` : ""}
     <div class="recipe-grid">
       ${shown.length ? visible.map((r) => recipeCard(r, evById[r.id])).join("") : `<p class="empty">Sin resultados con estos filtros.</p>`}
     </div>
@@ -415,7 +459,7 @@ function viewRecipe(id) {
 
   return `
     ${storageBanner()}
-    <p><a href="#/recetas">← Recetas</a></p>
+    <p><a href="${isOwn(recipe) ? "#/mias" : "#/recetas"}">← ${isOwn(recipe) ? "Mis recetas" : "Recetas"}</a></p>
     <img class="recipe-hero" src="${esc(imageOf(recipe).src)}" width="512" height="512" alt="${esc(imageOf(recipe).alt)}" decoding="async" data-fallback="${GENERIC_IMAGE.src}">
     <div class="recipe-head">
       <h2>${esc(recipe.name)}</h2>
@@ -465,7 +509,7 @@ function viewRecipe(id) {
     <div class="card small">
       ${recipe.specNote ? `<p>${esc(recipe.specNote)}</p>` : ""}
       ${recipe.origin?.text ? `<p class="muted">Origen: ${esc(recipe.origin.text)}</p>` : ""}
-      ${parent ? `<p>Variación de <a href="#/receta/${esc(parent.id)}">${esc(parent.name)}</a>.</p>` : ""}
+      ${parent ? `<p>${recipe.versionOf === parent.id ? "Versión propia" : "Variación"} de <a href="#/receta/${esc(parent.id)}">${esc(parent.name)}</a>.</p>` : ""}
       ${recipe.references?.length ? `<p class="muted">Referencia: ${recipe.references.map((r) => `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.label)}</a>`).join(", ")}</p>` : ""}
     </div>` : ""}
 
@@ -805,7 +849,8 @@ function viewLab() {
         <span class="meta">${d.ingredients.length} ingredientes · ${esc(METHOD_SHORT[d.method] ?? "")} · editado ${fmtDate(d.updatedAt)}${d.parentId ? ` · variante de ${esc(recipesById()[d.parentId]?.name ?? d.parentId)}` : ""}</span>
       </a>`).join("") : `<p class="muted">No hay borradores.</p>`}
 
-    <h3>Mis recetas</h3>
+    <h3>Guardadas desde el Laboratorio</h3>
+    <p class="small"><a href="#/mias">Ver todas mis recetas</a></p>
     ${mine.length ? `<div class="recipe-grid">${mine.map((r) => recipeCard(r, evaluateRecipe(r, app.state.inventory, ingredientsById()))).join("")}</div>` : `<p class="muted">Aún no conviertes borradores en recetas personales.</p>`}
   `;
 }
@@ -1133,7 +1178,7 @@ function familyNode(node, parent) {
       <button class="fam-card" data-action="fam-open" data-id="${esc(recipe.id)}" aria-expanded="${open}">
         <img src="${esc(imageOf(recipe).thumb)}" width="62" height="62" alt="" loading="lazy" decoding="async" data-fallback="${GENERIC_IMAGE.thumb}">
         <span>
-          <span class="fam-name"><b>${esc(recipe.name)}</b><span class="muted small">${esc(recipe.origin?.year ?? (recipe.source === "personal" ? "Personal" : ""))}</span></span>
+          <span class="fam-name"><b>${esc(recipe.name)}</b><span class="muted small">${esc(recipe.origin?.year ?? (isOwn(recipe) ? SOURCE_LABELS.personal : ""))}</span></span>
           ${shown.map((t) => `<span class="fam-change">${esc(t)}</span>`).join("")}
           ${rest ? `<span class="fam-av muted">y ${rest} ${rest === 1 ? "cambio" : "cambios"} más</span>` : ""}
           ${familyAvailability(recipe)}
@@ -1463,6 +1508,7 @@ function render({ focus = false } = {}) {
   let nav;
   let title = "barra de autor";
   if (parts[0] === "recetas") { html = viewRecipes(params); nav = "recipes"; title = "Recetas · " + title; }
+  else if (parts[0] === "mias") { html = viewOwn(); nav = "recipes"; title = "Mis recetas, " + title; }
   else if (parts[0] === "receta") {
     const id = decodeURIComponent(parts[1] ?? "");
     html = viewRecipe(id); nav = "recipes";
@@ -2153,7 +2199,7 @@ function registerServiceWorker() {
   if (!("serviceWorker" in navigator) || !location.protocol.startsWith("http")) return;
   navigator.serviceWorker.register("service-worker.js").catch(() => { /* sin modo offline */ });
   // Las ilustraciones se guardan aparte y en segundo plano: no bloquean la instalación ni se bajan de nuevo en cada versión.
-  const urls = [GENERIC_IMAGE, ...RECIPES.map((r) => r.image).filter(Boolean)].flatMap((img) => [img.thumb, img.src]);
+  const urls = [GENERIC_IMAGE, ...catalog.recipes.map((r) => r.image).filter(Boolean)].flatMap((img) => [img.thumb, img.src]);
   navigator.serviceWorker.ready
     .then((reg) => reg.active?.postMessage({ type: "guardar-ilustraciones", urls }))
     .catch(() => { /* sin modo offline */ });

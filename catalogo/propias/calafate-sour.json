@@ -1,0 +1,81 @@
+{
+  "id": "calafate-sour",
+  "name": "Calafate Sour",
+  "parentId": "pisco-sour",
+  "family": "Sour",
+  "source": "personal",
+  "validation": "owner",
+  "order": 5,
+  "collections": [
+    "sours",
+    "pisco"
+  ],
+  "baseSpirit": "pisco",
+  "profile": [
+    "sour",
+    "fruity",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "specs": [
+    {
+      "id": "casa",
+      "ingredients": [
+        {
+          "ingredientId": "pisco",
+          "amount": 3,
+          "unit": "oz",
+          "role": "base"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 1,
+          "unit": "oz",
+          "role": "acid",
+          "note": "Limón sutil"
+        },
+        {
+          "ingredientId": "calafate-liqueur",
+          "amount": 0.75,
+          "unit": "oz",
+          "role": "modifier",
+          "alternatives": [
+            {
+              "ingredientId": "calafate-syrup",
+              "amount": 0.75,
+              "unit": "oz"
+            }
+          ]
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 0.25,
+          "unit": "oz",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 1,
+          "unit": "unit",
+          "role": "texture"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true,
+        "dryShake": true
+      },
+      "glass": "Copa sour",
+      "glassId": "goblet",
+      "garnish": "Gotas de amargo aromático sobre la espuma",
+      "garnishItems": [
+        {
+          "item": "angostura"
+        }
+      ],
+      "batch": "sour",
+      "specNote": "Spec de la casa: dry shake vigoroso y luego shake con hielo macizo."
+    }
+  ]
+}

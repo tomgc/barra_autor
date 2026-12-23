@@ -145,6 +145,10 @@ h3 { font-size: 0.95rem; color: var(--muted); margin: 24px 0 8px; font-weight: 5
   background: var(--surface); border: 0; border-right: 1px solid var(--border); cursor: pointer;
 }
 .segmented button:last-child { border-right: 0; }
+.tabs { display: grid; grid-template-columns: 1fr 1fr; margin-bottom: 12px; }
+.tabs a { display: flex; align-items: center; justify-content: center; gap: 6px; min-height: var(--tap); background: var(--surface); color: var(--text); text-decoration: none; }
+.tabs a + a { border-left: 1px solid var(--border); }
+.tabs a[aria-current] { background: var(--accent); color: #111; }
 .segmented button[aria-pressed="true"] { background: var(--accent); color: #111; }
 
 .btn {

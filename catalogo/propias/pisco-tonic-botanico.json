@@ -1,0 +1,67 @@
+{
+  "id": "pisco-tonic-botanico",
+  "name": "Pisco Tonic Botánico",
+  "family": "Highball",
+  "source": "personal",
+  "validation": "owner",
+  "order": 21,
+  "collections": [
+    "highballs",
+    "pisco",
+    "verano"
+  ],
+  "baseSpirit": "pisco",
+  "profile": [
+    "highball",
+    "citrus",
+    "herbal",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "specs": [
+    {
+      "id": "casa",
+      "ingredients": [
+        {
+          "ingredientId": "pisco",
+          "amount": 2,
+          "unit": "oz",
+          "role": "base"
+        },
+        {
+          "ingredientId": "st-germain",
+          "amount": 0.25,
+          "unit": "oz",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "tonic",
+          "amount": 4,
+          "unit": "oz",
+          "role": "mixer",
+          "top": true
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Copa balón o Highball",
+      "glassId": "goblet",
+      "garnish": "Piel de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Spec de la casa. Top de tónica: 4 oz como volumen nominal."
+    }
+  ]
+}

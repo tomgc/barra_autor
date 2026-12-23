@@ -1,0 +1,56 @@
+{
+  "id": "gin-tonic-casa",
+  "name": "Gin Tonic de la casa",
+  "parentId": "gin-tonic",
+  "versionOf": "gin-tonic",
+  "family": "Highball",
+  "source": "personal",
+  "validation": "owner",
+  "order": 25,
+  "collections": [
+    "highballs",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "highball",
+    "bitter",
+    "sparkling",
+    "dry"
+  ],
+  "difficulty": 1,
+  "specs": [
+    {
+      "id": "casa",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "tonic",
+          "amount": 150,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Copa balón o Highball",
+      "glassId": "goblet",
+      "garnish": "Piel de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Proporción 1:3 de uso común; sin spec IBA."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "campari-soda-casa",
+  "name": "Campari & Soda Clásico",
+  "parentId": "campari-soda",
+  "versionOf": "campari-soda",
+  "family": "Highball",
+  "source": "personal",
+  "validation": "owner",
+  "order": 24,
+  "collections": [
+    "low-abv",
+    "highballs",
+    "negroni-variations"
+  ],
+  "baseSpirit": "bitter",
+  "profile": [
+    "highball",
+    "low-abv",
+    "bitter",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "specs": [
+    {
+      "id": "casa",
+      "ingredients": [
+        {
+          "ingredientId": "campari",
+          "amount": 2,
+          "unit": "oz",
+          "role": "base"
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 3,
+          "unit": "oz",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Highball",
+      "glassId": "highball",
+      "garnish": "Rodaja de mandarina",
+      "garnishItems": [
+        {
+          "item": "mandarin",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "Spec de la casa. Top de soda: 3 oz como volumen nominal."
+    }
+  ]
+}

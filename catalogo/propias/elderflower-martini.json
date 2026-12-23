@@ -1,0 +1,66 @@
+{
+  "id": "elderflower-martini",
+  "name": "Elderflower Martini",
+  "parentId": "dry-martini",
+  "family": "Martini",
+  "source": "personal",
+  "validation": "owner",
+  "order": 22,
+  "collections": [
+    "martini-specs",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "spirit-forward",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "diffords",
+      "label": "Difford's Guide (Floral Martini)",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/765/floral-martini"
+    }
+  ],
+  "specs": [
+    {
+      "id": "casa",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 2,
+          "unit": "oz",
+          "role": "base"
+        },
+        {
+          "ingredientId": "st-germain",
+          "amount": 0.75,
+          "unit": "oz",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 0.5,
+          "unit": "oz",
+          "role": "modifier"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Coupe",
+      "glassId": "coupe",
+      "garnish": "Piel de limón expresada",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Spec de la casa: 30 segundos en vaso mezclador. Inspirada en el Floral Martini de Difford's."
+    }
+  ]
+}

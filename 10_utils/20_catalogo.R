@@ -15,12 +15,16 @@ leer_json <- function(archivo) {
 
 ids_de <- function(lista) vapply(lista, \(x) x$id %||% NA_character_, character(1))
 
+leer_recetas <- function(dir) {
+  archivos <- list.files(dir, pattern = "\\.json$", full.names = TRUE)
+  lapply(archivos, leer_json) |> setNames(tools::file_path_sans_ext(basename(archivos)))
+}
+
+# recetas: el almanaque, con fuente. propias: las recetas de la casa (D36), que no necesitan una.
 leer_catalogo <- function(dir) {
-  archivos <- list.files(file.path(dir, "recetas"), pattern = "\\.json$", full.names = TRUE)
-  recetas <- lapply(archivos, leer_json)
-  names(recetas) <- tools::file_path_sans_ext(basename(archivos))
   list(
-    recetas = recetas,
+    recetas = leer_recetas(file.path(dir, "recetas")),
+    propias = leer_recetas(file.path(dir, "propias")),
     ingredientes = leer_json(file.path(dir, "ingredientes.json")),
     vasos = leer_json(file.path(dir, "vasos.json")),
     fuentes = leer_json(file.path(dir, "fuentes.json")),
@@ -62,10 +66,12 @@ validar_linea <- function(l, cat) {
   )
 }
 
+es_propia <- function(r) identical(r$source, "personal")
+
 validar_spec <- function(s, r, cat) {
   errores <- c(
     if (!grepl(patron_id, s$id %||% "")) "id de spec inválido",
-    fuera_de(s$source %||% "(vacía)", lapply(r$references, \(x) x$source), "fuente de la spec (debe estar en references)"),
+    if (!es_propia(r)) fuera_de(s$source %||% "(vacía)", lapply(r$references, \(x) x$source), "fuente de la spec (debe estar en references)"),
     if (length(s$ingredients) == 0) "sin ingredientes",
     unlist(lapply(s$ingredients, validar_linea, cat = cat)),
     fuera_de(s$method %||% "(vacío)", cat$vocab$methods, "método"),
@@ -92,22 +98,28 @@ url_de_fuente <- function(url, fuente, fuentes) {
   length(dominio) == 1 && grepl("^https?://", url) && identical(sitio, dominio)
 }
 
-validar_receta <- function(r, cat) {
-  campos <- c("id", "name", "family", "source", "validation", "collections", "baseSpirit", "profile", "difficulty", "references", "specs")
+# propia: la receta viene de catalogo/propias/. Pasa los mismos chequeos, salvo los de la fuente.
+validar_receta <- function(r, cat, propia = FALSE) {
+  campos <- c("id", "name", "family", "source", "validation", "collections", "baseSpirit", "profile", "difficulty", if (!propia) "references", "specs")
   faltan <- setdiff(campos, names(r))
   c(
     if (!grepl(patron_id, r$id %||% "")) "id con formato inválido",
     if (length(faltan) > 0) paste0("faltan campos: ", paste(faltan, collapse = ", ")),
     fuera_de(r$family, cat$vocab$families, "familia"),
-    fuera_de(r$source, cat$vocab$sources, "origen"),
+    if (!propia) fuera_de(r$source, cat$vocab$sources, "origen"),
+    if (propia && !es_propia(r)) "una receta propia lleva source personal (D36)",
+    if (propia && !identical(r$validation, "owner")) "una receta propia lleva validation owner (D36)",
+    if (propia && r$id %in% names(cat$recetas)) "id repetido en el almanaque",
+    if (propia && r$name %in% vapply(cat$recetas, \(x) x$name, character(1))) "nombre repetido en el almanaque",
+    fuera_de(r$versionOf, names(cat$recetas), "versionOf"),
     fuera_de(r$baseSpirit, cat$vocab$baseSpirits, "base"),
     fuera_de(r$collections, ids_de(cat$vocab$collections), "colección"),
     fuera_de(r$profile, ids_de(c(cat$vocab$profileTags$structure, cat$vocab$profileTags$flavor)), "perfil"),
     fuera_de(r$parentId, names(cat$recetas), "parentId"),
     if (!isTRUE(r$difficulty %in% 1:3)) "difficulty fuera de 1 a 3",
     # D20: solo recetas verificadas y con fuente.
-    if (!identical(r$validation, "verified")) "validation distinta de verified (D20)",
-    if (length(r$references) == 0) "sin references (D20)",
+    if (!propia && !identical(r$validation, "verified")) "validation distinta de verified (D20)",
+    if (!propia && length(r$references) == 0) "sin references (D20)",
     unlist(lapply(r$references, \(x) c(
       fuera_de(x$source %||% "(vacía)", ids_de(cat$fuentes), "fuente"),
       if (!url_de_fuente(x$url %||% "", x$source, cat$fuentes)) paste("la url no es de la fuente", x$source)

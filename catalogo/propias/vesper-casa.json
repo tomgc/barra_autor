@@ -1,0 +1,60 @@
+{
+  "id": "vesper-casa",
+  "name": "Vesper Martini (adaptación casa)",
+  "parentId": "vesper",
+  "versionOf": "vesper",
+  "family": "Martini",
+  "source": "personal",
+  "validation": "owner",
+  "order": 11,
+  "collections": [
+    "martini-specs",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "spirit-forward",
+    "ultra-dry"
+  ],
+  "difficulty": 1,
+  "specs": [
+    {
+      "id": "casa",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 2,
+          "unit": "oz",
+          "role": "base"
+        },
+        {
+          "ingredientId": "vodka",
+          "amount": 1,
+          "unit": "oz",
+          "role": "base"
+        },
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 0.5,
+          "unit": "oz",
+          "role": "modifier"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Coupe",
+      "glassId": "coupe",
+      "garnish": "Piel de limón larga",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Spec de la casa: vermut dry en lugar del vino aperitivo blanco. Se puede batir en vez de revolver."
+    }
+  ]
+}

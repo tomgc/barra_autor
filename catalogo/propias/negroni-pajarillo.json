@@ -1,0 +1,59 @@
+{
+  "id": "negroni-pajarillo",
+  "name": "Negroni Pajarillo",
+  "parentId": "negroni",
+  "family": "Negroni",
+  "source": "personal",
+  "validation": "owner",
+  "order": 2,
+  "collections": [
+    "negroni-variations",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "spirit-forward",
+    "bitter",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "specs": [
+    {
+      "id": "casa",
+      "ingredients": [
+        {
+          "ingredientId": "gin-pajarillo",
+          "amount": 1.5,
+          "unit": "oz",
+          "role": "base"
+        },
+        {
+          "ingredientId": "campari",
+          "amount": 1,
+          "unit": "oz",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 0.75,
+          "unit": "oz",
+          "role": "modifier"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "large-cube"
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de mandarina",
+      "garnishItems": [
+        {
+          "item": "mandarin",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Spec de la casa: más gin y menos vermut que el Negroni IBA."
+    }
+  ]
+}

@@ -512,9 +512,7 @@ faltan_con_la_barra <- function(r, cat) {
 # ---- Modos ---------------------------------------------------------------------------
 
 if (modo == "preparar") {
-  propias <- readLines(here("data", "recetas-propias.js"), encoding = "UTF-8")
-  archivadas <- regmatches(propias, regexpr('(?<= name: ")[^"]+', propias, perl = TRUE))
-  nombres <- c(vapply(catalogo$recetas, \(r) r$name, character(1)), archivadas) |> unique() |> sort(method = "radix")
+  nombres <- vapply(c(catalogo$recetas, catalogo$propias), \(r) r$name, character(1)) |> unique() |> sort(method = "radix")
   escribir(nombres, "50_excluidos.txt")
   lista <- \(x) paste0("- `", ids_de(x), "`: ", vapply(x, \(i) i$name, character(1)))
   escribir(c(

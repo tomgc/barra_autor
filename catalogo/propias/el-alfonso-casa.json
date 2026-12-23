@@ -1,0 +1,53 @@
+{
+  "id": "el-alfonso-casa",
+  "name": "El Alfonso",
+  "family": "Highball",
+  "source": "personal",
+  "validation": "owner",
+  "order": 15,
+  "collections": [
+    "low-abv"
+  ],
+  "baseSpirit": "vermouth",
+  "profile": [
+    "low-abv",
+    "spiced",
+    "sweet",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "specs": [
+    {
+      "id": "casa",
+      "ingredients": [
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 2,
+          "unit": "oz",
+          "role": "base"
+        },
+        {
+          "ingredientId": "ginger-beer",
+          "amount": 3,
+          "unit": "oz",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Old Fashioned o Highball",
+      "glassId": "highball",
+      "garnish": "Piel de mandarina expresada",
+      "garnishItems": [
+        {
+          "item": "mandarin",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Spec de la casa. Top de ginger beer: 3 oz como volumen nominal."
+    }
+  ]
+}

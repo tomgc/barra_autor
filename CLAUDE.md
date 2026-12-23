@@ -15,10 +15,10 @@ Cocktail manager personal (PWA sin servidor): inventario de barra, recetas dispo
 ## Estructura de archivos relevantes
 
 - `index.html`, `app.js`, `styles.css`: interfaz y rutas.
-- `catalogo/`: fuente del catálogo (un archivo por receta en `catalogo/recetas/`, más ingredientes, vasos, fuentes y vocabularios). Se edita aquí.
+- `catalogo/`: fuente del catálogo (un archivo por receta en `catalogo/recetas/`, las propias en `catalogo/propias/`, más ingredientes, vasos, fuentes y vocabularios). Se edita aquí.
 - `R/31_revisar_candidatas.R`: revisa las recetas candidatas de un encargo (validación, doble lectura, duplicados y tabla para validar); su prueba es `R/32_probar_revision.R`. Los chequeos del catálogo viven en `10_utils/20_catalogo.R`.
 - `R/34_cargar_candidatas.R`: carga al catálogo las candidatas que Tomás validó, menos las que deja fuera (`--ensayo` no escribe).
-- `R/30_compilar_catalogo.R`: valida `catalogo/` y genera `data/recipes.js`, `data/ingredients.js` y `data/collections.js`. Esos tres no se editan a mano.
+- `R/30_compilar_catalogo.R`: valida `catalogo/` y genera `data/recipes.js`, `data/recetas-propias.js`, `data/ingredients.js` y `data/collections.js`. Esos cuatro no se editan a mano.
 - `R/11_componer_ilustraciones.R`: compone la ilustración de las recetas sin una a mano (D23), con `10_utils/30_color.R`, `10_utils/31_ilustracion.R`, `catalogo/colores.json`, `catalogo/piezas.json` y `assets/cocktails/piezas/`; su prueba es `R/33_probar_ilustraciones.R`.
 - `js/engine/`: motores puros (disponibilidad, escalado, ajuste, búsqueda, comparación, descubrimiento, estado de las botellas y noche en casa).
 - `js/techniques.js`: dibujos animados de las técnicas del Modo Barra (D31).
@@ -53,6 +53,7 @@ El detalle y las fuentes están en `50_documentacion/activa/50_aprovechar_opus_5
 
 ## Últimos cambios
 
+- 2026-12-23: Mis recetas (P9, D36): las 26 recetas propias en su sección, separadas del almanaque, con fuente en `catalogo/propias/`; 141 pruebas; caché `mba-v23`.
 - 2026-12-23: shots y tragos en capas (D35), 14 recetas y 2 ingredientes; 37 recetas ganan el revuelto final de su fuente; 620 recetas y 199 ingredientes; 139 pruebas; caché `mba-v22`.
 - 2026-12-22: pedir ideas (N8, D34) en `#/ideas`, con su motor `js/engine/ideas.js`; 136 pruebas; caché `mba-v21`.
 - 2026-12-22: árbol de familias (N7, D33) en `#/familias`, con su motor `js/engine/families.js`; 130 pruebas; caché `mba-v19`.

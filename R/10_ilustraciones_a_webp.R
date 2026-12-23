@@ -25,8 +25,8 @@ calidad <- 90
 dir_svg <- here("assets", "cocktails", "src")
 dir_out <- here("assets", "cocktails")
 
-# ids del catálogo: un archivo por receta en catalogo/recetas/
-ids_catalogo <- here("catalogo", "recetas") |>
+# ids del catálogo: un archivo por receta en catalogo/recetas/ y en catalogo/propias/
+ids_catalogo <- here("catalogo", c("recetas", "propias")) |>
   list.files(pattern = "\\.json$") |>
   tools::file_path_sans_ext()
 

@@ -24,11 +24,12 @@ dir_svg <- here("assets", "cocktails", "src")
 catalogo <- leer_catalogo(here("catalogo"))
 colores <- leer_json(here("catalogo", "colores.json"))
 piezas <- leer_piezas(here("assets", "cocktails", "piezas"))
-componer <- \(id) componer_ilustracion(catalogo$recetas[[id]], catalogo, piezas, colores)
+recetas <- c(catalogo$recetas, catalogo$propias)
+componer <- \(id) componer_ilustracion(recetas[[id]], catalogo, piezas, colores)
 
 archivo_svg <- \(id) file.path(dir_svg, paste0(id, ".svg"))
 a_mano <- \(id) file.exists(archivo_svg(id)) && !any(grepl('data-origen="compuesta"', readLines(archivo_svg(id), n = 5, warn = FALSE), fixed = TRUE))
-ids <- names(catalogo$recetas)
+ids <- names(recetas)
 es_a_mano <- vapply(ids, a_mano, logical(1))
 
 if (length(muestra) == 1) {

@@ -1,0 +1,76 @@
+{
+  "id": "pisco-sour-casa",
+  "name": "Pisco Sour Clásico",
+  "parentId": "pisco-sour",
+  "versionOf": "pisco-sour",
+  "family": "Sour",
+  "source": "personal",
+  "validation": "owner",
+  "order": 12,
+  "collections": [
+    "sours",
+    "pisco"
+  ],
+  "baseSpirit": "pisco",
+  "profile": [
+    "sour",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "specs": [
+    {
+      "id": "casa",
+      "ingredients": [
+        {
+          "ingredientId": "pisco",
+          "amount": 3,
+          "unit": "oz",
+          "role": "base"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 1,
+          "unit": "oz",
+          "role": "acid",
+          "note": "Limón sutil"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 1,
+          "unit": "oz",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 1,
+          "unit": "unit",
+          "role": "texture"
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "note": "2 a 3 gotas sobre la espuma",
+          "stage": "float"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true,
+        "dryShake": true
+      },
+      "glass": "Copa sour",
+      "glassId": "goblet",
+      "garnish": "Gotas de amargo aromático sobre la espuma",
+      "garnishItems": [
+        {
+          "item": "angostura"
+        }
+      ],
+      "batch": "sour",
+      "specNote": "Spec de la casa: dry shake 15 segundos y shake con hielo 15 segundos. Se adapta a juguera por tandas."
+    }
+  ]
+}

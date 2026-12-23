@@ -1,0 +1,59 @@
+{
+  "id": "vodka-martini-casa",
+  "name": "Vodka Martini de la casa",
+  "parentId": "vodka-martini",
+  "versionOf": "vodka-martini",
+  "family": "Martini",
+  "source": "personal",
+  "validation": "owner",
+  "order": 10,
+  "collections": [
+    "martini-specs"
+  ],
+  "baseSpirit": "vodka",
+  "profile": [
+    "spirit-forward",
+    "ultra-dry"
+  ],
+  "difficulty": 1,
+  "specs": [
+    {
+      "id": "casa",
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 2.5,
+          "unit": "oz",
+          "role": "base"
+        },
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 0.5,
+          "unit": "oz",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Coupe",
+      "glassId": "coupe",
+      "garnish": "Piel de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Spec de la casa."
+    }
+  ]
+}

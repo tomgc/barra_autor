@@ -1,0 +1,72 @@
+{
+  "id": "satans-tarde",
+  "name": "Satan's Tarde",
+  "family": "Highball",
+  "source": "personal",
+  "validation": "owner",
+  "order": 1,
+  "collections": [
+    "low-abv",
+    "verano"
+  ],
+  "baseSpirit": "vermouth",
+  "profile": [
+    "highball",
+    "low-abv",
+    "citrus",
+    "sparkling",
+    "bitter"
+  ],
+  "difficulty": 1,
+  "specs": [
+    {
+      "id": "casa",
+      "ingredients": [
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 1.5,
+          "unit": "oz",
+          "role": "base"
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 0.5,
+          "unit": "oz",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "mandarin",
+          "amount": 0.5,
+          "unit": "oz",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "tonic",
+          "amount": 3,
+          "unit": "oz",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Highball",
+      "glassId": "highball",
+      "garnish": "Rodaja o piel de mandarina",
+      "garnishItems": [
+        {
+          "item": "mandarin",
+          "form": "wheel"
+        },
+        {
+          "item": "mandarin",
+          "form": "peel",
+          "or": true
+        }
+      ],
+      "specNote": "Top de tónica: 3 oz como volumen nominal."
+    }
+  ]
+}

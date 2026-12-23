@@ -1,0 +1,74 @@
+{
+  "id": "el-claridge-casa",
+  "name": "El Claridge",
+  "parentId": "el-claridge",
+  "versionOf": "el-claridge",
+  "family": "Martini",
+  "source": "personal",
+  "validation": "owner",
+  "order": 14,
+  "collections": [
+    "martini-specs",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "spirit-forward",
+    "fruity",
+    "dry"
+  ],
+  "difficulty": 1,
+  "specs": [
+    {
+      "id": "casa",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 1.5,
+          "unit": "oz",
+          "role": "base"
+        },
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 1.5,
+          "unit": "oz",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 0.5,
+          "unit": "oz",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "calafate-liqueur",
+          "amount": 0.5,
+          "unit": "oz",
+          "role": "modifier",
+          "alternatives": [
+            {
+              "ingredientId": "calafate-syrup",
+              "amount": 0.5,
+              "unit": "oz"
+            }
+          ]
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Coupe",
+      "glassId": "coupe",
+      "garnish": "Piel de mandarina",
+      "garnishItems": [
+        {
+          "item": "mandarin",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Spec de la casa: calafate en lugar del licor de damasco del Claridge."
+    }
+  ]
+}

@@ -68,6 +68,10 @@ Para cargas grandes, `R/31_revisar_candidatas.R` revisa recetas candidatas antes
 
 Las validadas se cargan con `R/34_cargar_candidatas.R`: recibe las candidatas, los ingredientes nuevos y la lista de las que quedan fuera, valida todo y escribe solo si no hay errores (`--ensayo` dice qué haría sin escribir). Después se corren `R/11`, `R/10 --solo-nuevas` y `R/30`, y se sube `CACHE_VERSION`.
 
+### Recetas propias
+
+Las de la casa viven en `catalogo/propias/<id>.json` y se ven en "Mis recetas". Tienen la misma forma, con `source: "personal"`, `validation: "owner"` y una spec con id `casa`, sin fuente. `versionOf` dice de qué clásico es la versión. Ni el id ni el nombre pueden repetir los del almanaque. Se compilan e ilustran con los mismos guiones.
+
 ## 5. Agregar ingredientes
 
 Agrega el ingrediente en `catalogo/ingredientes.json` y compila igual que una receta. Se nombra por su tipo, nunca por la marca (la marca va en `brands`). `substitutes` lista sustituciones aceptables; con `"base": true` valen también cuando el ingrediente es el principal del trago (rye por bourbon). Sin esa marca, valen solo en las demás líneas: tequila por mezcal cambia el trago. `kindOf` indica que es un tipo de otro más general: un ron jamaicano sirve cuando la receta pide ron, pero no al revés. `abv` es una graduación de referencia y `balanceClass` indica si lo mueve el ajuste dulce/seco.

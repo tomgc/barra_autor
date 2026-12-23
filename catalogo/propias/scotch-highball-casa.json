@@ -1,0 +1,55 @@
+{
+  "id": "scotch-highball-casa",
+  "name": "Scotch Highball de la casa",
+  "parentId": "scotch-highball",
+  "versionOf": "scotch-highball",
+  "family": "Highball",
+  "source": "personal",
+  "validation": "owner",
+  "order": 26,
+  "collections": [
+    "highballs",
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "highball",
+    "dry",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "specs": [
+    {
+      "id": "casa",
+      "ingredients": [
+        {
+          "ingredientId": "scotch",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base"
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 150,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Highball",
+      "glassId": "highball",
+      "garnish": "Piel de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Proporción 1:3 de uso común; sin spec IBA."
+    }
+  ]
+}

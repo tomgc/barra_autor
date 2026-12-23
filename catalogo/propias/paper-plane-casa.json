@@ -1,0 +1,66 @@
+{
+  "id": "paper-plane-casa",
+  "name": "Paper Plane Casa",
+  "parentId": "paper-plane",
+  "family": "Sour",
+  "source": "personal",
+  "validation": "owner",
+  "order": 4,
+  "collections": [
+    "whiskey",
+    "sours"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "sour",
+    "bitter",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "specs": [
+    {
+      "id": "casa",
+      "ingredients": [
+        {
+          "ingredientId": "jack-daniels",
+          "amount": 1,
+          "unit": "oz",
+          "role": "base"
+        },
+        {
+          "ingredientId": "campari",
+          "amount": 1,
+          "unit": "oz",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 1,
+          "unit": "oz",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "mandarin",
+          "amount": 1,
+          "unit": "oz",
+          "role": "acid"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Coupe",
+      "glassId": "coupe",
+      "garnish": "Piel de mandarina",
+      "garnishItems": [
+        {
+          "item": "mandarin",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Spec de la casa en partes iguales, como el Paper Plane: bitter rojo en lugar del aperitivo de naranja, triple sec en lugar del amaro y mandarina en lugar del limón. También se sirve en vaso corto con hielo."
+    }
+  ]
+}

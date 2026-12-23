@@ -1,0 +1,60 @@
+{
+  "id": "dry-martini-clasico",
+  "name": "Dry Martini Clásico",
+  "parentId": "dry-martini",
+  "versionOf": "dry-martini",
+  "family": "Martini",
+  "source": "personal",
+  "validation": "owner",
+  "order": 9,
+  "collections": [
+    "martini-specs",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "spirit-forward",
+    "ultra-dry"
+  ],
+  "difficulty": 1,
+  "specs": [
+    {
+      "id": "casa",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 2.5,
+          "unit": "oz",
+          "role": "base"
+        },
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 0.5,
+          "unit": "oz",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Coupe",
+      "glassId": "coupe",
+      "garnish": "Piel de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Spec de la casa: 30 segundos en vaso mezclador."
+    }
+  ]
+}

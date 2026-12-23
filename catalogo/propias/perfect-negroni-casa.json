@@ -1,0 +1,66 @@
+{
+  "id": "perfect-negroni-casa",
+  "name": "Perfect Negroni de la casa",
+  "parentId": "perfect-negroni",
+  "versionOf": "perfect-negroni",
+  "family": "Negroni",
+  "source": "personal",
+  "validation": "owner",
+  "order": 13,
+  "collections": [
+    "negroni-variations",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "spirit-forward",
+    "bitter",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "specs": [
+    {
+      "id": "casa",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 1.5,
+          "unit": "oz",
+          "role": "base"
+        },
+        {
+          "ingredientId": "campari",
+          "amount": 1,
+          "unit": "oz",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 0.5,
+          "unit": "oz",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 0.5,
+          "unit": "oz",
+          "role": "modifier"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "large-cube"
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de naranja",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Spec de la casa."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "vermut-tonic",
+  "name": "Vermut & Tonic",
+  "family": "Highball",
+  "source": "personal",
+  "validation": "owner",
+  "order": 19,
+  "collections": [
+    "low-abv",
+    "highballs"
+  ],
+  "baseSpirit": "vermouth",
+  "profile": [
+    "highball",
+    "low-abv",
+    "bitter",
+    "herbal",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "specs": [
+    {
+      "id": "casa",
+      "ingredients": [
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 2,
+          "unit": "oz",
+          "role": "base",
+          "alternatives": [
+            {
+              "ingredientId": "dry-vermouth",
+              "amount": 2,
+              "unit": "oz"
+            }
+          ]
+        },
+        {
+          "ingredientId": "tonic",
+          "amount": 3,
+          "unit": "oz",
+          "role": "mixer",
+          "top": true
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Highball o copa balón",
+      "glassId": "highball",
+      "garnish": "Piel cítrica",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Spec de la casa: vermut rosso o dry. Top de tónica: 3 oz como volumen nominal."
+    }
+  ]
+}

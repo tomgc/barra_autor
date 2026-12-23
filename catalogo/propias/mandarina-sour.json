@@ -1,0 +1,88 @@
+{
+  "id": "mandarina-sour",
+  "name": "Mandarina Sour",
+  "parentId": "pisco-sour",
+  "family": "Sour",
+  "source": "personal",
+  "validation": "owner",
+  "order": 16,
+  "collections": [
+    "sours",
+    "pisco"
+  ],
+  "baseSpirit": "pisco",
+  "profile": [
+    "sour",
+    "citrus",
+    "fruity"
+  ],
+  "difficulty": 2,
+  "specs": [
+    {
+      "id": "casa",
+      "ingredients": [
+        {
+          "ingredientId": "pisco",
+          "amount": 2.5,
+          "unit": "oz",
+          "role": "base",
+          "alternatives": [
+            {
+              "ingredientId": "gin-london-dry",
+              "amount": 2.5,
+              "unit": "oz"
+            }
+          ]
+        },
+        {
+          "ingredientId": "mandarin",
+          "amount": 1.5,
+          "unit": "oz",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 0.5,
+          "unit": "oz",
+          "role": "acid",
+          "note": "Limón sutil"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 0.5,
+          "unit": "oz",
+          "role": "sweetener"
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 1,
+          "unit": "unit",
+          "role": "texture"
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true,
+        "dryShake": true
+      },
+      "glass": "Copa sour",
+      "glassId": "goblet",
+      "garnish": "Piel de mandarina expresada",
+      "garnishItems": [
+        {
+          "item": "mandarin",
+          "form": "peel"
+        }
+      ],
+      "batch": "sour",
+      "specNote": "Spec de la casa: dry shake sin hielo y luego shake con hielo."
+    }
+  ]
+}

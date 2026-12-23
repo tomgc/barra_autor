@@ -1,0 +1,72 @@
+{
+  "id": "el-cardinale-casa",
+  "name": "El Cardinale de la casa",
+  "parentId": "el-cardinale",
+  "versionOf": "el-cardinale",
+  "family": "Negroni",
+  "source": "personal",
+  "validation": "owner",
+  "order": 23,
+  "collections": [
+    "martini-specs",
+    "negroni-variations",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "spirit-forward",
+    "ultra-dry",
+    "bitter"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Roma, Hotel Excelsior, años 50 (Giovanni Raimondo).",
+    "year": 1950
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "label": "Difford's Guide",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/572/cardinale"
+    }
+  ],
+  "specs": [
+    {
+      "id": "casa",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 1.5,
+          "unit": "oz",
+          "role": "base"
+        },
+        {
+          "ingredientId": "campari",
+          "amount": 1,
+          "unit": "oz",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 1,
+          "unit": "oz",
+          "role": "modifier"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "large-cube"
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Spec de la casa: 30 segundos en vaso mezclador. Difford's usa partes iguales; la IBA (2024), 40 gin, 20 vermut y 10 bitter."
+    }
+  ]
+}

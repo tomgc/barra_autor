@@ -1,0 +1,58 @@
+{
+  "id": "mandarina-cobbler",
+  "name": "Mandarina Cobbler",
+  "family": "Cobbler",
+  "source": "personal",
+  "validation": "owner",
+  "order": 18,
+  "collections": [
+    "low-abv",
+    "verano"
+  ],
+  "baseSpirit": "vermouth",
+  "profile": [
+    "low-abv",
+    "citrus",
+    "fruity"
+  ],
+  "difficulty": 1,
+  "specs": [
+    {
+      "id": "casa",
+      "ingredients": [
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 2,
+          "unit": "oz",
+          "role": "base"
+        },
+        {
+          "ingredientId": "mandarin",
+          "amount": 1,
+          "unit": "oz",
+          "role": "acid"
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 0.5,
+          "unit": "oz",
+          "role": "modifier"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "crushed"
+      },
+      "glass": "Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Gajos de mandarina",
+      "garnishItems": [
+        {
+          "item": "mandarin",
+          "form": "wedge"
+        }
+      ],
+      "specNote": "Spec de la casa: se cuela sobre vaso lleno de hielo picado."
+    }
+  ]
+}

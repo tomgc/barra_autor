@@ -1,0 +1,72 @@
+{
+  "id": "vermut-de-la-huerta",
+  "name": "Vermut de la Huerta",
+  "family": "Highball",
+  "source": "personal",
+  "validation": "owner",
+  "order": 20,
+  "collections": [
+    "low-abv",
+    "highballs"
+  ],
+  "baseSpirit": "vermouth",
+  "profile": [
+    "highball",
+    "low-abv",
+    "herbal",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "specs": [
+    {
+      "id": "casa",
+      "ingredients": [
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 2,
+          "unit": "oz",
+          "role": "base"
+        },
+        {
+          "ingredientId": "st-germain",
+          "amount": 0.5,
+          "unit": "oz",
+          "role": "modifier"
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 3,
+          "unit": "oz",
+          "role": "mixer",
+          "top": true,
+          "alternatives": [
+            {
+              "ingredientId": "tonic",
+              "amount": 3,
+              "unit": "oz"
+            }
+          ]
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "large-cube"
+      },
+      "glass": "Highball",
+      "glassId": "highball",
+      "garnish": "Rodaja de limón o mandarina",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "wheel"
+        },
+        {
+          "item": "mandarin",
+          "form": "wheel",
+          "or": true
+        }
+      ],
+      "specNote": "Spec de la casa: soda o tónica. Top: 3 oz como volumen nominal."
+    }
+  ]
+}
