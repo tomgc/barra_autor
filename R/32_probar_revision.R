@@ -269,6 +269,31 @@ writeLines("{ roto", file.path(trabajo, "50_a_u02_ingredientes.json"))
 roto <- correr("primera")
 probar("un archivo de ingredientes ilegible también se nombra", roto$codigo == 1 && grepl("u02", roto$resumen))
 
+# Lo que la segunda ola dejó pasar: revuelto final, vaso precalentado, agua caliente, capas y shots.
+unlink(list.files(trabajo, pattern = "^50_", full.names = TRUE))
+arriba <- \(id, name, ...) en_spec(con_linea(id, name, linea("soda", 60, "mixer", 2, top = TRUE)), ...)
+caliente <- \(id, name, agua, nota, hielo) en_spec(con_linea(id, name, linea(agua, 90, "mixer", 3, top = TRUE, note = nota)), method = "build", ice = hielo)
+capas <- \(id, name, method, n = 2) en_spec(receta(id, name, lapply(seq_len(n), \(i) linea(c("coffee-liqueur", "irish-cream")[i], 15, "modifier", 0.5, stage = "layer")), glassId = "shot"), method = method, glass = "Vaso de shot")
+guardar(list(
+  arriba("y-nota", "Paso nota", specNote = "Se revuelve apenas al final."), arriba("y-bien", "Paso bien", specNote = "Se revuelve apenas al final.", finalStir = TRUE),
+  arriba("y-otra", "Paso otra lectura"), arriba("y-negado", "Paso negado", specNote = "No se revuelve al final."), en_spec(receta("y-sin-gas", "Paso sin gas", base), specNote = "Se revuelve apenas, porque el agua va aparte."),
+  caliente("y-agua", "Paso agua", "water", "Caliente", list(serve = "none")), caliente("y-frio", "Paso frío", "hot-water", "Hirviendo", list(serve = "none", chilledGlass = TRUE)),
+  en_spec(caliente("y-tibio", "Paso tibio", "hot-water", "Hirviendo", list(serve = "none")), specNote = "Precalienta la taza."),
+  en_spec(caliente("y-olla", "Paso olla", "hot-water", "Hirviendo", list(serve = "none")), specNote = "Se calienta el vino sin que hierva y se sirve en la taza."),
+  caliente("y-toddy", "Paso toddy", "hot-water", "Hirviendo", list(serve = "none", warmGlass = TRUE)),
+  capas("y-capas", "Paso capas", "build"), capas("y-capas-mal", "Paso capas mal", "shake"), capas("y-una", "Paso una capa", "build", 1),
+  en_spec(capas("y-hielo", "Paso con hielo", "build"), ice = list(serve = "cubes"))
+), "50_a_u01.json")
+p <- correr("primera")
+probar("pasos: el revuelto final que pide la nota está en los datos", avisa(p, "y-nota", "finalStir") && !avisa(p, "y-bien", "finalStir") && !avisa(p, "y-sin-gas", "finalStir") && !avisa(p, "y-negado", "finalStir"))
+probar("pasos: el agua caliente es hot-water, sin vaso frío y con el vaso precalentado si se pide", avisa(p, "y-agua", "hot-water") && avisa(p, "y-frio", "vaso frío") && avisa(p, "y-tibio", "warmGlass") && !avisa(p, "y-toddy", ":") && !avisa(p, "y-olla", ":"))
+probar("pasos: las capas se arman en el vaso, son dos o más y un shot va sin hielo", avisa(p, "y-capas-mal", "capas") && avisa(p, "y-una", "una sola línea") && avisa(p, "y-hielo", "sin hielo") && !avisa(p, "y-capas:", ":"))
+tres <- c(1.67, 0.75, 2)
+con_final <- \(id, final) c(lectura(id, tres), list(finalStir = final))
+guardar(list(con_final("y-bien", TRUE), con_final("y-otra", TRUE), con_final("y-nota", FALSE)), "50_b_u01.json")
+q <- correr("segunda")
+probar("segunda: compara el revuelto final", avisa(q, "y-otra", "revuelto final distinto") && !avisa(q, "y-bien", "revuelto final") && !avisa(q, "y-nota", "revuelto final"))
+
 unlink(trabajo, recursive = TRUE)
 fallas <- sum(!unlist(resultados))
 cat("pruebas=", length(resultados), " fallas=", fallas, "\n", sep = "")

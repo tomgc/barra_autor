@@ -19,7 +19,8 @@
 #
 # 50_a: [receta con la forma de catalogo/recetas/, una sola spec, cada línea con "published"; "omitted" para
 #            lo que la página trae y la spec deja fuera]. Ingredientes nuevos en 50_a_u<nn>_ingredientes.json.
-# 50_b: [{ id, method, lines: [{ text, amount, unit }] }], con amount null si la página no da cantidad.
+# 50_b: [{ id, method, finalStir, lines: [{ text, amount, unit }] }], con amount null si la página no da cantidad.
+#            finalStir (true o false) dice si la página pide revolver después de completar el vaso.
 # 50_f: [{ id, readings: [{ source, method, lines }] }]
 # 50_arbitrajes.md (opcional): tabla cuya primera columna es el id de cada receta que resolvió una tercera lectura.
 
@@ -41,7 +42,7 @@ omitido_maximo_ml <- 15    # más que esto fuera de la receta es una duda, tambi
 similitud_minima <- 0.98   # coseno de proporciones para avisar "parecida a"
 unidades_ml <- c(ml = 1, cl = 10, oz = 30, tsp = 5, barspoon = 5, tbsp = 15, cup = 240)
 recetas_por_pedido_f <- 20
-con_gas <- c("soda", "tonic", "ginger-beer", "ginger-ale", "cola", "sparkling-wine", "stout", "grapefruit-soda", "lemon-lime-soda")
+con_gas <- c("soda", "tonic", "ginger-beer", "ginger-ale", "cola", "sparkling-wine", "stout", "grapefruit-soda", "lemon-lime-soda", "hard-cider", "lager")
 con_espuma <- c("egg-white", "whole-egg", "egg-yolk", "aquafaba")
 modos <- c("preparar", "primera", "segunda", "fuentes", "consolidar")
 
@@ -145,7 +146,7 @@ forma_ingrediente <- function(i) {
   if (length(malos) > 0) malos else unlist(lapply(i$substitutes, campos_malos, list(id = es_texto), "substitutes."))
 }
 forma_lectura <- function(x) {
-  malos <- campos_malos(x, list(method = o_nada(es_texto), lines = lista_de(es_objeto)))
+  malos <- campos_malos(x, list(method = o_nada(es_texto), finalStir = o_nada(es_logico), lines = lista_de(es_objeto)))
   if (length(malos) > 0) return(malos)
   unlist(lapply(x$lines, \(l) c(campos_malos(l, forma_linea_leida, "lines."), if (!cifra_con_unidad(l)) "lines.unit"))) |> unique()
 }
@@ -300,10 +301,16 @@ revisar_omitidos <- function(r) {
 # La app arma los pasos desde los datos (js/engine/steps.js): lo que la nota dice y los datos no, no se ejecuta.
 revisar_pasos <- function(r) {
   s <- r$specs[[1]]
+  completa <- any(vapply(s$ingredients, \(l) isTRUE(l$top), logical(1)))
   agitadas <- Filter(\(l) l$ingredientId %in% con_gas && !isTRUE(l$top) && is.null(l$stage) && !grepl("agita", l$note %||% "", ignore.case = TRUE), s$ingredients)
   c(
     if (!identical(s$method, "build") && length(agitadas) > 0) paste("bebida con gas en la mezcla, sin top:", paste(vapply(agitadas, \(l) l$ingredientId, ""), collapse = ", ")),
-    if (grepl("agita[^.;]*(sin hielo|en seco)", s$specNote %||% "", ignore.case = TRUE) && !isTRUE(s$ice$dryShake)) "la nota pide agitar sin hielo y ice no trae dryShake"
+    if (grepl("agita[^.;]*(sin hielo|en seco)", s$specNote %||% "", ignore.case = TRUE) && !isTRUE(s$ice$dryShake)) "la nota pide agitar sin hielo y ice no trae dryShake",
+    if (completa && grepl("revuelv[^.;]*(al final|despu[ée]s|apenas)|(al final|despu[ée]s de completar)[^.;]*revuelv", s$specNote %||% "", ignore.case = TRUE) && !grepl("(no|sin) (se )?(revuelv|revolver)", s$specNote, ignore.case = TRUE) && !isTRUE(s$finalStir)) "la nota pide revolver al final y la spec no trae finalStir",
+    if (grepl("(precal[ie]+nt|entibi)[^.;]*(vaso|taza|copa|jarro)|(vaso|taza|copa|jarro)[^.;]*precalentad|calient[ae] (el|la|un|una) (vaso|taza|copa|jarro)", s$specNote %||% "", ignore.case = TRUE) && !isTRUE(s$ice$warmGlass)) "la nota pide precalentar el vaso y ice no trae warmGlass",
+    if (any(vapply(s$ingredients, \(l) identical(l$ingredientId, "water") && grepl("calient|hirv", l$note %||% "", ignore.case = TRUE), logical(1)))) "el agua caliente es hot-water, no water",
+    if (isTRUE(s$ice$chilledGlass) && any(vapply(s$ingredients, \(l) identical(l$ingredientId, "hot-water"), logical(1)))) "trago caliente con el vaso frío",
+    if (identical(s$glassId, "shot") && !identical(s$ice$serve, "none")) "un shot se sirve sin hielo"
   )
 }
 # Aviso, no problema: hay páginas que no lo piden.
@@ -437,7 +444,9 @@ problemas_segunda <- function(primera, b_por_id) {
     c(
       if (length(sobra$a) > 0) paste("solo en la primera lectura:", paste(vapply(la[sobra$a], \(l) paste(l$texto, textual(l$amount, l$unit)), ""), collapse = "; ")),
       if (length(sobra$b) > 0) paste("solo en la segunda lectura:", paste(vapply(b$lines[sobra$b], \(l) paste(l$text, textual(l$amount, l$unit)), ""), collapse = "; ")),
-      if (!identical(b$method, r$specs[[1]]$method)) paste0("método distinto: ", r$specs[[1]]$method, " y ", b$method %||% "sin método")
+      if (!identical(b$method, r$specs[[1]]$method)) paste0("método distinto: ", r$specs[[1]]$method, " y ", b$method %||% "sin método"),
+      # Solo se compara si la segunda lectura lo dice y hay algo que completar.
+      if (!is.null(b$finalStir) && any(vapply(r$specs[[1]]$ingredients, \(l) isTRUE(l$top), logical(1))) && !identical(b$finalStir, isTRUE(r$specs[[1]]$finalStir))) "revuelto final distinto entre las lecturas"
     )
   }))
 }
@@ -515,6 +524,7 @@ if (modo == "preparar") {
     paste0("- ", c("families", "baseSpirits", "sources", "methods", "iceServes", "units", "publishedUnits", "roles", "stages", "garnishItems", "garnishForms"), ": ",
            vapply(catalogo$vocab[c("families", "baseSpirits", "sources", "methods", "iceServes", "units", "publishedUnits", "roles", "stages", "garnishItems", "garnishForms")], \(v) paste(unlist(v), collapse = ", "), character(1))),
     paste0("- collections: ", paste(ids_de(catalogo$vocab$collections), collapse = ", ")),
+    "- ice, además de serve: chilledGlass, warmGlass, dryShake, dryShakeLast (true o ausente)",
     paste0("- profile: ", paste(ids_de(c(catalogo$vocab$profileTags$structure, catalogo$vocab$profileTags$flavor)), collapse = ", ")),
     paste0("- spiritFamily: ", paste(sort(unique(unlist(lapply(catalogo$ingredientes, \(i) i$spiritFamily))), method = "radix"), collapse = ", ")),
     paste0("- ingredientCategories: ", paste(ids_de(catalogo$vocab$ingredientCategories), collapse = ", "))
