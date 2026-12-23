@@ -14,18 +14,18 @@ Un cambio es una solicitud distinguible de Tomás (un pedido, una aprobación qu
 
 | Categoría | N° | % | Descripción |
 |---|---|---|---|
-| Planificación y gobernanza | 6 | 14 | Plan, fases, pendientes registrados (p. ej. sesión de búsqueda de recetas) |
-| Catálogo de recetas | 7 | 16 | Specs, unidades, alternativas de ingredientes, correcciones contra referencia (p. ej. Negroni Pajarillo) |
-| Motores de cálculo | 4 | 9 | Lógica pura de disponibilidad, escala, ABV, compras (p. ej. motor de matching) |
+| Planificación y gobernanza | 10 | 17 | Plan, fases, pendientes registrados (p. ej. sesión de búsqueda de recetas) |
+| Catálogo de recetas | 12 | 20 | Specs, unidades, alternativas de ingredientes, correcciones contra referencia (p. ej. Negroni Pajarillo) |
+| Motores de cálculo | 6 | 10 | Lógica pura de disponibilidad, escala, ABV, compras (p. ej. motor de matching) |
 | Ajustes de spec | 1 | 2 | Reglas de intensidad y dulce/seco (p. ej. solo vermut rosso es dulce) |
-| Interfaz y experiencia | 5 | 12 | Vistas, Modo Barra, márgenes de iPhone |
-| Experimentación | 2 | 5 | Laboratorio, variantes, comparador |
-| Identidad visual e iconografía | 7 | 16 | Ilustraciones, marca, reglas de texto (p. ej. "barra de autor" en minúsculas) |
-| Publicación y repositorio | 3 | 7 | Git, GitHub Pages, descripción del repo |
-| Almanaque y fuentes | 7 | 16 | Ampliación del catálogo con recetas de fuente reconocida y criterios de qué entra (p. ej. encargo de búsqueda bibliográfica, catálogo solo con fuente) |
+| Interfaz y experiencia | 7 | 12 | Vistas, Modo Barra, márgenes de iPhone |
+| Experimentación | 3 | 5 | Laboratorio, variantes, comparador |
+| Identidad visual e iconografía | 7 | 12 | Ilustraciones, marca, reglas de texto (p. ej. "barra de autor" en minúsculas) |
+| Publicación y repositorio | 3 | 5 | Git, GitHub Pages, descripción del repo |
+| Almanaque y fuentes | 9 | 15 | Ampliación del catálogo con recetas de fuente reconocida y criterios de qué entra (p. ej. encargo de búsqueda bibliográfica, catálogo solo con fuente) |
 | Arquitectura de datos | 1 | 2 | Cómo se guardan, validan, compilan y cargan los datos de la app (p. ej. catálogo v2 con un archivo por receta) |
 
-Recuento: 43 cambios (fuente: recuento con python sobre el reparto de esta tabla, sesión 3).
+Recuento: 59 cambios (fuente: recuento con python sobre el reparto de esta tabla, sesión 4).
 
 ## Resumen estadístico por sesión
 
@@ -34,8 +34,9 @@ Recuento: 43 cambios (fuente: recuento con python sobre el reparto de esta tabla
 | 1 | v01 | 20 | claude-opus-5-5 | App completa, iconografía, publicación |
 | 2 | v02 | 10 | no declarado | Almanaque con fuente e ilustraciones |
 | 3 | v03 | 13 | claude-opus-5-6 | Catálogo v2, 200 recetas auditadas, Noche en casa y botellas |
+| 4 | v04 | 16 | claude-opus-5-6 | Dos olas auditadas, recetas propias, buscador inteligente, familias, ideas y paladar |
 | Refinamientos menores no atribuibles | | 0 | | |
-| **Total** | | **43** | | |
+| **Total** | | **59** | | |
 
 ## Detalle cronológico
 
@@ -91,9 +92,29 @@ Recuento: 43 cambios (fuente: recuento con python sobre el reparto de esta tabla
 42. Guía de trabajo para aprovechar Claude Opus 5.6 en la próxima sesión, desde su documentación oficial.
 43. Aclaración de este backlog: el modelo de la sesión 2 no quedó declarado y no se puede reconstruir; las fuentes del conteo son la conversación de cada sesión y el historial de git, no solo las de la sesión 1.
 
+**Sesión 4 (2026-12-23)**
+
+44. Las revisiones en el teléfono (Mi barra desde fotos, márgenes, ícono e ilustraciones) se postergan hasta el final.
+45. Técnicas animadas en el Modo Barra, a pedido, con la maqueta corregida por Tomás (P13, D31).
+46. A Claude Code se le entrega solo el modelo, el esfuerzo y el mensaje, sin bloque de Terminal.
+47. Segunda ola del recetario en su expediente `20261222_recetario_ola_2`: 210 recetas y 22 ingredientes, con agua caliente, vaso precalentado y revuelto final como datos (D32).
+48. Árbol de familias, de la receta madre a sus variaciones (N7, D33).
+49. Pedir ideas a Claude con la barra y los gustos, y leer la receta que vuelve al Laboratorio (N8, D34).
+50. Revisiones hechas con autonomía: 113 recetas contrastadas con su página por el revuelto final, revisor de candidatas más claro y archivos autorizados (P4 y P17).
+51. Shots y tragos en capas, con sus pasos y su ilustración: 14 recetas (D35).
+52. Mis recetas: las 26 propias vuelven a la app en su sección, con fuente en `catalogo/propias/` (P9, D36; retoma lo archivado en #27).
+53. Limpieza de textos: la decoración se escribe de una sola manera y sin restos en inglés (P16).
+54. Buscador inteligente: sugiere desde pocas letras, entiende varios idiomas y apodos, corrige erratas y excluye ingredientes (D37).
+55. Mi paladar: aprende de los gustos, parte con preguntas rápidas y explica cada sugerencia (N6, D38).
+56. "Low ABV" solo para tragos con 18 ml de alcohol puro o menos (D39).
+57. Dudas de la sesión resueltas sin preguntar: prueba masiva del buscador, actualización de la app con datos y calafate cubierto por las recetas propias.
+58. Tercera ola del recetario en su expediente `20261223_recetario_ola_3`: 210 recetas y 14 ingredientes, 830 en total; un trago puede no revolverse nunca (D40).
+59. Pendiente registrado: nutrir más la lista de recetas (P18); las ideas de proyección quedan anotadas sin decidir (P19).
+
 
 ## Delta del backlog
 
 - Sesión 1: 20 entradas nuevas; taxonomía inicial de 8 categorías; sin reclasificaciones.
 - Sesión 2: 10 entradas nuevas; 1 categoría nueva (Almanaque y fuentes); sin reclasificaciones. Lectura: La sesión se concentró en el contenido del catálogo; la categoría nueva evita que Catálogo de recetas supere el 25 %. La iconografía vuelve a crecer por el encargo de ilustraciones.
 - Sesión 3: 13 entradas nuevas; 1 categoría nueva (Arquitectura de datos); sin reclasificaciones. Lectura: La sesión duplicó el almanaque y cambió su base de datos; crecen Almanaque y fuentes, Interfaz y Motores, y nace Arquitectura de datos.
+- Sesión 4: 16 entradas nuevas; sin categorías nuevas; sin reclasificaciones. Lectura: La sesión volvió a duplicar el almanaque y puso el foco en encontrar y elegir; crecen Catálogo de recetas, Planificación y Motores de cálculo.
