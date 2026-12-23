@@ -530,3 +530,13 @@ body.menu-mode main { max-width: 900px; padding: calc(24px + env(safe-area-inset
 .idea-card li.ask { padding: 10px 10px 10px 0; background: var(--surface-2); border-radius: 10px; }
 .idea-card li select { margin-top: 6px; }
 .idea-card .idea-hint { margin: 8px 0 0; }
+
+/* ── N6: mi paladar ── */
+.taste-row { display: grid; grid-template-columns: 44px 1fr; gap: 8px 10px; align-items: center; padding: 10px 0; }
+.taste-row + .taste-row { border-top: 1px solid var(--border); }
+.taste-row img { border-radius: 8px; }
+.taste-row .name b, .taste-row .name .small { display: block; }
+.taste-row .name b { font-weight: 500; }
+.segmented.taste { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, 1fr); }
+.taste-list { list-style: none; margin: 0; padding: 0; }
+.taste-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 6px 0; }

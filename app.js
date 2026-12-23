@@ -19,6 +19,7 @@ import { createSearch, filterByProfile } from "./js/engine/search.js";
 import { applySpec } from "./js/engine/specs.js";
 import { buildIdeaMessage, ideaToDraft, readIdeas, tastesOf, IDEA_DEFAULTS, IDEA_GOALS } from "./js/engine/ideas.js";
 import { familyList, familyRoot, familyTree, FAMILY_STAGES } from "./js/engine/families.js";
+import { readPalate, palateSuggestions, opinionOf, TASTE_PROBES, MIN_OPINIONS } from "./js/engine/palate.js";
 import { buildSteps } from "./js/engine/steps.js";
 import { techniqueFor, techniqueSvg } from "./js/techniques.js";
 import { levelsFor, levelLabel, isMine, shoppingList } from "./js/engine/stock.js";
@@ -261,7 +262,7 @@ function thumbHtml(recipe) {
   return `<img class="thumb" src="${esc(imageOf(recipe).thumb)}" width="56" height="56" alt="" loading="lazy" decoding="async" data-fallback="${GENERIC_IMAGE.thumb}">`;
 }
 
-function recipeCard(recipe, ev, { badge = true } = {}) {
+function recipeCard(recipe, ev, { badge = true, why = "" } = {}) {
   const u = userEntry(recipe.id);
   return `
     <a class="card recipe-card has-thumb" href="#/receta/${esc(recipe.id)}">
@@ -269,6 +270,7 @@ function recipeCard(recipe, ev, { badge = true } = {}) {
       <span class="title">${esc(recipe.name)}${u.favorite ? ` <span class="st-low" aria-label="Favorito">★</span>` : ""}</span>
       ${badge ? `<span class="badge">${esc(SOURCE_LABELS[recipe.source] ?? recipe.source)}</span>` : ""}
       <span class="meta">${esc(recipe.family ?? "")} · ${esc(baseLabel(recipe.baseSpirit))}${u.status === "tested" ? " · Probado" : ""}${u.rating ? ` · ${"★".repeat(u.rating)}` : ""}</span>
+      ${why ? `<span class="meta">${esc(why)}</span>` : ""}
       <span class="avail">${availabilityText(ev)}</span>
     </a>`;
 }
@@ -281,6 +283,56 @@ function storageBanner() {
 
 // ───────── VISTAS ─────────
 
+// ───────── MI PALADAR (N6) ─────────
+
+const TASTE_WORDS = {
+  "spirit-forward": "lo fuerte", sour: "lo ácido", highball: "los tragos largos", fizz: "los fizz", "low-abv": "lo suave", "ultra-dry": "lo muy seco", dry: "lo seco",
+  bitter: "lo amargo", herbal: "lo herbal", citrus: "lo cítrico", sweet: "lo dulce", fruity: "lo frutal", spiced: "lo especiado", sparkling: "las burbujas"
+};
+const traitText = ({ kind, key }) => (kind === "tag" ? TASTE_WORDS[key] ?? TAG_NAMES[key] ?? key : kind === "family" ? `la familia ${key}` : kind === "base" ? `la base ${baseLabel(key)}` : ingredientName(key));
+const reasonText = (reasons) => (reasons.length ? `Por ${reasons.map(traitText).join(" y ")}` : "");
+const tasteSignals = () => ({ userState: app.state.userState, history: app.state.history, quick: app.state.preferences.tastes ?? {} });
+const palate = () => readPalate(allRecipes(), tasteSignals());
+
+function probesHtml() {
+  const quick = app.state.preferences.tastes ?? {};
+  const options = [[1, "Me gusta"], [0, "Regular"], [-1, "No"]];
+  return TASTE_PROBES.map((id) => recipesById()[id]).filter((r) => r && !["rating", "favorite"].includes(opinionOf(r.id, tasteSignals())?.source)).map((r) => `
+    <div class="taste-row">
+      <img src="${esc(imageOf(r).thumb)}" width="44" height="44" alt="" loading="lazy" decoding="async" data-fallback="${GENERIC_IMAGE.thumb}">
+      <span class="name"><b>${esc(r.name)}</b><span class="muted small">${esc(describe(r))}</span></span>
+      <div class="segmented taste" role="group" aria-label="${esc(r.name)}">
+        ${options.map(([v, label]) => `<button data-action="taste" data-id="${esc(r.id)}" data-value="${v}" aria-pressed="${quick[r.id] === v}">${label}</button>`).join("")}
+      </div>
+    </div>`).join("");
+}
+
+// #/paladar: qué se aprendió, qué probar con eso y las preguntas rápidas para partir sin calificaciones.
+function viewPalate() {
+  const p = palate();
+  const evs = Object.fromEntries(evaluateAll(allRecipes(), app.state.inventory, ingredientsById()).map((e) => [e.recipeId, e]));
+  const { now, almost } = palateSuggestions(allRecipes(), p, evs, tasteSignals());
+  const cards = (list) => `<div class="recipe-grid">${list.map((x) => recipeCard(x.recipe, evs[x.recipe.id], { why: reasonText(x.reasons) })).join("")}</div>`;
+  const traits = (list, verb, count) => list.slice(0, 5).map((t) => `<li><span>${esc(traitText(t).replace(/^./, (c) => c.toUpperCase()))}</span><span class="muted small">${verb} ${count(t)} de ${t.total}</span></li>`).join("");
+  const missing = MIN_OPINIONS - p.opinions;
+  return `
+    ${storageBanner()}
+    <p><a href="#/">← Inicio</a></p>
+    <h2>Mi paladar</h2>
+    ${p.ready ? `
+    <p class="muted small">Aprendido de ${p.opinions} tragos que calificaste, marcaste como favoritos o respondiste aquí.</p>
+    ${p.likes.length || p.dislikes.length ? `<div class="card">
+      ${p.likes.length ? `<h3 style="margin-top:0">Te inclinas por</h3><ul class="taste-list">${traits(p.likes, "te gustó en", (t) => t.liked)}</ul>` : ""}
+      ${p.dislikes.length ? `<h3${p.likes.length ? "" : ' style="margin-top:0"'}>No te convence</h3><ul class="taste-list">${traits(p.dislikes, "no te gustó en", (t) => t.disliked)}</ul>` : ""}
+    </div>` : `<p class="muted">Todavía no hay un patrón claro: responde algunos clásicos más.</p>`}
+    ${now.length ? `<h3>Para probar con tu barra</h3>${cards(now)}` : ""}
+    ${almost.length ? `<h3>Te falta un ingrediente</h3>${cards(almost)}` : ""}
+    <details id="taste-more" class="card section-gap"><summary>Responder más clásicos</summary>${probesHtml()}</details>`
+    : `<p>¿Qué te parecen estos clásicos? Responde solo los que has probado. ${missing === 1 ? "Con una respuesta más" : `Con ${missing} respuestas${p.opinions ? " más" : ""}`} aparecen las sugerencias.</p>
+    <div class="card">${probesHtml()}</div>`}
+  `;
+}
+
 function viewHome() {
   const evs = evaluateAll(allRecipes(), app.state.inventory, ingredientsById());
   const byId = recipesById();
@@ -292,10 +344,12 @@ function viewHome() {
   const pending = allRecipes().filter((r) => userEntry(r.id).status !== "tested");
   const availableIngredients = Object.keys(app.state.inventory).filter((id) => !ALWAYS_THERE.has(id) && isAvailable(app.state.inventory, id)).length;
   const evById = Object.fromEntries(evs.map((e) => [e.recipeId, e]));
+  const taste = palate();
   const today = whatToDrink({
     recipes: allRecipes(), inventory: app.state.inventory, ingredientsById: ingredientsById(),
     userState: app.state.userState, history: app.state.history, profile: app.ui.todayProfile,
-    seed: daySeed(new Date(), app.ui.todayOffset), exclude: app.ui.todaySeen
+    seed: daySeed(new Date(), app.ui.todayOffset), exclude: app.ui.todaySeen,
+    affinity: taste.ready ? taste.score : null
   });
   app.ui.todayShown = today.map((x) => x.recipe.id);
   const newToTry = allRecipes().filter((r) => userEntry(r.id).status !== "tested" && evById[r.id]?.canMake).slice(0, 3);
@@ -316,6 +370,7 @@ function viewHome() {
       <div class="btn-row">
         <button class="btn" data-action="today-next"${today.length ? "" : " disabled"}>Otra sugerencia</button>
         ${app.ui.todaySeen.length ? `<button class="btn" data-action="today-reset">Volver a empezar</button>` : ""}
+        <a class="btn" href="#/paladar">Mi paladar</a>
       </div>
     </section>
     <div class="stats">
@@ -1560,6 +1615,7 @@ function render({ focus = false } = {}) {
   let nav;
   let title = "barra de autor";
   if (parts[0] === "recetas") { html = viewRecipes(params); nav = "recipes"; title = "Recetas · " + title; }
+  else if (parts[0] === "paladar") { html = viewPalate(); nav = "home"; title = "Mi paladar, " + title; }
   else if (parts[0] === "mias") { html = viewOwn(); nav = "recipes"; title = "Mis recetas, " + title; }
   else if (parts[0] === "receta") {
     const id = decodeURIComponent(parts[1] ?? "");
@@ -1951,6 +2007,16 @@ function onClick(e) {
       persist();
       toast(`“${recipe.name}” guardada en tus recetas. El borrador sigue en el Laboratorio.`);
       location.hash = `#/receta/${recipe.id}`;
+      break;
+    }
+    case "taste": {
+      // Tocar de nuevo la misma respuesta la borra: "no lo he probado" es no responder.
+      const tastes = { ...(app.state.preferences.tastes ?? {}) };
+      if (tastes[id] === Number(value)) delete tastes[id];
+      else tastes[id] = Number(value);
+      app.state.preferences.tastes = tastes;
+      persist();
+      rerenderKeepingFocus(el);
       break;
     }
     case "today-tag":

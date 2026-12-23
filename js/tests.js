@@ -21,6 +21,7 @@ import { estimateAbv, estimateCost, dilutionFor } from "./engine/estimates.js";
 import { levelsFor, needsRestock, safeMl, shoppingList } from "./engine/stock.js";
 import { batchAmounts, batchPlan, nightMoment, nightNeeds, nightShopping, planMenu, sortMenu, splitServings } from "./engine/night.js";
 import { similarRecipes, whatToDrink, shoppingSuggestions, ingredientReport } from "./engine/discovery.js";
+import { opinionOf, palateSuggestions, readPalate, TASTE_PROBES } from "./engine/palate.js";
 import { applySpec } from "./engine/specs.js";
 import { buildIdeaMessage, ideaToDraft, matchIngredient, readIdeas, tastesOf } from "./engine/ideas.js";
 import { familyChanges, familyList, familyRoot, familyTree, FAMILY_STAGES } from "./engine/families.js";
@@ -249,6 +250,27 @@ export function runTests() {
   test("Filtro de perfil combinado (amargo + seco)", () => {
     const r = filterByProfile(RECIPES, ["bitter", "dry"]);
     assert(r.length > 0 && r.every((x) => x.profile.includes("bitter") && x.profile.includes("dry")), "filtro");
+  });
+  // ── Mi paladar (N6)
+  const tastes = (quick, extra = {}) => ({ quick, userState: {}, history: [], ...extra });
+  const evAll = Object.fromEntries(evaluateAll(RECIPES, inv0, ingById).map((e) => [e.recipeId, e]));
+  test("Paladar: las preguntas rápidas existen en el almanaque", () => eq(TASTE_PROBES.filter((id) => !recById[id]), [], "faltan"));
+  test("Paladar: con pocas opiniones no sugiere", () => {
+    const s = tastes({ negroni: 1, manhattan: 1 });
+    const p = readPalate(RECIPES, s);
+    eq([p.ready, palateSuggestions(RECIPES, p, evAll, s)], [false, { now: [], almost: [] }], "sin base");
+  });
+  test("Paladar: quien prefiere lo amargo y fuerte recibe eso, con el motivo, y nada que ya opinó", () => {
+    const s = tastes({ negroni: 1, "old-fashioned": 1, manhattan: 1, "pina-colada": -1, "espresso-martini": -1 });
+    const p = readPalate(RECIPES, s);
+    assert(p.likes.some((t) => t.key === "spirit-forward") && p.score(recById["boulevardier"]) > p.score(recById["mojito"]), "gustos");
+    const { now, almost } = palateSuggestions(RECIPES, p, evAll, s);
+    assert(now.length && now.every((x) => evAll[x.recipe.id].canMake && x.reasons.length && s.quick[x.recipe.id] == null), "sugerencias");
+    assert(almost.every((x) => evAll[x.recipe.id].missingCount === 1), "a una botella");
+  });
+  test("Paladar: la calificación manda sobre la respuesta rápida, y 3 estrellas es neutral", () => {
+    const s = tastes({ negroni: 1 }, { userState: { negroni: { rating: 1 }, mojito: { rating: 3 }, bramble: { favorite: true } } });
+    eq([opinionOf("negroni", s).value, opinionOf("mojito", s).value, opinionOf("bramble", s).source, opinionOf("bronx", s)], [-1, 0, "favorite", null], "opiniones");
   });
   test("normalizeText", () => eq(normalizeText("  Satán's TARDE "), "satan's tarde", "texto"));
 

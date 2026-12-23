@@ -71,9 +71,9 @@ export function daySeed(date = new Date(), offset = 0) {
 /**
  * Sugerencias para hoy entre lo que se puede preparar.
  * Puntaje: favorito +0,3 · rating (general o promedio de sesiones) hasta +0,25 · pendiente de probar +0,15 ·
- * perfil elegido +0,3 · azar del día hasta +0,25 · preparado hace ≤3 días −0,6, ≤7 días −0,3.
+ * lo que se sabe del paladar (affinity, de palate.js) hasta ±0,3 · perfil elegido +0,3 · azar del día hasta +0,25 · preparado hace ≤3 días −0,6, ≤7 días −0,3.
  */
-export function whatToDrink({ recipes, inventory, ingredientsById, userState, history, profile = [], seed = daySeed(), now = new Date(), n = 3, exclude = [] }) {
+export function whatToDrink({ recipes, inventory, ingredientsById, userState, history, profile = [], seed = daySeed(), now = new Date(), n = 3, exclude = [], affinity = null }) {
   const rand = seededRandom(seed);
   const evals = evaluateAll(recipes, inventory, ingredientsById);
   const can = new Set(evals.filter((e) => e.canMake).map((e) => e.recipeId));
@@ -99,7 +99,7 @@ export function whatToDrink({ recipes, inventory, ingredientsById, userState, hi
       if (rating >= 4) reasons.push(`${Math.round(rating)}★`);
       if (u.status !== "tested") reasons.push("por probar");
       if (profileMatch) reasons.push("tu perfil de hoy");
-      const score = (u.favorite ? 0.3 : 0) + 0.25 * (rating / 5) + (u.status !== "tested" ? 0.15 : 0) + 0.3 * profileMatch + 0.25 * rand() + recency;
+      const score = (u.favorite ? 0.3 : 0) + 0.25 * (rating / 5) + (u.status !== "tested" ? 0.15 : 0) + 0.3 * profileMatch + 0.25 * rand() + recency + (affinity ? 0.5 * affinity(r) : 0);
       return { recipe: r, score, reasons };
     })
     .filter((x) => !profile.length || x.reasons.includes("tu perfil de hoy"))

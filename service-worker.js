@@ -32,6 +32,7 @@ const PRECACHE = [
   "./js/engine/ideas.js",
   "./js/engine/matching.js",
   "./js/engine/night.js",
+  "./js/engine/palate.js",
   "./js/engine/scaling.js",
   "./js/engine/search.js",
   "./js/engine/specs.js",
