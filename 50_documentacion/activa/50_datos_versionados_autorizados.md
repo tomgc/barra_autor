@@ -6,6 +6,6 @@ Lo lee la regla R1 del gancho `pre-push` de la cartera: toma los globs del prime
 catalogo/*.json    # fuente del catalogo de cocteles (D22, 2026-12-22): recetas, ingredientes, vasos, fuentes y vocabularios; 200 archivos, sin datos de personas usuarias; patron RUT de R3: 0 coincidencias (grep -rEc sobre catalogo/), con control positivo
 50_documentacion/encargos/202612/20261222_recetario_ola_1/anexos/*.json    # lecturas y candidatas del encargo de la primera ola (2026-12-22): recetas publicadas y sus cantidades, sin datos de personas usuarias; el encargo mide el patron RUT de R3 sobre el expediente antes de su commit docs(log)
 50_documentacion/encargos/202612/20261222_recetario_ola_2/anexos/*.json    # lecturas, correcciones y candidatas del encargo de la segunda ola (2026-12-22): recetas publicadas y sus cantidades, sin datos de personas usuarias; el encargo mide el patron RUT de R3 sobre el expediente antes de su commit docs(log)
+50_documentacion/encargos/202610/20261007_almanaque_busqueda_bibliografica/anexos/*.json    # candidatas e ingredientes del encargo de busqueda bibliografica (2026-10-07): recetas publicadas y sus cantidades, sin datos de personas usuarias; patron RUT y correos: 0 coincidencias (2026-12-22)
+50_documentacion/encargos/202610/20261014_ilustraciones_almanaque/anexos/*.tsv    # lotes del encargo de ilustraciones (2026-10-14): id, vaso, hielo y garnish de cada receta, sin datos de personas usuarias; patron RUT y correos: 0 coincidencias (2026-12-22)
 ```
-
-Pendiente de decisión (P4): los tres anexos de encargos de octubre que informó `/apertura` (`50_candidatas.json`, `50_ingredientes_nuevos.json` y `50_t2_lotes.tsv`), ya publicados.

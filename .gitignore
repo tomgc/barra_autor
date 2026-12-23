@@ -119,3 +119,6 @@ _site/
 # ===== Local del proyecto (solo N1 a N5; una línea de motivo por regla) =====
 # Heredadas del .gitignore anterior por 98_alinear_gitignore.R v1.1 (2026-12-08): revisar en el bloque 6 de la ordenación
 *.Rproj
+# La app es una página estática: sus dos HTML de la raíz son fuente, no renders (N5 los alcanzaba con /*.html)
+!/index.html
+!/tests.html
