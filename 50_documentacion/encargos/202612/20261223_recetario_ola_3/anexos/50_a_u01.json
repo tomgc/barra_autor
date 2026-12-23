@@ -1,0 +1,1554 @@
+[
+  {
+    "id": "pinga-com-mel",
+    "name": "Pinga com Mel",
+    "family": "Shot",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "cachaca",
+    "profile": [
+      "sour",
+      "citrus",
+      "sweet"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Trago popular en los bares de barrio de Brasil, sobre todo en días fríos. La fuente lo menciona como uno de los posibles orígenes de la Caipirinha."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/6228/pinga-com-mel"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "cachaca",
+            "amount": 25,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 25,
+              "unit": "ml"
+            },
+            "note": "Sin envejecer"
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 12.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 12.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "honey-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            },
+            "note": "Tres partes de miel por una de agua, en peso"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Vaso de shot",
+        "glassId": "shot",
+        "garnish": "Sin garnish",
+        "garnishItems": []
+      }
+    ]
+  },
+  {
+    "id": "cia",
+    "name": "CIA",
+    "family": "Shot",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "bitter",
+    "profile": [
+      "bitter",
+      "herbal",
+      "spirit-forward"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de Tonia Guffey, del bar Dram, en Nueva York, hacia 2012. Primero se llamó Triple A; Sother Teague propuso las siglas de Cynar In Applejack."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/15604/cia"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "cynar",
+            "amount": 15,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "apple-brandy",
+            "amount": 15,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "Applejack de 50 % de alcohol"
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 1,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Vaso de shot",
+        "glassId": "shot",
+        "garnish": "Sin garnish",
+        "garnishItems": [],
+        "specNote": "Conviene que los ingredientes estén fríos, de refrigerador, porque no se usa hielo."
+      }
+    ]
+  },
+  {
+    "id": "opal-cafe",
+    "name": "Opal Café",
+    "family": "Shot",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "liqueur",
+    "profile": [
+      "sweet",
+      "herbal"
+    ],
+    "difficulty": 2,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1435/opal-cafe"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "sambuca",
+            "amount": 15,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "La fuente pide sambuca negra"
+          },
+          {
+            "ingredientId": "coffee",
+            "amount": 15,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "Espresso recién hecho"
+          },
+          {
+            "ingredientId": "cream",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "texture",
+            "stage": "float",
+            "note": "La fuente no da la cantidad: pide una capa delgada"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Vaso de shot",
+        "glassId": "shot",
+        "garnish": "Sin garnish",
+        "garnishItems": []
+      }
+    ]
+  },
+  {
+    "id": "apollo-8",
+    "name": "Apollo 8",
+    "family": "Shot",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "tequila",
+    "profile": [
+      "sweet",
+      "citrus"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Adaptado de una receta que Al Domanski creó en la década de 1970 en Traverse City, Michigan, publicada en un folleto de una marca italiana de licor."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/36822/apollo-8"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "tequila",
+            "amount": 15,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "Blanco"
+          },
+          {
+            "ingredientId": "vanilla-citrus-liqueur",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "blue-curacao",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cream",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "texture",
+            "stage": "float",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            },
+            "note": "Fría y apenas batida"
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Vaso de shot",
+        "glassId": "shot",
+        "garnish": "Sin garnish",
+        "garnishItems": [],
+        "specNote": "La crema se bate apenas antes de verterla, para que flote."
+      }
+    ]
+  },
+  {
+    "id": "buona-sera-shot",
+    "name": "Buona Sera Shot",
+    "family": "Shot",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "rum",
+    "profile": [
+      "sweet",
+      "spirit-forward"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/339/buona-sera-shot"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "amaretto",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "rum",
+            "amount": 15,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "Blanco y ligero"
+          },
+          {
+            "ingredientId": "coffee-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "De estilo espresso, poco dulce"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Vaso de shot",
+        "glassId": "shot",
+        "garnish": "Sin garnish",
+        "garnishItems": [],
+        "specNote": "El equilibrio depende de un licor de café seco; con uno muy dulce queda empalagoso."
+      }
+    ]
+  },
+  {
+    "id": "alice-from-dallas",
+    "name": "Alice From Dallas",
+    "family": "Shot",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "tequila",
+    "profile": [
+      "sweet",
+      "spirit-forward",
+      "citrus"
+    ],
+    "difficulty": 2,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/42/alice-from-dallas"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "coffee-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "stage": "layer",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange-cognac-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "stage": "layer",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "tequila",
+            "amount": 15,
+            "unit": "ml",
+            "role": "base",
+            "stage": "layer",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "Reposado"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Vaso de shot",
+        "glassId": "shot",
+        "garnish": "Sin garnish",
+        "garnishItems": [],
+        "specNote": "Los ingredientes van fríos, de refrigerador."
+      }
+    ]
+  },
+  {
+    "id": "57-t-bird-shot",
+    "name": "57 T-Bird Shot",
+    "family": "Shot",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "vodka",
+    "profile": [
+      "sweet",
+      "spirit-forward",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/745/57-t-bird-shot"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "vodka",
+            "amount": 15,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange-cognac-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "amaretto",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Vaso de shot",
+        "glassId": "shot",
+        "garnish": "Sin garnish",
+        "garnishItems": [],
+        "specNote": "La fuente da variantes con 15 ml de jugo de naranja, arándano rojo, pomelo o piña."
+      }
+    ]
+  },
+  {
+    "id": "surfer-on-acid",
+    "name": "Surfer On Acid",
+    "family": "Shot",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "rum",
+    "profile": [
+      "fruity",
+      "herbal",
+      "sweet"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Eric Tecosky, Jones Hollywood Café, West Hollywood, California."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1906/surfer-on-acid-shot"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "coconut-rum",
+            "amount": 15,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "De 35 a 40 % de alcohol"
+          },
+          {
+            "ingredientId": "pineapple",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "german-amaro",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "modifier",
+            "stage": "float",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Vaso de shot",
+        "glassId": "shot",
+        "garnish": "Sin garnish",
+        "garnishItems": []
+      }
+    ]
+  },
+  {
+    "id": "ferrari-shot",
+    "name": "Ferrari Shot",
+    "family": "Shot",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "bitter",
+    "profile": [
+      "bitter",
+      "herbal",
+      "spirit-forward"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/35010/ferrari-shot"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "fernet",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "campari",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Vaso de shot",
+        "glassId": "shot",
+        "garnish": "Piel de naranja, exprimida sobre el trago y descartada",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ],
+        "specNote": "También es común servirlo sin agitar, con los dos ingredientes fríos directo en el vaso; la fuente prefiere agitarlo."
+      }
+    ]
+  },
+  {
+    "id": "747-shot",
+    "name": "747 Shot",
+    "family": "Shot",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "liqueur",
+    "profile": [
+      "sweet"
+    ],
+    "difficulty": 2,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/36449/747-shot"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "coffee-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "stage": "layer",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "hazelnut-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "stage": "layer",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "irish-cream",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "stage": "layer",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Vaso de shot",
+        "glassId": "shot",
+        "garnish": "Sin garnish",
+        "garnishItems": [],
+        "specNote": "Los ingredientes van fríos, de refrigerador."
+      }
+    ],
+    "parentId": "b-52"
+  },
+  {
+    "id": "after-six-shot",
+    "name": "After Six Shot",
+    "family": "Shot",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "liqueur",
+    "profile": [
+      "sweet",
+      "herbal"
+    ],
+    "difficulty": 2,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/21/after-six-shot"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "coffee-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "stage": "layer",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "creme-de-menthe-white",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "stage": "layer",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "irish-cream",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "stage": "layer",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Vaso de shot",
+        "glassId": "shot",
+        "garnish": "Sin garnish",
+        "garnishItems": [],
+        "specNote": "Los ingredientes van fríos, de refrigerador."
+      }
+    ]
+  },
+  {
+    "id": "b-54-shot",
+    "name": "B-54 Shot",
+    "parentId": "b-52",
+    "family": "Shot",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "liqueur",
+    "profile": [
+      "sweet"
+    ],
+    "difficulty": 2,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/135/b-54-shot"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "amaretto",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "stage": "layer",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "coffee-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "stage": "layer",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "irish-cream",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "stage": "layer",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Vaso de shot",
+        "glassId": "shot",
+        "garnish": "Sin garnish",
+        "garnishItems": [],
+        "specNote": "Los ingredientes van fríos, de refrigerador."
+      }
+    ]
+  },
+  {
+    "id": "melon-ball-shot",
+    "name": "Melon Ball Shot",
+    "family": "Shot",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "vodka",
+    "profile": [
+      "fruity",
+      "sweet",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1283/melon-ball-shot"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "vodka",
+            "amount": 15,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "melon-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Vaso de shot",
+        "glassId": "shot",
+        "garnish": "Sin garnish",
+        "garnishItems": []
+      }
+    ]
+  },
+  {
+    "id": "baby-woo-woo",
+    "name": "Baby Woo Woo",
+    "family": "Shot",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "vodka",
+    "profile": [
+      "fruity",
+      "sweet"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/142/baby-woo-woo"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "vodka",
+            "amount": 15,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "peach-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "La fuente pide schnapps de durazno"
+          },
+          {
+            "ingredientId": "cranberry-juice",
+            "amount": 15,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "Endulzado"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Vaso de shot",
+        "glassId": "shot",
+        "garnish": "Gajo de lima",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "wedge"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "poleaxe",
+    "name": "Poleaxe",
+    "family": "Shot",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "whiskey"
+    ],
+    "baseSpirit": "whiskey",
+    "profile": [
+      "bitter",
+      "herbal",
+      "spirit-forward"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Simon Difford, abril de 2023, a partir del Peaty Monte de Asher Günther. Es un M & M con whisky ahumado en lugar de mezcal.",
+      "year": 2023
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/19170/poleaxe"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "islay-scotch",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            },
+            "note": "Single malt ahumado; la fuente no exige que sea de Islay"
+          },
+          {
+            "ingredientId": "montenegro",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Vaso de shot",
+        "glassId": "shot",
+        "garnish": "Rocío de whisky ahumado, con atomizador",
+        "garnishItems": [],
+        "specNote": "Los ingredientes van fríos, de refrigerador."
+      }
+    ]
+  },
+  {
+    "id": "golden-shot",
+    "name": "Golden Shot",
+    "family": "Shot",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "whiskey"
+    ],
+    "baseSpirit": "whiskey",
+    "profile": [
+      "sweet",
+      "herbal",
+      "spirit-forward"
+    ],
+    "difficulty": 2,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/883/golden-shot"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "drambuie",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "stage": "layer",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "irish-cream",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "stage": "layer",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "scotch",
+            "amount": 15,
+            "unit": "ml",
+            "role": "base",
+            "stage": "layer",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "Blended"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Vaso de shot",
+        "glassId": "shot",
+        "garnish": "Sin garnish",
+        "garnishItems": [],
+        "specNote": "Los ingredientes van fríos, de refrigerador."
+      }
+    ]
+  },
+  {
+    "id": "kgb",
+    "name": "K.G.B.",
+    "family": "Shot",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "brandy",
+    "profile": [
+      "sweet",
+      "herbal",
+      "spirit-forward"
+    ],
+    "difficulty": 2,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1105/kgb"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "coffee-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "stage": "layer",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "vanilla-anise-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "stage": "layer",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cognac",
+            "amount": 15,
+            "unit": "ml",
+            "role": "base",
+            "stage": "layer",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "VSOP"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none"
+        },
+        "glass": "Vaso de shot",
+        "glassId": "shot",
+        "garnish": "Sin garnish",
+        "garnishItems": []
+      }
+    ]
+  },
+  {
+    "id": "russian-lude-shot",
+    "name": "Russian Lude Shot",
+    "family": "Shot",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "vodka",
+    "profile": [
+      "herbal",
+      "sweet",
+      "spirit-forward"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Shot popular en la década de 1980, cuando estaba en la carta de los restaurantes T.G.I. Friday's."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1719/russian-lude-shot"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "vanilla-anise-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "stage": "layer",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "green-chartreuse",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "stage": "layer",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "vodka",
+            "amount": 15,
+            "unit": "ml",
+            "role": "base",
+            "stage": "layer",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Vaso de shot",
+        "glassId": "shot",
+        "garnish": "Sin garnish",
+        "garnishItems": [],
+        "specNote": "Los ingredientes van fríos, de refrigerador."
+      }
+    ]
+  },
+  {
+    "id": "hard-start",
+    "name": "Hard Start",
+    "family": "Shot",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "bitter",
+    "profile": [
+      "bitter",
+      "herbal"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Damon Boelte, Prime Meats, Brooklyn, Nueva York, 2009. Nació durante un turno difícil de brunch; el gerente Bill Mann sugirió el nombre, por la moto sin batería que se hace arrancar cuesta abajo.",
+      "year": 2009
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/25427/hard-start"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "fernet",
+            "amount": 15,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "mint-fernet",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Vaso de shot",
+        "glassId": "shot",
+        "garnish": "Sin garnish",
+        "garnishItems": [],
+        "specNote": "Los ingredientes van fríos, de refrigerador."
+      }
+    ]
+  },
+  {
+    "id": "bling-bling",
+    "name": "Bling! Bling!",
+    "family": "Shot",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "vodka",
+    "profile": [
+      "fruity",
+      "sour",
+      "sparkling"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Phillip Jeffrey, GE Club, Londres, 2001.",
+      "year": 2001
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/242/bling-bling"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "raspberry",
+            "amount": 7,
+            "unit": "unit",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 7,
+              "unit": "unit"
+            },
+            "note": "Frescas"
+          },
+          {
+            "ingredientId": "vodka",
+            "amount": 15,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 10,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "sparkling-wine",
+            "amount": 15,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Vaso de shot",
+        "glassId": "shot",
+        "garnish": "Sin garnish",
+        "garnishItems": [],
+        "specNote": "Se cuela fino, para retener las semillas de frambuesa."
+      }
+    ]
+  },
+  {
+    "id": "snood-murdekin",
+    "name": "Snood Murdekin",
+    "family": "Shot",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "vodka",
+    "profile": [
+      "sweet",
+      "fruity"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Dick Bradsell, bar Detroit, Covent Garden, Londres, a fines de la década de 1990, para Karin Wiklund. El nombre viene de un personaje de los libros de los Moomin, de Tove Jansson."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1837/snood-murdekin"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "vodka",
+            "amount": 15,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "raspberry-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "De frambuesa negra"
+          },
+          {
+            "ingredientId": "coffee-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cream",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "texture",
+            "stage": "float",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            },
+            "note": "Apenas batida"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Vaso de shot",
+        "glassId": "shot",
+        "garnish": "Sin garnish",
+        "garnishItems": [],
+        "specNote": "La crema se bate apenas, o se agita en su envase cerrado, antes de verterla, para que flote."
+      }
+    ]
+  }
+]

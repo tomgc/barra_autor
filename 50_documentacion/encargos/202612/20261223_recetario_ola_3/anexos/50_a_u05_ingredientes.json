@@ -1,0 +1,28 @@
+[
+  {
+    "id": "kummel",
+    "name": "Licor de alcaravea (kümmel)",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 38,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "balanceClass": "sweet-liqueur",
+    "aliases": ["kümmel", "kummel"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "pear-liqueur",
+    "name": "Licor de pera",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 20,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "balanceClass": "sweet-liqueur",
+    "aliases": [],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "pastis",
+    "name": "Pastis",
+    "category": "modifier",
+    "spiritFamily": "anise",
+    "abv": 45,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "aliases": [
+      "Licor de anís francés"
+    ],
+    "brands": [
+      "Ricard",
+      "Pernod"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "pedro-ximenez-sherry",
+    "name": "Jerez Pedro Ximénez",
+    "category": "modifier",
+    "spiritFamily": "sherry",
+    "abv": 17,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "aliases": [
+      "PX",
+      "Pedro Ximénez"
+    ],
+    "brands": [
+      "Lustau San Emilio"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "ginger-wine",
+    "name": "Vino de jengibre",
+    "category": "modifier",
+    "spiritFamily": "fortified-wine",
+    "abv": 13.5,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "aliases": [
+      "Ginger wine",
+      "Green ginger wine"
+    ],
+    "brands": [
+      "Stone's",
+      "Lyme Bay"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  }
+]

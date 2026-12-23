@@ -1,0 +1,2031 @@
+[
+  {
+    "id": "the-dunaway",
+    "name": "The Dunaway",
+    "family": "Martini",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "martini-specs",
+      "low-abv"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "low-abv",
+      "dry",
+      "bitter",
+      "herbal"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Misty Kalkofen, Drink, Boston, 2010.",
+      "year": 2010
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2956/the-dunaway"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "fino-sherry",
+            "amount": 67.5,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 67.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cynar",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "maraschino",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 2,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 2,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón exprimida sobre el trago y descartada",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ginger-snap",
+    "name": "Ginger Snap",
+    "family": "Highball",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "low-abv",
+      "verano"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "highball",
+      "low-abv",
+      "sparkling",
+      "spiced"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de Tony Conigliaro de 2017.",
+      "year": 2017
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/4347/ginger-snap-fino-sherry-and-ginger-ale"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "fino-sherry",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "ginger-ale",
+            "amount": 110,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 110,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Espiral de piel de limón",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          }
+        ],
+        "finalStir": true
+      }
+    ]
+  },
+  {
+    "id": "second-serve",
+    "name": "Second Serve",
+    "family": "Collins",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "low-abv",
+      "verano"
+    ],
+    "baseSpirit": "bitter",
+    "profile": [
+      "highball",
+      "low-abv",
+      "bitter",
+      "citrus",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de Dan Greenbaum, Attaboy, Nueva York, de alrededor de 2015.",
+      "year": 2015
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/19260/second-serve"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "montenegro",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "fino-sherry",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 30,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "soda",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Media rodaja de naranja en un palillo",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "half-wheel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sherry-white-negroni",
+    "name": "Sherry White Negroni",
+    "parentId": "white-negroni",
+    "family": "Negroni",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "negroni-variations",
+      "low-abv"
+    ],
+    "baseSpirit": "bitter",
+    "profile": [
+      "bitter",
+      "herbal",
+      "low-abv"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de Steven Dragun de 2025.",
+      "year": 2025
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/37179/sherry-white-negroni"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "gentian-liqueur",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "blanc-vermouth",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Frío"
+          },
+          {
+            "ingredientId": "fino-sherry",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "Frío"
+          },
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jerezana",
+    "name": "Jerezana",
+    "family": "Martini",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "martini-specs",
+      "low-abv"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "low-abv",
+      "herbal",
+      "sweet"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Adaptado de una receta de Geoff Robinson, Happiness Forgets, Londres, 2016.",
+      "year": 2016
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/4565/jerezana"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "fino-sherry",
+            "amount": 25,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 25,
+              "unit": "ml"
+            },
+            "note": "La fuente pide manzanilla"
+          },
+          {
+            "ingredientId": "amontillado-sherry",
+            "amount": 25,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 25,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "sweet-vermouth",
+            "amount": 12.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 12.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "dry-vermouth",
+            "amount": 12.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 12.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "vanilla-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            },
+            "note": "La fuente no da la proporción del jarabe"
+          },
+          {
+            "ingredientId": "orange-bitters",
+            "amount": 6,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 6,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "byculla",
+    "name": "Byculla",
+    "family": "Digestivo",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "wine",
+    "profile": [
+      "sweet",
+      "spiced",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de The Savoy Cocktail Book, de Harry Craddock (1930). Se cree que lleva el nombre de un barrio del sur de Bombay.",
+      "year": 1930
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2326/byculla"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "fino-sherry",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "tawny-port",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cointreau",
+            "amount": 20,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            },
+            "note": "La fuente pide curaçao seco"
+          },
+          {
+            "ingredientId": "ginger-liqueur",
+            "amount": 20,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Jengibre confitado en un palillo",
+        "garnishItems": [
+          {
+            "item": "candied-ginger",
+            "form": "skewer"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "east-indian",
+    "name": "East Indian",
+    "family": "Martini",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "martini-specs",
+      "low-abv"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "low-abv",
+      "dry",
+      "herbal"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/688/east-indian"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "fino-sherry",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "dry-vermouth",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "orange-bitters",
+            "amount": 2,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 2,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Aceitunas verdes en un palillo",
+        "garnishItems": [
+          {
+            "item": "olive",
+            "form": "skewer"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sweet-libertys-sherry-cobbler",
+    "name": "Sweet Liberty's Sherry Cobbler",
+    "parentId": "sherry-cobbler",
+    "family": "Cobbler",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "low-abv",
+      "verano"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "low-abv",
+      "fruity",
+      "citrus"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Adaptado de una receta de John Lermayer, Sweet Liberty Drinks & Supply Co., Miami."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/4999/sweet-libertys-sherry-cobbler"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "fino-sherry",
+            "amount": 75,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 75,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "grapefruit",
+            "amount": 30,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Pomelo rosado"
+          },
+          {
+            "ingredientId": "st-germain",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "pineapple",
+            "amount": 15,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "honey-syrup",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "Tres partes de miel por una de agua, en peso"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "crushed",
+          "chilledGlass": true
+        },
+        "glass": "Copa de vino",
+        "glassId": "vino",
+        "garnish": "Frambuesas frescas y ramita de menta",
+        "garnishItems": [
+          {
+            "item": "raspberry"
+          },
+          {
+            "item": "mint",
+            "form": "sprig"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "devils-cocktail",
+    "name": "Devil's Cocktail",
+    "family": "Martini",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "martini-specs",
+      "low-abv"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "low-abv",
+      "fruity",
+      "dry"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de Recipes for Mixed Drinks, de Hugo R. Ensslin (1917), que lo daba con partes iguales de oporto y vermut seco.",
+      "year": 1917
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2375/devils-cocktail"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "tawny-port",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "dry-vermouth",
+            "amount": 45,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "greenbriar",
+    "name": "Greenbriar",
+    "family": "Martini",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "martini-specs",
+      "low-abv"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "low-abv",
+      "dry",
+      "herbal"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Publicado por Harry McElhone en Barflies and Cocktails (1927). El nombre podría aludir al hotel Greenbrier, en Virginia Occidental, aunque no está confirmado.",
+      "year": 1927
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/7706/greenbriar"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "oloroso-sherry",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "dry-vermouth",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "peach-bitters",
+            "amount": 1,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Ramitas de menta",
+        "garnishItems": [
+          {
+            "item": "mint",
+            "form": "sprig"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "broken-spur",
+    "name": "Broken Spur",
+    "family": "Flip",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "wine",
+    "profile": [
+      "sweet",
+      "spiced"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Trago antiguo de origen desconocido."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2321/broken-spur"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "white-port",
+            "amount": 90,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 90,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "sweet-vermouth",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "anisette",
+            "amount": 5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "egg-yolk",
+            "amount": 1,
+            "unit": "unit",
+            "role": "texture",
+            "published": {
+              "amount": 1,
+              "unit": "unit"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa Martini",
+        "glassId": "martini",
+        "garnish": "Nuez moscada recién rallada",
+        "garnishItems": [
+          {
+            "item": "nutmeg",
+            "form": "grated"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "roman-highball",
+    "name": "Roman Highball",
+    "family": "Highball",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "low-abv"
+    ],
+    "baseSpirit": "bitter",
+    "profile": [
+      "highball",
+      "bitter",
+      "spiced",
+      "sparkling",
+      "low-abv"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de Danny Gil, Weather Up, Nueva York."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3536/roman-highball"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "averna",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "ginger-liqueur",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "soda",
+            "amount": 50,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            },
+            "note": "Fría"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Highball",
+        "glassId": "highball",
+        "garnish": "Jengibre confitado en un palillo",
+        "garnishItems": [
+          {
+            "item": "candied-ginger",
+            "form": "skewer"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "enzo",
+    "name": "Enzo",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "low-abv"
+    ],
+    "baseSpirit": "vermouth",
+    "profile": [
+      "highball",
+      "bitter",
+      "herbal",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Sin creador conocido. Parte del shot Ferrari y lleva el nombre de Enzo Ferrari."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/35012/enzo"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "fernet",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "campari",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "sweet-vermouth",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "soda",
+            "amount": 90,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 90,
+              "unit": "ml"
+            },
+            "note": "Fría"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodaja de naranja",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "wheel"
+          }
+        ],
+        "specNote": "La fuente vierte todo en el vaso frío y agrega el hielo al final."
+      }
+    ]
+  },
+  {
+    "id": "the-bomb",
+    "name": "The Bomb",
+    "family": "Daisy",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "sours",
+      "low-abv"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "low-abv",
+      "citrus",
+      "spiced"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de Jones' Complete Bar Guide, de Stan Jones (1977).",
+      "year": 1977
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3454/the-bomb"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "amontillado-sherry",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cointreau",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "allspice-dram",
+            "amount": 5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange-bitters",
+            "amount": 1,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sharon",
+    "name": "Sharon",
+    "parentId": "negroni",
+    "family": "Negroni",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "negroni-variations",
+      "low-abv"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "bitter",
+      "low-abv",
+      "herbal"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de Tristan Willey, Momofuku Ssäm Bar, Nueva York, 2018.",
+      "year": 2018
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/10505/sharon"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "fino-sherry",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "La fuente pide manzanilla"
+          },
+          {
+            "ingredientId": "sweet-vermouth",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "campari",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "astral-plane",
+    "name": "Astral Plane",
+    "family": "Collins",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "low-abv",
+      "verano"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "highball",
+      "low-abv",
+      "bitter",
+      "citrus",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de Tyson Buhler, Death & Company, Nueva York."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/5444/astral-plane"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "white-port",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "gentian-liqueur",
+            "amount": 20,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 25,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 25,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 17.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 12.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "peychauds",
+            "amount": 2,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 2,
+              "unit": "dash"
+            }
+          },
+          {
+            "ingredientId": "soda",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodaja de pomelo",
+        "garnishItems": [
+          {
+            "item": "grapefruit",
+            "form": "wheel"
+          }
+        ],
+        "specNote": "La fuente vierte la soda al mismo tiempo que cuela la mezcla."
+      }
+    ]
+  },
+  {
+    "id": "cool-coronation",
+    "name": "Cool Coronation",
+    "parentId": "coronation",
+    "family": "Highball",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "low-abv",
+      "verano"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "highball",
+      "low-abv",
+      "dry",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/469/cool-coronation"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "dry-white-wine",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Sauvignon blanc, frío"
+          },
+          {
+            "ingredientId": "fino-sherry",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Frío"
+          },
+          {
+            "ingredientId": "dry-vermouth",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Frío"
+          },
+          {
+            "ingredientId": "maraschino",
+            "amount": 5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 2,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 2,
+              "unit": "dash"
+            }
+          },
+          {
+            "ingredientId": "soda",
+            "amount": 37.5,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 37.5,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Cereza al marrasquino en un palillo",
+        "garnishItems": [
+          {
+            "item": "cherry",
+            "form": "skewer"
+          }
+        ],
+        "specNote": "La fuente vierte la soda al mismo tiempo que cuela la mezcla."
+      }
+    ]
+  },
+  {
+    "id": "session-manhattan",
+    "name": "Session Manhattan",
+    "parentId": "manhattan",
+    "family": "Manhattan",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [
+      "low-abv"
+    ],
+    "baseSpirit": "vermouth",
+    "profile": [
+      "low-abv",
+      "herbal",
+      "spiced"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Versión del Manhattan con menos alcohol, con el vermut como base y el rye como acento. Publicada en el libro Session Cocktails (2018).",
+      "year": 2018
+    },
+    "references": [
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/session-manhattan/"
+      }
+    ],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "sweet-vermouth",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 1,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "rye",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 0.75,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "amontillado-sherry",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 0.75,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "dry-vermouth",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 0.5,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 2,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 2,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "suppressor-1766",
+    "name": "Suppressor #1766",
+    "family": "Highball",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "low-abv"
+    ],
+    "baseSpirit": "vermouth",
+    "profile": [
+      "highball",
+      "low-abv",
+      "bitter",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Greg Best y Paul Calvert, Ticonderoga Club, Atlanta."
+    },
+    "references": [
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/suppressor-1766/"
+      }
+    ],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "sweet-vermouth",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 1.5,
+              "unit": "oz"
+            },
+            "note": "La fuente prefiere un vermut rojo español"
+          },
+          {
+            "ingredientId": "amontillado-sherry",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 0.75,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "coffee-liqueur",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 0.75,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "orange-bitters",
+            "amount": 2,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 2,
+              "unit": "dash"
+            }
+          },
+          {
+            "ingredientId": "tonic",
+            "amount": 90,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "note": "La fuente no da la cantidad: completar el vaso"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Piel de limón y hoja fresca de cardamomo",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          }
+        ],
+        "finalStir": true
+      }
+    ]
+  },
+  {
+    "id": "choke-artist",
+    "name": "Choke Artist",
+    "family": "Negroni",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "negroni-variations"
+    ],
+    "baseSpirit": "bitter",
+    "profile": [
+      "bitter",
+      "herbal"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Chris Amirault, Los Ángeles. Se inspira en el aperitivo de Milán y en el Negroni, con amaro de alcachofa como parte amarga y tequila en lugar de gin."
+    },
+    "references": [
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/choke-artist/"
+      }
+    ],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "cynar",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 1.5,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "cynar",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 0.25,
+              "unit": "oz"
+            },
+            "note": "La versión de mayor graduación de este amaro"
+          },
+          {
+            "ingredientId": "blanc-vermouth",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 0.75,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "tequila",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 0.5,
+              "unit": "oz"
+            },
+            "note": "Reposado"
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Old Fashioned doble",
+        "glassId": "old-fashioned-doble",
+        "garnish": "Piel de pomelo",
+        "garnishItems": [
+          {
+            "item": "grapefruit",
+            "form": "peel"
+          }
+        ],
+        "specNote": "La fuente no menciona hielo en el vaso."
+      }
+    ]
+  },
+  {
+    "id": "kobra",
+    "name": "Kobra",
+    "parentId": "bamboo",
+    "family": "Martini",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "martini-specs",
+      "low-abv"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "low-abv",
+      "spiced",
+      "herbal"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Morgan Schick, Trick Dog, San Francisco. Parte del Bamboo, con oporto blanco junto a la manzanilla."
+    },
+    "references": [
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/kobra/"
+      }
+    ],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "white-port",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 1.5,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "fino-sherry",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 1.5,
+              "unit": "oz"
+            },
+            "note": "La fuente pide manzanilla"
+          },
+          {
+            "ingredientId": "lillet-blanc",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 0.5,
+              "unit": "oz"
+            },
+            "note": "La fuente pide una quinquina de amargor marcado"
+          },
+          {
+            "ingredientId": "falernum",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 0.5,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 1,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            }
+          },
+          {
+            "ingredientId": "peychauds",
+            "amount": 1,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de pomelo exprimida y descartada",
+        "garnishItems": [
+          {
+            "item": "grapefruit",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  }
+]

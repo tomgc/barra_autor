@@ -1,0 +1,138 @@
+[
+  { "id": "hot-grog", "method": "build", "finalStir": true, "lines": [
+    { "text": "Honey", "amount": 3, "unit": "barspoon" },
+    { "text": "Navy rum", "amount": 30, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 7.5, "unit": "ml" },
+    { "text": "Boiling water", "amount": 75, "unit": "ml" }
+  ] },
+  { "id": "blueberry-tea", "method": "build", "finalStir": false, "lines": [
+    { "text": "Grand Marnier or other cognac orange liqueur", "amount": 22.5, "unit": "ml" },
+    { "text": "Adriatico Amaretto Liqueur", "amount": 22.5, "unit": "ml" },
+    { "text": "Breakfast tea (hot)", "amount": 90, "unit": "ml" }
+  ] },
+  { "id": "hot-buttered-rum", "method": "build", "finalStir": true, "lines": [
+    { "text": "Honey", "amount": 2, "unit": "barspoon" },
+    { "text": "Unsalted butter (knob)", "amount": 1, "unit": "unit" },
+    { "text": "Caribbean blended rum aged 6-10 years", "amount": 60, "unit": "ml" },
+    { "text": "Freshly grated nutmeg", "amount": 2, "unit": "pinch" },
+    { "text": "Boiling water", "amount": null, "unit": null }
+  ] },
+  { "id": "hot-rum-punch", "method": "build", "finalStir": true, "lines": [
+    { "text": "Light gold rum (1-3 year old)", "amount": 30, "unit": "ml" },
+    { "text": "V.S.O.P Cognac (brandy)", "amount": 30, "unit": "ml" },
+    { "text": "Lustau Jarana Fino Sherry", "amount": 15, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water)", "amount": 7.5, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 30, "unit": "ml" },
+    { "text": "Boiling water", "amount": null, "unit": null }
+  ] },
+  { "id": "mexican-tea", "method": "build", "finalStir": true, "lines": [
+    { "text": "Olmeca Altos Reposado Tequila", "amount": 60, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water)", "amount": 15, "unit": "ml" },
+    { "text": "Breakfast tea (hot)", "amount": null, "unit": null }
+  ] },
+  { "id": "hot-gin-toddy", "method": "build", "finalStir": true, "lines": [
+    { "text": "Hayman's Old Tom Gin", "amount": 60, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water)", "amount": 7.5, "unit": "ml" },
+    { "text": "Chilled water/mineral water", "amount": 30, "unit": "ml" },
+    { "text": "Boiling water", "amount": 90, "unit": "ml" }
+  ] },
+  { "id": "mexicano", "method": "build", "finalStir": false, "lines": [
+    { "text": "Olmeca Altos Reposado Tequila", "amount": 30, "unit": "ml" },
+    { "text": "Grand Marnier or other cognac orange liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Filter coffee (hot)", "amount": null, "unit": null },
+    { "text": "Whipping cream (lightly whipped, float)", "amount": null, "unit": null }
+  ] },
+  { "id": "italian-coffee", "method": "build", "finalStir": false, "lines": [
+    { "text": "Galliano Espresso coffee liqueur", "amount": 30, "unit": "ml" },
+    { "text": "Filter coffee (hot)", "amount": 80, "unit": "ml" },
+    { "text": "Double cream / heavy cream", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "spanish-coffee", "method": "build", "finalStir": false, "lines": [
+    { "text": "Licor 43 Original liqueur", "amount": 50, "unit": "ml" },
+    { "text": "Filter coffee (hot)", "amount": 200, "unit": "ml" },
+    { "text": "Whipping cream", "amount": 30, "unit": "ml" }
+  ] },
+  { "id": "j-tonys-hot-negroni", "method": "build", "finalStir": false, "lines": [
+    { "text": "Hayman's London Dry Gin", "amount": 15, "unit": "ml" },
+    { "text": "Strucchi Red Bitter (Campari-style liqueur)", "amount": 15, "unit": "ml" },
+    { "text": "Strucchi Rosso Vermouth", "amount": 15, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 5, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water)", "amount": 5, "unit": "ml" },
+    { "text": "Boiling water", "amount": 80, "unit": "ml" }
+  ] },
+  { "id": "amaro-caldo", "method": "build", "finalStir": false, "lines": [
+    { "text": "Amaro (e.g. Braulio)", "amount": 45, "unit": "ml" },
+    { "text": "Boiling water", "amount": 90, "unit": "ml" }
+  ] },
+  { "id": "gin-twist", "method": "build", "finalStir": true, "lines": [
+    { "text": "Hayman's London Dry Gin", "amount": 45, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 22.5, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water)", "amount": 15, "unit": "ml" },
+    { "text": "Boiling water", "amount": null, "unit": null }
+  ] },
+  { "id": "hot-red-blooded-frenchman", "method": "build", "finalStir": true, "lines": [
+    { "text": "Grand Marnier or other cognac orange liqueur", "amount": 30, "unit": "ml" },
+    { "text": "Claret wine (Bordeaux red)", "amount": 60, "unit": "ml" },
+    { "text": "Orange juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water)", "amount": 7.5, "unit": "ml" },
+    { "text": "Boiling water", "amount": null, "unit": null }
+  ] },
+  { "id": "bourbon-skin", "method": "build", "finalStir": true, "lines": [
+    { "text": "Bourbon whiskey", "amount": 60, "unit": "ml" },
+    { "text": "Boiling water", "amount": 90, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water)", "amount": 7.5, "unit": "ml" }
+  ] },
+  { "id": "cafe-gates", "method": "build", "finalStir": false, "lines": [
+    { "text": "Grand Marnier or other cognac orange liqueur", "amount": 22.5, "unit": "ml" },
+    { "text": "Galliano Espresso Coffee liqueur", "amount": 22.5, "unit": "ml" },
+    { "text": "Tempus Fugit Brown Crème de Cacao à la Vanille Liqueur", "amount": 22.5, "unit": "ml" },
+    { "text": "Filter coffee (hot)", "amount": null, "unit": null },
+    { "text": "Whipping cream", "amount": 22.5, "unit": "ml" }
+  ] },
+  { "id": "hot-wine-lemonade", "method": "build", "finalStir": false, "lines": [
+    { "text": "Claret wine (Bordeaux red)", "amount": 60, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 45, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water)", "amount": 22.5, "unit": "ml" },
+    { "text": "Boiling water", "amount": null, "unit": null }
+  ] },
+  { "id": "mulled-wine", "method": "build", "finalStir": true, "lines": [
+    { "text": "Clove (dried)", "amount": 5, "unit": "unit" },
+    { "text": "Freshly grated nutmeg", "amount": 1, "unit": "pinch" },
+    { "text": "Cinnamon powder (ground)", "amount": 1, "unit": "pinch" },
+    { "text": "Cockburn's Tawny Eyes Tawny Port", "amount": 45, "unit": "ml" },
+    { "text": "Shiraz red wine", "amount": 45, "unit": "ml" },
+    { "text": "Orange (fresh)", "amount": 1, "unit": "wedge" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 15, "unit": "ml" },
+    { "text": "Honey", "amount": 2, "unit": "barspoon" },
+    { "text": "Grand Marnier or other cognac orange liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Boiling water", "amount": null, "unit": null }
+  ] },
+  { "id": "mulled-white-wine", "method": "build", "finalStir": false, "lines": [
+    { "text": "Chardonnay (Chablis) white wine", "amount": 100, "unit": "ml" },
+    { "text": "Apple juice/apple cider (cloudy & unsweetened)", "amount": 25, "unit": "ml" },
+    { "text": "Lemon juice (freshly squeezed)", "amount": 5, "unit": "ml" },
+    { "text": "Honey herbal whisk(e)y liqueur (e.g. Drambuie & Glayva)", "amount": 25, "unit": "ml" }
+  ] },
+  { "id": "jean-gabin", "method": "build", "finalStir": false, "lines": [
+    { "text": "Dark rum (black or blackstrap)", "amount": 22.5, "unit": "ml" },
+    { "text": "Calvados (apple brandy)", "amount": 10, "unit": "ml" },
+    { "text": "Amber maple syrup", "amount": 5, "unit": "ml" },
+    { "text": "Whole milk (steamed and foamed)", "amount": 75, "unit": "ml" }
+  ] },
+  { "id": "koffie-van-brunt", "method": "build", "finalStir": false, "lines": [
+    { "text": "Aged rum, preferably Bacardi 8", "amount": 1, "unit": "oz" },
+    { "text": "Cherry Heering", "amount": 0.5, "unit": "oz" },
+    { "text": "Simple syrup", "amount": 0.75, "unit": "oz" },
+    { "text": "Hot water", "amount": 5, "unit": "oz" },
+    { "text": "Espresso", "amount": 1, "unit": "oz" },
+    { "text": "Cream float", "amount": 2, "unit": "oz" }
+  ] },
+  { "id": "hot-oaxacan-penicillin", "method": "build", "finalStir": false, "lines": [
+    { "text": "Teremana Reposado Tequila", "amount": 1.5, "unit": "oz" },
+    { "text": "Mezcal", "amount": 0.5, "unit": "oz" },
+    { "text": "Ginger syrup (2 parts white sugar to 1 part ginger juice)", "amount": 0.5, "unit": "oz" },
+    { "text": "Honey syrup (2 parts honey to 1 part water)", "amount": 0.25, "unit": "oz" },
+    { "text": "Hot water", "amount": 4, "unit": "oz" }
+  ] }
+]

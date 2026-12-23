@@ -1,0 +1,32 @@
+[
+  {
+    "id": "butter",
+    "name": "Mantequilla",
+    "category": "other",
+    "abv": 0,
+    "aliases": ["butter"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "nutmeg",
+    "name": "Nuez moscada",
+    "category": "other",
+    "abv": 0,
+    "aliases": ["nutmeg"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "ground-cinnamon",
+    "name": "Canela en polvo",
+    "category": "other",
+    "abv": 0,
+    "aliases": ["ground cinnamon", "canela molida"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  }
+]

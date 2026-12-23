@@ -1,0 +1,2111 @@
+[
+  {
+    "id": "algeria",
+    "name": "Algeria",
+    "family": "Daisy",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "pisco",
+      "sours"
+    ],
+    "baseSpirit": "pisco",
+    "profile": [
+      "fruity",
+      "citrus",
+      "spirit-forward"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Se servía en los años sesenta en La Fonda del Sol, el restaurante de Joseph Baum en Nueva York, y es posible que se haya creado ahí."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/516/algeria"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "pisco",
+            "amount": 50,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cointreau",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "apricot-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange",
+            "amount": 30,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange-bitters",
+            "amount": 1,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lima-sour",
+    "name": "Lima Sour",
+    "parentId": "pisco-sour",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "pisco",
+      "sours",
+      "verano"
+    ],
+    "baseSpirit": "pisco",
+    "profile": [
+      "sour",
+      "citrus",
+      "fruity"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Creado por Jerry Hooker antes de 1947."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1157/lima-sour"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "pisco",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "maraschino",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "grapefruit",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            },
+            "note": "Pomelo rosado"
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 32.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "blend",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Piel de limón",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          }
+        ],
+        "specNote": "Se licúa con una medida de 6 oz (unos 180 ml) de hielo triturado y se sirve con pajilla."
+      }
+    ]
+  },
+  {
+    "id": "pisco-bell-ringer",
+    "name": "Pisco Bell Ringer",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "pisco",
+      "sours"
+    ],
+    "baseSpirit": "pisco",
+    "profile": [
+      "sour",
+      "citrus",
+      "spirit-forward"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "year": 1903,
+      "text": "Del bartender Jim Maloney, que lo publicó en 1903 en How to Mix Drinks. Llamaba Bell Ringers a los tragos servidos en una copa enjuagada con licor de damasco."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3009/pisco-bell-ringer"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "pisco",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "apricot-liqueur",
+            "amount": 5,
+            "unit": "ml",
+            "role": "modifier",
+            "stage": "rinse",
+            "published": {
+              "amount": 5,
+              "unit": "ml"
+            },
+            "note": "Enjuaga la copa; el exceso se descarta"
+          },
+          {
+            "ingredientId": "orange-bitters",
+            "amount": 1,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            }
+          },
+          {
+            "ingredientId": "peychauds",
+            "amount": 2,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 2,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Sin garnish",
+        "garnishItems": []
+      }
+    ]
+  },
+  {
+    "id": "banana-spider",
+    "name": "Banana Spider",
+    "parentId": "pisco-sour",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "pisco",
+      "sours"
+    ],
+    "baseSpirit": "pisco",
+    "profile": [
+      "sour",
+      "fruity",
+      "citrus"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "year": 2019,
+      "text": "Adaptado de una receta de Kirk Estopinal, Cane & Table, Nueva Orleans, 2019."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/36705/banana-spider"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "pisco",
+            "amount": 50,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "banana-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "egg-white",
+            "amount": 20,
+            "unit": "ml",
+            "role": "texture",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "batch": "sour",
+        "ice": {
+          "serve": "none",
+          "dryShake": true,
+          "dryShakeLast": true,
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Gotas de amargo aromático sobre la espuma, arrastradas con un palillo",
+        "garnishItems": [
+          {
+            "item": "angostura"
+          }
+        ],
+        "specNote": "Se agita primero con hielo y después sin hielo, para levantar la espuma."
+      }
+    ]
+  },
+  {
+    "id": "peruvian-elder-sour",
+    "name": "Peruvian Elder Sour",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "pisco",
+      "sours"
+    ],
+    "baseSpirit": "pisco",
+    "profile": [
+      "sour",
+      "herbal",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "year": 2006,
+      "text": "Adaptado de una receta de 2006 del escritor de coctelería Gary Regan."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2731/peruvian-elder-sour"
+      }
+    ],
+    "omitted": [
+      {
+        "text": "agua fría",
+        "amount": 10,
+        "unit": "ml"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "pisco",
+            "amount": 50,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "st-germain",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Gajo de lima",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "wedge"
+          }
+        ],
+        "specNote": "Con hielo muy frío y seco, suma 10 ml de agua fría."
+      }
+    ]
+  },
+  {
+    "id": "ultimo-raul",
+    "name": "Último Raúl",
+    "parentId": "last-word",
+    "family": "Daisy",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "pisco",
+      "sours"
+    ],
+    "baseSpirit": "pisco",
+    "profile": [
+      "sour",
+      "herbal",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "year": 2022,
+      "text": "Adaptado de una receta de Richard Elgar de mayo de 2022, hecha para celebrar un título de los Seattle Sounders. Lleva pisco por el delantero peruano Raúl Ruidíaz."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/30922/Ultimo-raul"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "pisco",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "green-chartreuse",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "st-germain",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa Nick & Nora",
+        "glassId": "nick-and-nora",
+        "garnish": "Cereza marrasquino en un palillo",
+        "garnishItems": [
+          {
+            "item": "cherry",
+            "form": "skewer"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fair-harvard",
+    "name": "Fair Harvard",
+    "parentId": "harvard",
+    "family": "Manhattan",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "pisco"
+    ],
+    "baseSpirit": "pisco",
+    "profile": [
+      "spirit-forward",
+      "herbal"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "year": 2016,
+      "text": "Robert Simonson lo creó en 2016 para una recepción en la Escuela de Arquitectura de Yale. Es una versión transparente del Harvard, pensada para no manchar un salón blanco."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/5000/fair-harvard"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "pisco",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "blanc-vermouth",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange-bitters",
+            "amount": 3,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 3,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "panamericano",
+    "name": "Panamericano",
+    "parentId": "white-negroni",
+    "family": "Negroni",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "pisco",
+      "negroni-variations"
+    ],
+    "baseSpirit": "pisco",
+    "profile": [
+      "bitter",
+      "herbal",
+      "spirit-forward"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de Leo Robitschek para el bar NoMad de Manhattan, hacia 2013. Variación del White Negroni con pisco."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/36754/panamericano"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "pisco",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lillet-blanc",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "La fuente pide un americano bianco"
+          },
+          {
+            "ingredientId": "blanc-vermouth",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "large-cube",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Piel de naranja exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ],
+        "specNote": "El vino aperitivo y el vermut van fríos, de refrigerador."
+      }
+    ]
+  },
+  {
+    "id": "papa-ghirardelli",
+    "name": "Papa Ghirardelli",
+    "family": "Collins",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "pisco",
+      "highballs"
+    ],
+    "baseSpirit": "pisco",
+    "profile": [
+      "highball",
+      "bitter",
+      "herbal",
+      "citrus",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "year": 2010,
+      "text": "Adaptado del trago oficial de la San Francisco Cocktail Week de 2010. Lleva el nombre de Domingo Ghirardelli, confitero italiano que trabajó en Perú antes de instalarse en San Francisco."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3004/papa-ghirardelli"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "pisco",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "campari",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "sweet-vermouth",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "benedictine",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "soda",
+            "amount": 30,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodaja de naranja",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "wheel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "extradition",
+    "name": "Extradition",
+    "family": "Smash",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "pisco",
+      "verano"
+    ],
+    "baseSpirit": "pisco",
+    "profile": [
+      "fruity",
+      "sweet"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "year": 2001,
+      "text": "Francis Timmons, bar Detroit, Londres, 2001."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/734/extradition"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "strawberry",
+            "amount": 3,
+            "unit": "unit",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 3,
+              "unit": "unit"
+            },
+            "note": "Pequeñas, maduras y sin hojas"
+          },
+          {
+            "ingredientId": "pisco",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "apple-juice",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Turbio y sin azúcar añadida"
+          },
+          {
+            "ingredientId": "passion-fruit-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Frutilla",
+        "garnishItems": [
+          {
+            "item": "berries"
+          }
+        ],
+        "specNote": "Se cuela con colador fino, para retener la pulpa de la frutilla."
+      }
+    ]
+  },
+  {
+    "id": "pyramid-punch",
+    "name": "Pyramid Punch",
+    "parentId": "pisco-punch",
+    "family": "Punch",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "pisco",
+      "verano"
+    ],
+    "baseSpirit": "pisco",
+    "profile": [
+      "fruity",
+      "spiced",
+      "herbal"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "year": 2006,
+      "text": "Simon Difford, 2006. Variación del Pisco Punch del bar Bank Exchange; el nombre alude a la pirámide Transamerica, construida en su antiguo terreno en San Francisco."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2553/pyramid-punch"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "pisco",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "st-germain",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "pineapple",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "grapefruit",
+            "amount": 15,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "Pomelo rosado"
+          },
+          {
+            "ingredientId": "allspice-dram",
+            "amount": 1.25,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 1.25,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Copa sling",
+        "glassId": "sling",
+        "garnish": "Trozo de piña en el borde",
+        "garnishItems": [
+          {
+            "item": "pineapple",
+            "form": "wedge"
+          }
+        ],
+        "specNote": "Sin licor de pimienta de Jamaica, la fuente propone machacar dos clavos de olor en la coctelera antes de agregar lo demás."
+      }
+    ]
+  },
+  {
+    "id": "doheny-pisco-punch",
+    "name": "Doheny Pisco Punch",
+    "parentId": "pisco-punch",
+    "family": "Punch",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "pisco",
+      "verano"
+    ],
+    "baseSpirit": "pisco",
+    "profile": [
+      "fruity",
+      "citrus",
+      "spiced",
+      "sparkling"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "year": 2007,
+      "text": "Adaptado de una receta de Vincenzo Marianello, Doheny, Los Ángeles, 2007. Variación del Pisco Punch de San Francisco."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2380/doheny-pisco-punch"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "mint",
+            "amount": 12,
+            "unit": "leaf",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 12,
+              "unit": "leaf"
+            },
+            "note": "Se presionan apenas, sin romperlas"
+          },
+          {
+            "ingredientId": "pineapple",
+            "amount": 45,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "pisco",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "vanilla-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 1,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            }
+          },
+          {
+            "ingredientId": "ginger-beer",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "note": "La fuente no da la cantidad: completa el vaso"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Ramita de menta y rodaja de piña",
+        "garnishItems": [
+          {
+            "item": "mint",
+            "form": "sprig"
+          },
+          {
+            "item": "pineapple",
+            "form": "wheel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "beija-flor",
+    "name": "Beija Flor",
+    "family": "Daisy",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "sours"
+    ],
+    "baseSpirit": "cachaca",
+    "profile": [
+      "fruity",
+      "sweet",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/199/beija-flor-cocktail"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "cachaca",
+            "amount": 40,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 40,
+              "unit": "ml"
+            },
+            "note": "Sin envejecer"
+          },
+          {
+            "ingredientId": "cointreau",
+            "amount": 20,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "banana-liqueur",
+            "amount": 20,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 10,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Rodaja de plátano, seca o fresca, en el borde",
+        "garnishItems": [
+          {
+            "item": "fruit"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "youve-got-mail",
+    "name": "You've Got Mail",
+    "parentId": "airmail",
+    "family": "Champagne Cocktail",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "highballs"
+    ],
+    "baseSpirit": "cachaca",
+    "profile": [
+      "citrus",
+      "sour",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una variación del Airmail hecha por David Wondrich."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2611/youve-got-mail"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "cachaca",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Sin envejecer"
+          },
+          {
+            "ingredientId": "orange",
+            "amount": 15,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "honey-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            },
+            "note": "Tres partes de miel por una de agua, en peso"
+          },
+          {
+            "ingredientId": "sparkling-wine",
+            "amount": 50,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodaja de naranja",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "wheel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "beijo-sour",
+    "name": "Beijo Sour",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "sours",
+      "verano"
+    ],
+    "baseSpirit": "cachaca",
+    "profile": [
+      "sour",
+      "fruity"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Beijo significa beso en portugués de Brasil."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/29422/beijo-sour"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "raspberry",
+            "amount": 5,
+            "unit": "unit",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 5,
+              "unit": "unit"
+            }
+          },
+          {
+            "ingredientId": "cachaca",
+            "amount": 50,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            },
+            "note": "Sin envejecer"
+          },
+          {
+            "ingredientId": "raspberry-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "pineapple",
+            "amount": 15,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 10,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "salt",
+            "amount": 1,
+            "unit": "pinch",
+            "role": "modifier",
+            "optional": true,
+            "published": {
+              "amount": 3,
+              "unit": "drop"
+            },
+            "note": "La fuente pide 3 gotas de solución salina (20 g de sal en 80 g de agua) o una pizca de sal"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Tres frambuesas en un palillo",
+        "garnishItems": [
+          {
+            "item": "raspberry",
+            "form": "skewer"
+          }
+        ],
+        "specNote": "Se cuela con colador fino, para retener las semillas."
+      }
+    ]
+  },
+  {
+    "id": "batida-de-banana",
+    "name": "Batida de Banana",
+    "family": "Tiki",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "cachaca",
+    "profile": [
+      "sweet",
+      "fruity"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "La batida es un trago tradicional de Brasil; su nombre alude a que se bate."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2280/batida-de-banana"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "cachaca",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Sin envejecer"
+          },
+          {
+            "ingredientId": "banana",
+            "amount": 1,
+            "unit": "unit",
+            "role": "texture",
+            "published": {
+              "amount": 1,
+              "unit": "unit"
+            },
+            "note": "Pelado y bien maduro"
+          },
+          {
+            "ingredientId": "condensed-milk",
+            "amount": 30,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "blend",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Trozo de plátano en el borde",
+        "garnishItems": [
+          {
+            "item": "fruit"
+          }
+        ],
+        "specNote": "Se licúa con una medida de 6 oz (unos 180 ml) de hielo triturado y se sirve con pajilla."
+      }
+    ]
+  },
+  {
+    "id": "batida-de-abacaxi",
+    "name": "Batida de Abacaxi",
+    "family": "Tiki",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "cachaca",
+    "profile": [
+      "sweet",
+      "fruity"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "La batida es un trago tradicional de Brasil; abacaxi es piña en portugués."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2279/batida-de-abacaxi"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "cachaca",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Sin envejecer"
+          },
+          {
+            "ingredientId": "pineapple",
+            "amount": 75,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 75,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "condensed-milk",
+            "amount": 30,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Trozo de piña en el borde",
+        "garnishItems": [
+          {
+            "item": "pineapple",
+            "form": "wedge"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cherry-bomb-no-1",
+    "name": "Cherry Bomb No. 1",
+    "family": "Collins",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "verano"
+    ],
+    "baseSpirit": "cachaca",
+    "profile": [
+      "highball",
+      "fruity",
+      "citrus",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de la bartender Aisha Sharpe, de Nueva York."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/16861/cherry-bomb-no-1"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "cachaca",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Sin envejecer"
+          },
+          {
+            "ingredientId": "cherry-liqueur",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "soda",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Cereza marrasquino y rodaja de lima en un palillo, sobre el borde",
+        "garnishItems": [
+          {
+            "item": "cherry",
+            "form": "skewer"
+          },
+          {
+            "item": "lime",
+            "form": "wheel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pearl-button",
+    "name": "Pearl Button",
+    "family": "Collins",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "verano"
+    ],
+    "baseSpirit": "cachaca",
+    "profile": [
+      "highball",
+      "citrus",
+      "fruity",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "year": 2013,
+      "text": "Adaptado de una receta de John Deragon, PDT, Nueva York, 2013. La original se completa con una gaseosa italiana de limón."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3615/pearl-button"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "cachaca",
+            "amount": 50,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            },
+            "note": "Sin envejecer"
+          },
+          {
+            "ingredientId": "lillet-blanc",
+            "amount": 20,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "lemon-lime-soda",
+            "amount": 50,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "note": "La fuente pide limonada con gas al estilo inglés",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Media rodaja de pomelo",
+        "garnishItems": [
+          {
+            "item": "grapefruit",
+            "form": "half-wheel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "passion-fruit-caipirinha",
+    "name": "Passion Fruit Caipirinha",
+    "parentId": "caipirinha",
+    "family": "Sour",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [
+      "sours",
+      "verano"
+    ],
+    "baseSpirit": "cachaca",
+    "profile": [
+      "sour",
+      "fruity",
+      "citrus"
+    ],
+    "difficulty": 2,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1478/passion-fruit-caipirinha"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "lime",
+            "amount": 0.5,
+            "unit": "unit",
+            "role": "acid",
+            "stage": "muddle",
+            "published": {
+              "amount": 0.5,
+              "unit": "unit"
+            },
+            "note": "En medias rodajas delgadas"
+          },
+          {
+            "ingredientId": "sugar",
+            "amount": 3,
+            "unit": "barspoon",
+            "role": "sweetener",
+            "stage": "muddle",
+            "published": {
+              "amount": 3,
+              "unit": "barspoon"
+            },
+            "note": "Azúcar fina"
+          },
+          {
+            "ingredientId": "passion-fruit",
+            "amount": 1,
+            "unit": "unit",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 1,
+              "unit": "unit"
+            },
+            "note": "Solo la pulpa"
+          },
+          {
+            "ingredientId": "cachaca",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Sin envejecer, fría de congelador"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Highball",
+        "glassId": "highball",
+        "garnish": "Sin garnish",
+        "garnishItems": [],
+        "specNote": "Primero se machacan la lima y el azúcar; después se suma el maracuyá. Con la cachaça se revuelve bien, se agrega hielo en cubos pequeños o quebrados, no triturado, se revuelve apenas y se completa con más hielo. Se sirve con un revolvedor, sin pajilla."
+      }
+    ]
+  },
+  {
+    "id": "cachaca-sour",
+    "name": "Cachaça Sour",
+    "parentId": "pisco-sour",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "sours"
+    ],
+    "baseSpirit": "cachaca",
+    "profile": [
+      "sour",
+      "citrus"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "year": 2025,
+      "text": "Simon Difford, septiembre de 2025. Versión brasileña del Pisco Sour."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/37097/cachaca-sour"
+      }
+    ],
+    "omitted": [
+      {
+        "text": "amargo de ginseng, opcional en la fuente",
+        "amount": 6,
+        "unit": "drop"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "cachaca",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Sin envejecer"
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "egg-white",
+            "amount": 20,
+            "unit": "ml",
+            "role": "texture",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "salt",
+            "amount": 1,
+            "unit": "pinch",
+            "role": "modifier",
+            "optional": true,
+            "published": {
+              "amount": 3,
+              "unit": "drop"
+            },
+            "note": "La fuente pide 3 gotas de solución salina (20 g de sal en 80 g de agua) o una pizca de sal"
+          }
+        ],
+        "method": "shake",
+        "batch": "sour",
+        "ice": {
+          "serve": "none",
+          "dryShake": true,
+          "dryShakeLast": true,
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Gotas de amargo aromático sobre la espuma, arrastradas con un palillo",
+        "garnishItems": [
+          {
+            "item": "angostura"
+          }
+        ],
+        "specNote": "Se agita primero con hielo y después sin hielo. La fuente suma, como opción, 6 gotas de amargo de ginseng."
+      }
+    ]
+  }
+]

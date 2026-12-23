@@ -1,0 +1,2081 @@
+[
+  {
+    "id": "twentieth-century",
+    "name": "Twentieth Century",
+    "family": "Daisy",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "gin",
+      "sours"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "sour",
+      "citrus",
+      "herbal"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Publicado en 1937 en el Café Royal Cocktail Book de William J. Tarling, que lo atribuye a C. A. Tuck, bartender de Londres. La leyenda une su nombre al tren 20th Century Limited.",
+      "year": 1937
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2006/twentieth-century"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 40,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 40,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "creme-de-cacao-white",
+            "amount": 20,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lillet-blanc",
+            "amount": 20,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            },
+            "note": "La fuente pide un americano bianco, más amargo"
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 20,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "salt",
+            "amount": 1,
+            "unit": "pinch",
+            "role": "modifier",
+            "optional": true,
+            "published": {
+              "amount": 3,
+              "unit": "drop"
+            },
+            "note": "La fuente pide 3 gotas de solución salina (20 g de sal en 80 g de agua) o una pizca de sal"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón o de naranja exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "army-navy",
+    "name": "Army & Navy",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "gin",
+      "sours"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "sour",
+      "citrus",
+      "dry"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "David A. Embury lo incluyó en The Fine Art of Mixing Drinks, de 1948. La tradición une su nombre al Army and Navy Club de Washington, pero se sabe poco más de su origen.",
+      "year": 1948
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/530/army-and-navy"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orgeat",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "La fuente pide un orgeat 2:1"
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 2,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 2,
+              "unit": "dash"
+            }
+          },
+          {
+            "ingredientId": "salt",
+            "amount": 1,
+            "unit": "pinch",
+            "role": "modifier",
+            "optional": true,
+            "published": {
+              "amount": 2,
+              "unit": "drop"
+            },
+            "note": "La fuente pide 2 gotas de solución salina (20 g de sal en 80 g de agua) o una pizca de sal"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "satans-whiskers",
+    "name": "Satan's Whiskers",
+    "parentId": "bronx",
+    "family": "Martini",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "gin"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "citrus",
+      "fruity",
+      "herbal"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de la receta de Harry Craddock en The Savoy Cocktail Book, de 1930. Es una variación del Bronx.",
+      "year": 1930
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1748/satans-whiskers-straight"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 20,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "dry-vermouth",
+            "amount": 20,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "sweet-vermouth",
+            "amount": 20,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange-cognac-liqueur",
+            "amount": 10,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange",
+            "amount": 20,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange-bitters",
+            "amount": 1,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ],
+        "specNote": "Es la versión «straight», con licor de naranja a base de coñac."
+      }
+    ]
+  },
+  {
+    "id": "pendennis-club-cocktail",
+    "name": "Pendennis Club Cocktail",
+    "family": "Martini",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "martini-specs",
+      "gin"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "spirit-forward",
+      "fruity"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Lleva el nombre del Pendennis Club de Louisville, en Kentucky. La primera referencia que cita la fuente está en el apéndice del libro de William Boothby de 1908.",
+      "year": 1908
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/13877/pendennis-club-cocktail"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "apricot-liqueur",
+            "amount": 20,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "dry-vermouth",
+            "amount": 20,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa Nick & Nora",
+        "glassId": "nick-and-nora",
+        "garnish": "Cereza al marrasquino dentro del trago",
+        "garnishItems": [
+          {
+            "item": "cherry"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "london-calling",
+    "name": "London Calling",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "gin",
+      "sours"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "sour",
+      "citrus",
+      "dry"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de Chris Jepson en Milk & Honey, Londres, 2002, hecha para un concurso de la revista Drinks International.",
+      "year": 2002
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1184/london-calling"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 50,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "fino-sherry",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "orange-bitters",
+            "amount": 2,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 2,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de pomelo exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "grapefruit",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "enzoni",
+    "name": "Enzoni",
+    "parentId": "negroni",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "gin",
+      "sours",
+      "negroni-variations"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "bitter",
+      "citrus",
+      "fruity"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Adaptado de una receta de Vincenzo Errico, creada en Match Bar, Londres, en 2001.",
+      "year": 2001
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/5591/enzoni"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "green-grape",
+            "amount": 5,
+            "unit": "unit",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 5,
+              "unit": "unit"
+            },
+            "note": "Sin semillas"
+          },
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "campari",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 20,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Rodaja de naranja, uva verde o las dos, en un palillo",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "wheel"
+          },
+          {
+            "item": "grapes",
+            "form": "skewer"
+          }
+        ],
+        "specNote": "Se cuela fino, para retener la piel de las uvas machacadas."
+      }
+    ]
+  },
+  {
+    "id": "fitzgerald",
+    "name": "Fitzgerald",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "gin",
+      "sours"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "sour",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de un trago de Dale DeGroff, creado a comienzos de los años noventa en el Rainbow Room de Nueva York para un cliente que quería algo nuevo con gin para el verano."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2408/fitzgerald"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 50,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 3,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 3,
+              "unit": "dash"
+            }
+          },
+          {
+            "ingredientId": "salt",
+            "amount": 1,
+            "unit": "pinch",
+            "role": "modifier",
+            "optional": true,
+            "published": {
+              "amount": 2,
+              "unit": "drop"
+            },
+            "note": "La fuente pide 2 gotas de solución salina (20 g de sal en 80 g de agua) o una pizca de sal"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Rodaja de limón",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "wheel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "old-maid",
+    "name": "Old Maid",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "gin",
+      "sours",
+      "verano"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "sour",
+      "citrus",
+      "herbal"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Creado por Sam Ross en Milk & Honey, Nueva York, en 2004.",
+      "year": 2004
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/5084/old-maid"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "cucumber",
+            "amount": 3,
+            "unit": "slice",
+            "role": "texture",
+            "stage": "muddle",
+            "published": {
+              "amount": 3,
+              "unit": "slice"
+            },
+            "note": "Mejor sin piel"
+          },
+          {
+            "ingredientId": "mint",
+            "amount": 8,
+            "unit": "leaf",
+            "role": "texture",
+            "published": {
+              "amount": 8,
+              "unit": "leaf"
+            }
+          },
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 30,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Rodaja de pepino atravesada con una ramita de menta",
+        "garnishItems": [
+          {
+            "item": "cucumber",
+            "form": "wheel"
+          },
+          {
+            "item": "mint",
+            "form": "sprig"
+          }
+        ],
+        "specNote": "Solo se machaca el pepino; la menta va entera a la coctelera. Se cuela fino."
+      }
+    ],
+    "parentId": "south-side"
+  },
+  {
+    "id": "juliet-romeo",
+    "name": "Juliet & Romeo",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "gin",
+      "sours",
+      "verano"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "sour",
+      "citrus",
+      "herbal"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Adaptado de una receta de Toby Maloney en The Violet Hour, Chicago, de alrededor de 2007. Está en su libro The Bartender's Manifesto, de 2022.",
+      "year": 2007
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3637/juliet-and-romeo"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "cucumber",
+            "amount": 3,
+            "unit": "slice",
+            "role": "texture",
+            "stage": "muddle",
+            "published": {
+              "amount": 3,
+              "unit": "slice"
+            }
+          },
+          {
+            "ingredientId": "salt",
+            "amount": 1,
+            "unit": "pinch",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 1,
+              "unit": "pinch"
+            },
+            "note": "Sal de mar, machacada con el pepino"
+          },
+          {
+            "ingredientId": "mint",
+            "amount": 8,
+            "unit": "leaf",
+            "role": "texture",
+            "published": {
+              "amount": 8,
+              "unit": "leaf"
+            }
+          },
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "salt",
+            "amount": 1,
+            "unit": "pinch",
+            "role": "modifier",
+            "optional": true,
+            "published": {
+              "amount": 2,
+              "unit": "drop"
+            },
+            "note": "La fuente lista además 2 gotas de solución salina (20 g de sal en 80 g de agua) o una pizca de sal"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "3 gotas de agua de rosas y 3 de amargo aromático sobre el trago, y una hoja de menta en el borde",
+        "garnishItems": [
+          {
+            "item": "angostura"
+          },
+          {
+            "item": "mint",
+            "form": "leaf"
+          }
+        ],
+        "specNote": "Solo se machaca el pepino con la sal; la menta va entera a la coctelera. Se cuela fino."
+      }
+    ],
+    "parentId": "south-side"
+  },
+  {
+    "id": "pink-gin",
+    "name": "Pink Gin",
+    "family": "Old Fashioned",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "gin"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "spirit-forward",
+      "dry",
+      "spiced"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Se atribuye a Henry Workshop, cirujano del HMS Hercules, que en 1826 mezcló los amargos de Johann Siegert con la ración de gin. Fue popular entre los oficiales de la marina británica.",
+      "year": 1826
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1544/pink-gin"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "old-tom-gin",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "water",
+            "amount": 30,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Fría; menos si el hielo está húmedo"
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 3,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 3,
+              "unit": "dash"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 2.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 2.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gin-it",
+    "name": "Gin & It",
+    "family": "Martini",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "martini-specs",
+      "gin"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "spirit-forward",
+      "herbal",
+      "sweet"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Antes se llamó Sweet Martini y fue popular en los bares de Manhattan en las décadas de 1880 y 1890. El nombre Gin & It aparece impreso por primera vez en el libro de Frank Meier de 1936."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/833/gin-and-it"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 52.5,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 52.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "sweet-vermouth",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange-bitters",
+            "amount": 1,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          }
+        ],
+        "specNote": "La fuente también lo sirve con hielo en vaso Old Fashioned, con una rodaja de naranja."
+      }
+    ]
+  },
+  {
+    "id": "bennett-cocktail",
+    "name": "Bennett Cocktail",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "gin",
+      "sours"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "sour",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Aparece por primera vez en Cocktails: How to Mix Them, de Robert Vermeire, en 1922, que lo da por muy popular en Chile. La receta original no llevaba azúcar.",
+      "year": 1922
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3655/bennett-cocktail"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "old-tom-gin",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            },
+            "note": "Menos si el gin es dulce"
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 2,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 2,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Rodaja de lima deshidratada",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "wheel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "poets-dream",
+    "name": "Poet's Dream",
+    "family": "Martini",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "martini-specs",
+      "gin"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "spirit-forward",
+      "herbal",
+      "sweet"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Trago de la época de la Prohibición, publicado en 1931 en Old Waldorf-Astoria Bar Days, de Albert Stevens Crockett. La fórmula original iba en partes iguales.",
+      "year": 1931
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1576/poets-dream"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "benedictine",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "dry-vermouth",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "obituary",
+    "name": "Obituary",
+    "parentId": "dry-martini",
+    "family": "Martini",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "martini-specs",
+      "gin"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "spirit-forward",
+      "herbal"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Dry Martini con absenta que se hizo popular en los años cuarenta en Lafitte's Blacksmith Shop, en Nueva Orleans."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2720/obituary"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "old-tom-gin",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Del congelador"
+          },
+          {
+            "ingredientId": "blanc-vermouth",
+            "amount": 10,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            },
+            "note": "Frío"
+          },
+          {
+            "ingredientId": "absinthe",
+            "amount": 5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 5,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Aceituna verde en un palillo",
+        "garnishItems": [
+          {
+            "item": "olive",
+            "form": "skewer"
+          }
+        ],
+        "specNote": "Con hielo muy frío y seco, suma 5 ml de agua fría. El gin va del congelador y el vermut, frío."
+      }
+    ],
+    "omitted": [
+      {
+        "text": "agua fría",
+        "amount": 5,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "waterlily",
+    "name": "Waterlily",
+    "family": "Daisy",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "gin",
+      "sours"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "sour",
+      "citrus",
+      "herbal"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta en partes iguales de Richard Boccato, creada en Little Branch, Nueva York, en 2007.",
+      "year": 2007
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/6166/waterlily"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cointreau",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "creme-de-violette",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ],
+        "specNote": "Con hielo muy frío y seco, suma 10 ml de agua fría."
+      }
+    ],
+    "omitted": [
+      {
+        "text": "agua fría",
+        "amount": 10,
+        "unit": "ml"
+      }
+    ],
+    "parentId": "corpse-reviver-2"
+  },
+  {
+    "id": "breakfast-martini",
+    "name": "Breakfast Martini",
+    "family": "Daisy",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "gin",
+      "sours"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "sour",
+      "citrus",
+      "fruity"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Creado por Salvatore Calabrese en 1996 en el Library Bar del hotel Lanesborough, en Londres, a partir de un desayuno de tostadas con mermelada. En 1930 ya existía un Marmalade Cocktail parecido.",
+      "year": 1996
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/322/breakfast-martini"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "orange-marmalade",
+            "amount": 1,
+            "unit": "barspoon",
+            "role": "sweetener",
+            "published": {
+              "amount": 1,
+              "unit": "barspoon"
+            },
+            "note": "Mejor de corte fino o sin trozos de cáscara"
+          },
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 50,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cointreau",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa Martini",
+        "glassId": "martini",
+        "garnish": "Piel de naranja exprimida y descartada, y una tostada en el borde",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ],
+        "specNote": "Antes de agregar el hielo y lo demás, revuelve la mermelada con el gin en la coctelera hasta que se disuelva. Se cuela fino."
+      }
+    ]
+  },
+  {
+    "id": "perfect-lady",
+    "name": "Perfect Lady",
+    "parentId": "white-lady",
+    "family": "Sour",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "gin",
+      "sours"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "sour",
+      "citrus",
+      "fruity"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Creado en 1936 por Sidney Cox, bartender de Grosvenor House, en Londres. Ganó el primer premio de la British Empire Cocktail Competition.",
+      "year": 1936
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2541/perfect-lady"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "peach-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "egg-white",
+            "amount": 15,
+            "unit": "ml",
+            "role": "texture",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "batch": "sour",
+        "ice": {
+          "serve": "none",
+          "dryShake": true,
+          "dryShakeLast": true,
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón exprimida y descartada, y un gajo de durazno en el borde",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          },
+          {
+            "item": "fruit",
+            "form": "wedge"
+          }
+        ],
+        "specNote": "Se agita primero con hielo y después sin hielo, para levantar la espuma. La fuente nombra durazno en un paso y pera en otro para el gajo."
+      }
+    ]
+  },
+  {
+    "id": "cloister",
+    "name": "Cloister",
+    "family": "Daisy",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "gin",
+      "sours"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "sour",
+      "citrus",
+      "herbal"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de Playboy's Bar Guide, de Thomas Mario, publicada en 1971.",
+      "year": 1971
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/13992/cloister"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 50,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "yellow-chartreuse",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "La fuente admite génépy en su lugar"
+          },
+          {
+            "ingredientId": "grapefruit",
+            "amount": 15,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "Rosado"
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de pomelo exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "grapefruit",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cornwall-negroni",
+    "name": "Cornwall Negroni",
+    "parentId": "negroni",
+    "family": "Negroni",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "gin",
+      "negroni-variations"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "spirit-forward",
+      "bitter"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Creado por Philip Ward en Nueva York en 2006, después de un taller de Gary Regan en Cornwall-on-Hudson.",
+      "year": 2006
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2356/cornwall-negroni"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "campari",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "vermouth-amaro",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "sweet-vermouth",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange-bitters",
+            "amount": 1,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja flameada y exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "the-business",
+    "name": "The Business",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "gin",
+      "sours"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "sour",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de Sasha Petraske en Milk & Honey, Nueva York. Es un Bee's Knees con lima en lugar de limón."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3088/the-business"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 30,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "honey-syrup",
+            "amount": 20,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            },
+            "note": "Tres partes de miel por una de agua, en peso"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de lima exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "peel"
+          }
+        ]
+      }
+    ],
+    "parentId": "bees-knees"
+  },
+  {
+    "id": "archangel",
+    "name": "Archangel",
+    "parentId": "pink-gin",
+    "family": "Martini",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "martini-specs",
+      "gin"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "spirit-forward",
+      "bitter",
+      "herbal"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "De Richard Boccato y Michael McIlroy. Es una variación del Pink Gin, con aperitivo de naranja y pepino en lugar del amargo aromático."
+    },
+    "references": [
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/archangel/"
+      }
+    ],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 67.5,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 2.25,
+              "unit": "oz"
+            },
+            "note": "La fuente pide gin, sin decir el tipo"
+          },
+          {
+            "ingredientId": "aperol",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 0.75,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "cucumber",
+            "amount": 2,
+            "unit": "slice",
+            "role": "texture",
+            "stage": "muddle",
+            "published": {
+              "amount": 2,
+              "unit": "slice"
+            },
+            "note": "Apenas machacado, en el vaso mezclador"
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  }
+]

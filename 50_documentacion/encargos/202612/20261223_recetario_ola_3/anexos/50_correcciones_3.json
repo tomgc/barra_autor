@@ -1,0 +1,5 @@
+[
+  { "id": "passion-fruit-caipirinha", "campo": "specs.0.finalStir", "quitar": true, "decision": "aplicar", "pagina": "STIR to ensure all ingredients are well mixed; Briefly STIR before topping with more ice", "motivo": "el catálogo solo admite finalStir si algo completa el vaso; el revuelto pasa a la nota" },
+  { "id": "passion-fruit-caipirinha", "lectura": "b", "campo": "finalStir", "valor": false, "decision": "aplicar", "pagina": "STIR to ensure all ingredients are well mixed; Briefly STIR before topping with more ice", "motivo": "vuelve a lo que anotó la segunda lectura: nada líquido completa el vaso" },
+  { "id": "passion-fruit-caipirinha", "campo": "specs.0.specNote", "valor": "Primero se machacan la lima y el azúcar; después se suma el maracuyá. Con la cachaça se revuelve bien, se agrega hielo en cubos pequeños o quebrados, no triturado, se revuelve apenas y se completa con más hielo. Se sirve con un revolvedor, sin pajilla.", "decision": "aplicar", "pagina": "STIR to ensure all ingredients are well mixed; Briefly STIR before topping with more ice", "motivo": "los pasos terminan al verter la cachaça; la nota dice cuándo se revuelve" }
+]

@@ -1,0 +1,2017 @@
+[
+  {
+    "id": "hot-grog",
+    "name": "Hot Grog",
+    "family": "Digestivo",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "rum",
+    "profile": [
+      "sweet",
+      "citrus",
+      "spirit-forward"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/982/hot-grog"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "honey-syrup",
+            "amount": 3,
+            "unit": "barspoon",
+            "role": "sweetener",
+            "published": {
+              "amount": 3,
+              "unit": "barspoon"
+            },
+            "note": "La fuente pide miel sin diluir"
+          },
+          {
+            "ingredientId": "navy-rum",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "De alrededor de 55% de alcohol"
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "hot-water",
+            "amount": 75,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 75,
+              "unit": "ml"
+            },
+            "note": "Hirviendo"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none",
+          "warmGlass": true
+        },
+        "glass": "Copa Irish Coffee",
+        "glassId": "irish-coffee",
+        "garnish": "Piel de limón",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          }
+        ],
+        "finalStir": true,
+        "specNote": "Se revuelve hasta que la miel se disuelva."
+      }
+    ]
+  },
+  {
+    "id": "blueberry-tea",
+    "name": "Blueberry Tea",
+    "family": "Digestivo",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "liqueur",
+    "profile": [
+      "sweet",
+      "fruity",
+      "spiced"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/277/blueberry-tea"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "orange-cognac-liqueur",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "amaretto",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "black-tea",
+            "amount": 90,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 90,
+              "unit": "ml"
+            },
+            "note": "Té de desayuno, caliente"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none",
+          "warmGlass": true
+        },
+        "glass": "Copa Irish Coffee",
+        "glassId": "irish-coffee",
+        "garnish": "Piel de limón exprimida y descartada, y rama de canela dentro del vaso",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          },
+          {
+            "item": "cinnamon"
+          }
+        ],
+        "specNote": "No lleva arándanos. Se sirve caliente."
+      }
+    ]
+  },
+  {
+    "id": "hot-buttered-rum",
+    "name": "Hot Buttered Rum",
+    "family": "Digestivo",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "rum",
+    "profile": [
+      "sweet",
+      "spiced",
+      "spirit-forward"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Probablemente de la América colonial, en Nueva Inglaterra. Jerry Thomas publicó en 1862 recetas de ron caliente con mantequilla, y una novela de Kenneth Roberts de 1937 lo hizo popular."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/981/hot-buttered-rum"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "honey-syrup",
+            "amount": 2,
+            "unit": "barspoon",
+            "role": "sweetener",
+            "published": {
+              "amount": 2,
+              "unit": "barspoon"
+            },
+            "note": "La fuente pide miel sin diluir"
+          },
+          {
+            "ingredientId": "butter",
+            "amount": 1,
+            "unit": "unit",
+            "role": "texture",
+            "published": {
+              "amount": 1,
+              "unit": "unit"
+            },
+            "note": "Una nuez de mantequilla sin sal"
+          },
+          {
+            "ingredientId": "rum",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Añejo del Caribe, de 6 a 10 años"
+          },
+          {
+            "ingredientId": "nutmeg",
+            "amount": 2,
+            "unit": "pinch",
+            "role": "modifier",
+            "published": {
+              "amount": 2,
+              "unit": "pinch"
+            },
+            "note": "Recién rallada"
+          },
+          {
+            "ingredientId": "hot-water",
+            "amount": 120,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "note": "Hirviendo, hasta completar. La fuente no da la cantidad"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none",
+          "warmGlass": true
+        },
+        "glass": "Copa Irish Coffee",
+        "glassId": "irish-coffee",
+        "garnish": "Rama de canela y rodaja de limón con clavos de olor",
+        "garnishItems": [
+          {
+            "item": "cinnamon"
+          },
+          {
+            "item": "lemon",
+            "form": "wheel"
+          }
+        ],
+        "finalStir": true,
+        "specNote": "Se revuelve hasta que la miel y la mantequilla se disuelvan."
+      }
+    ]
+  },
+  {
+    "id": "hot-rum-punch",
+    "name": "Hot Rum Punch",
+    "family": "Punch",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "rum",
+    "profile": [
+      "citrus",
+      "sour",
+      "spiced"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "El punch de ron fue popular en el siglo XVIII y en las tabernas se calentaba con un hierro al rojo. Se dice que esta versión era la preferida de Mozart."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/985/hot-rum-punch"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Dorado claro, de 1 a 3 años"
+          },
+          {
+            "ingredientId": "cognac",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "VSOP"
+          },
+          {
+            "ingredientId": "fino-sherry",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 30,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "hot-water",
+            "amount": 90,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "note": "Hirviendo, hasta completar. La fuente no da la cantidad"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none",
+          "warmGlass": true
+        },
+        "glass": "Copa Irish Coffee",
+        "glassId": "irish-coffee",
+        "garnish": "Nuez moscada rallada",
+        "garnishItems": [
+          {
+            "item": "nutmeg",
+            "form": "grated"
+          }
+        ],
+        "finalStir": true,
+        "specNote": "Se sirve caliente."
+      }
+    ]
+  },
+  {
+    "id": "mexican-tea",
+    "name": "Mexican Tea",
+    "family": "Digestivo",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "tequila",
+    "profile": [
+      "sweet",
+      "herbal",
+      "spirit-forward"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1308/mexican-tea-hot"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "tequila",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Reposado"
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "black-tea",
+            "amount": 120,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "note": "Té de desayuno, caliente, hasta completar. La fuente no da la cantidad"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none",
+          "warmGlass": true
+        },
+        "glass": "Copa Irish Coffee",
+        "glassId": "irish-coffee",
+        "garnish": "Rodaja de lima",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "wheel"
+          }
+        ],
+        "finalStir": true,
+        "specNote": "Se sirve caliente."
+      }
+    ]
+  },
+  {
+    "id": "hot-gin-toddy",
+    "name": "Hot Gin Toddy",
+    "parentId": "hot-toddy",
+    "family": "Digestivo",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [
+      "gin"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "spirit-forward",
+      "herbal"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Toddy con gin Old Tom. La primera referencia publicada a un toddy que cita la fuente es de Inglaterra, en 1741."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3380/hot-gin-toddy"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "old-tom-gin",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "water",
+            "amount": 30,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Mineral sin gas"
+          },
+          {
+            "ingredientId": "hot-water",
+            "amount": 90,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 90,
+              "unit": "ml"
+            },
+            "note": "Hirviendo"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none",
+          "warmGlass": true
+        },
+        "glass": "Copa Irish Coffee",
+        "glassId": "irish-coffee",
+        "garnish": "Tira larga de piel de naranja",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ],
+        "finalStir": true,
+        "specNote": "Lleva agua fría y agua hirviendo. Se sirve caliente."
+      }
+    ]
+  },
+  {
+    "id": "mexicano",
+    "name": "Mexicano",
+    "family": "Café",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "tequila",
+    "profile": [
+      "sweet",
+      "spiced"
+    ],
+    "difficulty": 2,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1310/mexicano-hot"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "tequila",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Reposado"
+          },
+          {
+            "ingredientId": "orange-cognac-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "filter-coffee",
+            "amount": 90,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "note": "Caliente, hasta completar. La fuente no da la cantidad"
+          },
+          {
+            "ingredientId": "cream",
+            "amount": 20,
+            "unit": "ml",
+            "role": "texture",
+            "stage": "float",
+            "note": "Apenas batida. La fuente no da la cantidad"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none",
+          "warmGlass": true
+        },
+        "glass": "Copa Irish Coffee",
+        "glassId": "irish-coffee",
+        "garnish": "Nuez moscada y canela ralladas",
+        "garnishItems": [
+          {
+            "item": "nutmeg",
+            "form": "grated"
+          },
+          {
+            "item": "cinnamon",
+            "form": "grated"
+          }
+        ],
+        "specNote": "La crema flota mejor si se entibia un poco y se vierte sobre el dorso de una cuchara."
+      }
+    ],
+    "parentId": "irish-coffee"
+  },
+  {
+    "id": "italian-coffee",
+    "name": "Italian Coffee",
+    "family": "Café",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "low-abv"
+    ],
+    "baseSpirit": "liqueur",
+    "profile": [
+      "sweet",
+      "low-abv"
+    ],
+    "difficulty": 2,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/11940/italian-coffee"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "coffee-liqueur",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "filter-coffee",
+            "amount": 80,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 80,
+              "unit": "ml"
+            },
+            "note": "Caliente"
+          },
+          {
+            "ingredientId": "cream",
+            "amount": 15,
+            "unit": "ml",
+            "role": "texture",
+            "stage": "float",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "Tibia y batida o agitada"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none",
+          "warmGlass": true
+        },
+        "glass": "Copa Irish Coffee",
+        "glassId": "irish-coffee",
+        "garnish": "Piel de naranja exprimida sobre el trago y descartada, y nuez moscada rallada",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          },
+          {
+            "item": "nutmeg",
+            "form": "grated"
+          }
+        ],
+        "specNote": "Se sirve caliente."
+      }
+    ],
+    "parentId": "irish-coffee"
+  },
+  {
+    "id": "spanish-coffee",
+    "name": "Spanish Coffee",
+    "family": "Café",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "low-abv"
+    ],
+    "baseSpirit": "liqueur",
+    "profile": [
+      "sweet",
+      "spiced",
+      "low-abv"
+    ],
+    "difficulty": 2,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/4850/spanish-coffee"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "vanilla-citrus-liqueur",
+            "amount": 50,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "filter-coffee",
+            "amount": 200,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 200,
+              "unit": "ml"
+            },
+            "note": "Caliente"
+          },
+          {
+            "ingredientId": "cream",
+            "amount": 30,
+            "unit": "ml",
+            "role": "texture",
+            "stage": "float",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Tibia y batida"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none",
+          "warmGlass": true
+        },
+        "glass": "Copa Irish Coffee",
+        "glassId": "irish-coffee",
+        "garnish": "Cacao o canela en polvo",
+        "garnishItems": [
+          {
+            "item": "cocoa"
+          }
+        ],
+        "specNote": "Suma 280 ml: necesita una copa grande."
+      }
+    ],
+    "parentId": "irish-coffee"
+  },
+  {
+    "id": "j-tonys-hot-negroni",
+    "name": "J & Tony's Hot Negroni",
+    "parentId": "negroni",
+    "family": "Negroni",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "negroni-variations",
+      "gin",
+      "low-abv"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "bitter",
+      "herbal",
+      "low-abv"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de Ewan Bennie, J & Tony's Discount Cured Meats And Negroni Warehouse, San Diego, 2021.",
+      "year": 2021
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/21824/j-and-tonys-hot-negroni"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 15,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "campari",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "sweet-vermouth",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "hot-water",
+            "amount": 80,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 80,
+              "unit": "ml"
+            },
+            "note": "Hirviendo"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none",
+          "warmGlass": true
+        },
+        "glass": "Copa Irish Coffee",
+        "glassId": "irish-coffee",
+        "garnish": "Piel de naranja exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ],
+        "specNote": "Se sirve caliente."
+      }
+    ]
+  },
+  {
+    "id": "amaro-caldo",
+    "name": "Amaro Caldo",
+    "family": "Digestivo",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "low-abv"
+    ],
+    "baseSpirit": "bitter",
+    "profile": [
+      "bitter",
+      "herbal",
+      "low-abv"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Forma tradicional italiana de servir el amaro, con agua caliente. El nombre quiere decir amargo caliente."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/21368/amaro-caldo"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "averna",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Sirve cualquier amaro; la fuente da como ejemplo uno alpino"
+          },
+          {
+            "ingredientId": "hot-water",
+            "amount": 90,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 90,
+              "unit": "ml"
+            },
+            "note": "Hirviendo"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none",
+          "warmGlass": true
+        },
+        "glass": "Copa Irish Coffee",
+        "glassId": "irish-coffee",
+        "garnish": "Piel de limón exprimida sobre el trago y dentro del vaso",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          }
+        ],
+        "specNote": "Se sirve caliente."
+      }
+    ]
+  },
+  {
+    "id": "gin-twist",
+    "name": "Gin Twist",
+    "family": "Digestivo",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "gin"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "citrus",
+      "sour",
+      "herbal"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Clásico inglés de comienzos del siglo XIX, por lo menos. Walter Scott lo menciona en una novela de 1823 y Thackeray, en The Book of Snobs."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2934/gin-twist"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "hot-water",
+            "amount": 90,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "note": "Hirviendo, hasta completar. La fuente no da la cantidad"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none",
+          "warmGlass": true
+        },
+        "glass": "Copa Irish Coffee",
+        "glassId": "irish-coffee",
+        "garnish": "Piel de limón",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          }
+        ],
+        "finalStir": true,
+        "specNote": "Se sirve caliente."
+      }
+    ]
+  },
+  {
+    "id": "hot-red-blooded-frenchman",
+    "name": "Hot Red Blooded Frenchman",
+    "family": "Digestivo",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "low-abv"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "citrus",
+      "fruity",
+      "low-abv"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/984/hot-red-blooded-frenchman"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "orange-cognac-liqueur",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "red-wine",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Tinto de Burdeos"
+          },
+          {
+            "ingredientId": "orange",
+            "amount": 15,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "hot-water",
+            "amount": 90,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "note": "Hirviendo, hasta completar. La fuente no da la cantidad"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none",
+          "warmGlass": true
+        },
+        "glass": "Copa Irish Coffee",
+        "glassId": "irish-coffee",
+        "garnish": "Piel de naranja",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ],
+        "finalStir": true,
+        "specNote": "Se sirve caliente."
+      }
+    ]
+  },
+  {
+    "id": "bourbon-skin",
+    "name": "Bourbon Skin",
+    "family": "Digestivo",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "whiskey"
+    ],
+    "baseSpirit": "whiskey",
+    "profile": [
+      "spirit-forward",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Un skin se distingue de un toddy solo por la piel de cítrico que lleva."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2903/bourbon-skin"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "bourbon",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "hot-water",
+            "amount": 90,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 90,
+              "unit": "ml"
+            },
+            "note": "Hirviendo"
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none",
+          "warmGlass": true
+        },
+        "glass": "Copa Irish Coffee",
+        "glassId": "irish-coffee",
+        "garnish": "Piel de naranja larga y gruesa, exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ],
+        "finalStir": true,
+        "specNote": "Se sirve caliente."
+      }
+    ]
+  },
+  {
+    "id": "cafe-gates",
+    "name": "Café Gates",
+    "family": "Café",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "liqueur",
+    "profile": [
+      "sweet",
+      "fruity"
+    ],
+    "difficulty": 2,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/353/cafe-gates"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "orange-cognac-liqueur",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "coffee-liqueur",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "creme-de-cacao-dark",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "filter-coffee",
+            "amount": 90,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "note": "Caliente, hasta completar. La fuente no da la cantidad"
+          },
+          {
+            "ingredientId": "cream",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "texture",
+            "stage": "float",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            },
+            "note": "Se vierte sobre el dorso de una cuchara"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none"
+        },
+        "glass": "Copa Irish Coffee",
+        "glassId": "irish-coffee",
+        "garnish": "Granos de café",
+        "garnishItems": [
+          {
+            "item": "coffee-beans"
+          }
+        ],
+        "specNote": "Se sirve caliente."
+      }
+    ],
+    "parentId": "irish-coffee"
+  },
+  {
+    "id": "hot-wine-lemonade",
+    "name": "Hot Wine Lemonade",
+    "family": "Digestivo",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "low-abv"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "citrus",
+      "sour",
+      "low-abv"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2982/hot-wine-lemonade"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "red-wine",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Tinto de Burdeos"
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 45,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 32.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "hot-water",
+            "amount": 90,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "note": "Hirviendo, hasta completar. La fuente no da la cantidad"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none",
+          "warmGlass": true
+        },
+        "glass": "Copa Irish Coffee",
+        "glassId": "irish-coffee",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          }
+        ],
+        "specNote": "Se sirve caliente."
+      }
+    ]
+  },
+  {
+    "id": "mulled-wine",
+    "name": "Mulled Wine",
+    "family": "Digestivo",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "wine",
+    "profile": [
+      "spiced",
+      "fruity",
+      "sweet"
+    ],
+    "difficulty": 2,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1379/mulled-wine"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "clove",
+            "amount": 5,
+            "unit": "unit",
+            "role": "modifier",
+            "published": {
+              "amount": 5,
+              "unit": "unit"
+            },
+            "note": "Secos y enteros"
+          },
+          {
+            "ingredientId": "nutmeg",
+            "amount": 1,
+            "unit": "pinch",
+            "role": "modifier",
+            "published": {
+              "amount": 1,
+              "unit": "pinch"
+            },
+            "note": "Recién rallada"
+          },
+          {
+            "ingredientId": "ground-cinnamon",
+            "amount": 1,
+            "unit": "pinch",
+            "role": "modifier",
+            "published": {
+              "amount": 1,
+              "unit": "pinch"
+            }
+          },
+          {
+            "ingredientId": "tawny-port",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "red-wine",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Shiraz"
+          },
+          {
+            "ingredientId": "orange",
+            "amount": 1,
+            "unit": "wedge",
+            "role": "modifier",
+            "published": {
+              "amount": 1,
+              "unit": "wedge"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "honey-syrup",
+            "amount": 2,
+            "unit": "barspoon",
+            "role": "sweetener",
+            "published": {
+              "amount": 2,
+              "unit": "barspoon"
+            },
+            "note": "La fuente pide miel sin diluir"
+          },
+          {
+            "ingredientId": "orange-cognac-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "hot-water",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "note": "Hirviendo, hasta completar. La fuente no da la cantidad"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none",
+          "warmGlass": true
+        },
+        "glass": "Copa Irish Coffee",
+        "glassId": "irish-coffee",
+        "garnish": "Rama de canela",
+        "garnishItems": [
+          {
+            "item": "cinnamon"
+          }
+        ],
+        "finalStir": true,
+        "specNote": "La fuente dice que queda mejor si se preparan varias porciones juntas y se calientan en una olla."
+      }
+    ]
+  },
+  {
+    "id": "mulled-white-wine",
+    "name": "Mulled White Wine",
+    "family": "Digestivo",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "low-abv"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "spiced",
+      "fruity",
+      "low-abv"
+    ],
+    "difficulty": 2,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3428/mulled-white-wine"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "dry-white-wine",
+            "amount": 100,
+            "unit": "ml",
+            "role": "base",
+            "top": true,
+            "published": {
+              "amount": 100,
+              "unit": "ml"
+            },
+            "note": "Chardonnay, caliente"
+          },
+          {
+            "ingredientId": "apple-juice",
+            "amount": 25,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 25,
+              "unit": "ml"
+            },
+            "note": "Turbio y sin azúcar, caliente"
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 5,
+            "unit": "ml",
+            "role": "acid",
+            "top": true,
+            "published": {
+              "amount": 5,
+              "unit": "ml"
+            },
+            "note": "Caliente, junto con el vino"
+          },
+          {
+            "ingredientId": "drambuie",
+            "amount": 25,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 25,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none",
+          "warmGlass": true
+        },
+        "glass": "Copa Irish Coffee",
+        "glassId": "irish-coffee",
+        "garnish": "Rodaja de limón con clavos de olor y rama de canela",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "wheel"
+          },
+          {
+            "item": "cinnamon"
+          }
+        ],
+        "specNote": "El vino, el jugo de manzana y el limón se calientan antes, juntos y a fuego suave, en una olla."
+      }
+    ]
+  },
+  {
+    "id": "jean-gabin",
+    "name": "Jean Gabin",
+    "family": "Digestivo",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "rum",
+    "profile": [
+      "sweet",
+      "spiced"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Adaptado de una receta de 1986 de Charles Schumann, en Múnich, que él publicó en 1995 en su American Bar Book.",
+      "year": 1986
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1060/jean-gabin"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            },
+            "note": "Negro o blackstrap"
+          },
+          {
+            "ingredientId": "apple-brandy",
+            "amount": 10,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            },
+            "note": "Calvados"
+          },
+          {
+            "ingredientId": "maple-syrup",
+            "amount": 5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "milk",
+            "amount": 75,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 75,
+              "unit": "ml"
+            },
+            "note": "Caliente y espumada al vapor"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none",
+          "warmGlass": true
+        },
+        "glass": "Copa Irish Coffee",
+        "glassId": "irish-coffee",
+        "garnish": "Nuez moscada rallada",
+        "garnishItems": [
+          {
+            "item": "nutmeg",
+            "form": "grated"
+          }
+        ],
+        "specNote": "La leche se calienta y se espuma antes. El jarabe de arce se disuelve en el ron y el calvados antes de agregarla."
+      }
+    ]
+  },
+  {
+    "id": "koffie-van-brunt",
+    "name": "Koffie Van Brunt",
+    "parentId": "irish-coffee",
+    "family": "Café",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "rum",
+    "profile": [
+      "sweet",
+      "fruity",
+      "spiced"
+    ],
+    "difficulty": 3,
+    "origin": {
+      "text": "St. John Frizell, Fort Defiance, Brooklyn. Variación del Irish Coffee para el primer menú de invierno del bar."
+    },
+    "references": [
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/koffie-van-brunt/"
+      }
+    ],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 1,
+              "unit": "oz"
+            },
+            "note": "Añejo"
+          },
+          {
+            "ingredientId": "cherry-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 0.5,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 0.75,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "hot-water",
+            "amount": 150,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 5,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "coffee",
+            "amount": 30,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 1,
+              "unit": "oz"
+            },
+            "note": "Recién hecho"
+          },
+          {
+            "ingredientId": "cream",
+            "amount": 60,
+            "unit": "ml",
+            "role": "texture",
+            "stage": "float",
+            "published": {
+              "amount": 2,
+              "unit": "oz"
+            },
+            "note": "Agitada hasta que espese y todavía se pueda verter"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none",
+          "warmGlass": true
+        },
+        "glass": "Copa Irish Coffee",
+        "glassId": "irish-coffee",
+        "garnish": "Ralladura de naranja y canela rallada",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "grated"
+          },
+          {
+            "item": "cinnamon",
+            "form": "grated"
+          }
+        ],
+        "specNote": "El ron, el licor de cereza y el jarabe se entibian antes a baño maría, en un recipiente metálico. Suma más de 300 ml."
+      }
+    ]
+  },
+  {
+    "id": "hot-oaxacan-penicillin",
+    "name": "Hot Oaxacan Penicillin",
+    "parentId": "penicillin",
+    "family": "Digestivo",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "tequila",
+    "profile": [
+      "spiced",
+      "sweet",
+      "spirit-forward"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Receta del bar R&D, en Filadelfia."
+    },
+    "references": [
+      {
+        "source": "vinepair",
+        "url": "https://vinepair.com/articles/modern-hot-cocktails-recipes/"
+      }
+    ],
+    "specs": [
+      {
+        "id": "vinepair",
+        "source": "vinepair",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "tequila",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 1.5,
+              "unit": "oz"
+            },
+            "note": "Reposado"
+          },
+          {
+            "ingredientId": "mezcal",
+            "amount": 15,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 0.5,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "ginger-syrup",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 0.5,
+              "unit": "oz"
+            },
+            "note": "Dos partes de azúcar por una de jugo de jengibre"
+          },
+          {
+            "ingredientId": "honey-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 0.25,
+              "unit": "oz"
+            },
+            "note": "Dos partes de miel por una de agua"
+          },
+          {
+            "ingredientId": "hot-water",
+            "amount": 120,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 4,
+              "unit": "oz"
+            },
+            "note": "Cantidad aproximada según la fuente"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none"
+        },
+        "glass": "Copa Irish Coffee",
+        "glassId": "irish-coffee",
+        "garnish": "Rodaja de limón",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "wheel"
+          }
+        ],
+        "specNote": "La fuente no lleva jugo de limón, solo la rodaja. Se sirve caliente."
+      }
+    ]
+  }
+]

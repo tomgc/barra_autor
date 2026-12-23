@@ -1,0 +1,2087 @@
+[
+  {
+    "id": "corpse-reviver-no-4",
+    "name": "Corpse Reviver No.4",
+    "family": "Daisy",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "sours"
+    ],
+    "baseSpirit": "tequila",
+    "profile": [
+      "sour",
+      "citrus",
+      "herbal"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Adaptado de una receta de Måns Dahlman, Papillon Bar, Bank Hotel, Estocolmo, 2019. Su autor pide revolverlo, no agitarlo.",
+      "year": 2019
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/4938/corpse-reviver-no4"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "absinthe",
+            "amount": 2.5,
+            "unit": "ml",
+            "role": "modifier",
+            "stage": "rinse",
+            "published": {
+              "amount": 2.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "tequila",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Reposado"
+          },
+          {
+            "ingredientId": "lillet-blanc",
+            "amount": 20,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cointreau",
+            "amount": 10,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 20,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa Nick & Nora",
+        "glassId": "nick-and-nora",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          }
+        ],
+        "specNote": "El exceso de absenta se descarta después de enjuagar la copa."
+      }
+    ],
+    "parentId": "corpse-reviver-2"
+  },
+  {
+    "id": "the-dante",
+    "name": "The Dante",
+    "family": "Daisy",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "sours"
+    ],
+    "baseSpirit": "tequila",
+    "profile": [
+      "sour",
+      "herbal",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de Dan Garnell, Happiness Forgets, Londres, 2018.",
+      "year": 2018
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/4868/the-dante"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "tequila",
+            "amount": 40,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 40,
+              "unit": "ml"
+            },
+            "note": "Blanco"
+          },
+          {
+            "ingredientId": "green-chartreuse",
+            "amount": 10,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "kummel",
+            "amount": 10,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 10,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 20,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Hoja de albahaca flotando",
+        "garnishItems": [
+          {
+            "item": "basil",
+            "form": "leaf"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "obituario",
+    "name": "Obituario",
+    "family": "Martini",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "martini-specs"
+    ],
+    "baseSpirit": "tequila",
+    "profile": [
+      "spirit-forward",
+      "dry",
+      "herbal"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Simon Difford, The Clocktower, Rye, Inglaterra, Día de Muertos de 2023. Variación con tequila y mezcal del Obituary, que lleva gin.",
+      "year": 2023
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/22809/obituario"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "tequila",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Blanco"
+          },
+          {
+            "ingredientId": "mezcal",
+            "amount": 15,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "blanc-vermouth",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "absinthe",
+            "amount": 2.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 2.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "salt",
+            "amount": 1,
+            "unit": "pinch",
+            "role": "modifier",
+            "optional": true,
+            "published": {
+              "amount": 2,
+              "unit": "drop"
+            },
+            "note": "La fuente usa 2 gotas de solución salina (20 g de sal en 80 g de agua) o una pizca de sal"
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa Martini",
+        "glassId": "martini",
+        "garnish": "Piel de lima exprimida y descartada, y aceituna verde en un palillo",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "peel"
+          },
+          {
+            "item": "olive",
+            "form": "skewer"
+          }
+        ]
+      }
+    ],
+    "parentId": "obituary"
+  },
+  {
+    "id": "mezcal-sour",
+    "name": "Mezcal Sour",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "sours"
+    ],
+    "baseSpirit": "mezcal",
+    "profile": [
+      "sour",
+      "citrus"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Simon Difford, marzo de 2025.",
+      "year": 2025
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/33255/mezcal-sour"
+      }
+    ],
+    "omitted": [
+      {
+        "text": "piel de lima",
+        "amount": 1,
+        "unit": "unit"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "mezcal",
+            "amount": 50,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "agave-syrup",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "egg-white",
+            "amount": 15,
+            "unit": "ml",
+            "role": "texture",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "Pasteurizada"
+          },
+          {
+            "ingredientId": "salt",
+            "amount": 1,
+            "unit": "pinch",
+            "role": "modifier",
+            "optional": true,
+            "published": {
+              "amount": 4,
+              "unit": "drop"
+            },
+            "note": "La fuente usa 4 gotas de solución salina (20 g de sal en 80 g de agua) o una pizca de sal"
+          }
+        ],
+        "method": "shake",
+        "batch": "sour",
+        "ice": {
+          "serve": "none",
+          "dryShake": true,
+          "dryShakeLast": true,
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de lima exprimida y descartada, y gajo de lima en el borde",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "peel"
+          },
+          {
+            "item": "lime",
+            "form": "wedge"
+          }
+        ],
+        "specNote": "Una piel de lima va en la coctelera durante el agitado con hielo. Después se agita sin hielo para levantar la espuma."
+      }
+    ]
+  },
+  {
+    "id": "la-perla",
+    "name": "La Perla",
+    "family": "Manhattan",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "tequila",
+    "profile": [
+      "spirit-forward",
+      "dry",
+      "fruity"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Jacques Bezuidenhout, Tres Agaves, San Francisco, 2005.",
+      "year": 2005
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3006/la-perla"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "tequila",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Reposado"
+          },
+          {
+            "ingredientId": "fino-sherry",
+            "amount": 45,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "La fuente usa manzanilla"
+          },
+          {
+            "ingredientId": "pear-liqueur",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "the-lone-ranger",
+    "name": "The Lone Ranger",
+    "family": "Champagne Cocktail",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "verano"
+    ],
+    "baseSpirit": "tequila",
+    "profile": [
+      "sour",
+      "citrus",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Jeffrey Morgenthaler, Oregón, Estados Unidos, 2012.",
+      "year": 2012
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3287/the-lone-ranger"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "tequila",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Blanco"
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "sparkling-wine",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Champaña rosada, fría"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Piel de limón exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          }
+        ]
+      }
+    ],
+    "parentId": "french-75"
+  },
+  {
+    "id": "el-torado",
+    "name": "El Torado",
+    "family": "Martini",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "martini-specs"
+    ],
+    "baseSpirit": "tequila",
+    "profile": [
+      "dry",
+      "fruity"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "La fuente solo dice que es popular en México; no da autor ni año."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/702/el-torado"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "tequila",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Reposado"
+          },
+          {
+            "ingredientId": "dry-vermouth",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "apple-juice",
+            "amount": 45,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Turbio y sin azúcar"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Lámina de manzana",
+        "garnishItems": [
+          {
+            "item": "apple"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "smokestack-lightning",
+    "name": "Smokestack Lightning",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "sours"
+    ],
+    "baseSpirit": "tequila",
+    "profile": [
+      "sour",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Simon Difford, para The Cocktail Hour, en el festival Tales of the Cocktail de 2009.",
+      "year": 2009
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2857/smokestack-lightning"
+      }
+    ],
+    "omitted": [
+      {
+        "text": "amargo para margarita (opcional en la fuente)",
+        "amount": 4,
+        "unit": "drop"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "tequila",
+            "amount": 52.5,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 52.5,
+              "unit": "ml"
+            },
+            "note": "Reposado"
+          },
+          {
+            "ingredientId": "islay-scotch",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            },
+            "note": "Single malt ahumado con turba"
+          },
+          {
+            "ingredientId": "agave-syrup",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Gajo de lima en el borde",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "wedge"
+          }
+        ]
+      }
+    ],
+    "parentId": "tommys-margarita"
+  },
+  {
+    "id": "tnt",
+    "name": "TNT",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "verano"
+    ],
+    "baseSpirit": "tequila",
+    "profile": [
+      "highball",
+      "citrus",
+      "bitter",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de la edición revisada de 1972 de la guía de bar de Trader Vic, de Victor Bergeron. El nombre abrevia tequila y tónica en inglés.",
+      "year": 1972
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2205/tnt-tequila-n-tonic"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "tequila",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Reposado"
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "tonic",
+            "amount": 120,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "note": "La fuente no da la cantidad: se completa el vaso"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Gajo de lima",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "wedge"
+          }
+        ],
+        "finalStir": true
+      }
+    ]
+  },
+  {
+    "id": "passion-fruit-margarita",
+    "name": "Passion Fruit Margarita",
+    "parentId": "margarita",
+    "family": "Sour",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [
+      "sours",
+      "verano"
+    ],
+    "baseSpirit": "tequila",
+    "profile": [
+      "sour",
+      "fruity",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1481/passion-fruit-margarita"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "passion-fruit",
+            "amount": 0.5,
+            "unit": "unit",
+            "role": "modifier",
+            "published": {
+              "amount": 0.5,
+              "unit": "unit"
+            },
+            "note": "Pulpa y semillas, directo a la coctelera"
+          },
+          {
+            "ingredientId": "tequila",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Reposado"
+          },
+          {
+            "ingredientId": "cointreau",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "agave-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "La otra mitad del maracuyá flotando",
+        "garnishItems": [
+          {
+            "item": "passion-fruit",
+            "form": "half"
+          }
+        ],
+        "specNote": "Se cuela fino, para retener las semillas del maracuyá."
+      }
+    ]
+  },
+  {
+    "id": "strawberry-margarita",
+    "name": "Strawberry Margarita",
+    "parentId": "margarita",
+    "family": "Sour",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [
+      "sours",
+      "verano"
+    ],
+    "baseSpirit": "tequila",
+    "profile": [
+      "sour",
+      "fruity",
+      "citrus"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Receta de Simon Difford; la fuente no da el año."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1886/strawberry-margarita"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "strawberry",
+            "amount": 5,
+            "unit": "unit",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 5,
+              "unit": "unit"
+            },
+            "note": "Pequeñas, maduras y sin hojas"
+          },
+          {
+            "ingredientId": "tequila",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Blanco"
+          },
+          {
+            "ingredientId": "cointreau",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Media frutilla en el borde",
+        "garnishItems": [
+          {
+            "item": "berries",
+            "form": "half"
+          }
+        ],
+        "specNote": "La pulpa puede tapar el colador fino: se despeja la malla con una cuchara."
+      }
+    ]
+  },
+  {
+    "id": "tia-mia",
+    "name": "Tia Mia",
+    "parentId": "mai-tai",
+    "family": "Tiki",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "mezcal",
+    "profile": [
+      "sour",
+      "fruity",
+      "citrus"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Adaptado de una receta de Ivy Mix, Nueva York, hacia 2010. Mai Tai con mezcal y ron por partes iguales.",
+      "year": 2010
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/9786/tia-mia"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "mezcal",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "rum",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Mezcla caribeña añejada de 6 a 10 años"
+          },
+          {
+            "ingredientId": "cointreau",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "Curaçao seco"
+          },
+          {
+            "ingredientId": "orgeat",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "La fuente usa orgeat 2:1"
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "crushed",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Old Fashioned doble",
+        "glassId": "old-fashioned-doble",
+        "garnish": "Media lima exprimida, ramitas de menta, y piña y cereza en un palillo",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "half"
+          },
+          {
+            "item": "mint",
+            "form": "sprig"
+          },
+          {
+            "item": "pineapple",
+            "form": "skewer"
+          },
+          {
+            "item": "cherry",
+            "form": "skewer"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hibiscus-margarita",
+    "name": "Hibiscus Margarita",
+    "parentId": "margarita",
+    "family": "Sour",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [
+      "sours",
+      "verano"
+    ],
+    "baseSpirit": "tequila",
+    "profile": [
+      "sour",
+      "fruity",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2442/hibiscus-margarita"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "tequila",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Reposado"
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 30,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "hibiscus-syrup",
+            "amount": 30,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa Martini",
+        "glassId": "martini",
+        "garnish": "Flor de hibisco",
+        "garnishItems": [
+          {
+            "item": "flower"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "medicina-latina",
+    "name": "Medicina Latina",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "sours"
+    ],
+    "baseSpirit": "tequila",
+    "profile": [
+      "sour",
+      "spiced",
+      "citrus"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Adaptado de una receta de Marcos Tello, The Varnish, Los Ángeles, 2009.",
+      "year": 2009
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3638/medicina-latina"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "tequila",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Blanco"
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "ginger-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "honey-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            },
+            "note": "Tres partes de miel por una de agua, en peso"
+          },
+          {
+            "ingredientId": "mezcal",
+            "amount": 5,
+            "unit": "ml",
+            "role": "modifier",
+            "stage": "float",
+            "published": {
+              "amount": 5,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Jengibre confitado en un palillo",
+        "garnishItems": [
+          {
+            "item": "candied-ginger",
+            "form": "skewer"
+          }
+        ]
+      }
+    ],
+    "parentId": "penicillin"
+  },
+  {
+    "id": "flutter",
+    "name": "Flutter",
+    "family": "Martini",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "tequila",
+    "profile": [
+      "fruity",
+      "sweet"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de Tony Conigliaro, Lonsdale House, Londres, 2003.",
+      "year": 2003
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/772/flutter"
+      }
+    ],
+    "omitted": [
+      {
+        "text": "amargo para daiquiri (opcional en la fuente)",
+        "amount": 4,
+        "unit": "drop"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "tequila",
+            "amount": 50,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            },
+            "note": "Reposado"
+          },
+          {
+            "ingredientId": "coffee-liqueur",
+            "amount": 25,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 25,
+              "unit": "ml"
+            },
+            "note": "De café espresso"
+          },
+          {
+            "ingredientId": "pineapple",
+            "amount": 35,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 35,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "playa-del-mar",
+    "name": "Playa del Mar",
+    "parentId": "sex-on-the-beach",
+    "family": "Daisy",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "sours",
+      "verano"
+    ],
+    "baseSpirit": "tequila",
+    "profile": [
+      "fruity",
+      "sour",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Wayne Collins, Navajo Joe, Londres, 1997. Variación del Sex on the Beach.",
+      "year": 1997
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1569/playa-del-mar"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "tequila",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Reposado"
+          },
+          {
+            "ingredientId": "cointreau",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cranberry-juice",
+            "amount": 30,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Endulzado"
+          },
+          {
+            "ingredientId": "pineapple",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa Martini",
+        "glassId": "martini",
+        "garnish": "Gajo de piña",
+        "garnishItems": [
+          {
+            "item": "pineapple",
+            "form": "wedge"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "new-york-minute",
+    "name": "New York Minute",
+    "family": "Manhattan",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "tequila",
+    "profile": [
+      "spirit-forward",
+      "herbal",
+      "sweet"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Creado por Luke Whearty en Der Raum, Melbourne. La fuente adapta la versión que encontró en 2014 en Duck & Cover, Copenhague."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3465/new-york-minute"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "tequila",
+            "amount": 52.5,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 52.5,
+              "unit": "ml"
+            },
+            "note": "Reposado"
+          },
+          {
+            "ingredientId": "sweet-vermouth",
+            "amount": 20,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "maraschino",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 1,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            },
+            "note": "La fuente usa uno añejado en barrica de whiskey"
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Pieles de limón y de naranja exprimidas y descartadas, y tres granos de café flotando",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          },
+          {
+            "item": "orange",
+            "form": "peel"
+          },
+          {
+            "item": "coffee-beans"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "el-burro",
+    "name": "El Burro",
+    "parentId": "moscow-mule",
+    "family": "Mule",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "verano"
+    ],
+    "baseSpirit": "tequila",
+    "profile": [
+      "highball",
+      "spiced",
+      "citrus",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Henry Besant y Andrés Masso, Londres. Versión del Moscow Mule con tequila."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/699/el-burro"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "tequila",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Reposado"
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 10,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 3,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 3,
+              "unit": "dash"
+            }
+          },
+          {
+            "ingredientId": "ginger-beer",
+            "amount": 90,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 90,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodaja de lima",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "wheel"
+          }
+        ],
+        "specNote": "La fuente vierte la ginger beer al mismo tiempo que cuela la mezcla, para que se integren."
+      }
+    ]
+  },
+  {
+    "id": "dead-mans-handle",
+    "name": "Dead Man's Handle",
+    "family": "Daisy",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "sours",
+      "verano"
+    ],
+    "baseSpirit": "tequila",
+    "profile": [
+      "sour",
+      "citrus",
+      "bitter"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de Tiffany Kirk, Miss Carousel, Houston, 2019. El nombre alude al dispositivo de seguridad de trenes y máquinas.",
+      "year": 2019
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/10380/dead-mans-handle"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "tequila",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Blanco"
+          },
+          {
+            "ingredientId": "aperol",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orgeat",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "La fuente usa orgeat 2:1"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "crushed",
+          "chilledGlass": true
+        },
+        "glass": "Copa Hurricane",
+        "glassId": "hurricane",
+        "garnish": "Sazonador de chile, lima y sal espolvoreado encima",
+        "garnishItems": [],
+        "specNote": "La fuente nombra una copa poco grande, de forma parecida a la Hurricane."
+      }
+    ]
+  },
+  {
+    "id": "oaxacanite",
+    "name": "Oaxacanite",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "sours"
+    ],
+    "baseSpirit": "mezcal",
+    "profile": [
+      "sour",
+      "citrus"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de una receta de Ben Long, John Dory Oyster Bar, Nueva York, creada entre 2012 y 2014 según la fuente."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/28623/oaxacanite"
+      }
+    ],
+    "omitted": [
+      {
+        "text": "piel de pomelo",
+        "amount": 1,
+        "unit": "unit"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "mezcal",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "tequila",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Blanco"
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "honey-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            },
+            "note": "Tres partes de miel por una de agua, en peso"
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 3,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 3,
+              "unit": "dash"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Gajo de lima en el borde",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "wedge"
+          }
+        ],
+        "specNote": "Una piel de pomelo se agita con el hielo y los demás ingredientes, y queda en el colador."
+      }
+    ]
+  },
+  {
+    "id": "tequila-mockingbird",
+    "name": "Tequila Mockingbird",
+    "family": "Daisy",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "sours"
+    ],
+    "baseSpirit": "tequila",
+    "profile": [
+      "sour",
+      "herbal",
+      "sweet"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "La fuente cree que nació en los años sesenta, sin autor conocido. El nombre juega con el título en inglés de la novela Matar a un ruiseñor, de Harper Lee, de 1960."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1931/tequila-mockingbird"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "tequila",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Reposado"
+          },
+          {
+            "ingredientId": "creme-de-menthe-green",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 10,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Hoja de menta flotando",
+        "garnishItems": [
+          {
+            "item": "mint",
+            "form": "leaf"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,108 @@
+[
+  { "id": "pinga-com-mel", "method": "shake", "finalStir": false, "lines": [
+    { "text": "Cachaça (unaged)", "amount": 25, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 12.5, "unit": "ml" },
+    { "text": "Honey syrup (3 parts honey to 1 water by weight)", "amount": 7.5, "unit": "ml" }
+  ] },
+  { "id": "cia", "method": "build", "finalStir": false, "lines": [
+    { "text": "Cynar or other carciofo amaro", "amount": 15, "unit": "ml" },
+    { "text": "Applejack brandy bottled-in-bond (50% alc./vol)", "amount": 15, "unit": "ml" },
+    { "text": "Angostura Aromatic Bitters", "amount": 1, "unit": "dash" }
+  ] },
+  { "id": "opal-cafe", "method": "shake", "finalStir": false, "lines": [
+    { "text": "Black sambuca liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Exprè Caffè Italiano (or freshly made hot Espresso Coffee)", "amount": 15, "unit": "ml" },
+    { "text": "Whipping cream", "amount": null, "unit": null }
+  ] },
+  { "id": "apollo-8", "method": "stir", "finalStir": false, "lines": [
+    { "text": "Olmeca Altos Plata tequila", "amount": 15, "unit": "ml" },
+    { "text": "Licor 43 Original liqueur", "amount": 7.5, "unit": "ml" },
+    { "text": "Bols Blue Curaçao", "amount": 7.5, "unit": "ml" },
+    { "text": "Whipping cream", "amount": 7.5, "unit": "ml" }
+  ] },
+  { "id": "buona-sera-shot", "method": "shake", "finalStir": false, "lines": [
+    { "text": "Adriatico Amaretto Liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Light white rum (charcoal-filtered 1-4 years old)", "amount": 15, "unit": "ml" },
+    { "text": "Galliano Espresso Coffee liqueur", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "alice-from-dallas", "method": "build", "finalStir": false, "lines": [
+    { "text": "Galliano Espresso Coffee liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Grand Marnier or other cognac orange liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Olmeca Altos Reposado Tequila", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "57-t-bird-shot", "method": "shake", "finalStir": false, "lines": [
+    { "text": "Ketel One Vodka", "amount": 15, "unit": "ml" },
+    { "text": "Grand Marnier or other cognac orange liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Adriatico Amaretto Liqueur", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "surfer-on-acid", "method": "shake", "finalStir": false, "lines": [
+    { "text": "Coconut rum liqueur (35-40% alc./vol.)", "amount": 15, "unit": "ml" },
+    { "text": "Pineapple juice", "amount": 22.5, "unit": "ml" },
+    { "text": "Jägermeister or other German amaro", "amount": 7.5, "unit": "ml" }
+  ] },
+  { "id": "ferrari-shot", "method": "shake", "finalStir": false, "lines": [
+    { "text": "Fernet Branca liqueur", "amount": 22.5, "unit": "ml" },
+    { "text": "Strucchi Red Bitter (Campari-style liqueur)", "amount": 22.5, "unit": "ml" }
+  ] },
+  { "id": "747-shot", "method": "build", "finalStir": false, "lines": [
+    { "text": "Galliano Espresso Coffee liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Hazelnut liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Irish cream liqueur", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "after-six-shot", "method": "build", "finalStir": false, "lines": [
+    { "text": "Galliano Espresso Coffee liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Giffard Menthe Pastille white crème de menthe", "amount": 15, "unit": "ml" },
+    { "text": "Irish cream liqueur", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "b-54-shot", "method": "build", "finalStir": false, "lines": [
+    { "text": "Adriatico Amaretto Liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Galliano Espresso Coffee liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Irish cream liqueur", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "melon-ball-shot", "method": "shake", "finalStir": false, "lines": [
+    { "text": "Ketel One Vodka", "amount": 15, "unit": "ml" },
+    { "text": "Green melon liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Orange juice (freshly squeezed)", "amount": 22.5, "unit": "ml" }
+  ] },
+  { "id": "baby-woo-woo", "method": "shake", "finalStir": false, "lines": [
+    { "text": "Ketel One Vodka", "amount": 15, "unit": "ml" },
+    { "text": "Peach schnapps liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Cranberry juice (sweetened)", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "poleaxe", "method": "build", "finalStir": false, "lines": [
+    { "text": "Peated single malt whisky", "amount": 22.5, "unit": "ml" },
+    { "text": "Amaro (e.g. Montenegro)", "amount": 22.5, "unit": "ml" }
+  ] },
+  { "id": "golden-shot", "method": "build", "finalStir": false, "lines": [
+    { "text": "Honey herbal whisk(e)y liqueur (e.g. Drambuie & Glayva)", "amount": 15, "unit": "ml" },
+    { "text": "Irish cream liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Blended Scotch whisky", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "kgb", "method": "build", "finalStir": false, "lines": [
+    { "text": "Galliano Espresso Coffee liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Galliano L'Autentico liqueur", "amount": 15, "unit": "ml" },
+    { "text": "V.S.O.P Cognac (brandy)", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "russian-lude-shot", "method": "build", "finalStir": false, "lines": [
+    { "text": "Galliano L'Autentico liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Green Chartreuse (or alternative herbal liqueur)", "amount": 15, "unit": "ml" },
+    { "text": "Ketel One Vodka", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "hard-start", "method": "build", "finalStir": false, "lines": [
+    { "text": "Fernet Branca liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Brancamenta", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "bling-bling", "method": "shake", "finalStir": false, "lines": [
+    { "text": "Raspberries", "amount": 7, "unit": "unit" },
+    { "text": "Ketel One Vodka", "amount": 15, "unit": "ml" },
+    { "text": "Lime juice (freshly squeezed)", "amount": 10, "unit": "ml" },
+    { "text": "Sugar syrup 'rich' (2 sugar to 1 water)", "amount": 7.5, "unit": "ml" },
+    { "text": "Brut champagne/sparkling wine", "amount": 15, "unit": "ml" }
+  ] },
+  { "id": "snood-murdekin", "method": "shake", "finalStir": false, "lines": [
+    { "text": "Ketel One Vodka", "amount": 15, "unit": "ml" },
+    { "text": "Black raspberry liqueur (e.g. Chambord)", "amount": 15, "unit": "ml" },
+    { "text": "Galliano Espresso Coffee liqueur", "amount": 15, "unit": "ml" },
+    { "text": "Whipping cream", "amount": 7.5, "unit": "ml" }
+  ] }
+]

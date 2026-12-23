@@ -1,0 +1,26 @@
+[
+  {
+    "id": "hard-cider",
+    "name": "Sidra de manzana con alcohol",
+    "category": "mixer",
+    "spiritFamily": "beer",
+    "abv": 5,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "aliases": ["sidra", "hard cider", "sidra de manzana"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "lager",
+    "name": "Cerveza rubia",
+    "category": "mixer",
+    "spiritFamily": "beer",
+    "abv": 5,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "aliases": ["lager", "cerveza lager", "pilsner"],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  }
+]

@@ -1,0 +1,599 @@
+[
+  {
+    "id": "barracuda",
+    "method": "shake",
+    "finalStir": false,
+    "lines": [
+      {
+        "text": "Light gold rum",
+        "amount": 45,
+        "unit": "ml"
+      },
+      {
+        "text": "Galliano L'Autentico liqueur",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "text": "Pineapple juice",
+        "amount": 45,
+        "unit": "ml"
+      },
+      {
+        "text": "Lime juice (freshly squeezed)",
+        "amount": 7.5,
+        "unit": "ml"
+      },
+      {
+        "text": "Sugar syrup 'rich' (2 sugar to 1 water)",
+        "amount": 2.5,
+        "unit": "ml"
+      },
+      {
+        "text": "Brut champagne/sparkling wine",
+        "amount": 30,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "poinsettia",
+    "method": "build",
+    "finalStir": true,
+    "lines": [
+      {
+        "text": "Triple sec liqueur (40% alc./vol.)",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "text": "Cranberry juice (sweetened)",
+        "amount": 60,
+        "unit": "ml"
+      },
+      {
+        "text": "Brut champagne/sparkling wine",
+        "amount": 60,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "ritz-cocktail",
+    "method": "shake",
+    "finalStir": false,
+    "lines": [
+      {
+        "text": "V.S.O.P Cognac (brandy)",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "text": "Triple sec liqueur (40% alc./vol.)",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "text": "Luxardo Maraschino liqueur",
+        "amount": 7.5,
+        "unit": "ml"
+      },
+      {
+        "text": "Lemon juice (freshly squeezed)",
+        "amount": 7.5,
+        "unit": "ml"
+      },
+      {
+        "text": "Brut champagne/sparkling wine (chilled)",
+        "amount": 60,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "valencia-cocktail-no-2",
+    "method": "shake",
+    "finalStir": false,
+    "lines": [
+      {
+        "text": "Luxardo Apricot Albicocca Liqueur",
+        "amount": 45,
+        "unit": "ml"
+      },
+      {
+        "text": "Orange juice (freshly squeezed)",
+        "amount": 22.5,
+        "unit": "ml"
+      },
+      {
+        "text": "Orange Bitters by Angostura (optional)",
+        "amount": 4,
+        "unit": "dash"
+      },
+      {
+        "text": "Brut champagne/sparkling wine",
+        "amount": 45,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "chicago",
+    "method": "stir",
+    "finalStir": false,
+    "lines": [
+      {
+        "text": "V.S.O.P Cognac (brandy)",
+        "amount": 22.5,
+        "unit": "ml"
+      },
+      {
+        "text": "Ferrand Dry Curaçao liqueur",
+        "amount": 5,
+        "unit": "ml"
+      },
+      {
+        "text": "Sugar syrup 'rich' (2 sugar to 1 water)",
+        "amount": 2.5,
+        "unit": "ml"
+      },
+      {
+        "text": "Angostura Aromatic Bitters",
+        "amount": 1,
+        "unit": "dash"
+      },
+      {
+        "text": "Brut champagne/sparkling wine (chilled)",
+        "amount": 150,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "moonwalk-cocktail",
+    "method": "build",
+    "finalStir": false,
+    "lines": [
+      {
+        "text": "Sugar cube",
+        "amount": 1,
+        "unit": "cube"
+      },
+      {
+        "text": "Bob's Grapefruit Bitters",
+        "amount": 3,
+        "unit": "dash"
+      },
+      {
+        "text": "Orange flower/blossom water",
+        "amount": 2,
+        "unit": "dash"
+      },
+      {
+        "text": "Grand Marnier or other cognac orange liqueur",
+        "amount": 25,
+        "unit": "ml"
+      },
+      {
+        "text": "Brut champagne/sparkling wine",
+        "amount": 90,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "royal-mojito",
+    "method": "build",
+    "finalStir": false,
+    "lines": [
+      {
+        "text": "Mint leaves",
+        "amount": 14,
+        "unit": "leaf"
+      },
+      {
+        "text": "Light gold rum",
+        "amount": 60,
+        "unit": "ml"
+      },
+      {
+        "text": "Lime juice (freshly squeezed)",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "text": "Sugar syrup 'rich' (2 sugar to 1 water)",
+        "amount": 10,
+        "unit": "ml"
+      },
+      {
+        "text": "Brut champagne/sparkling wine",
+        "amount": 30,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "champino",
+    "method": "shake",
+    "finalStir": false,
+    "lines": [
+      {
+        "text": "Strucchi Red Bitter (Campari-style liqueur)",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "text": "Strucchi Rosso Vermouth",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "text": "Brut champagne/sparkling wine",
+        "amount": 60,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "jayne-mansfield",
+    "method": "shake",
+    "finalStir": true,
+    "lines": [
+      {
+        "text": "Strawberries (hulled, small & ripe)",
+        "amount": 4,
+        "unit": "unit"
+      },
+      {
+        "text": "Light white rum",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "text": "Giffard Fraise des Bois liqueur",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "text": "Sugar syrup 'rich' (2 sugar to 1 water)",
+        "amount": 5,
+        "unit": "ml"
+      },
+      {
+        "text": "Brut champagne/sparkling wine",
+        "amount": 50,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "french-125",
+    "method": "shake",
+    "finalStir": true,
+    "lines": [
+      {
+        "text": "Lemon juice (freshly squeezed)",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "text": "Powdered sugar (white sugar ground in mortar and pestle)",
+        "amount": 1.5,
+        "unit": "barspoon"
+      },
+      {
+        "text": "V.S.O.P Cognac (brandy)",
+        "amount": 45,
+        "unit": "ml"
+      },
+      {
+        "text": "Brut champagne/sparkling wine",
+        "amount": 75,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "boothby-cocktail",
+    "method": "stir",
+    "finalStir": false,
+    "lines": [
+      {
+        "text": "Straight rye whiskey (100 proof)",
+        "amount": 50,
+        "unit": "ml"
+      },
+      {
+        "text": "Strucchi Rosso Vermouth",
+        "amount": 25,
+        "unit": "ml"
+      },
+      {
+        "text": "Orange Bitters by Angostura",
+        "amount": 1,
+        "unit": "dash"
+      },
+      {
+        "text": "Angostura Aromatic Bitters",
+        "amount": 2,
+        "unit": "drop"
+      },
+      {
+        "text": "Brut champagne/sparkling wine (chilled)",
+        "amount": 25,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "twinkle",
+    "method": "shake",
+    "finalStir": false,
+    "lines": [
+      {
+        "text": "Ketel One Vodka",
+        "amount": 60,
+        "unit": "ml"
+      },
+      {
+        "text": "Elderflower liqueur",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "text": "Brut champagne/sparkling wine",
+        "amount": 60,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "prince-of-wales",
+    "method": "shake",
+    "finalStir": false,
+    "lines": [
+      {
+        "text": "Pineapple (fresh)",
+        "amount": 1,
+        "unit": "unit"
+      },
+      {
+        "text": "Straight rye whiskey (100 proof)",
+        "amount": 45,
+        "unit": "ml"
+      },
+      {
+        "text": "Pineapple juice",
+        "amount": 5,
+        "unit": "ml"
+      },
+      {
+        "text": "Sugar syrup 'rich' (2 sugar to 1 water)",
+        "amount": 5,
+        "unit": "ml"
+      },
+      {
+        "text": "Luxardo Maraschino liqueur",
+        "amount": 2.5,
+        "unit": "ml"
+      },
+      {
+        "text": "Angostura Aromatic Bitters",
+        "amount": 1,
+        "unit": "dash"
+      },
+      {
+        "text": "Brut champagne/sparkling wine (chilled)",
+        "amount": 30,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "stone-fence",
+    "method": "build",
+    "finalStir": true,
+    "lines": [
+      {
+        "text": "Straight rye whiskey (100 proof)",
+        "amount": 60,
+        "unit": "ml"
+      },
+      {
+        "text": "Medium dry apple cider",
+        "amount": null,
+        "unit": null
+      }
+    ]
+  },
+  {
+    "id": "michelada",
+    "method": "build",
+    "finalStir": false,
+    "lines": [
+      {
+        "text": "Lime juice (freshly squeezed)",
+        "amount": 12.5,
+        "unit": "ml"
+      },
+      {
+        "text": "Hot pepper sauce (red, vinegar-based e.g. Tabasco)",
+        "amount": 2,
+        "unit": "dash"
+      },
+      {
+        "text": "Worcestershire sauce",
+        "amount": 5,
+        "unit": "ml"
+      },
+      {
+        "text": "Dunkel / dark / black lager",
+        "amount": 150,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "venetian-spritz",
+    "method": "build",
+    "finalStir": true,
+    "lines": [
+      {
+        "text": "Fiol Extra Dry Prosecco",
+        "amount": 60,
+        "unit": "ml"
+      },
+      {
+        "text": "Strucchi Red Bitter (Campari-style liqueur)",
+        "amount": 40,
+        "unit": "ml"
+      },
+      {
+        "text": "Thomas Henry Soda Water",
+        "amount": 20,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "amalfi-spritz",
+    "method": "build",
+    "finalStir": false,
+    "lines": [
+      {
+        "text": "Pallini Limoncello liqueur",
+        "amount": 45,
+        "unit": "ml"
+      },
+      {
+        "text": "Strucchi Red Bitter (Campari-style liqueur)",
+        "amount": 7.5,
+        "unit": "ml"
+      },
+      {
+        "text": "Lemon juice (freshly squeezed)",
+        "amount": 7.5,
+        "unit": "ml"
+      },
+      {
+        "text": "Orange Bitters by Angostura",
+        "amount": 2,
+        "unit": "dash"
+      },
+      {
+        "text": "Fiol Extra Dry Prosecco (chilled)",
+        "amount": 90,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "jalisco-flower",
+    "method": "shake",
+    "finalStir": true,
+    "lines": [
+      {
+        "text": "Olmeca Altos Reposado Tequila",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "text": "Elderflower liqueur",
+        "amount": 22.5,
+        "unit": "ml"
+      },
+      {
+        "text": "Ruby red grapefruit juice (freshly squeezed)",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "text": "Brut champagne/sparkling wine",
+        "amount": 90,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "millionaires-martini",
+    "method": "stir",
+    "finalStir": false,
+    "lines": [
+      {
+        "text": "Hayman's London Dry Gin",
+        "amount": 40,
+        "unit": "ml"
+      },
+      {
+        "text": "Strucchi Dry Vermouth",
+        "amount": 40,
+        "unit": "ml"
+      },
+      {
+        "text": "Brut champagne/sparkling wine",
+        "amount": 20,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "curtain-call",
+    "method": "shake",
+    "finalStir": false,
+    "lines": [
+      {
+        "text": "Basil leaves",
+        "amount": 3,
+        "unit": "leaf"
+      },
+      {
+        "text": "Light white rum",
+        "amount": 40,
+        "unit": "ml"
+      },
+      {
+        "text": "Lemon juice (freshly squeezed)",
+        "amount": 20,
+        "unit": "ml"
+      },
+      {
+        "text": "Sugar syrup 'rich' (2 sugar to 1 water)",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "text": "Strucchi Red Bitter (Campari-style liqueur)",
+        "amount": 10,
+        "unit": "ml"
+      },
+      {
+        "text": "Brut champagne/sparkling wine",
+        "amount": 30,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "id": "mexican-tricycle",
+    "method": "build",
+    "finalStir": false,
+    "lines": [
+      {
+        "text": "mezcal, preferably Del Maguey Vida",
+        "amount": 1,
+        "unit": "oz"
+      },
+      {
+        "text": "Cynar",
+        "amount": 1,
+        "unit": "oz"
+      },
+      {
+        "text": "cider, preferably Bantam Wunderkind",
+        "amount": null,
+        "unit": null
+      }
+    ]
+  }
+]

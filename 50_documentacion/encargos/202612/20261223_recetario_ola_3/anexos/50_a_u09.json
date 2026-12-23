@@ -1,0 +1,2020 @@
+[
+  {
+    "id": "barracuda",
+    "name": "Barracuda",
+    "family": "Champagne Cocktail",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "fruity",
+      "citrus",
+      "sparkling"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Benito Cuppari lo creó a fines de los años cincuenta en el crucero Cristoforo Colombo y lo perfeccionó en 1965 en el SS Michelangelo. Ganó en 1966 la categoría de trago largo del concurso nacional italiano de la AIBES."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/4823/barracuda"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "rum",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "Dorado ligero, de 1 a 3 años"
+          },
+          {
+            "ingredientId": "vanilla-anise-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "pineapple",
+            "amount": 45,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 2.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 2.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "sparkling-wine",
+            "amount": 30,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Trozo de piña en el borde",
+        "garnishItems": [
+          {
+            "item": "pineapple",
+            "form": "wedge"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "poinsettia",
+    "name": "Poinsettia",
+    "family": "Champagne Cocktail",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "low-abv"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "fruity",
+      "sparkling",
+      "low-abv"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1578/poinsettia"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "cointreau",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "cranberry-juice",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Endulzado"
+          },
+          {
+            "ingredientId": "sparkling-wine",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "top": true,
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa flauta",
+        "glassId": "flauta",
+        "garnish": "Ramita de romero",
+        "garnishItems": [],
+        "finalStir": true
+      }
+    ]
+  },
+  {
+    "id": "ritz-cocktail",
+    "name": "Ritz Cocktail",
+    "family": "Champagne Cocktail",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "brandy",
+    "profile": [
+      "citrus",
+      "sparkling"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Dale DeGroff, Nueva York. Lo publicó en su libro The Craft of the Cocktail, de 2002, como tributo a los tragos Ritz de París y Madrid."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1677/ritz-cocktail"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "cognac",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "VSOP"
+          },
+          {
+            "ingredientId": "cointreau",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "maraschino",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "sparkling-wine",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Frío"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja del tamaño de una moneda, flameada y exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "valencia-cocktail-no-2",
+    "name": "Valencia Cocktail No. 2",
+    "family": "Champagne Cocktail",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "low-abv"
+    ],
+    "baseSpirit": "liqueur",
+    "profile": [
+      "fruity",
+      "sweet",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Adaptado de The Savoy Cocktail Book, de Harry Craddock, publicado en 1930.",
+      "year": 1930
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2022/valencia-cocktail-no-2"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "apricot-liqueur",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange-bitters",
+            "amount": 4,
+            "unit": "dash",
+            "role": "bitters",
+            "optional": true,
+            "published": {
+              "amount": 4,
+              "unit": "dash"
+            }
+          },
+          {
+            "ingredientId": "sparkling-wine",
+            "amount": 45,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de naranja",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ]
+      }
+    ],
+    "parentId": "valencia-cocktail-no-1"
+  },
+  {
+    "id": "chicago",
+    "name": "Chicago",
+    "family": "Champagne Cocktail",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "brandy",
+    "profile": [
+      "dry",
+      "sparkling"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Figura en el libro de Robert Vermeire de 1922, en The Savoy Cocktail Book de 1930 y en la primera edición de la guía Old Mr. Boston, de 1935. También se conoce como Fancy Brandy Cocktail."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/16019/chicago"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "cognac",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            },
+            "note": "VSOP"
+          },
+          {
+            "ingredientId": "cointreau",
+            "amount": 5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 5,
+              "unit": "ml"
+            },
+            "note": "La fuente pide curaçao seco"
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 2.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 2.5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 1,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            }
+          },
+          {
+            "ingredientId": "sparkling-wine",
+            "amount": 150,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 150,
+              "unit": "ml"
+            },
+            "note": "Frío"
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa flauta",
+        "glassId": "flauta",
+        "garnish": "Borde de azúcar",
+        "garnishItems": [
+          {
+            "item": "sugar",
+            "form": "rim"
+          }
+        ],
+        "specNote": "El borde se humedece por fuera con jugo de naranja antes de pasarlo por azúcar."
+      }
+    ]
+  },
+  {
+    "id": "moonwalk-cocktail",
+    "name": "Moonwalk Cocktail",
+    "family": "Champagne Cocktail",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "wine",
+    "profile": [
+      "citrus",
+      "sweet",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "year": 1969,
+      "text": "Joe Gilmore lo creó en 1969 en el American Bar del hotel Savoy, en Londres, para conmemorar la llegada del Apolo 11 a la Luna."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3293/moonwalk-cocktail"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "sugar",
+            "amount": 1,
+            "unit": "cube",
+            "role": "sweetener",
+            "published": {
+              "amount": 1,
+              "unit": "cube"
+            }
+          },
+          {
+            "ingredientId": "grapefruit-bitters",
+            "amount": 3,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 3,
+              "unit": "dash"
+            },
+            "note": "Sobre el terrón"
+          },
+          {
+            "ingredientId": "orange-flower-water",
+            "amount": 2,
+            "unit": "dash",
+            "role": "modifier",
+            "published": {
+              "amount": 2,
+              "unit": "dash"
+            },
+            "note": "Sobre el terrón"
+          },
+          {
+            "ingredientId": "orange-cognac-liqueur",
+            "amount": 25,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 25,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "sparkling-wine",
+            "amount": 90,
+            "unit": "ml",
+            "role": "base",
+            "top": true,
+            "published": {
+              "amount": 90,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa flauta",
+        "glassId": "flauta",
+        "garnish": "Piel de naranja, exprimida sobre el trago y descartada, y cuarto de rodaja de naranja en el borde",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          },
+          {
+            "item": "orange",
+            "form": "quarter-wheel"
+          }
+        ],
+        "specNote": "El terrón de azúcar no se revuelve: queda entero en el fondo, empapado con el amargo y el agua de azahar. Aquí el paso de integrar no se hace."
+      }
+    ]
+  },
+  {
+    "id": "royal-mojito",
+    "name": "Royal Mojito",
+    "parentId": "mojito",
+    "family": "Highball",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "verano"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "highball",
+      "herbal",
+      "citrus",
+      "sparkling"
+    ],
+    "difficulty": 2,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1703/royal-mojito"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "mint",
+            "amount": 14,
+            "unit": "leaf",
+            "role": "texture",
+            "published": {
+              "amount": 14,
+              "unit": "leaf"
+            }
+          },
+          {
+            "ingredientId": "rum",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Dorado ligero, de 1 a 3 años"
+          },
+          {
+            "ingredientId": "lime",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 15,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 10,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "sparkling-wine",
+            "amount": 30,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "crushed",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Ramillete de menta",
+        "garnishItems": [
+          {
+            "item": "mint",
+            "form": "sprig"
+          }
+        ],
+        "specNote": "La menta no se machaca: todo menos el espumante se revuelve con hielo picado hasta dos tercios del vaso, se llena con más hielo y recién entonces se completa."
+      }
+    ]
+  },
+  {
+    "id": "champino",
+    "name": "Champino",
+    "parentId": "americano",
+    "family": "Negroni",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "negroni-variations",
+      "low-abv"
+    ],
+    "baseSpirit": "bitter",
+    "profile": [
+      "bitter",
+      "sparkling",
+      "low-abv"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "También se conoce como Americano Royale."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2335/champino"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "campari",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "sweet-vermouth",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "sparkling-wine",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa flauta",
+        "glassId": "flauta",
+        "garnish": "Piel de naranja, exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jayne-mansfield",
+    "name": "Jayne Mansfield",
+    "family": "Champagne Cocktail",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "verano"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "fruity",
+      "sweet",
+      "sparkling"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Lleva el nombre de la actriz de Hollywood Jayne Mansfield (1933 a 1967)."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1059/jayne-mansfield"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "strawberry",
+            "amount": 4,
+            "unit": "unit",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 4,
+              "unit": "unit"
+            },
+            "note": "Pequeñas, maduras y sin hojas"
+          },
+          {
+            "ingredientId": "rum",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Blanco ligero"
+          },
+          {
+            "ingredientId": "strawberry-liqueur",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "De frutilla silvestre"
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "sparkling-wine",
+            "amount": 50,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa flauta",
+        "glassId": "flauta",
+        "garnish": "Frutilla en el borde, con una punta de menta en lugar de sus hojas",
+        "garnishItems": [
+          {
+            "item": "berries"
+          },
+          {
+            "item": "mint",
+            "form": "sprig"
+          }
+        ],
+        "finalStir": true
+      }
+    ]
+  },
+  {
+    "id": "french-125",
+    "name": "French 125",
+    "parentId": "french-75",
+    "family": "Champagne Cocktail",
+    "source": "riff",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "brandy",
+    "profile": [
+      "citrus",
+      "sparkling"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "French 75 con coñac. La primera receta con este nombre que cita la fuente está en Jones' Complete Barguide, de Stanley M. Jones, de 1977, donde se servía con hielo en vaso Collins."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3642/french-125-french-75-with-cognac"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "lemon",
+            "amount": 15,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "sugar",
+            "amount": 1.5,
+            "unit": "barspoon",
+            "role": "sweetener",
+            "published": {
+              "amount": 1.5,
+              "unit": "barspoon"
+            },
+            "note": "Blanca, molida en mortero"
+          },
+          {
+            "ingredientId": "cognac",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "VSOP"
+          },
+          {
+            "ingredientId": "sparkling-wine",
+            "amount": 75,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 75,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa flauta",
+        "glassId": "flauta",
+        "garnish": "Piel de limón, exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          }
+        ],
+        "finalStir": true,
+        "specNote": "El azúcar se disuelve en el jugo de limón antes de agregar el coñac y el hielo."
+      }
+    ]
+  },
+  {
+    "id": "boothby-cocktail",
+    "name": "Boothby Cocktail",
+    "parentId": "manhattan",
+    "family": "Manhattan",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "whiskey"
+    ],
+    "baseSpirit": "whiskey",
+    "profile": [
+      "spirit-forward",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Lleva el nombre de William T. Boothby. Se cree que lo creó hacia 1900 en el hotel Palace de San Francisco. Un diario lo describió en 1930 como un Manhattan con champaña encima, y la receta se publicó en 1934."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/13912/boothby-cocktail"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "rye",
+            "amount": 50,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 50,
+              "unit": "ml"
+            },
+            "note": "De 50% de alcohol"
+          },
+          {
+            "ingredientId": "sweet-vermouth",
+            "amount": 25,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 25,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange-bitters",
+            "amount": 1,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 2,
+            "unit": "drop",
+            "role": "bitters",
+            "published": {
+              "amount": 2,
+              "unit": "drop"
+            }
+          },
+          {
+            "ingredientId": "sparkling-wine",
+            "amount": 25,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 25,
+              "unit": "ml"
+            },
+            "note": "Frío"
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Cereza al marrasquino en un palillo",
+        "garnishItems": [
+          {
+            "item": "cherry",
+            "form": "skewer"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "twinkle",
+    "name": "Twinkle",
+    "family": "Champagne Cocktail",
+    "source": "author",
+    "validation": "verified",
+    "collections": [],
+    "baseSpirit": "vodka",
+    "profile": [
+      "dry",
+      "herbal",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "year": 2002,
+      "text": "Tony Conigliaro lo creó en 2002 en el bar The Lonsdale, en Londres."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2007/twinkle"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "vodka",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "st-germain",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "sparkling-wine",
+            "amount": 60,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón, exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prince-of-wales",
+    "name": "Prince of Wales",
+    "family": "Champagne Cocktail",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "whiskey"
+    ],
+    "baseSpirit": "whiskey",
+    "profile": [
+      "spirit-forward",
+      "fruity",
+      "sparkling"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Se atribuye al príncipe de Gales que después fue el rey Eduardo VII, y se cree que surgió de su viaje a Norteamérica en 1860. La receta figura en una biografía anónima suya de 1901."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3111/prince-of-wales"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "pineapple-chunks",
+            "amount": 1,
+            "unit": "unit",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 1,
+              "unit": "unit"
+            },
+            "note": "Un cubo de piña fresca"
+          },
+          {
+            "ingredientId": "rye",
+            "amount": 45,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            },
+            "note": "De 50% de alcohol"
+          },
+          {
+            "ingredientId": "pineapple",
+            "amount": 5,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 5,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "maraschino",
+            "amount": 2.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 2.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "angostura",
+            "amount": 1,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 1,
+              "unit": "dash"
+            }
+          },
+          {
+            "ingredientId": "sparkling-wine",
+            "amount": 30,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Frío"
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Cubo de piña y cereza al marrasquino en un palillo",
+        "garnishItems": [
+          {
+            "item": "pineapple",
+            "form": "skewer"
+          },
+          {
+            "item": "cherry",
+            "form": "skewer"
+          }
+        ],
+        "specNote": "Se cuela fino, para retener la pulpa de la piña machacada."
+      }
+    ]
+  },
+  {
+    "id": "stone-fence",
+    "name": "Stone Fence",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "whiskey",
+      "highballs"
+    ],
+    "baseSpirit": "whiskey",
+    "profile": [
+      "highball",
+      "dry",
+      "fruity",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Surgió en Nueva Inglaterra a mediados del siglo XVIII, entonces con ron y sidra. En el siglo XIX el whiskey reemplazó en gran parte al ron, y Jerry Thomas publicó en 1862 una versión con bourbon."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2587/stone-fence"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "rye",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "De 50% de alcohol"
+          },
+          {
+            "ingredientId": "hard-cider",
+            "amount": 180,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "note": "Semiseca. La fuente no da la cantidad: pide completar el vaso"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Highball",
+        "glassId": "highball",
+        "garnish": "Sin garnish",
+        "garnishItems": [],
+        "finalStir": true,
+        "specNote": "La fuente lo sirve en un vaso de pinta."
+      }
+    ]
+  },
+  {
+    "id": "michelada",
+    "name": "Michelada",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "low-abv",
+      "verano"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "highball",
+      "low-abv",
+      "citrus",
+      "spiced"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Es popular en México, donde se cree que surgió en los años cuarenta."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1313/michelada"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "lime",
+            "amount": 12.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 12.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "hot-sauce",
+            "amount": 2,
+            "unit": "dash",
+            "role": "modifier",
+            "published": {
+              "amount": 2,
+              "unit": "dash"
+            },
+            "note": "Roja, a base de vinagre"
+          },
+          {
+            "ingredientId": "worcestershire",
+            "amount": 5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lager",
+            "amount": 150,
+            "unit": "ml",
+            "role": "base",
+            "top": true,
+            "published": {
+              "amount": 150,
+              "unit": "ml"
+            },
+            "note": "La fuente pide una lager oscura (dunkel o negra)"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Borde de sal gruesa y gajo de lima",
+        "garnishItems": [
+          {
+            "item": "salt",
+            "form": "rim"
+          },
+          {
+            "item": "lime",
+            "form": "wedge"
+          }
+        ],
+        "specNote": "El borde se humedece con el mismo gajo de lima que al final se exprime sobre el trago y se deja dentro."
+      }
+    ]
+  },
+  {
+    "id": "venetian-spritz",
+    "name": "Venetian Spritz",
+    "family": "Highball",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "low-abv",
+      "verano"
+    ],
+    "baseSpirit": "bitter",
+    "profile": [
+      "bitter",
+      "dry",
+      "low-abv",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/1861/spritz-al-bitter-spritz-veneziano"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "sparkling-wine",
+            "amount": 60,
+            "unit": "ml",
+            "role": "base",
+            "top": true,
+            "published": {
+              "amount": 60,
+              "unit": "ml"
+            },
+            "note": "Prosecco extra dry"
+          },
+          {
+            "ingredientId": "campari",
+            "amount": 40,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 40,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "soda",
+            "amount": 20,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Old Fashioned",
+        "glassId": "old-fashioned",
+        "garnish": "Piel de naranja, exprimida sobre el trago y descartada, y aceituna verde en un palillo",
+        "garnishItems": [
+          {
+            "item": "orange",
+            "form": "peel"
+          },
+          {
+            "item": "olive",
+            "form": "skewer"
+          }
+        ],
+        "finalStir": true
+      }
+    ],
+    "parentId": "spritz"
+  },
+  {
+    "id": "amalfi-spritz",
+    "name": "Amalfi Spritz",
+    "family": "Highball",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "low-abv",
+      "verano"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "citrus",
+      "sweet",
+      "low-abv",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "year": 2023,
+      "text": "Adaptado de una receta creada en 2023 por Damiano Coren en Nueva York."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/36755/amalfi-spritz"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "limoncello",
+            "amount": 45,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 45,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "campari",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 7.5,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 7.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "orange-bitters",
+            "amount": 2,
+            "unit": "dash",
+            "role": "bitters",
+            "published": {
+              "amount": 2,
+              "unit": "dash"
+            }
+          },
+          {
+            "ingredientId": "sparkling-wine",
+            "amount": 90,
+            "unit": "ml",
+            "role": "base",
+            "top": true,
+            "published": {
+              "amount": 90,
+              "unit": "ml"
+            },
+            "note": "Prosecco extra dry, frío"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Copa de vino",
+        "glassId": "vino",
+        "garnish": "Dos rodajas de limón",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "wheel"
+          }
+        ],
+        "specNote": "La fuente agrega el hielo al final, con todo ya servido."
+      }
+    ],
+    "parentId": "spritz"
+  },
+  {
+    "id": "jalisco-flower",
+    "name": "Jalisco Flower",
+    "family": "Highball",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "low-abv",
+      "verano"
+    ],
+    "baseSpirit": "wine",
+    "profile": [
+      "fruity",
+      "herbal",
+      "low-abv",
+      "sparkling"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "year": 2008,
+      "text": "Adaptado de una receta creada en 2008 por Vincenzo Marianella en Doheny, Los Ángeles. La original se servía sin hielo, en copa flauta."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/2456/jalisco-flower"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "tequila",
+            "amount": 15,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 15,
+              "unit": "ml"
+            },
+            "note": "Reposado"
+          },
+          {
+            "ingredientId": "st-germain",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 22.5,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "grapefruit",
+            "amount": 30,
+            "unit": "ml",
+            "role": "mixer",
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            },
+            "note": "Rosado, recién exprimido"
+          },
+          {
+            "ingredientId": "sparkling-wine",
+            "amount": 90,
+            "unit": "ml",
+            "role": "base",
+            "top": true,
+            "published": {
+              "amount": 90,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "cubes",
+          "chilledGlass": true
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Piel de pomelo, flores blancas comestibles o ambas",
+        "garnishItems": [
+          {
+            "item": "grapefruit",
+            "form": "peel"
+          },
+          {
+            "item": "flower"
+          }
+        ],
+        "finalStir": true
+      }
+    ]
+  },
+  {
+    "id": "millionaires-martini",
+    "name": "Millionaire's Martini",
+    "family": "Martini",
+    "source": "classic",
+    "validation": "verified",
+    "collections": [
+      "martini-specs",
+      "gin"
+    ],
+    "baseSpirit": "gin",
+    "profile": [
+      "spirit-forward",
+      "dry",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "La fuente lo describe como un trago de la época de la ley seca, que le presentó el equipo de una destilería de Londres."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/4706/millionaires-martini"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "gin-london-dry",
+            "amount": 40,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 40,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "dry-vermouth",
+            "amount": 40,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 40,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "sparkling-wine",
+            "amount": 20,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "stir",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Piel de limón, exprimida sobre el trago",
+        "garnishItems": [
+          {
+            "item": "lemon",
+            "form": "peel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "curtain-call",
+    "name": "Curtain Call",
+    "family": "Sour",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "sours"
+    ],
+    "baseSpirit": "rum",
+    "profile": [
+      "sour",
+      "herbal",
+      "sparkling"
+    ],
+    "difficulty": 2,
+    "origin": {
+      "text": "Adaptado de una receta de Arash Ghassemi, de Green Door y Schwarze Traube, Berlín. Ganó la final alemana de un concurso de ron en 2016."
+    },
+    "references": [
+      {
+        "source": "diffords",
+        "url": "https://www.diffordsguide.com/cocktails/recipe/3917/curtain-call"
+      }
+    ],
+    "specs": [
+      {
+        "id": "diffords",
+        "source": "diffords",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "basil",
+            "amount": 3,
+            "unit": "leaf",
+            "role": "modifier",
+            "stage": "muddle",
+            "published": {
+              "amount": 3,
+              "unit": "leaf"
+            }
+          },
+          {
+            "ingredientId": "rum",
+            "amount": 40,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 40,
+              "unit": "ml"
+            },
+            "note": "Blanco ligero"
+          },
+          {
+            "ingredientId": "lemon",
+            "amount": 20,
+            "unit": "ml",
+            "role": "acid",
+            "published": {
+              "amount": 20,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "simple-syrup",
+            "amount": 22.5,
+            "unit": "ml",
+            "role": "sweetener",
+            "published": {
+              "amount": 15,
+              "unit": "ml",
+              "as": "jarabe 2:1"
+            }
+          },
+          {
+            "ingredientId": "campari",
+            "amount": 10,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 10,
+              "unit": "ml"
+            }
+          },
+          {
+            "ingredientId": "sparkling-wine",
+            "amount": 30,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "published": {
+              "amount": 30,
+              "unit": "ml"
+            }
+          }
+        ],
+        "method": "shake",
+        "ice": {
+          "serve": "none",
+          "chilledGlass": true
+        },
+        "glass": "Copa coupé",
+        "glassId": "coupe",
+        "garnish": "Aceitunas negras en un palillo",
+        "garnishItems": [
+          {
+            "item": "olive",
+            "form": "skewer"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mexican-tricycle",
+    "name": "Mexican Tricycle",
+    "parentId": "bicicletta",
+    "family": "Highball",
+    "source": "author",
+    "validation": "verified",
+    "collections": [
+      "highballs",
+      "low-abv"
+    ],
+    "baseSpirit": "mezcal",
+    "profile": [
+      "highball",
+      "bitter",
+      "low-abv",
+      "sparkling"
+    ],
+    "difficulty": 1,
+    "origin": {
+      "text": "Andrew Volk, Portland Hunt + Alpine Club, Portland, Maine. Está emparentado con el Broken Bike de Jeff Morgenthaler, que a su vez parte del Bicicletta."
+    },
+    "references": [
+      {
+        "source": "punch",
+        "url": "https://punchdrink.com/recipes/mexican-tricycle/"
+      }
+    ],
+    "specs": [
+      {
+        "id": "punch",
+        "source": "punch",
+        "accessed": "2026-12-23",
+        "ingredients": [
+          {
+            "ingredientId": "mezcal",
+            "amount": 30,
+            "unit": "ml",
+            "role": "base",
+            "published": {
+              "amount": 1,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "cynar",
+            "amount": 30,
+            "unit": "ml",
+            "role": "modifier",
+            "published": {
+              "amount": 1,
+              "unit": "oz"
+            }
+          },
+          {
+            "ingredientId": "hard-cider",
+            "amount": 120,
+            "unit": "ml",
+            "role": "mixer",
+            "top": true,
+            "note": "La fuente no da la cantidad: pide completar un vaso de 10 oz (300 ml) con hielo"
+          }
+        ],
+        "method": "build",
+        "ice": {
+          "serve": "cubes"
+        },
+        "glass": "Vaso Collins",
+        "glassId": "collins",
+        "garnish": "Rodaja de lima",
+        "garnishItems": [
+          {
+            "item": "lime",
+            "form": "wheel"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+[
+  { "id": "pearl-button", "campo": "specs.0.ingredients.4.published", "valor": { "amount": 50, "unit": "ml" }, "decision": "aplicar", "pagina": "50 ml, Lemonade (English-style)", "motivo": "la página sí da la cantidad; la primera lectura la dio por ausente" },
+  { "id": "pearl-button", "campo": "specs.0.ingredients.4.amount", "valor": 50, "decision": "aplicar", "pagina": "50 ml, Lemonade (English-style)", "motivo": "cantidad nominal reemplazada por la publicada" },
+  { "id": "pearl-button", "campo": "specs.0.ingredients.4.note", "valor": "La fuente pide limonada con gas al estilo inglés", "decision": "aplicar", "pagina": "50 ml, Lemonade (English-style)", "motivo": "la nota decía que la fuente no da la cantidad" },
+  { "id": "prince-of-wales", "lectura": "b", "campo": "lines.0.unit", "valor": "unit", "decision": "aplicar", "pagina": "1 cube, Pineapple (fresh)", "motivo": "las dos lecturas dicen un cubo de piña; en el catálogo cube es el terrón de azúcar y los trozos de piña van en unit" }
+]

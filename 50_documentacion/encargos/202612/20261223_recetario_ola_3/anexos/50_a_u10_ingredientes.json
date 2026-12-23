@@ -1,0 +1,14 @@
+[
+  {
+    "id": "peach-bitters",
+    "name": "Amargo de durazno",
+    "category": "bitters",
+    "spiritFamily": "bitters",
+    "abv": 2,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "aliases": ["peach bitters", "bitter de durazno"],
+    "brands": ["Fee Brothers Peach"],
+    "substitutes": [],
+    "inInitialInventory": false
+  }
+]
