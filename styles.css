@@ -484,3 +484,32 @@ body.menu-mode main { max-width: 900px; padding: calc(24px + env(safe-area-inset
 .fam-sub .fam-card { grid-template-columns: 46px 1fr; padding: 9px; }
 .fam-sub .fam-card img { width: 46px; height: 46px; }
 @media (min-width: 640px) { .fam-root, .fam-branch { max-width: 620px; } }
+
+/* ── N8: pedir ideas ── */
+.btn.wide { width: 100%; margin-top: 8px; }
+.idea-step { margin: 30px 0 10px; font-size: 1.05rem; font-weight: 600; color: var(--text); }
+.idea-goals { display: grid; gap: 8px; }
+.idea-goal { width: 100%; padding: 12px 14px; text-align: left; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; cursor: pointer; }
+.idea-goal b { display: block; font-weight: 600; }
+.idea-goal span { color: var(--muted); font-size: 0.9rem; }
+.idea-goal[aria-pressed="true"] { border-color: var(--accent); background: var(--surface-2); }
+.idea-goal[aria-pressed="true"] b { color: var(--accent-text); }
+.idea-label { display: block; margin: 14px 0 4px; color: var(--muted); font-size: 0.9rem; }
+#idea-extra { min-height: 72px; }
+.idea-check { display: flex; align-items: center; gap: 10px; min-height: var(--tap); }
+.idea-check input { flex: none; width: 22px; height: 22px; accent-color: var(--accent); }
+.idea-msg summary { min-height: var(--tap); display: flex; align-items: center; color: var(--accent-text); cursor: pointer; }
+.idea-msg pre { margin: 0 0 12px; padding: 14px; white-space: pre-wrap; overflow-wrap: anywhere; font: 0.88rem/1.5 var(--font); color: #3B332C; background: #F3EBDD; border-radius: 12px; -webkit-user-select: text; user-select: text; }
+#idea-list { scroll-margin-top: calc(60px + env(safe-area-inset-top)); }
+#idea-list > .banner, .idea-card { margin-top: 12px; }
+.idea-card { padding: 14px; background: var(--surface); border: 1px solid var(--accent); border-radius: 14px; }
+.idea-card h4 { margin: 0; font-size: 1.25rem; font-weight: 600; }
+.idea-card p { margin: 0 0 10px; }
+.idea-card h4 + p { margin: 2px 0 0; }
+.idea-card ul { list-style: none; margin: 12px 0; padding: 0; }
+.idea-card li { display: grid; grid-template-columns: 5em 1fr; gap: 4px 10px; padding: 6px 0; }
+.idea-card li .amt { color: var(--muted); text-align: right; font-variant-numeric: tabular-nums; }
+.idea-card li small { display: block; color: var(--muted); }
+.idea-card li.ask { padding: 10px 10px 10px 0; background: var(--surface-2); border-radius: 10px; }
+.idea-card li select { margin-top: 6px; }
+.idea-card .idea-hint { margin: 8px 0 0; }

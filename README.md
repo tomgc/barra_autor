@@ -92,6 +92,10 @@ Propone una carta corta para un número de personas con lo que hay en la barra: 
 
 Lo que no sale de la receta es un supuesto grueso: 30 ml de jugo por lima, 45 por limón, 40 por mandarina, 75 por naranja y 150 por pomelo; hasta 350 g de hielo por trago, más un quinto de margen; y de una botella "más de la mitad" se cuenta con la mitad.
 
+### Pedir ideas
+
+Desde el Laboratorio, "Pedir ideas a Claude" escribe un mensaje con lo que hay en la barra, los gustos y lo que se busca, para pegarlo en una conversación. La respuesta se pega completa: la app lee lo que va de RECETA a FIN y la guarda como borrador. Pregunta por los ingredientes que no conoce, avisa lo que no entendió y pone al final las bebidas con gas. No se conecta a ningún servicio.
+
 ## 8. Cómo funciona el motor de disponibilidad
 
 `js/engine/matching.js` evalúa cada ingrediente de la receta contra el inventario, en este orden:

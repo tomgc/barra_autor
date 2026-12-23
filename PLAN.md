@@ -1,6 +1,6 @@
 # barra de autor: plan de proyecto
 
-Versión 30 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
+Versión 31 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
 
 ## 1. Decisiones tomadas
 
@@ -38,6 +38,7 @@ Versión 30 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ]
 | D31 | El Modo Barra paso a paso ofrece "Ver cómo se hace" en agitar, agitar sin hielo, revolver, colar y exprimir una piel: un dibujo animado que se abre a pedido y sigue abierto hasta ocultarlo (`js/techniques.js`). La piel se dibuja solo si la receta dice que se exprime | Aprobado por Tomás el 2026-12-22 con maqueta. A pedido, para que las cantidades sigan a la vista; "Piel de limón" a secas no pide exprimirla y no se agrega lo que la fuente no dice |
 | D32 | Lo que la preparación pide va como paso y no solo en la nota: vaso precalentado (`ice.warmGlass`), un revuelto después de completar (`finalStir`) y colar un licuado (`strain: true`). El agua caliente es un ingrediente propio (`hot-water`) y nunca falta, igual que el agua fría (D30) | La segunda ola trajo tragos calientes, y el Modo Barra decía "Agua fría" en tres que van con agua hirviendo |
 | D33 | Árbol de familias (N7): sale de `parentId` y de los ingredientes, sin datos nuevos. Un ingrediente que entra en el lugar de otro cuenta como un solo cambio, siempre respecto de la madre inmediata, y las líneas opcionales no cuentan. Las 12 familias más grandes van en la tira y las demás en una lista | Maqueta aprobada por Tomás (2026-12-22); las recetas nuevas y las variantes propias entran solas |
+| D34 | Pedir ideas (N8): la app arma un mensaje de texto con la barra, los gustos y lo que se busca, y lee la respuesta pegada entre RECETA y FIN. No se conecta a ningún servicio ni guarda claves. Un ingrediente que no conoce se pregunta, nunca se adivina, y lo que no entiende queda en las notas del borrador | Maqueta aprobada por Tomás (2026-12-22). El repositorio es público y la app no tiene servidor: copiar y pegar no expone nada |
 | D8 | `validation` en cada receta: owner / verified / approved (desde D20 el catálogo solo admite verified) | Trazabilidad de cada spec: entregada por Tomás, contrastada con la referencia, o propuesta y aprobada. |
 
 ## 2. Modelo de datos (corrección clave de la spec)
@@ -128,6 +129,7 @@ Ruta de la sesión 4 (2026-12-22). Tomás postergó para el final todas las revi
 - [x] P13, primera parte: técnicas animadas en el Modo Barra (D31, caché `mba-v17`). Siguen pendientes N6 a N8.
 - [x] P11, segunda ola: 210 recetas y 22 ingredientes cargados, 606 recetas en total (`50_documentacion/encargos/202612/20261222_recetario_ola_2/`, con su evaluación; caché `mba-v18`). Fuera: vaso de shot y tragos en capas (la app no sabe armar sus pasos) y calafate (ninguna fuente admitida tiene recetas). Nueve son casi iguales a otra; están listadas en el log, por si Tomás quiere quitar alguna.
 - [x] N7, árbol de familias: `js/engine/families.js` y la vista `#/familias`, con entrada desde Recetas y desde cada receta con parientes (D33; caché `mba-v19`).
+- [x] N8, pedir ideas: `js/engine/ideas.js` y la vista `#/ideas`, con entrada desde el Laboratorio (D34; caché `mba-v20`).
 
 Ruta aprobada el 2026-12-22 (sesión 3):
 
@@ -140,7 +142,7 @@ Pedidos de Tomás del 2026-12-22, desarrollados en `50_documentacion/activa/50_p
 
 - [~] P11: revisión web de recetas nuevas para un recetario muchísimo más amplio (etapa 3 de la propuesta). Primera ola cargada: 200 recetas, 396 en total (`50_documentacion/encargos/202612/20261222_recetario_ola_1/`). Tomás decidió cargarlas todas y quitar después la que no le guste; antes pasaron una auditoría externa (`anexos/50_auditoria_externa.md`, con lo que queda a su criterio). Para la próxima ola: vaso de shot, Caneflower, Esmeralda y calafate en otras fuentes; sin Imbibe, Liquor.com ni Saveur, que no se dejan leer.
 - [x] P12: arquitectura de datos auditada y mejorada (etapas 1 y 2 de la propuesta; caché `mba-v10`).
-- [~] P13: funcionalidades nuevas. Hechas: N1 Modo Barra paso a paso, N2 spec por fuente, N3 página de ingrediente, N4 Noche en casa y N5 estado de las botellas (D24). Siguen N6 a N8.
+- [~] P13: funcionalidades nuevas. Hechas: N1 Modo Barra paso a paso, N2 spec por fuente, N3 página de ingrediente, N4 Noche en casa y N5 estado de las botellas (D24). También N7 (D33) y N8 (D34). Sigue N6, cuando haya calificaciones.
 - [x] P15: ilustraciones compuestas desde los datos (etapa 4, D23). Los colores de los ingredientes nuevos y los garnish que faltaban para la primera ola ya están.
 - [x] P14: ninguna spec queda con la fuente por confirmar. Además se releyeron las 126 specs anteriores que nadie había contrastado en la sesión 3; con Greenpoint, 8 se corrigieron (D29).
 - [ ] P4 suma los desvíos del eco de `/apertura`: 3 archivos de datos de encargos sin autorización registrada, y `index.html` y `tests.html` alcanzados por `/*.html` del `.gitignore`.

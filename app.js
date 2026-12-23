@@ -15,6 +15,7 @@ import { newDraft, duplicateDraft, validateDraft, draftToRecipe, suggestVariantN
 import { scaleRecipe, SERVING_OPTIONS } from "./js/engine/scaling.js";
 import { searchRecipes, filterByProfile } from "./js/engine/search.js";
 import { applySpec } from "./js/engine/specs.js";
+import { buildIdeaMessage, ideaToDraft, readIdeas, tastesOf, IDEA_DEFAULTS, IDEA_GOALS } from "./js/engine/ideas.js";
 import { familyList, familyRoot, familyTree, FAMILY_STAGES } from "./js/engine/families.js";
 import { buildSteps } from "./js/engine/steps.js";
 import { techniqueFor, techniqueSvg } from "./js/techniques.js";
@@ -57,7 +58,7 @@ const collectionsById = indexById(COLLECTIONS);
 const app = {
   state: null,
   storageMode: "local",
-  ui: { query: "", pendingImport: null, confirmReset: false, bar: null, adjust: {}, confirmDelete: null, labErrors: [], todayProfile: [], todayOffset: 0, todaySeen: [], showPrices: false, recipeLimit: PAGE_SIZE, invQuery: "", night: null, family: null }
+  ui: { query: "", pendingImport: null, confirmReset: false, bar: null, adjust: {}, confirmDelete: null, labErrors: [], todayProfile: [], todayOffset: 0, todaySeen: [], showPrices: false, recipeLimit: PAGE_SIZE, invQuery: "", night: null, family: null, ideas: null }
 };
 
 // Ajustes de intensidad y dulce/seco por receta (efímeros: la spec original nunca cambia).
@@ -793,6 +794,7 @@ function viewLab() {
     <h2>Laboratorio</h2>
     <p class="muted small">Experimenta sin tocar el catálogo. Un borrador pasa a tus recetas solo cuando lo conviertes.</p>
     <button class="btn primary" data-action="lab-new" style="width:100%">Nuevo experimento</button>
+    <a class="btn wide" href="#/ideas">Pedir ideas a Claude</a>
 
     <h3>Borradores</h3>
     ${drafts.length ? drafts.map((d) => `
@@ -881,6 +883,144 @@ function viewLabEditor(id) {
     </div>
     <p class="muted small">Los cambios del borrador se guardan solos. Editado ${fmtDate(d.updatedAt)}.</p>
   `;
+}
+
+// ───────── PEDIR IDEAS (N8) ─────────
+
+const IDEA_GOAL_TEXT = {
+  new: ["Un trago nuevo con lo que tengo", "Sin comprar nada"],
+  bottle: ["Aprovechar una botella", "Eliges cuál y el trago se arma alrededor"],
+  variant: ["Una variación de un trago", "Parte de uno que ya te gusta"],
+  ask: ["Otra cosa", "Lo escribes con tus palabras"]
+};
+
+// Lo elegido se guarda en preferencias: el teléfono puede cerrar la app mientras se conversa en otra.
+function ideaPrefs() {
+  const p = { ...IDEA_DEFAULTS, ...app.state.preferences.ideas };
+  const bottles = ideaBottles();
+  if (!IDEA_GOALS.includes(p.goal)) p.goal = "new";
+  if (!bottles.some((i) => i.id === p.bottle)) p.bottle = bottles[0]?.id ?? "";
+  if (!recipesById()[p.parent]) p.parent = (allRecipes().find((r) => userEntry(r.id).favorite) ?? allRecipes()[0]).id;
+  return p;
+}
+function setIdeaPref(patch) {
+  app.state.preferences.ideas = { ...ideaPrefs(), ...patch };
+  persist();
+}
+const inMyBar = () => allIngredients().filter((i) => !ALWAYS_THERE.has(i.id) && isAvailable(app.state.inventory, i.id));
+const ideaBottles = () => inMyBar().filter((i) => i.category === "spirit" || i.category === "modifier");
+
+function ideaMessage() {
+  const p = ideaPrefs();
+  const mine = inMyBar();
+  const ratingOf = (id) => userEntry(id).rating || sessionRatingAverage(app.state.history, id);
+  return buildIdeaMessage({
+    goal: {
+      new: "Un trago nuevo que salga con lo que tengo, sin comprar nada.",
+      bottle: p.bottle ? `Un trago para aprovechar esta botella: ${ingredientName(p.bottle)}.` : "Un trago nuevo.",
+      variant: `Una variación de ${recipesById()[p.parent].name}, que lleva ${recipesById()[p.parent].ingredients.map((l) => `${formatAmount({ amount: l.amount, unit: l.unit })} de ${ingredientName(l.ingredientId)}`).join(", ")}.`,
+      ask: ""
+    }[p.goal],
+    extra: p.extra,
+    bar: p.bar ? INGREDIENT_CATEGORIES.map((c) => ({ name: c.name, items: mine.filter((i) => i.category === c.id).map((i) => i.name) })).filter((g) => g.items.length) : null,
+    low: mine.filter((i) => app.state.inventory[i.id]?.status === "low").map((i) => i.name),
+    tastes: p.tastes ? tastesOf(allRecipes(), app.state.userState, ratingOf) : null
+  });
+}
+
+function ideaCard(idea, k) {
+  const saved = app.ui.ideas.saved[k];
+  const parent = ideaParent();
+  const pending = idea.lines.some((l) => !l.ingredientId || !l.amount);
+  const mine = inMyBar();
+  const option = (i) => `<option value="${esc(i.id)}">${esc(i.name)}</option>`;
+  const rows = idea.lines.map((l, i) => {
+    const ing = ingredientsById()[l.ingredientId];
+    const amount = l.amount ? formatAmount({ amount: l.amount, unit: l.unit }) : "Sin cifra";
+    const notes = [
+      l.chosen ? `En vez de ${l.written}` : "",
+      ing && !ALWAYS_THERE.has(ing.id) && !isAvailable(app.state.inventory, ing.id) ? "No está en tu barra" : "",
+      l.amountNote ? `Revisa la cantidad: decía "${l.amountNote}"` : ""
+    ].filter(Boolean).map((t) => `<small>${esc(t)}</small>`).join("");
+    const picker = ing ? "" : `<small>No lo conozco. ¿Cuál uso?</small>
+      <select data-action="idea-pick" data-idea="${k}" data-index="${i}" aria-label="Ingrediente para ${esc(l.written)}">
+        <option value="">Elegir…</option>
+        ${l.options.length ? `<optgroup label="Parecidos">${l.options.map((x) => option(ingredientsById()[x])).join("")}</optgroup>` : ""}
+        <optgroup label="En mi barra">${mine.filter((x) => !l.options.includes(x.id)).map(option).join("")}</optgroup>
+      </select>`;
+    return `<li${ing ? "" : ' class="ask"'}><span class="amt">${esc(amount)}</span><span>${esc(ing?.name ?? l.written)}${notes}${picker}</span></li>`;
+  }).join("");
+  return `
+    <div class="idea-card">
+      <h4>${esc(idea.name || "Idea sin nombre")}</h4>
+      ${parent ? `<p class="muted small">Variación de ${esc(parent.name)}</p>` : ""}
+      <p class="muted small">${[idea.method ? METHOD_LABELS[idea.method] : "Método por revisar", idea.glass, ICE_LABELS[idea.ice]].filter(Boolean).map((t, i) => esc(i ? t.toLowerCase() : t)).join(", ")}</p>
+      <ul>${rows}</ul>
+      ${idea.unread.length ? `<p class="small st-low">No pude leer: ${esc(idea.unread.join("; "))}. Queda en las notas.</p>` : ""}
+      ${idea.garnish ? `<p class="small"><span class="muted">Decoración:</span> ${esc(idea.garnish)}</p>` : ""}
+      ${idea.notes ? `<p class="small"><span class="muted">Nota:</span> ${esc(idea.notes)}</p>` : ""}
+      ${saved ? `<p class="st-ok">Guardada en el Laboratorio como borrador.</p><a class="btn wide" href="#/lab/${esc(saved)}">Abrir el borrador</a>`
+        : `<button class="btn primary wide" data-action="idea-save" data-idea="${k}">Guardar en el Laboratorio</button>
+      ${pending ? `<p class="muted small idea-hint">Puedes guardarla igual: lo que falta se completa en el Laboratorio.</p>` : ""}`}
+    </div>`;
+}
+
+const ideaParent = () => { const p = ideaPrefs(); return p.goal === "variant" ? recipesById()[p.parent] : null; };
+
+function viewIdeas() {
+  const p = ideaPrefs();
+  const ui = (app.ui.ideas ??= { text: "", list: null, saved: {} });
+  const bottles = ideaBottles();
+  const pick = (id, label, options, current) => `<select id="idea-${id}" data-action="idea-pref" data-field="${id}" aria-label="${label}">
+    ${options.map((o) => `<option value="${esc(o.id)}"${o.id === current ? " selected" : ""}>${esc(o.name)}</option>`).join("")}</select>`;
+  const goals = IDEA_GOALS.filter((g) => g !== "bottle" || bottles.length).map((g) => `
+    <button class="idea-goal" data-action="idea-goal" data-value="${g}" aria-pressed="${p.goal === g}"><b>${IDEA_GOAL_TEXT[g][0]}</b><span>${IDEA_GOAL_TEXT[g][1]}</span></button>
+    ${p.goal === g && g === "bottle" ? pick("bottle", "Botella", bottles, p.bottle) : ""}
+    ${p.goal === g && g === "variant" ? pick("parent", "Trago", [...allRecipes()].sort((a, b) => a.name.localeCompare(b.name, "es")), p.parent) : ""}`).join("");
+  return `
+    ${storageBanner()}
+    <p><a href="#/lab">← Laboratorio</a></p>
+    <h2>Pedir ideas a Claude</h2>
+    <p class="muted">La app escribe el mensaje con tu barra y tus gustos. Tú lo llevas, y la receta que vuelva entra al Laboratorio.</p>
+
+    <h3 class="idea-step">1. Qué buscas</h3>
+    <div class="idea-goals" role="group" aria-label="Qué buscas">${goals}</div>
+    <label class="idea-label" for="idea-extra">${p.goal === "ask" ? "Qué quieres pedirle" : "Algo más que deba saber (opcional)"}</label>
+    <textarea id="idea-extra" rows="2" data-action="idea-extra" placeholder="Seco, para antes de comer, sin huevo…">${esc(p.extra)}</textarea>
+
+    <h3 class="idea-step">2. Lleva el mensaje</h3>
+    <label class="idea-check"><input type="checkbox" id="idea-bar" data-action="idea-pref" data-field="bar"${p.bar ? " checked" : ""}> Incluir lo que hay en mi barra (${inMyBar().length})</label>
+    <label class="idea-check"><input type="checkbox" id="idea-tastes" data-action="idea-pref" data-field="tastes"${p.tastes ? " checked" : ""}> Incluir mis favoritos y calificaciones</label>
+    <details class="idea-msg" id="idea-msg"><summary>Leer el mensaje antes</summary><pre>${esc(ideaMessage())}</pre></details>
+    <div class="fam-actions"><button class="btn primary" data-action="idea-copy">Copiar mensaje</button><button class="btn" data-action="idea-share">Compartir</button></div>
+    <p class="muted small">La app no envía nada por su cuenta: tú eliges dónde pegarlo.</p>
+
+    <h3 class="idea-step">3. Trae la receta</h3>
+    <label class="visually-hidden" for="idea-text">Respuesta de Claude</label>
+    <textarea id="idea-text" rows="4" data-action="idea-text" placeholder="Pega aquí la respuesta completa">${esc(ui.text)}</textarea>
+    <button class="btn wide" data-action="idea-read">Leer la respuesta</button>
+    <div id="idea-list" aria-live="polite">${ui.list
+      ? ui.list.length ? ui.list.map(ideaCard).join("") : `<p class="banner">No encontré una receta en ese texto. Pídele a Claude que la repita con el formato del mensaje, desde RECETA hasta FIN.</p>`
+      : ""}</div>
+  `;
+}
+
+function ideaMissingAsk() {
+  const p = ideaPrefs();
+  if (p.goal !== "ask" || p.extra.trim()) return false;
+  toast("Escribe primero qué quieres pedirle.");
+  document.getElementById("idea-extra")?.focus();
+  return true;
+}
+
+async function copyIdeaMessage() {
+  try {
+    await navigator.clipboard.writeText(ideaMessage());
+    toast("Mensaje copiado: pégalo en Claude.");
+  } catch {
+    document.getElementById("idea-msg")?.setAttribute("open", "");
+    toast("No se pudo copiar solo. Selecciona el mensaje y cópialo a mano.");
+  }
 }
 
 function currentDraft() {
@@ -1333,6 +1473,7 @@ function render({ focus = false } = {}) {
     title = "Familias, " + title;
   }
   else if (parts[0] === "comparar") { html = viewCompare(params); nav = "recipes"; title = "Comparar specs · " + title; }
+  else if (parts[0] === "ideas") { html = viewIdeas(); nav = "lab"; title = "Pedir ideas, " + title; }
   else if (parts[0] === "lab" && parts[1]) { html = viewLabEditor(decodeURIComponent(parts[1])); nav = "lab"; title = "Borrador · " + title; }
   else if (parts[0] === "lab") { html = viewLab(); nav = "lab"; title = "Laboratorio · " + title; }
   else if (parts[0] === "noche" && parts[2] === "carta") { const id = decodeURIComponent(parts[1]); html = viewNightMenu(id); nav = "home"; title = nightById(id)?.name ?? "Carta"; }
@@ -1413,6 +1554,34 @@ function onClick(e) {
       app.ui.recipeLimit += PAGE_SIZE;
       render();
       break;
+    case "idea-goal":
+      setIdeaPref({ goal: value });
+      rerenderKeepingFocus(el);
+      break;
+    case "idea-copy":
+      if (!ideaMissingAsk()) copyIdeaMessage();
+      break;
+    case "idea-share":
+      if (!ideaMissingAsk()) share("Ideas para mi barra", ideaMessage());
+      break;
+    case "idea-read":
+      app.ui.ideas.list = readIdeas(app.ui.ideas.text, allIngredients());
+      app.ui.ideas.saved = {};
+      rerenderKeepingFocus(el);
+      document.getElementById("idea-list")?.scrollIntoView({ block: "start" });
+      break;
+    case "idea-save": {
+      const k = Number(el.dataset.idea);
+      const draft = ideaToDraft(app.ui.ideas.list[k], ingredientsById(), ideaParent());
+      app.state.lab.push(draft);
+      app.ui.ideas.saved[k] = draft.id;
+      persist();
+      const y = window.scrollY;
+      render();
+      window.scrollTo(0, y);
+      document.querySelector(`a[href="#/lab/${draft.id}"]`)?.focus({ preventScroll: true });
+      break;
+    }
     case "fam-open":
       app.ui.family.open = app.ui.family.open === id ? null : id;
       rerenderKeepingFocus(el);
@@ -1821,6 +1990,14 @@ function onInput(e) {
       d.ingredients[Number(el.dataset.index)].amount = el.value.trim() === "" ? "" : (Number.isFinite(n) ? n : el.value);
       touchDraft(d);
     }
+  } else if (el.dataset.action === "idea-extra") {
+    // Sin re-renderizar, para no perder el cursor; el mensaje de abajo se actualiza solo.
+    app.state.preferences.ideas = { ...ideaPrefs(), extra: el.value };
+    document.querySelector("#idea-msg pre").textContent = ideaMessage();
+    clearTimeout(onInput.timer);
+    onInput.timer = setTimeout(persist, 400);
+  } else if (el.dataset.action === "idea-text") {
+    app.ui.ideas.text = el.value;
   } else if (el.dataset.action === "session-notes") {
     if (app.ui.bar) app.ui.bar.notes = el.value;
   } else if (el.dataset.action === "notes") {
@@ -1846,6 +2023,22 @@ function onChange(e) {
     if (el.dataset.field === "top") line.top = el.checked || undefined;
     else line[el.dataset.field] = el.value;
     touchDraft(d);
+    return;
+  }
+  if (action === "idea-pref") {
+    setIdeaPref({ [el.dataset.field]: el.type === "checkbox" ? el.checked : el.value });
+    rerenderKeepingFocus(el);
+    return;
+  }
+  if (action === "idea-pick") {
+    if (!el.value) return;
+    const line = app.ui.ideas.list[Number(el.dataset.idea)].lines[Number(el.dataset.index)];
+    line.ingredientId = el.value;
+    line.chosen = true;
+    const y = window.scrollY;
+    render();
+    window.scrollTo(0, y);
+    document.querySelector(`[data-action="idea-save"][data-idea="${el.dataset.idea}"]`)?.focus({ preventScroll: true });
     return;
   }
   if (action === "family-pick") {

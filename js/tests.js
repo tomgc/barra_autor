@@ -21,6 +21,7 @@ import { levelsFor, needsRestock, safeMl, shoppingList } from "./engine/stock.js
 import { batchAmounts, batchPlan, nightMoment, nightNeeds, nightShopping, planMenu, sortMenu, splitServings } from "./engine/night.js";
 import { similarRecipes, whatToDrink, shoppingSuggestions, ingredientReport } from "./engine/discovery.js";
 import { applySpec } from "./engine/specs.js";
+import { buildIdeaMessage, ideaToDraft, matchIngredient, readIdeas, tastesOf } from "./engine/ideas.js";
 import { familyChanges, familyList, familyRoot, familyTree, FAMILY_STAGES } from "./engine/families.js";
 import { buildSteps, lineStage } from "./engine/steps.js";
 import { TECHNIQUES, techniqueFor, techniqueSvg } from "./techniques.js";
@@ -736,6 +737,71 @@ export function runTests() {
   test("Elegir otra spec también cambia el revuelto final", () => {
     const r = { id: "x", specId: "a", finalStir: true, specs: [{ id: "a", finalStir: true }, { id: "b", ingredients: [] }] };
     eq(applySpec(r, "b").finalStir, undefined, "no se arrastra");
+  });
+
+  // ── N8: pedir ideas ──
+  const reply = `Una idea seca y aromática.
+
+**RECETA**
+**Nombre:** Tarde de prueba
+**Método:** agitar
+**Vaso:** copa coupé
+**Hielo:** sin hielo
+**Decoración:** piel de limón
+**Ingredientes:**
+- 50 ml | Pisco | base
+- 7,5 ml | Jarabe de romero | endulzante
+- 2 cl | Jugo de limón | ácido
+- 60 ml | Soda | mixer
+- 1/2 | Huevo (clara) | textura
+- Completar | Ginger Ale | mixer
+**Nota:** Si no haces el jarabe, usa Jarabe de Goma.
+FIN
+
+Dime si la quieres más seca.`;
+  test("Ideas: lee la receta de una respuesta entera, con negritas y texto alrededor", () => {
+    const [r, ...rest] = readIdeas(reply, INGREDIENTS);
+    eq(rest.length, 0, "una receta");
+    eq([r.name, r.method, r.glass, r.ice, r.garnish], ["Tarde de prueba", "shake", "copa coupé", "none", "piel de limón"], "datos");
+    eq(r.lines.map((l) => [l.amount, l.unit, l.ingredientId, l.role]), [[50, "ml", "pisco", "base"], [7.5, "ml", null, "sweetener"], [20, "ml", "lemon", "acid"], [60, "ml", "soda", "mixer"], [0.5, "unit", "egg-white", "texture"], ["", "unit", "ginger-ale", "mixer"]], "líneas");
+    eq(r.notes, "Si no haces el jarabe, usa Jarabe de Goma.", "la nota termina en FIN");
+  });
+  test("Ideas: un ingrediente desconocido no se adivina, se ofrecen parecidos", () => {
+    const m = matchIngredient("Jarabe de romero", INGREDIENTS);
+    eq(m.id, null, "sin adivinar");
+    assert(m.options.length > 0 && m.options.every((id) => ingById[id]), "parecidos");
+  });
+  test("Ideas: lo que no se entiende se avisa y queda en las notas del borrador", () => {
+    const [r] = readIdeas("RECETA\nNombre: X\nMétodo: flotar\nIngredientes:\n- 45 ml de Pisco\n- un toque de humo\n- 2 trozos | Piña | textura\nFIN", INGREDIENTS);
+    eq([r.method, r.lines[0].ingredientId, r.unread], [null, "pisco", ["un toque de humo"]], "lectura");
+    const d = ideaToDraft(r, ingById);
+    for (const t of ["un toque de humo", "2 trozos", "flotar"]) assert(d.notes.includes(t), t);
+  });
+  test("Ideas: el borrador se convierte en receta con pasos correctos y el gas al final", () => {
+    const [r] = readIdeas(reply, INGREDIENTS);
+    r.lines[1].ingredientId = "simple-syrup"; r.lines[1].chosen = true;
+    r.lines[5].amount = 30;
+    const d = ideaToDraft(r, ingById, recById["pisco-sour"]);
+    eq(validateDraft(d, ingById), [], "válido");
+    const rec = draftToRecipe(d, new Set());
+    eq([rec.parentId, rec.baseSpirit], ["pisco-sour", "pisco"], "variante");
+    assert(rec.specNote.includes("en vez de Jarabe de romero"), "el cambio queda anotado");
+    const top = buildSteps(rec).find((s) => s.action === "top");
+    eq(top.lines.map((i) => rec.ingredients[i].ingredientId), ["soda", "ginger-ale"], "con gas al final");
+  });
+  test("Ideas: el mensaje lleva lo pedido y pegarlo por error no crea una receta", () => {
+    const m = buildIdeaMessage({ goal: "Algo seco.", extra: " Sin huevo ", bar: [{ name: "Destilados", items: ["Pisco", "Ron"] }], low: ["Ron"], tastes: { liked: ["Negroni (5 de 5)"], disliked: [] } });
+    for (const t of ["Algo seco.", "Sin huevo", "Destilados: Pisco, Ron", "Queda poco: Ron", "Me gustan: Negroni (5 de 5)"]) assert(m.includes(t), t);
+    assert(!m.includes("No me convencieron"), "sin líneas vacías");
+    assert(!buildIdeaMessage({ goal: "X" }).includes("MI BARRA"), "sin la barra si no se incluye");
+    eq(readIdeas(m, INGREDIENTS), [], "la plantilla no es una receta");
+    eq(readIdeas(`${m}\n\n${reply}`, INGREDIENTS).length, 1, "conversación completa");
+    eq(readIdeas("", INGREDIENTS), [], "vacío");
+  });
+  test("Ideas: los gustos salen de favoritos y calificaciones", () => {
+    const rate = { negroni: 5, daiquiri: 2, "mai-tai": 3 };
+    const t = tastesOf(RECIPES, { negroni: { favorite: true }, manhattan: { favorite: true } }, (id) => rate[id]);
+    eq(t, { liked: ["Negroni (5 de 5, favorito)", "Manhattan (favorito)"], disliked: ["Daiquiri (2 de 5)"] }, "gustos");
   });
 
   return results;
