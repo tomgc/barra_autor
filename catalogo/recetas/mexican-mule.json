@@ -82,7 +82,8 @@
           "form": "sprig"
         }
       ],
-      "specNote": "Difford's pide 10 ml de jarabe 2:1; aquí son 15 ml de jarabe 1:1. Se llena con cubos hasta dos tercios y se corona con hielo picado. Vale también un vaso Collins."
+      "specNote": "Difford's pide 10 ml de jarabe 2:1; aquí son 15 ml de jarabe 1:1. Se llena con cubos hasta dos tercios y se corona con hielo picado. Vale también un vaso Collins.",
+      "finalStir": true
     }
   ]
 }

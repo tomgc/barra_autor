@@ -75,7 +75,8 @@
           "item": "coffee-beans"
         }
       ],
-      "specNote": "Se sirve caliente. El café se revuelve con el tequila y el jarabe antes de poner la crema."
+      "specNote": "Se sirve caliente. El café se revuelve con el tequila y el jarabe antes de poner la crema.",
+      "finalStir": true
     }
   ]
 }

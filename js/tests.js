@@ -406,7 +406,8 @@ export function runTests() {
   });
   test("Lo que tiene gas nunca se agita ni se revuelve con hielo", () => {
     const gas = new Set(["soda", "tonic", "ginger-beer", "ginger-ale", "cola", "sparkling-wine", "stout", "grapefruit-soda", "lemon-lime-soda"]);
-    const allowed = ["gin-gin-mule"];   // la fuente la agita con el resto
+    // Gin Gin Mule: la fuente la agita con el resto. Bellini: la IBA lo revuelve apenas con el puré en el vaso mezclador.
+    const allowed = ["gin-gin-mule", "bellini"];
     const bad = RECIPES.flatMap((r) => [r, ...(r.specs ?? [])].filter((s) => s.method !== "build" && s.ingredients.some((l) => gas.has(l.ingredientId) && lineStage(l) === "main")).map(() => r.id));
     eq([...new Set(bad)].filter((id) => !allowed.includes(id)), [], "gas en la coctelera");
   });

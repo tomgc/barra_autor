@@ -76,7 +76,8 @@
           "item": "cherry"
         }
       ],
-      "specNote": "La IBA indica que con gin Old Tom pasa a ser un Tom Collins."
+      "specNote": "La IBA indica que con gin Old Tom pasa a ser un Tom Collins.",
+      "finalStir": true
     }
   ]
 }

@@ -101,7 +101,8 @@
           "form": "sprig"
         }
       ],
-      "specNote": "Se revuelven los cuatro primeros ingredientes y se cuelan sobre hielo picado; la soda va al final."
+      "specNote": "Se revuelven los cuatro primeros ingredientes y se cuelan sobre hielo picado; la soda va al final.",
+      "finalStir": true
     }
   ]
 }

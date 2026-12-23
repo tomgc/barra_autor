@@ -67,7 +67,8 @@
           "form": "wedge"
         }
       ],
-      "specNote": "Spec de Difford's, con cordial de lima. Difford's no da volumen de ginger ale; 60 ml es el nominal para un vaso Old Fashioned."
+      "specNote": "Spec de Difford's, con cordial de lima. Difford's no da volumen de ginger ale; 60 ml es el nominal para un vaso Old Fashioned.",
+      "finalStir": true
     }
   ]
 }

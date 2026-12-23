@@ -95,7 +95,8 @@
           "form": "skewer"
         }
       ],
-      "specNote": "El trago imita el color y el sabor de un vino naranja. Las uvas se cuecen unos 5 minutos a fuego bajo en aperitivo de naranja amargo con un poco de agua, y al final va el triple sec; sin ellas el trago sale igual."
+      "specNote": "El trago imita el color y el sabor de un vino naranja. Las uvas se cuecen unos 5 minutos a fuego bajo en aperitivo de naranja amargo con un poco de agua, y al final va el triple sec; sin ellas el trago sale igual.",
+      "finalStir": true
     }
   ]
 }

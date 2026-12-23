@@ -86,7 +86,8 @@
           "form": "wheel"
         }
       ],
-      "specNote": "La IBA no fija el tipo de hielo; Difford's usa picado. Soda: 60 ml como volumen nominal."
+      "specNote": "La IBA no fija el tipo de hielo; Difford's usa picado. Soda: 60 ml como volumen nominal.",
+      "finalStir": true
     }
   ]
 }

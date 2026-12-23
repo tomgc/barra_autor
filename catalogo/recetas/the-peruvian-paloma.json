@@ -77,7 +77,8 @@
           "item": "salt",
           "form": "rim"
         }
-      ]
+      ],
+      "finalStir": true
     }
   ]
 }

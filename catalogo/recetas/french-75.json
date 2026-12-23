@@ -60,7 +60,8 @@
       "glassId": "flauta",
       "garnish": "Sin garnish",
       "garnishItems": [],
-      "specNote": "Se agitan gin, limón y jarabe; se completa con espumante."
+      "specNote": "Se agitan gin, limón y jarabe; se completa con espumante.",
+      "finalStir": true
     }
   ]
 }

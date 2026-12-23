@@ -41,7 +41,7 @@
           "amount": 100,
           "unit": "ml",
           "role": "base",
-          "top": true
+          "note": "Se agrega sobre el puré, sin batir"
         }
       ],
       "method": "stir",

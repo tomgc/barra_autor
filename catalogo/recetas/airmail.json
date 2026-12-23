@@ -77,7 +77,8 @@
           "or": true,
           "form": "sprig"
         }
-      ]
+      ],
+      "finalStir": true
     }
   ]
 }

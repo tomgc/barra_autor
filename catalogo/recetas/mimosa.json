@@ -54,7 +54,8 @@
           "form": "peel",
           "optional": true
         }
-      ]
+      ],
+      "finalStir": true
     }
   ]
 }

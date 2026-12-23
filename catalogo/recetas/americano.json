@@ -64,7 +64,8 @@
           "form": "peel"
         }
       ],
-      "specNote": "IBA: \"un chorro\" de soda; 30 ml como volumen nominal."
+      "specNote": "IBA: \"un chorro\" de soda; 30 ml como volumen nominal.",
+      "finalStir": true
     }
   ]
 }

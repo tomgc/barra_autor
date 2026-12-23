@@ -70,7 +70,8 @@
           "form": "wheel"
         }
       ],
-      "specNote": "Spec de Punch (nombre exacto). Soda: 2 oz como volumen nominal. Difford's la publica como Bicicletta Spritz, con 40 ml de cada parte."
+      "specNote": "Spec de Punch (nombre exacto). Soda: 2 oz como volumen nominal. Difford's la publica como Bicicletta Spritz, con 40 ml de cada parte.",
+      "finalStir": true
     }
   ]
 }

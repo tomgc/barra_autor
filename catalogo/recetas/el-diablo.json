@@ -89,7 +89,8 @@
           "form": "wedge"
         }
       ],
-      "specNote": "Se agitan los tres primeros ingredientes; la ginger beer se agrega en el vaso."
+      "specNote": "Se agitan los tres primeros ingredientes; la ginger beer se agrega en el vaso.",
+      "finalStir": true
     }
   ]
 }

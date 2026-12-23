@@ -64,7 +64,8 @@
           "item": "orange",
           "form": "wheel"
         }
-      ]
+      ],
+      "finalStir": true
     }
   ]
 }

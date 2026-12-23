@@ -75,7 +75,8 @@
           "item": "cherry"
         }
       ],
-      "specNote": "Difford's usa Old Tom gin y 15 ml de jarabe 2:1; aquí va London Dry y 22,5 ml de jarabe 1:1."
+      "specNote": "Difford's usa Old Tom gin y 15 ml de jarabe 2:1; aquí va London Dry y 22,5 ml de jarabe 1:1.",
+      "finalStir": true
     }
   ]
 }

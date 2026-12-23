@@ -86,7 +86,8 @@
           "item": "mint",
           "form": "sprig"
         }
-      ]
+      ],
+      "finalStir": true
     }
   ]
 }

@@ -1,0 +1,123 @@
+# Revisión del revuelto final (2026-12-22)
+
+Las 113 recetas que se completan con soda, espumante, tónica, café o agua y no traían `finalStir` se contrastaron con su página, una por una, con una sola pregunta: si la fuente pide revolver después de completar el vaso (fuente: WebFetch, una consulta por página; conteo por guion). Las cantidades no se tocaron.
+
+- **Sí lo pide:** 37. Quedan con `finalStir: true`.
+- **Caso aparte:** Bellini. La IBA revuelve apenas el puré con el espumante en el vaso mezclador; la app revolvía solo el puré y agregaba el espumante en la copa. Ahora sigue a la página.
+- **No lo pide:** 75. Sin cambios. Varias de Difford's vierten la soda mientras se cuela, y Champagne Julep, Mock Margarita y Ginger Beer Daiquiri mezclan el gas antes de colar: su nota ya lo explicaba.
+
+| Receta | Página | Revuelto después de completar |
+|---|---|---|
+| el-alfonso | https://www.diffordsguide.com/cocktails/recipe/40/alfonso | No |
+| americano | https://iba-world.com/iba-cocktail/americano/ | Sí |
+| moscow-mule | https://iba-world.com/iba-cocktail/moscow-mule/ | Sí |
+| tom-collins | https://www.diffordsguide.com/cocktails/recipe/1972/tom-collins | Sí |
+| gin-fizz | https://iba-world.com/iba-cocktail/gin-fizz/ | No |
+| chilcano | https://www.diffordsguide.com/cocktails/recipe/3490/chilcano-de-pisco | Sí |
+| gin-tonic | https://www.diffordsguide.com/cocktails/recipe/835/gin-and-tonic | No |
+| scotch-highball | https://www.diffordsguide.com/cocktails/recipe/4794/scotch-whisky-highball | No |
+| campari-soda | https://punchdrink.com/recipes/campari-and-soda/ | No |
+| gin-rickey | https://punchdrink.com/recipes/gin-rickey/ | No |
+| french-75 | https://iba-world.com/iba-cocktail/french-75/ | Sí |
+| negroni-sbagliato | https://www.diffordsguide.com/cocktails/recipe/2515/negroni-sbagliato | Sí |
+| mimosa | https://iba-world.com/iba-cocktail/mimosa/ | Sí |
+| mojito | https://iba-world.com/iba-cocktail/mojito/ | Sí |
+| cuba-libre | https://iba-world.com/iba-cocktail/cuba-libre/ | No |
+| piscola | https://www.diffordsguide.com/en-au/cocktails/recipe/1564/piscola | Sí |
+| tennessee-mule | https://jackdaniels.com/recipes/tennessee-mule | No |
+| london-mule | https://www.finedininglovers.com/explore/articles/london-mule-even-fresher-moscow-mule-alternative | Sí |
+| cynar-julep | https://www.saveur.com/article/recipes/cynar-julep/ | No |
+| kir-royale | https://www.diffordsguide.com/en-au/cocktails/recipe/1109/kir-royale | No |
+| black-velvet | https://www.diffordsguide.com/cocktails/recipe/237/black-velvet | No |
+| bellini | https://iba-world.com/bellini/ | En el vaso mezclador |
+| foghorn | https://www.diffordsguide.com/cocktails/recipe/780/foghorn | Sí |
+| gin-buck | https://www.diffordsguide.com/cocktails/recipe/330/the-buck-gin-buck | No |
+| horses-neck | https://iba-world.com/iba-cocktail/horses-neck/ | Sí |
+| mamie-taylor | https://punchdrink.com/recipes/mamie-taylor/ | No |
+| suffering-bastard | https://iba-world.com/iba-cocktail/suffering-bastard/ | No |
+| airmail | https://www.diffordsguide.com/cocktails/recipe/27/airmail | Sí |
+| old-cuban | https://iba-world.com/iba-cocktail/old-cuban/ | No |
+| russian-spring-punch | https://iba-world.com/iba-cocktail/russian-spring-punch/ | No |
+| seelbach | https://www.diffordsguide.com/cocktails/recipe/1807/seelbach | No |
+| john-collins | https://iba-world.com/iba-cocktail/john-collins/ | Sí |
+| morning-glory-fizz | https://www.diffordsguide.com/cocktails/recipe/1364/morning-glory-fizz | No |
+| ramos-fizz | https://iba-world.com/iba-cocktail/ramos-fizz/ | No |
+| silver-fizz | https://www.diffordsguide.com/cocktails/recipe/1823/silver-fizz | No |
+| batanga | https://www.diffordsguide.com/cocktails/recipe/540/batanga | Sí |
+| bicicletta | https://punchdrink.com/recipes/bicicletta/ | Sí |
+| fernandito | https://iba-world.com/iba-cocktail/fernandito/ | Sí |
+| long-island-iced-tea | https://iba-world.com/iba-cocktail/long-island-iced-tea/ | Sí |
+| paloma | https://iba-world.com/iba-cocktail/paloma/ | Sí |
+| spritz | https://iba-world.com/iba-cocktail/spritz/ | Sí |
+| georgia-mint-julep | https://www.diffordsguide.com/cocktails/recipe/829/georgia-mint-julep | Sí |
+| mexican-mule | https://www.diffordsguide.com/cocktails/recipe/1306/mexican-mule | Sí |
+| pisco-punch | https://iba-world.com/iba-cocktail/pisco-punch/ | Sí |
+| kentucky-mule | https://vinepair.com/cocktail-recipe/kentucky-mule-recipe/ | Sí |
+| cynar-spritz | https://appetitomagazine.com/recipes/cocktails/cynar-spritz-an-italian-classic | No |
+| white-linen | https://www.diffordsguide.com/cocktails/recipe/21466/white-linen | No |
+| eastside-gimlet | https://www.diffordsguide.com/cocktails/recipe/3628/eastside-gimlet | No |
+| jessica-collins | https://punchdrink.com/recipes/jessica-collins/ | No |
+| long-hello | https://punchdrink.com/recipes/long-hello/ | No |
+| coconut-mojito | https://www.diffordsguide.com/cocktails/recipe/37236/coconut-mojito | No |
+| orange-wine | https://punchdrink.com/recipes/orange-wine/ | Sí |
+| the-yuzu-fizz | https://vinepair.com/cocktail-recipe/yuzu-fizz-recipe/ | No |
+| addington | https://www.diffordsguide.com/cocktails/recipe/2135/addington | No |
+| pompier | https://www.diffordsguide.com/cocktails/recipe/5809/pompier | No |
+| rome-with-a-view | https://www.diffordsguide.com/cocktails/recipe/11291/rome-with-a-view | No |
+| shady-grove | https://punchdrink.com/recipes/shady-grove-3/ | No |
+| feeling-bubbly | https://vinepair.com/articles/best-low-alcohol-cocktails-recipes-trend/ | No |
+| king-neptunes-tonic | https://punchdrink.com/recipes/king-neptunes-tonic/ | No |
+| tinto-de-verano | https://punchdrink.com/recipes/tinto-de-verano/ | No |
+| pisco-collins | https://www.diffordsguide.com/cocktails/recipe/1556/pisco-collins | Sí |
+| andean-dusk | https://www.diffordsguide.com/cocktails/recipe/3600/andean-dusk-cocktail | No |
+| the-peruvian-paloma | https://vinepair.com/cocktail-recipe/the-peruvian-paloma-recipe/ | Sí |
+| batida-rosa | https://www.diffordsguide.com/cocktails/recipe/2285/batida-rosa | No |
+| smokin-paloma | https://www.diffordsguide.com/cocktails/recipe/3598/smokin-paloma | No |
+| the-waterfront | https://punchdrink.com/recipes/the-waterfront/ | Sí |
+| sloe-gin-fizz | https://www.diffordsguide.com/cocktails/recipe/1780/sloe-gin-fizz | No |
+| el-diablo | https://www.diffordsguide.com/cocktails/recipe/700/el-diablo-cocktail | Sí |
+| mexican-55 | https://www.diffordsguide.com/cocktails/recipe/1301/mexican-55 | No |
+| jose-collins | https://www.diffordsguide.com/cocktails/recipe/1071/jose-collins | No |
+| harvard | https://www.diffordsguide.com/cocktails/recipe/934/harvard | No |
+| brandy-daisy | https://www.diffordsguide.com/cocktails/recipe/2319/brandy-daisy | Sí |
+| marama-rum-punch | https://www.diffordsguide.com/cocktails/recipe/1253/marama-rum-punch | Sí |
+| sauvignon-blanc-punch | https://www.diffordsguide.com/cocktails/recipe/19393/sauvignon-blanc-punch | No |
+| franco-russian-punch | https://www.diffordsguide.com/cocktails/recipe/3345/franco-russian-punch | Sí |
+| champagne-julep | https://www.diffordsguide.com/cocktails/recipe/4628/champagne-julep | No |
+| kamaniwanalaya | https://www.diffordsguide.com/cocktails/recipe/1088/kamaniwanalaya | No |
+| keoke-coffee | https://www.diffordsguide.com/cocktails/recipe/17405/keoke-coffee | No |
+| mexican-coffee | https://www.diffordsguide.com/cocktails/recipe/1302/mexican-coffee-hot | Sí |
+| coffee-collins | https://www.diffordsguide.com/cocktails/recipe/4915/coffee-collins | Sí |
+| hot-toddy | https://www.diffordsguide.com/cocktails/recipe/987/hot-toddy-hot-scotch-and-lemon | No |
+| arnold-palmer | https://www.diffordsguide.com/cocktails/recipe/2142/arnold-palmer | No |
+| mock-margarita | https://www.diffordsguide.com/cocktails/recipe/2822/mock-margarita | No |
+| honey-limeaid | https://www.diffordsguide.com/cocktails/recipe/966/honey-limeaid | No |
+| shirley-temple | https://www.diffordsguide.com/cocktails/recipe/1817/shirley-temple | No |
+| florida-cocktail | https://www.diffordsguide.com/cocktails/recipe/766/florida-cocktail | No |
+| ginger-beer-daiquiri | https://www.diffordsguide.com/cocktails/recipe/2424/ginger-beer-daiquiri | No |
+| courtside | https://www.diffordsguide.com/cocktails/recipe/4198/courtside | No |
+| vodka-collins | https://www.diffordsguide.com/cocktails/recipe/2050/vodka-collins | Sí |
+| blue-lagoon | https://www.diffordsguide.com/cocktails/recipe/264/blue-lagoon | Sí |
+| pernelle | https://www.diffordsguide.com/cocktails/recipe/2543/pernelle | Sí |
+| anejo-highball | https://www.diffordsguide.com/cocktails/recipe/2248/anejo-highball | No |
+| golden-fizz | https://www.diffordsguide.com/cocktails/recipe/876/golden-fizz | No |
+| diamond-fizz | https://www.diffordsguide.com/cocktails/recipe/642/diamond-fizz | No |
+| green-fizz | https://www.diffordsguide.com/cocktails/recipe/912/green-fizz | No |
+| albemarle-fizz | https://www.diffordsguide.com/cocktails/recipe/17768/albemarle-fizz | No |
+| merry-widow-fizz | https://www.diffordsguide.com/cocktails/recipe/4265/merry-widow-fizz | No |
+| grapefruit-whisky-fizz | https://www.diffordsguide.com/cocktails/recipe/11288/grapefruit-whisky-fizz | No |
+| early-evening-fizz | https://www.diffordsguide.com/cocktails/recipe/3746/early-evening-fizz | No |
+| seapea-fizz | https://punchdrink.com/recipes/seapea-fizz/ | No |
+| elderflower-collins | https://www.diffordsguide.com/cocktails/recipe/704/elderflower-collins | No |
+| eponine-collins | https://www.diffordsguide.com/cocktails/recipe/41324/eponine-collins | No |
+| brandy-buck | https://www.diffordsguide.com/cocktails/recipe/309/brandy-buck | No |
+| andalusian-buck | https://www.diffordsguide.com/cocktails/recipe/19256/andalusian-buck | No |
+| italian-buck | https://www.diffordsguide.com/cocktails/recipe/19258/italian-buck | No |
+| floradora | https://www.diffordsguide.com/cocktails/recipe/3482/floradora | No |
+| horsefeather | https://punchdrink.com/recipes/horsefeather/ | No |
+| french-mule | https://www.diffordsguide.com/cocktails/recipe/800/french-mule | No |
+| death-in-the-afternoon | https://www.diffordsguide.com/cocktails/recipe/623/death-in-the-afternoon | No |
+| elderflower-spritz | https://www.diffordsguide.com/cocktails/recipe/2743/elderflower-spritz | No |
+| aigua-de-valencia | https://www.diffordsguide.com/cocktails/recipe/4802/aigua-de-valencia | No |
+| mona-lisa | https://www.diffordsguide.com/cocktails/recipe/1347/mona-lisa | No |
+| midori-sour | https://vinepair.com/cocktail-recipe/midori-sour-recipe/ | No |

@@ -92,7 +92,8 @@
           "item": "cherry",
           "form": "skewer"
         }
-      ]
+      ],
+      "finalStir": true
     }
   ]
 }

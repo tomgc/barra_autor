@@ -67,7 +67,8 @@
           "form": "wheel"
         }
       ],
-      "specNote": "La IBA pide un chorro de soda sin volumen; 30 ml como volumen nominal."
+      "specNote": "La IBA pide un chorro de soda sin volumen; 30 ml como volumen nominal.",
+      "finalStir": true
     }
   ]
 }

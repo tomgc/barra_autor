@@ -59,7 +59,8 @@
           "item": "lime",
           "form": "wheel"
         }
-      ]
+      ],
+      "finalStir": true
     }
   ]
 }

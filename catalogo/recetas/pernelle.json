@@ -94,7 +94,8 @@
           "item": "lemon",
           "form": "peel"
         }
-      ]
+      ],
+      "finalStir": true
     }
   ]
 }

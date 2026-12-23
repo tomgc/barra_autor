@@ -64,7 +64,8 @@
           "form": "wedge"
         }
       ],
-      "specNote": "Wikipedia da un rango de 1:1 a 1:3."
+      "specNote": "Wikipedia da un rango de 1:1 a 1:3.",
+      "finalStir": true
     }
   ]
 }

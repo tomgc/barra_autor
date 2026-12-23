@@ -92,7 +92,8 @@
           "form": "sprig"
         }
       ],
-      "specNote": "Difford's pide 5 ml de jarabe 2:1; convertido a 7,5 ml de jarabe 1:1. La soda, 15 ml, es la que publica la fuente."
+      "specNote": "Difford's pide 5 ml de jarabe 2:1; convertido a 7,5 ml de jarabe 1:1. La soda, 15 ml, es la que publica la fuente.",
+      "finalStir": true
     }
   ]
 }

@@ -120,7 +120,8 @@
         {
           "item": "straw"
         }
-      ]
+      ],
+      "finalStir": true
     }
   ]
 }

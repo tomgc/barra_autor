@@ -62,7 +62,8 @@
           "form": "wheel"
         }
       ],
-      "specNote": "Sin spec canónica: Moscow Mule con gin. La Gin Buck de Difford's usa limón y ginger ale."
+      "specNote": "Sin spec canónica: Moscow Mule con gin. La Gin Buck de Difford's usa limón y ginger ale.",
+      "finalStir": true
     }
   ]
 }

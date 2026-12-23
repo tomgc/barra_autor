@@ -90,7 +90,8 @@
           "form": "skewer"
         }
       ],
-      "specNote": "La soda se agrega al final, sin agitar."
+      "specNote": "La soda se agrega al final, sin agitar.",
+      "finalStir": true
     }
   ]
 }

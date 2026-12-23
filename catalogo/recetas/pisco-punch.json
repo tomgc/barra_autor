@@ -81,7 +81,8 @@
       "glassId": "goblet",
       "garnish": "Sin garnish",
       "garnishItems": [],
-      "specNote": "Se maceran los clavos con el jarabe, se bate todo salvo el vino, se cuela doble y se completa con el vino revolviendo suave. La IBA no indica hielo de servicio."
+      "specNote": "Se maceran los clavos con el jarabe, se bate todo salvo el vino, se cuela doble y se completa con el vino revolviendo suave. La IBA no indica hielo de servicio.",
+      "finalStir": true
     }
   ]
 }

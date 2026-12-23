@@ -71,7 +71,8 @@
           "form": "peel"
         }
       ],
-      "specNote": "Spec de la IBA, con coñac. El amargo es opcional: la IBA pide un dash en la lista y unos pocos en el método. Las versiones de Difford's y Punch usan bourbon."
+      "specNote": "Spec de la IBA, con coñac. El amargo es opcional: la IBA pide un dash en la lista y unos pocos en el método. Las versiones de Difford's y Punch usan bourbon.",
+      "finalStir": true
     }
   ]
 }

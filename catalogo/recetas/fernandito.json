@@ -55,7 +55,8 @@
       "glassId": "old-fashioned-doble",
       "garnish": "Sin decoración",
       "garnishItems": [],
-      "specNote": "La IBA completa con cola sin dar volumen; 100 ml como volumen nominal."
+      "specNote": "La IBA completa con cola sin dar volumen; 100 ml como volumen nominal.",
+      "finalStir": true
     }
   ]
 }

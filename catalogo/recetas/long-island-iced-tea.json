@@ -100,7 +100,8 @@
           "optional": true
         }
       ],
-      "specNote": "La IBA no da cantidad de cola; 60 ml como volumen nominal."
+      "specNote": "La IBA no da cantidad de cola; 60 ml como volumen nominal.",
+      "finalStir": true
     }
   ]
 }

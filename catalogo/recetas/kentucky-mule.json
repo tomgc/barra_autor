@@ -67,7 +67,8 @@
           "form": "wheel"
         }
       ],
-      "specNote": "Fuente secundaria (VinePair): ginger beer de 3 a 4 oz; 3 oz como volumen nominal. Difford's publica la misma idea como Bourbon Mule."
+      "specNote": "Fuente secundaria (VinePair): ginger beer de 3 a 4 oz; 3 oz como volumen nominal. Difford's publica la misma idea como Bourbon Mule.",
+      "finalStir": true
     }
   ]
 }
