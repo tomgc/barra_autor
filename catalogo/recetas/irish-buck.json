@@ -1,0 +1,85 @@
+{
+  "id": "irish-buck",
+  "name": "Irish Buck",
+  "parentId": "gin-buck",
+  "family": "Buck",
+  "source": "riff",
+  "validation": "verified",
+  "order": 577,
+  "collections": [
+    "whiskey",
+    "highballs"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "highball",
+    "spiced",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Versión del buck con whiskey irlandés. La fuente sitúa el origen de la familia en los años de la Ley Seca."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/7883/irish-buck"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "irish-whiskey",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "ginger-ale",
+          "amount": 105,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 105,
+            "unit": "ml"
+          },
+          "top": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Rodaja de lima",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "Se arma en el vaso con hielo y se revuelve apenas.",
+      "finalStir": true
+    }
+  ]
+}

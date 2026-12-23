@@ -1,0 +1,97 @@
+{
+  "id": "tellico-cobbler",
+  "name": "Tellico Cobbler",
+  "family": "Cobbler",
+  "source": "author",
+  "validation": "verified",
+  "order": 448,
+  "collections": [
+    "whiskey",
+    "verano"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "fruity",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de una receta de 2023 de Cam Dawson, pensada para quienes dicen que no les gustan los tragos con whiskey.",
+    "year": 2023
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/23044/tellico-cobbler"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "jack-daniels",
+          "amount": 40,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 40,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "fino-sherry",
+          "amount": 20,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "pineapple-syrup",
+          "amount": 20,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 10,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 10,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "crushed",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Maíz baby tostado al fuego o un trozo de mazorca tostada",
+      "garnishItems": [],
+      "specNote": "El aroma del maíz tostado es parte del trago."
+    }
+  ]
+}

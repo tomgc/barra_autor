@@ -1,0 +1,114 @@
+{
+  "id": "ce-soir",
+  "name": "Ce Soir",
+  "family": "Digestivo",
+  "source": "author",
+  "validation": "verified",
+  "order": 497,
+  "collections": [],
+  "baseSpirit": "brandy",
+  "profile": [
+    "spirit-forward",
+    "herbal",
+    "bitter"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de una receta de Nicole Lebedevitch, The Hawthorne, Boston, 2010.",
+    "year": 2010
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/4858/ce-soir-this-evening"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "cognac",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "VSOP"
+        },
+        {
+          "ingredientId": "cynar",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "yellow-chartreuse",
+          "amount": 12.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 12.5,
+            "unit": "ml"
+          },
+          "note": "La fuente admite génépy en su lugar"
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 1,
+            "unit": "dash"
+          }
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 1,
+            "unit": "dash"
+          }
+        },
+        {
+          "ingredientId": "salt",
+          "amount": 1,
+          "unit": "pinch",
+          "role": "modifier",
+          "optional": true,
+          "published": {
+            "amount": 2,
+            "unit": "drop"
+          },
+          "note": "La fuente pide dos gotas de solución salina al 20 % o una pizca de sal"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de limón exprimida y descartada",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Con hielo muy frío y seco, suma 10 ml de agua fría."
+    }
+  ]
+}

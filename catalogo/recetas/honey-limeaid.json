@@ -1,0 +1,85 @@
+{
+  "id": "honey-limeaid",
+  "name": "Honey Limeaid",
+  "family": "Collins",
+  "source": "classic",
+  "validation": "verified",
+  "order": 514,
+  "collections": [
+    "highballs",
+    "low-abv",
+    "verano"
+  ],
+  "baseSpirit": "none",
+  "profile": [
+    "highball",
+    "citrus",
+    "sparkling",
+    "low-abv"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "La fuente lo encontró en 2005 en el Hotel Quinta Real de Guadalajara, México."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/966/honey-limeaid"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "honey-syrup",
+          "amount": 30,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "3:1 en peso, como pide la fuente"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 45,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 105,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 105,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Gajo de lima",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wedge"
+        }
+      ],
+      "specNote": "Conviene disolver la miel en la lima, revolviendo en la coctelera, antes de sumar el hielo."
+    }
+  ]
+}

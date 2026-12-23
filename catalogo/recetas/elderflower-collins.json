@@ -1,0 +1,114 @@
+{
+  "id": "elderflower-collins",
+  "name": "Elderflower Collins",
+  "parentId": "tom-collins",
+  "family": "Collins",
+  "source": "riff",
+  "validation": "verified",
+  "order": 575,
+  "collections": [
+    "gin",
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "highball",
+    "citrus",
+    "herbal",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/704/elderflower-collins"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 50,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "st-germain",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "maraschino",
+          "amount": 5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 10,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 25,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 25,
+            "unit": "ml"
+          },
+          "top": true
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Flores de saúco o gipsófila, o una rodaja de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "La soda se vierte al mismo tiempo que se cuela la mezcla."
+    }
+  ]
+}

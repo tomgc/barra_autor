@@ -1,0 +1,101 @@
+{
+  "id": "golden-girl",
+  "name": "Golden Girl",
+  "family": "Flip",
+  "source": "author",
+  "validation": "verified",
+  "order": 425,
+  "collections": [],
+  "baseSpirit": "rum",
+  "profile": [
+    "fruity",
+    "sweet"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Adaptado de una receta de Dale DeGroff, Nueva York. La fuente subió un poco el ron y el oporto respecto de la original."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/878/golden-girl"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "rum",
+          "amount": 37.5,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 37.5,
+            "unit": "ml"
+          },
+          "note": "Añejo, de 6 a 10 años"
+        },
+        {
+          "ingredientId": "pineapple",
+          "amount": 30,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "tawny-port",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "whole-egg",
+          "amount": 1,
+          "unit": "unit",
+          "role": "texture",
+          "published": {
+            "amount": 1,
+            "unit": "unit"
+          },
+          "note": "Clara y yema"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Ralladura de naranja",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "grated"
+        }
+      ],
+      "specNote": "La fuente agita una sola vez, con hielo."
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "virgin-passion",
+  "name": "Virgin Passion",
+  "parentId": "porn-star-martini",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 512,
+  "collections": [
+    "sours",
+    "low-abv"
+  ],
+  "baseSpirit": "none",
+  "profile": [
+    "sour",
+    "fruity",
+    "low-abv"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Søren Bøgh Brier, bartender aficionado danés, agosto de 2018. Inspirado en el Porn Star Martini.",
+    "year": 2018
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/4780/virgin-passion"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "passion-fruit",
+          "amount": 1.5,
+          "unit": "unit",
+          "role": "mixer",
+          "published": {
+            "amount": 1.5,
+            "unit": "unit"
+          },
+          "note": "Pulpa y semillas, directo a la coctelera"
+        },
+        {
+          "ingredientId": "apple-juice",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "Turbio y sin azúcar"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "passion-fruit-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Media maracuyá flotando",
+      "garnishItems": [
+        {
+          "item": "passion-fruit",
+          "form": "half"
+        }
+      ],
+      "specNote": "Doble colado para retener las semillas."
+    }
+  ]
+}

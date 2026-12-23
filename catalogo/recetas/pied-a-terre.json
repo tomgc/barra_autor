@@ -1,0 +1,88 @@
+{
+  "id": "pied-a-terre",
+  "name": "Pied-à-terre",
+  "family": "Digestivo",
+  "source": "author",
+  "validation": "verified",
+  "order": 496,
+  "collections": [],
+  "baseSpirit": "brandy",
+  "profile": [
+    "herbal",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de una receta de J. E. Clapham, Clapham Cocktails, 2021.",
+    "year": 2021
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/7704/pied-a-terre"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "cognac",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "VSOP"
+        },
+        {
+          "ingredientId": "german-amaro",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lillet-blanc",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "peychauds",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 1,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Anís estrellado en la superficie",
+      "garnishItems": [
+        {
+          "item": "star-anise"
+        }
+      ]
+    }
+  ]
+}

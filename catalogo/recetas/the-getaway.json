@@ -1,0 +1,104 @@
+{
+  "id": "the-getaway",
+  "name": "The Getaway",
+  "parentId": "daiquiri",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 561,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "sour",
+    "bitter",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de un trago de Wayne Curtis, The Passenger, Washington D. C., 2012. También se conoce como Cynar Daiquiri.",
+    "year": 2012
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3281/the-getaway-aka-cynar-daiquiri"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "rum",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Ron oscuro o blackstrap"
+        },
+        {
+          "ingredientId": "cynar",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Gajo de lima",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wedge"
+        }
+      ]
+    }
+  ]
+}

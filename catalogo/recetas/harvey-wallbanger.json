@@ -1,0 +1,104 @@
+{
+  "id": "harvey-wallbanger",
+  "name": "Harvey Wallbanger",
+  "parentId": "screwdriver",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 523,
+  "collections": [
+    "highballs"
+  ],
+  "baseSpirit": "vodka",
+  "profile": [
+    "highball",
+    "fruity",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Su origen se discute. Robert Simonson cita un artículo de prensa de 1977 que lo atribuye a Donato «Duke» Antone."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/936/harvey-wallbanger"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 67.5,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 67.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          }
+        },
+        {
+          "ingredientId": "vanilla-anise-liqueur",
+          "amount": 12.5,
+          "unit": "ml",
+          "role": "modifier",
+          "stage": "float",
+          "published": {
+            "amount": 12.5,
+            "unit": "ml"
+          },
+          "note": "La fuente pide Galliano L'Autentico"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Highball",
+      "glassId": "highball",
+      "garnish": "Rodaja de naranja",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "Se revuelve poco tiempo y no se agita. El jarabe y el amargo son un agregado de la fuente: la versión tradicional no los lleva."
+    }
+  ]
+}

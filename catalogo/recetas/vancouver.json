@@ -1,0 +1,106 @@
+{
+  "id": "vancouver",
+  "name": "Vancouver",
+  "family": "Martini",
+  "source": "classic",
+  "validation": "verified",
+  "order": 501,
+  "collections": [
+    "martini-specs",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "spirit-forward",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de una receta de un libro de cócteles publicado en Vancouver en 1925, que lleva solo vermut seco.",
+    "year": 1925
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2759/vancouver"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 50,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "benedictine",
+          "amount": 20,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 1,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de naranja exprimida sobre el trago; cereza opcional",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        },
+        {
+          "item": "cherry",
+          "optional": true
+        }
+      ],
+      "specNote": "La fuente reparte el vermut en mitades de seco y rojo, a medio camino entre la receta de 1925 y la versión con vermut rojo que se difundió después."
+    }
+  ]
+}

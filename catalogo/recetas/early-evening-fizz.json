@@ -1,0 +1,144 @@
+{
+  "id": "early-evening-fizz",
+  "name": "Early Evening Fizz",
+  "family": "Fizz",
+  "source": "author",
+  "validation": "verified",
+  "order": 571,
+  "collections": [],
+  "baseSpirit": "brandy",
+  "profile": [
+    "fizz",
+    "herbal",
+    "fruity",
+    "sparkling"
+  ],
+  "difficulty": 3,
+  "origin": {
+    "text": "Nick Caputo, Sovereign Loss, Brixton, Inglaterra, 2015. El nombre alude al Morning Glory Fizz.",
+    "year": 2015
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3746/early-evening-fizz"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "cognac",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "VSOP"
+        },
+        {
+          "ingredientId": "green-chartreuse",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "sloe-gin",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "salt",
+          "amount": 1,
+          "unit": "pinch",
+          "role": "modifier",
+          "published": {
+            "amount": 1,
+            "unit": "pinch"
+          },
+          "note": "Sal de mar"
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 15,
+          "unit": "ml",
+          "role": "texture",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "top": true
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "dryShake": true,
+        "dryShakeLast": true,
+        "chilledGlass": true
+      },
+      "glass": "Vaso Highball",
+      "glassId": "highball",
+      "garnish": "Piel de limón, exprimida y descartada; gajo de limón y cereza marrasquino",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        },
+        {
+          "item": "lemon",
+          "form": "wedge"
+        },
+        {
+          "item": "cherry"
+        }
+      ],
+      "specNote": "La soda se vierte despacio y desde altura para formar una espuma densa. Se sirve con pajita, en un vaso de hasta 300 ml."
+    }
+  ]
+}

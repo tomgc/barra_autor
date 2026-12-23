@@ -1,0 +1,103 @@
+{
+  "id": "treacle-no-1",
+  "name": "Treacle No.1",
+  "parentId": "old-fashioned",
+  "family": "Old Fashioned",
+  "source": "author",
+  "validation": "verified",
+  "order": 549,
+  "collections": [],
+  "baseSpirit": "rum",
+  "profile": [
+    "spirit-forward",
+    "fruity"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Dick Bradsell, Londres, década de 1990. Variación del Old Fashioned con ron jamaicano y jugo de manzana."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1983/treacle-no1"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "rum-jamaican",
+          "amount": 25,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 25,
+            "unit": "ml"
+          },
+          "note": "Primera mitad del ron"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          }
+        },
+        {
+          "ingredientId": "rum-jamaican",
+          "amount": 25,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 25,
+            "unit": "ml"
+          },
+          "note": "Segunda mitad, después de revolver la primera con hielo"
+        },
+        {
+          "ingredientId": "apple-juice",
+          "amount": 20,
+          "unit": "ml",
+          "role": "mixer",
+          "stage": "float",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          },
+          "note": "Transparente, no turbio"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de limón exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "specNote": "El ron y el hielo se agregan por partes: revuelve la primera mitad con el jarabe, el amargo y dos cubos, suma el resto del ron con más hielo, revuelve, llena de hielo y revuelve otra vez."
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "rossini",
+  "name": "Rossini",
+  "parentId": "bellini",
+  "family": "Champagne Cocktail",
+  "source": "classic",
+  "validation": "verified",
+  "order": 592,
+  "collections": [
+    "low-abv",
+    "verano"
+  ],
+  "baseSpirit": "wine",
+  "profile": [
+    "low-abv",
+    "sparkling",
+    "fruity"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Variante del Bellini, muy popular en Venecia. Lleva el nombre del compositor Gioachino Rossini."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1697/rossini"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "strawberry",
+          "amount": 4,
+          "unit": "unit",
+          "role": "modifier",
+          "stage": "muddle",
+          "published": {
+            "amount": 4,
+            "unit": "unit"
+          },
+          "note": "Pequeñas, maduras y sin hojas"
+        },
+        {
+          "ingredientId": "strawberry-liqueur",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "La fuente pide licor de frutilla silvestre"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 105,
+          "unit": "ml",
+          "role": "base",
+          "top": true,
+          "published": {
+            "amount": 105,
+            "unit": "ml"
+          },
+          "note": "La fuente pide prosecco extra dry, algo más dulce que un brut"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa flauta",
+      "glassId": "flauta",
+      "garnish": "Lámina de frutilla en el borde",
+      "garnishItems": [
+        {
+          "item": "berries"
+        }
+      ],
+      "specNote": "Doble colado, para retener las semillas y la pulpa. Después de completar con el espumante se revuelve un momento.",
+      "finalStir": true
+    }
+  ]
+}

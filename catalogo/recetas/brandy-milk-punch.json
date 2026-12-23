@@ -1,0 +1,76 @@
+{
+  "id": "brandy-milk-punch",
+  "name": "Brandy Milk Punch",
+  "family": "Punch",
+  "source": "classic",
+  "validation": "verified",
+  "order": 401,
+  "collections": [],
+  "baseSpirit": "brandy",
+  "profile": [
+    "sweet",
+    "spiced"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "De la época colonial de Estados Unidos y popular durante la Prohibición. En Nueva Orleans se sigue sirviendo, sobre todo en el brunch del domingo."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/314/brandy-milk-punch"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "cognac",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "milk",
+          "amount": 55,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 55,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "vanilla-syrup",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 10,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Highball",
+      "glassId": "highball",
+      "garnish": "Nuez moscada rallada",
+      "garnishItems": [
+        {
+          "item": "nutmeg",
+          "form": "grated"
+        }
+      ]
+    }
+  ]
+}

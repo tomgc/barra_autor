@@ -1,0 +1,79 @@
+{
+  "id": "negroski",
+  "name": "Negroski",
+  "parentId": "negroni",
+  "family": "Negroni",
+  "source": "riff",
+  "validation": "verified",
+  "order": 534,
+  "collections": [
+    "negroni-variations"
+  ],
+  "baseSpirit": "vodka",
+  "profile": [
+    "spirit-forward",
+    "bitter"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Negroni con vodka en lugar de gin. La misma mezcla se conoce también como Milano."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2517/negroski"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "campari",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Rodaja de naranja",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "wheel"
+        }
+      ]
+    }
+  ]
+}

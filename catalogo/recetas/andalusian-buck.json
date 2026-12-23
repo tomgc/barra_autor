@@ -1,0 +1,106 @@
+{
+  "id": "andalusian-buck",
+  "name": "Andalusian Buck",
+  "parentId": "gin-buck",
+  "family": "Buck",
+  "source": "author",
+  "validation": "verified",
+  "order": 580,
+  "collections": [
+    "gin",
+    "highballs"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "highball",
+    "dry",
+    "spiced",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Jeffrey Morgenthaler, Clyde Common, Portland, Oregón, hacia 2010.",
+    "year": 2010
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/19256/andalusian-buck"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "amontillado-sherry",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "demerara-syrup",
+          "amount": 5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 5,
+            "unit": "ml"
+          },
+          "note": "Proporción 2:1; la fuente admite también azúcar mascabado o rubia."
+        },
+        {
+          "ingredientId": "ginger-beer",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "top": true
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Rodaja de lima en brocheta",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "La fuente agrega la ginger beer a la coctelera ya abierta, después de agitar, y cuela todo junto; aquí se completa en el vaso."
+    }
+  ]
+}

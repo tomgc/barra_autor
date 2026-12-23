@@ -1,0 +1,83 @@
+{
+  "id": "blushin-russian",
+  "name": "Blushin' Russian",
+  "parentId": "white-russian",
+  "family": "Café",
+  "source": "riff",
+  "validation": "verified",
+  "order": 435,
+  "collections": [],
+  "baseSpirit": "vodka",
+  "profile": [
+    "sweet"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/279/blushin-russian"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "amaretto",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "coffee-liqueur",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cream",
+          "amount": 30,
+          "unit": "ml",
+          "role": "texture",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Martini",
+      "glassId": "martini",
+      "garnish": "Tres granos de café sobre la espuma",
+      "garnishItems": [
+        {
+          "item": "coffee-beans"
+        }
+      ]
+    }
+  ]
+}

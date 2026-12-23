@@ -1,0 +1,104 @@
+{
+  "id": "honey-blossom",
+  "name": "Honey Blossom",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 521,
+  "collections": [
+    "sours",
+    "low-abv"
+  ],
+  "baseSpirit": "none",
+  "profile": [
+    "sour",
+    "fruity",
+    "low-abv"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Tim Phillips, GE Club, Londres, 2003.",
+    "year": 2003
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/964/honey-blossom"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "pineapple",
+          "amount": 90,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 90,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "vanilla-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 15,
+          "unit": "ml",
+          "role": "texture",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "Pasteurizada; la fuente admite un reemplazo vegano"
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 3,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 3,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "shake",
+      "batch": "sour",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Gajo de piña",
+      "garnishItems": [
+        {
+          "item": "pineapple",
+          "form": "wedge"
+        }
+      ],
+      "specNote": "Doble colado. La fuente agita una sola vez, con hielo. El amargo aporta una traza de alcohol."
+    }
+  ]
+}

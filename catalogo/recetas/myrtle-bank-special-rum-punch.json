@@ -1,0 +1,89 @@
+{
+  "id": "myrtle-bank-special-rum-punch",
+  "name": "Myrtle Bank Special Rum Punch",
+  "family": "Punch",
+  "source": "classic",
+  "validation": "verified",
+  "order": 405,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "sour",
+    "fruity"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Hotel Myrtle Bank, en Kingston, Jamaica, reconstruido tras el terremoto de 1907 y reabierto en 1918."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2513/myrtle-bank-special-rum-punch"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "rum-jamaican",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "De alambique, añejo de 4 a 6 años y de alta graduación"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cherry-liqueur",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Cereza marrasquino",
+      "garnishItems": [
+        {
+          "item": "cherry"
+        }
+      ]
+    }
+  ]
+}

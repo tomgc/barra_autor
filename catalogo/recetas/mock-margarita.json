@@ -1,0 +1,112 @@
+{
+  "id": "mock-margarita",
+  "name": "Mock Margarita",
+  "parentId": "margarita",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 509,
+  "collections": [
+    "sours",
+    "low-abv"
+  ],
+  "baseSpirit": "none",
+  "profile": [
+    "sour",
+    "citrus",
+    "spiced",
+    "sparkling",
+    "low-abv"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de una receta de Cheri Loughlin (The Intoxicologist), Estados Unidos, 2010.",
+    "year": 2010
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2822/mock-margarita"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "lime",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "agave-syrup",
+          "amount": 30,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "salt",
+          "amount": 1,
+          "unit": "pinch",
+          "role": "modifier",
+          "optional": true,
+          "published": {
+            "amount": 5,
+            "unit": "drop"
+          },
+          "note": "La fuente pide 5 gotas de solución salina (20 g de sal en 80 g de agua) o una pizca de sal"
+        },
+        {
+          "ingredientId": "ginger-beer",
+          "amount": 40,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 40,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Borde de sal y gajo de lima",
+      "garnishItems": [
+        {
+          "item": "salt",
+          "form": "rim"
+        },
+        {
+          "item": "lime",
+          "form": "wedge"
+        }
+      ],
+      "specNote": "La fuente agita también la ginger beer; aquí se agrega al final para conservar el gas."
+    }
+  ]
+}

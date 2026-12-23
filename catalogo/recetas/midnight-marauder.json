@@ -1,0 +1,85 @@
+{
+  "id": "midnight-marauder",
+  "name": "Midnight Marauder",
+  "family": "Digestivo",
+  "source": "author",
+  "validation": "verified",
+  "order": 495,
+  "collections": [],
+  "baseSpirit": "mezcal",
+  "profile": [
+    "bitter",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de una receta de Joaquín Simó, Pouring Ribbons, Nueva York, 2018.",
+    "year": 2018
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/5405/midnight-marauder"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "mezcal",
+          "amount": 25,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 25,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lillet-blanc",
+          "amount": 25,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 25,
+            "unit": "ml"
+          },
+          "note": "La fuente pide una quinquina blanca"
+        },
+        {
+          "ingredientId": "cynar",
+          "amount": 25,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 25,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cocoa-bitters",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 1,
+            "unit": "dash"
+          },
+          "note": "La fuente pide amargo de mole, con cacao y especias"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Nick & Nora",
+      "glassId": "nick-and-nora",
+      "garnish": "Sin garnish",
+      "garnishItems": []
+    }
+  ]
+}

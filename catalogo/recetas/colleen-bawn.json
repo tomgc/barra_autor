@@ -1,0 +1,112 @@
+{
+  "id": "colleen-bawn",
+  "name": "Colleen Bawn",
+  "family": "Flip",
+  "source": "classic",
+  "validation": "verified",
+  "order": 422,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "herbal",
+    "sweet",
+    "spiced"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "La receta impresa más antigua que cita la fuente está en el libro de Frederick y Seymour Davies de 1896. Comparte nombre con un melodrama de Dion Boucicault estrenado en 1860.",
+    "year": 1896
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3877/colleen-bawn"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "whole-egg",
+          "amount": 1,
+          "unit": "unit",
+          "role": "texture",
+          "published": {
+            "amount": 1,
+            "unit": "unit"
+          },
+          "note": "Clara y yema, batidas antes de ir a la coctelera"
+        },
+        {
+          "ingredientId": "rye",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          },
+          "note": "De 50 % de alcohol"
+        },
+        {
+          "ingredientId": "yellow-chartreuse",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          },
+          "note": "La fuente admite génépy en su lugar"
+        },
+        {
+          "ingredientId": "benedictine",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "dryShake": true,
+        "dryShakeLast": true,
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Nuez moscada y canela recién ralladas",
+      "garnishItems": [
+        {
+          "item": "nutmeg",
+          "form": "grated"
+        },
+        {
+          "item": "cinnamon",
+          "form": "grated"
+        }
+      ],
+      "specNote": "El huevo se bate antes de sumar lo demás. Primero se agita con hielo y después en seco."
+    }
+  ]
+}

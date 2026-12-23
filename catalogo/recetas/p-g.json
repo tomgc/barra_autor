@@ -1,0 +1,93 @@
+{
+  "id": "p-g",
+  "name": "P & G",
+  "family": "Martini",
+  "source": "author",
+  "validation": "verified",
+  "order": 597,
+  "collections": [
+    "martini-specs",
+    "low-abv"
+  ],
+  "baseSpirit": "wine",
+  "profile": [
+    "low-abv",
+    "herbal",
+    "dry"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de una receta de Hayden Lambert, Merchant Hotel, Belfast, 2008. Semanas después la presentó en una competencia con el nombre Pomp & Glory.",
+    "year": 2008
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/6584/p-and-g"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "fino-sherry",
+          "amount": 40,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 40,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "st-germain",
+          "amount": 25,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 25,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 1,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Nick & Nora",
+      "glassId": "nick-and-nora",
+      "garnish": "Piel de limón, exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "specNote": "El equilibrio depende mucho del jerez y de la acidez del limón: conviene probar y ajustar."
+    }
+  ]
+}

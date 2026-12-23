@@ -1,0 +1,84 @@
+{
+  "id": "puccini",
+  "name": "Puccini",
+  "parentId": "bellini",
+  "family": "Champagne Cocktail",
+  "source": "classic",
+  "validation": "verified",
+  "order": 593,
+  "collections": [
+    "low-abv",
+    "verano"
+  ],
+  "baseSpirit": "wine",
+  "profile": [
+    "low-abv",
+    "sparkling",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Popular en Venecia y en otras zonas del norte de Italia. Lleva el nombre del compositor de Madame Butterfly."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1611/puccini"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "mandarin",
+          "amount": 8,
+          "unit": "wedge",
+          "role": "modifier",
+          "stage": "muddle",
+          "published": {
+            "amount": 8,
+            "unit": "wedge"
+          },
+          "note": "Gajos naturales de la fruta pelada; sirve cualquier tipo de mandarina"
+        },
+        {
+          "ingredientId": "mandarin-liqueur",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 90,
+          "unit": "ml",
+          "role": "base",
+          "top": true,
+          "note": "La fuente pide completar con prosecco extra dry y no da la cantidad"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa flauta",
+      "glassId": "flauta",
+      "garnish": "Gajo de mandarina",
+      "garnishItems": [
+        {
+          "item": "mandarin",
+          "form": "wedge"
+        }
+      ],
+      "specNote": "Doble colado. Después de completar con el espumante se revuelve con suavidad. Muchas veces se prepara sin el licor de mandarina.",
+      "finalStir": true
+    }
+  ]
+}

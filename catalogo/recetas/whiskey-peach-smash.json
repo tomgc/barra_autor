@@ -1,0 +1,112 @@
+{
+  "id": "whiskey-peach-smash",
+  "name": "Whiskey Peach Smash",
+  "parentId": "whiskey-smash",
+  "family": "Smash",
+  "source": "riff",
+  "validation": "verified",
+  "order": 458,
+  "collections": [
+    "whiskey",
+    "sours",
+    "verano"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "sour",
+    "fruity",
+    "citrus",
+    "herbal"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Dale DeGroff, Nueva York. Versión de verano de su Whiskey Smash, con durazno fresco."
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/whiskey-peach-smash/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "bourbon",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 2,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "stage": "muddle",
+          "published": {
+            "amount": 1,
+            "unit": "oz"
+          },
+          "note": "La fuente pide curaçao"
+        },
+        {
+          "ingredientId": "peach",
+          "amount": 2,
+          "unit": "slice",
+          "role": "modifier",
+          "stage": "muddle",
+          "published": {
+            "amount": 2,
+            "unit": "slice"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 3,
+          "unit": "wedge",
+          "role": "acid",
+          "stage": "muddle",
+          "published": {
+            "amount": 3,
+            "unit": "wedge"
+          }
+        },
+        {
+          "ingredientId": "mint",
+          "amount": 4,
+          "unit": "leaf",
+          "role": "modifier",
+          "published": {
+            "amount": 4,
+            "unit": "leaf"
+          },
+          "note": "De 4 a 5 hojas"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Old Fashioned doble",
+      "glassId": "old-fashioned-doble",
+      "garnish": "Tajada de durazno y ramita de menta",
+      "garnishItems": [
+        {
+          "item": "fruit",
+          "form": "wedge"
+        },
+        {
+          "item": "mint",
+          "form": "sprig"
+        }
+      ]
+    }
+  ]
+}

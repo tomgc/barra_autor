@@ -1,0 +1,84 @@
+{
+  "id": "caipirovska",
+  "name": "Caipirovska",
+  "parentId": "caipirinha",
+  "family": "Sour",
+  "source": "riff",
+  "validation": "verified",
+  "order": 529,
+  "collections": [
+    "sours",
+    "verano"
+  ],
+  "baseSpirit": "vodka",
+  "profile": [
+    "sour",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Caipirinha con vodka en lugar de cachaça. También se la conoce como Caipiroska o Caipivodka."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/356/caipirovska"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "lime",
+          "amount": 0.75,
+          "unit": "unit",
+          "role": "acid",
+          "stage": "muddle",
+          "published": {
+            "amount": 0.75,
+            "unit": "unit"
+          },
+          "note": "Tres cuartos de lima fresca en gajos picados"
+        },
+        {
+          "ingredientId": "vodka",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        }
+      ],
+      "method": "shake",
+      "strain": false,
+      "ice": {
+        "serve": "crushed"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Con pajitas",
+      "garnishItems": [
+        {
+          "item": "straw"
+        }
+      ],
+      "specNote": "Se agita con hielo picado y se vierte todo en el vaso, con el hielo y la lima."
+    }
+  ]
+}

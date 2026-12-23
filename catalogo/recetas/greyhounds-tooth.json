@@ -1,0 +1,102 @@
+{
+  "id": "greyhounds-tooth",
+  "name": "Greyhound's Tooth",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 525,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "vodka",
+  "profile": [
+    "sour",
+    "citrus",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Creado en 2010 por Brandon Clements, San Francisco, Estados Unidos.",
+    "year": 2010
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2803/greyhounds-tooth"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "benedictine",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "vodka",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "grapefruit",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          },
+          "note": "Pomelo rosado"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "grapefruit-bitters",
+          "amount": 8,
+          "unit": "drop",
+          "role": "bitters",
+          "published": {
+            "amount": 8,
+            "unit": "drop"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Twist de piel de limón, exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

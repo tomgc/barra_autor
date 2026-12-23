@@ -1,0 +1,115 @@
+{
+  "id": "rio-grande-sour",
+  "name": "Rio Grande Sour",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 590,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "cachaca",
+  "profile": [
+    "sour",
+    "herbal",
+    "bitter"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Ranjini Bose, Seamstress, Nueva York."
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/rio-grande-sour/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "egg-white",
+          "amount": 1,
+          "unit": "unit",
+          "role": "texture",
+          "published": {
+            "amount": 1,
+            "unit": "unit"
+          }
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 1,
+          "unit": "slice",
+          "role": "modifier",
+          "published": {
+            "amount": 1,
+            "unit": "slice"
+          },
+          "note": "Se agita entera con lo demás"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "german-amaro",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "cachaca",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 1.5,
+            "unit": "oz"
+          },
+          "note": "La fuente pide cachaça añejada en barrica"
+        }
+      ],
+      "method": "shake",
+      "batch": "sour",
+      "ice": {
+        "serve": "none",
+        "dryShake": true,
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de naranja",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Doble colado, para retener la pulpa y los restos de la rodaja de naranja."
+    }
+  ]
+}

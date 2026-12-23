@@ -1,0 +1,123 @@
+{
+  "id": "rum-runner",
+  "name": "Rum Runner",
+  "family": "Tiki",
+  "source": "classic",
+  "validation": "verified",
+  "order": 464,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "fruity",
+    "sweet",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Lo reclama el Holiday Isle Tiki Bar de Islamorada, en los cayos de Florida. Se cuenta que su encargado, conocido como Tiki John, lo creó para gastar licores sobrantes, pero la fuente considera débil la evidencia."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1715/rum-runner"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "rum-jamaican",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "rum",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "Ron dorado ligero, de 1 a 3 años"
+        },
+        {
+          "ingredientId": "banana-liqueur",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "blackberry-liqueur",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "pineapple",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "grenadine",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 10,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "crushed"
+      },
+      "glass": "Copa Hurricane",
+      "glassId": "hurricane",
+      "garnish": "Cuña de piña y cereza marrasquino",
+      "garnishItems": [
+        {
+          "item": "pineapple",
+          "form": "wedge"
+        },
+        {
+          "item": "cherry"
+        }
+      ]
+    }
+  ]
+}

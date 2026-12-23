@@ -1,0 +1,104 @@
+{
+  "id": "aigua-de-valencia",
+  "name": "Aigua de València",
+  "family": "Champagne Cocktail",
+  "source": "classic",
+  "validation": "verified",
+  "order": 596,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "wine",
+  "profile": [
+    "sparkling",
+    "fruity",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Constante Gil, Café Madrid, Valencia, España, 1959.",
+    "year": 1959
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/4802/aigua-de-valencia"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 75,
+          "unit": "ml",
+          "role": "base",
+          "top": true,
+          "published": {
+            "amount": 75,
+            "unit": "ml"
+          },
+          "note": "La fuente pide cava"
+        },
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "vodka",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 30,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 10,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Copa goblet",
+      "glassId": "goblet",
+      "garnish": "Rodaja de naranja",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "La fuente sirve primero el cava sobre el hielo y cuela encima la mezcla ya fría."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "diamond-fizz",
+  "name": "Diamond Fizz",
+  "parentId": "gin-fizz",
+  "family": "Fizz",
+  "source": "classic",
+  "validation": "verified",
+  "order": 566,
+  "collections": [
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "fizz",
+    "citrus",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/642/diamond-fizz"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "note": "Brut. La fuente no da la cantidad: 60 ml es un volumen nominal."
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Highball",
+      "glassId": "highball",
+      "garnish": "Rodaja de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "Es un Gin Fizz con espumante en lugar de soda. Se sirve sin hielo, en un vaso de 240 a 300 ml."
+    }
+  ]
+}

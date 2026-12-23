@@ -1,0 +1,120 @@
+{
+  "id": "nui-nui",
+  "name": "Nui Nui",
+  "family": "Tiki",
+  "source": "classic",
+  "validation": "verified",
+  "order": 462,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "spiced",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Adaptado de una receta de Donn Beach de los años treinta, de su restaurante Don the Beachcomber."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/4884/nui-nui"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "rum",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "Ron dorado ligero, de 1 a 3 años"
+        },
+        {
+          "ingredientId": "allspice-dram",
+          "amount": 5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 15,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cinnamon-syrup",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 10,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "vanilla-syrup",
+          "amount": 5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 1,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "blend",
+      "ice": {
+        "serve": "crushed"
+      },
+      "glass": "Vaso tiki",
+      "glassId": "tiki",
+      "garnish": "Piel de naranja larga y gruesa, que cuelgue del borde",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Se licúa con 6 oz de hielo picado. La piel se acomoda en el vaso antes de servir y al final se completa con más hielo picado. También sirve un vaso Collins."
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "mr-bali-hai",
+  "name": "Mr. Bali Hai",
+  "family": "Tiki",
+  "source": "classic",
+  "validation": "verified",
+  "order": 473,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "fruity",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Trago emblema del restaurante Bali Hai de Shelter Island, San Diego, abierto en 1955. Lleva el nombre de la estatua de madera de la entrada. Basado en la versión de Jeff Berry de 2010."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/6568/mr-bali-hai"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "rum-jamaican",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "rum",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "Ron blanco ligero, filtrado, de 1 a 4 años"
+        },
+        {
+          "ingredientId": "coffee-liqueur",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          },
+          "note": "La fuente pide un licor de café espresso"
+        },
+        {
+          "ingredientId": "pineapple",
+          "amount": 45,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 10,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "crushed"
+      },
+      "glass": "Vaso tiki",
+      "glassId": "tiki",
+      "garnish": "Cuña de piña, ramillete de menta y 3 granos de café",
+      "garnishItems": [
+        {
+          "item": "pineapple",
+          "form": "wedge"
+        },
+        {
+          "item": "mint",
+          "form": "sprig"
+        },
+        {
+          "item": "coffee-beans"
+        }
+      ],
+      "specNote": "También sirve un vaso Collins."
+    }
+  ]
+}

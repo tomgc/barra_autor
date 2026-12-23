@@ -1,0 +1,115 @@
+{
+  "id": "basil-grande",
+  "name": "Basil Grande",
+  "family": "Martini",
+  "source": "author",
+  "validation": "verified",
+  "order": 540,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "vodka",
+  "profile": [
+    "fruity",
+    "sweet",
+    "herbal"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Creado en 2001 por Jamie Wilkinson, Living Room, Mánchester, Inglaterra.",
+    "year": 2001
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/179/basil-grande"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "strawberry",
+          "amount": 4,
+          "unit": "unit",
+          "role": "modifier",
+          "stage": "muddle",
+          "published": {
+            "amount": 4,
+            "unit": "unit"
+          },
+          "note": "Pequeñas, maduras y sin hojas"
+        },
+        {
+          "ingredientId": "basil",
+          "amount": 4,
+          "unit": "leaf",
+          "role": "modifier",
+          "stage": "muddle",
+          "published": {
+            "amount": 4,
+            "unit": "leaf"
+          }
+        },
+        {
+          "ingredientId": "vodka",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "raspberry-liqueur",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          },
+          "note": "La fuente pide licor de frambuesa negra"
+        },
+        {
+          "ingredientId": "orange-cognac-liqueur",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cranberry-juice",
+          "amount": 45,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Endulzado"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Martini",
+      "glassId": "martini",
+      "garnish": "Pimienta negra recién molida",
+      "garnishItems": [
+        {
+          "item": "black-pepper"
+        }
+      ]
+    }
+  ]
+}

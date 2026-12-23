@@ -1,0 +1,95 @@
+{
+  "id": "sherry-sour",
+  "name": "Sherry Sour",
+  "family": "Sour",
+  "source": "classic",
+  "validation": "verified",
+  "order": 598,
+  "collections": [
+    "sours",
+    "low-abv"
+  ],
+  "baseSpirit": "wine",
+  "profile": [
+    "sour",
+    "low-abv",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Adaptado de un trago que la fuente encontró en 2007 en Suba, Nueva York.",
+    "year": 2007
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2578/sherry-sour"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "palo-cortado-sherry",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 15,
+          "unit": "ml",
+          "role": "texture",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "batch": "sour",
+      "ice": {
+        "serve": "cubes",
+        "dryShake": true,
+        "dryShakeLast": true
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Cereza marrasquino",
+      "garnishItems": [
+        {
+          "item": "cherry"
+        }
+      ],
+      "specNote": "Se agita primero con hielo y después sin hielo. También se puede servir sin hielo en copa coupé."
+    }
+  ]
+}

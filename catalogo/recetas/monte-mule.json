@@ -1,0 +1,84 @@
+{
+  "id": "monte-mule",
+  "name": "Monte Mule",
+  "parentId": "moscow-mule",
+  "family": "Mule",
+  "source": "riff",
+  "validation": "verified",
+  "order": 585,
+  "collections": [
+    "highballs",
+    "low-abv"
+  ],
+  "baseSpirit": "bitter",
+  "profile": [
+    "highball",
+    "bitter",
+    "spiced",
+    "sparkling",
+    "low-abv"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/5578/monte-mule"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "montenegro",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 20,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "ginger-beer",
+          "amount": 135,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 135,
+            "unit": "ml"
+          },
+          "top": true
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Taza Mule",
+      "glassId": "mule",
+      "garnish": "Gajo de lima",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wedge"
+        }
+      ],
+      "specNote": "Se arma en la taza con hielo y se revuelve apenas. Vale también un vaso Collins.",
+      "finalStir": true
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "ginger-beer-daiquiri",
+  "name": "Ginger Beer Daiquiri",
+  "parentId": "daiquiri",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 520,
+  "collections": [
+    "sours",
+    "low-abv"
+  ],
+  "baseSpirit": "none",
+  "profile": [
+    "sour",
+    "citrus",
+    "spiced",
+    "sparkling",
+    "low-abv"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Audrey Saunders, Nueva York, 2006.",
+    "year": 2006
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2424/ginger-beer-daiquiri"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "lime",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "ginger-beer",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Gajo de lima",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wedge"
+        }
+      ],
+      "specNote": "La fuente agita también la ginger beer; aquí se agrega al final para conservar el gas. El amargo aporta una traza de alcohol."
+    }
+  ]
+}

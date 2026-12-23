@@ -1,0 +1,96 @@
+{
+  "id": "royal-hawaiian",
+  "name": "Royal Hawaiian",
+  "family": "Tiki",
+  "source": "classic",
+  "validation": "verified",
+  "order": 468,
+  "collections": [
+    "gin",
+    "verano"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "fruity",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Hotel Moana, Waikiki, 1948. Se publicó por primera vez en Bottoms Up, de Ted Saucier, en 1951. Al parecer, después fue el trago emblema del hotel Princess Kaiulani.",
+    "year": 1948
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/20191/royal-hawaiian"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "pineapple",
+          "amount": 30,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "orgeat",
+          "amount": 12.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 12.5,
+            "unit": "ml"
+          },
+          "note": "La fuente pide orgeat 2:1"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Cuña de piña y cereza marrasquino en brocheta",
+      "garnishItems": [
+        {
+          "item": "pineapple",
+          "form": "wedge"
+        },
+        {
+          "item": "cherry",
+          "form": "skewer"
+        }
+      ]
+    }
+  ]
+}

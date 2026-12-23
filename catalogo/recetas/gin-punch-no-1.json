@@ -1,0 +1,101 @@
+{
+  "id": "gin-punch-no-1",
+  "name": "Gin Punch No. 1",
+  "family": "Punch",
+  "source": "classic",
+  "validation": "verified",
+  "order": 408,
+  "collections": [
+    "gin",
+    "verano"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "citrus",
+    "sour"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Versión del punch de gin que dio fama al hotel Limmer's de Londres a comienzos del siglo XIX. Es pariente cercano del Collins."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2174/gin-punch-no-1"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 20,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 30,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 20,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "water",
+          "amount": 50,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 50,
+            "unit": "ml"
+          },
+          "note": "Es parte del trago: se agita con el resto"
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 1,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Rodaja de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "wheel"
+        }
+      ]
+    }
+  ]
+}

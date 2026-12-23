@@ -1,0 +1,107 @@
+{
+  "id": "berry-blast",
+  "name": "Berry Blast",
+  "family": "Highball",
+  "source": "author",
+  "validation": "verified",
+  "order": 504,
+  "collections": [
+    "highballs",
+    "low-abv",
+    "verano"
+  ],
+  "baseSpirit": "none",
+  "profile": [
+    "highball",
+    "fruity",
+    "low-abv"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de un trago creado en los bares de Jamie's Italian."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3358/berry-blast"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "raspberry",
+          "amount": 8,
+          "unit": "unit",
+          "role": "modifier",
+          "published": {
+            "amount": 8,
+            "unit": "unit"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "passion-fruit-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "black-tea",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "Frío"
+        },
+        {
+          "ingredientId": "cranberry-juice",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "Endulzado"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Ramita de menta y rodaja de limón",
+      "garnishItems": [
+        {
+          "item": "mint",
+          "form": "sprig"
+        },
+        {
+          "item": "lemon",
+          "form": "wheel"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "pierre-collins",
+  "name": "Pierre Collins",
+  "parentId": "tom-collins",
+  "family": "Collins",
+  "source": "riff",
+  "validation": "verified",
+  "order": 573,
+  "collections": [
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "brandy",
+  "profile": [
+    "highball",
+    "citrus",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Versión del Tom Collins con coñac. David A. Embury la nombra en su libro de 1948, entre los parientes del Collins.",
+    "year": 1948
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1520/pierre-collins"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "cognac",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "VSOP"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 25,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 25,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 50,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 50,
+            "unit": "ml"
+          },
+          "top": true
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Rodaja de naranja y cereza marrasquino en brocheta",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "wheel"
+        },
+        {
+          "item": "cherry",
+          "form": "skewer"
+        }
+      ],
+      "specNote": "Después de la soda se revuelve apenas. Se sirve con pajitas.",
+      "finalStir": true
+    }
+  ]
+}

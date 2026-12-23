@@ -1,0 +1,68 @@
+{
+  "id": "roy-rogers",
+  "name": "Roy Rogers",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 517,
+  "collections": [
+    "highballs",
+    "low-abv"
+  ],
+  "baseSpirit": "none",
+  "profile": [
+    "highball",
+    "sweet",
+    "sparkling",
+    "low-abv"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1700/roy-rogers"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "grenadine",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cola",
+          "amount": 150,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "note": "La fuente no da la cantidad; 150 ml es un volumen nominal"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Gajo de lima",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wedge"
+        }
+      ],
+      "specNote": "Después de completar con la cola, se revuelve para integrar la granadina. Se sirve con pajita.",
+      "finalStir": true
+    }
+  ]
+}

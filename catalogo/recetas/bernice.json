@@ -1,0 +1,103 @@
+{
+  "id": "bernice",
+  "name": "Bernice",
+  "family": "Sour",
+  "source": "classic",
+  "validation": "verified",
+  "order": 524,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "vodka",
+  "profile": [
+    "sour",
+    "citrus",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Creado por C. S. Berner. Ganó en 1950 el concurso de la U.K.B.G. de la costa oeste de Estados Unidos y se publicó en su guía de 1953.",
+    "year": 1950
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2901/bernice"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 50,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "vanilla-anise-liqueur",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          },
+          "note": "La fuente pide Galliano L'Autentico"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 10,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "absinthe",
+          "amount": 1,
+          "unit": "dash",
+          "role": "modifier",
+          "published": {
+            "amount": 1,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Hoja de menta en el borde o punta de una ramita sobre el trago",
+      "garnishItems": [
+        {
+          "item": "mint",
+          "form": "leaf"
+        }
+      ]
+    }
+  ]
+}

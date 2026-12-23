@@ -1,0 +1,115 @@
+{
+  "id": "pago-pago",
+  "name": "Pago Pago",
+  "family": "Tiki",
+  "source": "classic",
+  "validation": "verified",
+  "order": 471,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "fruity",
+    "herbal",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Adaptado de la segunda edición de The How and When, de Hyman Gale y Gerald F. Marco, 1940.",
+    "year": 1940
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1453/pago-pago"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "pineapple-chunks",
+          "amount": 3,
+          "unit": "wedge",
+          "role": "modifier",
+          "stage": "muddle",
+          "published": {
+            "amount": 3,
+            "unit": "wedge"
+          },
+          "note": "Piña fresca"
+        },
+        {
+          "ingredientId": "rum",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Ron caribeño de mezcla, añejo de 6 a 10 años"
+        },
+        {
+          "ingredientId": "green-chartreuse",
+          "amount": 10,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 10,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "creme-de-cacao-white",
+          "amount": 10,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 10,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "pineapple",
+          "amount": 10,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 10,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Cuña de piña en el borde",
+      "garnishItems": [
+        {
+          "item": "pineapple",
+          "form": "wedge"
+        }
+      ],
+      "specNote": "Se cuela fino para retener la pulpa. La fuente también admite una flor comestible como garnish."
+    }
+  ]
+}

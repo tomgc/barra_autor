@@ -1,0 +1,124 @@
+{
+  "id": "pimms-cup",
+  "name": "Pimm's Cup",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 601,
+  "collections": [
+    "low-abv",
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "liqueur",
+  "profile": [
+    "low-abv",
+    "highball",
+    "fruity",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1523/pimms-cup-or-classic-pimms"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "fruit-cup-liqueur",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 1,
+          "unit": "slice",
+          "role": "texture",
+          "published": {
+            "amount": 1,
+            "unit": "slice"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 1,
+          "unit": "slice",
+          "role": "texture",
+          "published": {
+            "amount": 1,
+            "unit": "slice"
+          }
+        },
+        {
+          "ingredientId": "cucumber",
+          "amount": 1,
+          "unit": "slice",
+          "role": "texture",
+          "published": {
+            "amount": 1,
+            "unit": "slice"
+          }
+        },
+        {
+          "ingredientId": "strawberry",
+          "amount": 2,
+          "unit": "slice",
+          "role": "texture",
+          "published": {
+            "amount": 2,
+            "unit": "slice"
+          }
+        },
+        {
+          "ingredientId": "lemon-lime-soda",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "La fuente pide limonada con gas de estilo inglés"
+        },
+        {
+          "ingredientId": "ginger-ale",
+          "amount": 75,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 75,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Ramillete de menta",
+      "garnishItems": [
+        {
+          "item": "mint",
+          "form": "sprig"
+        }
+      ],
+      "specNote": "Las rodajas de fruta van entre el hielo, sin machacar, y al final se revuelve un momento. También funciona solo con la limonada o solo con el ginger ale.",
+      "finalStir": true
+    }
+  ]
+}

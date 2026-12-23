@@ -1,0 +1,113 @@
+{
+  "id": "menehune-juice",
+  "name": "Menehune Juice",
+  "family": "Tiki",
+  "source": "classic",
+  "validation": "verified",
+  "order": 477,
+  "collections": [
+    "sours",
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "sour",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de la guía de Victor Bergeron, Trader Vic, en su edición de 1972.",
+    "year": 1972
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1293/menehune-juice"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "rum",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "Ron blanco ligero, filtrado, de 1 a 4 años"
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "orgeat",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          },
+          "note": "La fuente pide orgeat 2:1"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Old Fashioned doble",
+      "glassId": "old-fashioned-doble",
+      "garnish": "Cuña de lima y ramillete de menta, con pajita",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wedge"
+        },
+        {
+          "item": "mint",
+          "form": "sprig"
+        },
+        {
+          "item": "straw"
+        }
+      ],
+      "specNote": "La fuente cuela al vaso frío y no menciona hielo de servicio; la receta de 1972 llenaba el vaso con hielo raspado."
+    }
+  ],
+  "parentId": "mai-tai"
+}

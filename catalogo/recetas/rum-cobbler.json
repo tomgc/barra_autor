@@ -1,0 +1,100 @@
+{
+  "id": "rum-cobbler",
+  "name": "Rum Cobbler",
+  "family": "Cobbler",
+  "source": "author",
+  "validation": "verified",
+  "order": 451,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "sweet",
+    "citrus",
+    "herbal"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Receta de Shannon Mustipher. Con otra decoración, la misma mezcla se sirve como julep."
+  },
+  "references": [
+    {
+      "source": "vinepair",
+      "url": "https://vinepair.com/cocktail-recipe/rum-cobbler-recipe-shannon-mustipher/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "vinepair",
+      "source": "vinepair",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "rum",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 2,
+            "unit": "oz"
+          },
+          "note": "Añejo de Barbados"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 45,
+          "unit": "ml",
+          "role": "sweetener",
+          "stage": "muddle",
+          "published": {
+            "amount": 1,
+            "unit": "oz",
+            "as": "jarabe 2:1"
+          },
+          "note": "La fuente pide jarabe rico, sin decir la proporción"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "mint",
+          "amount": 8,
+          "unit": "leaf",
+          "role": "modifier",
+          "stage": "muddle",
+          "note": "La fuente no da la cantidad"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "crushed",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Ramillete grande de menta, naranja y frutos rojos",
+      "garnishItems": [
+        {
+          "item": "mint",
+          "form": "sprig"
+        },
+        {
+          "item": "orange",
+          "form": "half-wheel"
+        },
+        {
+          "item": "berries"
+        }
+      ],
+      "specNote": "El ron va en dos partes: 22,5 ml con la lima y hielo hasta la mitad, se revuelve, y después el resto con más hielo. La fuente no precisa el tipo de hielo; el picado es el tradicional."
+    }
+  ]
+}

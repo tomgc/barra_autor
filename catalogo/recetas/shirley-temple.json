@@ -1,0 +1,87 @@
+{
+  "id": "shirley-temple",
+  "name": "Shirley Temple",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 516,
+  "collections": [
+    "highballs",
+    "low-abv"
+  ],
+  "baseSpirit": "none",
+  "profile": [
+    "highball",
+    "sweet",
+    "sparkling",
+    "low-abv"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Lleva el nombre de la actriz infantil. Según la leyenda, un bartender de Chasen's, en Beverly Hills, lo creó para ella."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1817/shirley-temple"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "grenadine",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 10,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 10,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "ginger-ale",
+          "amount": 165,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 165,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Rodaja de limón y cereza al marrasquino, en brocheta",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "wheel"
+        },
+        {
+          "item": "cherry",
+          "form": "skewer"
+        }
+      ],
+      "specNote": "El limón es un agregado de la fuente a la receta habitual."
+    }
+  ]
+}

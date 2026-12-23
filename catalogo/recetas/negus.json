@@ -1,0 +1,97 @@
+{
+  "id": "negus",
+  "name": "Negus",
+  "family": "Digestivo",
+  "source": "classic",
+  "validation": "verified",
+  "order": 494,
+  "collections": [
+    "low-abv"
+  ],
+  "baseSpirit": "wine",
+  "profile": [
+    "low-abv",
+    "sweet",
+    "spiced"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Bebida popular en los siglos XVIII y XIX, que lleva el nombre del coronel inglés Francis Negus (1670 a 1732). La fuente recoge que él la habría creado para diluir el vino."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1393/negus-hot"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "ruby-port",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 50,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 10,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 10,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "hot-water",
+          "amount": 105,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 105,
+            "unit": "ml"
+          },
+          "note": "Hirviendo"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none",
+        "warmGlass": true
+      },
+      "glass": "Copa Irish Coffee",
+      "glassId": "irish-coffee",
+      "garnish": "Nuez moscada rallada y, si se quiere, una rama de canela",
+      "garnishItems": [
+        {
+          "item": "nutmeg",
+          "form": "grated"
+        },
+        {
+          "item": "cinnamon",
+          "optional": true
+        }
+      ],
+      "specNote": "Se sirve caliente."
+    }
+  ]
+}

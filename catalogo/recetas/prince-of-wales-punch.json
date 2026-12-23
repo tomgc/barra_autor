@@ -1,0 +1,122 @@
+{
+  "id": "prince-of-wales-punch",
+  "name": "Prince of Wales Punch",
+  "family": "Punch",
+  "source": "classic",
+  "validation": "verified",
+  "order": 411,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "brandy",
+  "profile": [
+    "fruity",
+    "sweet"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Adaptado de The Bar-Tender's Guide, de Jerry Thomas, 1862.",
+    "year": 1862
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2966/prince-of-wales-punch"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "pineapple-chunks",
+          "amount": 0.25,
+          "unit": "slice",
+          "role": "modifier",
+          "stage": "muddle",
+          "published": {
+            "amount": 0.25,
+            "unit": "slice"
+          },
+          "note": "Un cuarto de rodaja fresca, sin cáscara ni centro, picado"
+        },
+        {
+          "ingredientId": "cognac",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "rum",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          },
+          "note": "Ron caribeño añejo, de 6 a 10 años"
+        },
+        {
+          "ingredientId": "orange-cognac-liqueur",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "maraschino",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 45,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "tawny-port",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "stage": "float",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Frambuesas",
+      "garnishItems": [
+        {
+          "item": "raspberry"
+        }
+      ]
+    }
+  ]
+}

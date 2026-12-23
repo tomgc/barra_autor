@@ -1,0 +1,95 @@
+{
+  "id": "temperance-pina-colada",
+  "name": "Temperance Piña Colada",
+  "parentId": "pina-colada",
+  "family": "Tiki",
+  "source": "riff",
+  "validation": "verified",
+  "order": 518,
+  "collections": [
+    "low-abv",
+    "verano"
+  ],
+  "baseSpirit": "none",
+  "profile": [
+    "sweet",
+    "fruity",
+    "low-abv"
+  ],
+  "difficulty": 2,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1527/temperance-pina-colada"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "pineapple",
+          "amount": 120,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 120,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "coconut-cream",
+          "amount": 45,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cream",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "texture",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          },
+          "note": "Para batir"
+        },
+        {
+          "ingredientId": "milk",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "blend",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Hurricane",
+      "glassId": "hurricane",
+      "garnish": "Gajo de piña en el borde, con una cereza",
+      "garnishItems": [
+        {
+          "item": "pineapple",
+          "form": "wedge"
+        },
+        {
+          "item": "cherry",
+          "form": "skewer"
+        }
+      ],
+      "specNote": "Se licúa con una medida y media de 7 oz de hielo picado y se sirve sin colar, con pajita."
+    }
+  ]
+}

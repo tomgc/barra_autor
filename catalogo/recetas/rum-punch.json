@@ -1,0 +1,105 @@
+{
+  "id": "rum-punch",
+  "name": "Rum Punch",
+  "family": "Punch",
+  "source": "classic",
+  "validation": "verified",
+  "order": 398,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "sweet",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Sigue la proporción tradicional del punch: una parte ácida, dos dulces, tres de destilado y cuatro de agua, jugo o té frío."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1712/rum-punch"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "rum-jamaican",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Blanco, sin añejar y de alta graduación"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 45,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 30,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          }
+        },
+        {
+          "ingredientId": "water",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "Es parte del trago: se agita con el resto"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Rodaja de naranja y cereza marrasquino en brocheta",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "wheel"
+        },
+        {
+          "item": "cherry",
+          "form": "skewer"
+        }
+      ]
+    }
+  ]
+}

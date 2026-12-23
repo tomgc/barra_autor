@@ -1,0 +1,83 @@
+{
+  "id": "canadian-apple",
+  "name": "Canadian Apple",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 513,
+  "collections": [
+    "highballs",
+    "low-abv"
+  ],
+  "baseSpirit": "none",
+  "profile": [
+    "highball",
+    "fruity",
+    "citrus",
+    "low-abv"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de un trago que la fuente encontró en 2005 en el Four Seasons Hotel de Praga."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/569/canadian-apple"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "apple-juice",
+          "amount": 105,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 105,
+            "unit": "ml"
+          },
+          "note": "Turbio y sin azúcar"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 45,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "maple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          },
+          "note": "De tipo ámbar"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Lámina de manzana",
+      "garnishItems": [
+        {
+          "item": "apple"
+        }
+      ],
+      "specNote": "Doble colado."
+    }
+  ]
+}

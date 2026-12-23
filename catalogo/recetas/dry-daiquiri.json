@@ -1,0 +1,116 @@
+{
+  "id": "dry-daiquiri",
+  "name": "Dry Daiquiri",
+  "parentId": "daiquiri",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 554,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "sour",
+    "bitter",
+    "fruity"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Kevin Armstrong, Match Bar, Londres, hacia 2005. Se difundió desde la carta de Trailer Happiness, en Notting Hill.",
+    "year": 2005
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2386/dry-daiquiri"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "rum",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 50,
+            "unit": "ml"
+          },
+          "note": "Ron dorado ligero, de 1 a 3 años"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "campari",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "passion-fruit-syrup",
+          "amount": 5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "salt",
+          "amount": 1,
+          "unit": "pinch",
+          "role": "modifier",
+          "optional": true,
+          "published": {
+            "amount": 2,
+            "unit": "drop"
+          },
+          "note": "La fuente pide solución salina (20 g de sal en 80 g de agua) o una pizca de sal"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de naranja flameada y exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

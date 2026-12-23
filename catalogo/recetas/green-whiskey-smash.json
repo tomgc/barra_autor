@@ -1,0 +1,109 @@
+{
+  "id": "green-whiskey-smash",
+  "name": "Green Whiskey Smash",
+  "parentId": "whiskey-smash",
+  "family": "Smash",
+  "source": "riff",
+  "validation": "verified",
+  "order": 459,
+  "collections": [
+    "whiskey",
+    "sours"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "sour",
+    "herbal",
+    "sparkling"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Adaptado de una receta que promocionó una marca de whiskey irlandés para el Día de San Patricio de 2025.",
+    "year": 2025
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/33351/green-whiskey-smash"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "basil",
+          "amount": 8,
+          "unit": "leaf",
+          "role": "modifier",
+          "stage": "muddle",
+          "published": {
+            "amount": 8,
+            "unit": "leaf"
+          }
+        },
+        {
+          "ingredientId": "irish-whiskey",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 45,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Prosecco extra dry"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Old Fashioned doble",
+      "glassId": "old-fashioned-doble",
+      "garnish": "Hoja de albahaca",
+      "garnishItems": [
+        {
+          "item": "basil",
+          "form": "leaf"
+        }
+      ],
+      "specNote": "Se cuela fino y, después del espumante, se revuelve apenas.",
+      "finalStir": true
+    }
+  ]
+}

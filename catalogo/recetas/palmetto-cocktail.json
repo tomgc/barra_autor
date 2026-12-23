@@ -1,0 +1,80 @@
+{
+  "id": "palmetto-cocktail",
+  "name": "Palmetto Cocktail",
+  "parentId": "manhattan",
+  "family": "Manhattan",
+  "source": "classic",
+  "validation": "verified",
+  "order": 548,
+  "collections": [],
+  "baseSpirit": "rum",
+  "profile": [
+    "spirit-forward",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de The Savoy Cocktail Book, de Harry Craddock, 1930. El original se agitaba; esta versión se revuelve.",
+    "year": 1930
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3298/palmetto-cocktail"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "rum",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Mezcla caribeña añejada, de 6 a 10 años"
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 45,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de naranja exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

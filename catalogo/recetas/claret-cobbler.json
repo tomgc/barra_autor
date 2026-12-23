@@ -1,0 +1,89 @@
+{
+  "id": "claret-cobbler",
+  "name": "Claret Cobbler",
+  "parentId": "sherry-cobbler",
+  "family": "Cobbler",
+  "source": "classic",
+  "validation": "verified",
+  "order": 445,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "wine",
+  "profile": [
+    "fruity",
+    "dry"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Aparece en el libro de Jerry Thomas de 1862, como variante del cobbler de vino Catawba.",
+    "year": 1862
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/439/claret-cobbler"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "cognac",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "V.S.O.P."
+        },
+        {
+          "ingredientId": "orange-cognac-liqueur",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "red-wine",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 50,
+            "unit": "ml"
+          },
+          "note": "Tinto de Burdeos"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "crushed",
+        "chilledGlass": true
+      },
+      "glass": "Copa goblet",
+      "glassId": "goblet",
+      "garnish": "Ramillete de menta y, si quieres, frutos rojos de la estación; con pajita",
+      "garnishItems": [
+        {
+          "item": "mint",
+          "form": "sprig"
+        },
+        {
+          "item": "berries"
+        },
+        {
+          "item": "straw"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "queens-park-hotel-super-cocktail",
+  "name": "Queen's Park Hotel Super Cocktail",
+  "family": "Sour",
+  "source": "classic",
+  "validation": "verified",
+  "order": 552,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "sour",
+    "spiced"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Hotel Queen's Park, Puerto España, Trinidad. Adaptado del libro de viajes de Owen Rutter de 1932, If Crab No Walk.",
+    "year": 1932
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3625/queens-park-hotel-super-cocktail"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "rum",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Ron dorado ligero, de 1 a 3 años"
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "grenadine",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 3,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 3,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de lima exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

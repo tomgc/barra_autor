@@ -1,0 +1,115 @@
+{
+  "id": "pussyfoot",
+  "name": "Pussyfoot",
+  "family": "Sour",
+  "source": "classic",
+  "validation": "verified",
+  "order": 502,
+  "collections": [
+    "sours",
+    "low-abv"
+  ],
+  "baseSpirit": "none",
+  "profile": [
+    "sour",
+    "fruity",
+    "citrus",
+    "low-abv"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Robert Vermeire, Embassy Club, Londres, 1920. Lleva el apodo de William E. Johnson, partidario de la Ley Seca.",
+    "year": 1920
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1620/pussyfoot"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "mint",
+          "amount": 7,
+          "unit": "leaf",
+          "role": "texture",
+          "published": {
+            "amount": 7,
+            "unit": "leaf"
+          }
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 120,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 120,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "grenadine",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "egg-yolk",
+          "amount": 1,
+          "unit": "unit",
+          "role": "texture",
+          "published": {
+            "amount": 1,
+            "unit": "unit"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes",
+        "dryShake": true,
+        "dryShakeLast": true
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Rodaja de naranja",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "Se agita con hielo, se cuela de vuelta a la coctelera y se agita sin hielo. Doble colado para retener la menta."
+    }
+  ]
+}

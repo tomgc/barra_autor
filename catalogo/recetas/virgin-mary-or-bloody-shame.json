@@ -1,0 +1,122 @@
+{
+  "id": "virgin-mary-or-bloody-shame",
+  "name": "Virgin Mary or Bloody Shame",
+  "parentId": "bloody-mary",
+  "family": "Highball",
+  "source": "riff",
+  "validation": "verified",
+  "order": 515,
+  "collections": [
+    "highballs",
+    "low-abv"
+  ],
+  "baseSpirit": "none",
+  "profile": [
+    "spiced",
+    "citrus",
+    "low-abv"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Versión sin alcohol del Bloody Mary. Hay quienes la sitúan en la Ley Seca, pero la fuente lo duda: el Bloody Mary no se asentó en Estados Unidos hasta 1934, como mínimo."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/252/virgin-mary-or-bloody-shame"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "tomato-juice",
+          "amount": 150,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 150,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "hot-sauce",
+          "amount": 8,
+          "unit": "drop",
+          "role": "modifier",
+          "published": {
+            "amount": 8,
+            "unit": "drop"
+          }
+        },
+        {
+          "ingredientId": "worcestershire",
+          "amount": 4,
+          "unit": "dash",
+          "role": "modifier",
+          "published": {
+            "amount": 4,
+            "unit": "dash"
+          }
+        },
+        {
+          "ingredientId": "horseradish",
+          "amount": 0.5,
+          "unit": "barspoon",
+          "role": "modifier",
+          "published": {
+            "amount": 0.5,
+            "unit": "barspoon"
+          }
+        },
+        {
+          "ingredientId": "celery-salt",
+          "amount": 2,
+          "unit": "pinch",
+          "role": "modifier",
+          "published": {
+            "amount": 2,
+            "unit": "pinch"
+          }
+        },
+        {
+          "ingredientId": "black-pepper",
+          "amount": 2,
+          "unit": "unit",
+          "role": "modifier",
+          "published": {
+            "amount": 2,
+            "unit": "unit"
+          },
+          "note": "Dos vueltas de molinillo"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Rama de apio",
+      "garnishItems": [
+        {
+          "item": "celery"
+        }
+      ],
+      "specNote": "La fuente no lo agita: lo pasa con suavidad de un lado a otro de la coctelera con hielo. Doble colado."
+    }
+  ]
+}

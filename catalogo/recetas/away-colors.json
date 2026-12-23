@@ -1,0 +1,91 @@
+{
+  "id": "away-colors",
+  "name": "Away Colors",
+  "family": "Digestivo",
+  "source": "author",
+  "validation": "verified",
+  "order": 564,
+  "collections": [],
+  "baseSpirit": "rum",
+  "profile": [
+    "spirit-forward",
+    "bitter",
+    "fruity"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de una receta de Zachary Gelnaw-Rubin, Lion Lion Bar, East Harlem, Nueva York, 2016.",
+    "year": 2016
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/28557/away-colors"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "rum",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "Mezcla caribeña añejada, de 6 a 10 años"
+        },
+        {
+          "ingredientId": "banana-liqueur",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "fernet",
+          "amount": 10,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 10,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "salt",
+          "amount": 1,
+          "unit": "pinch",
+          "role": "modifier",
+          "optional": true,
+          "published": {
+            "amount": 3,
+            "unit": "drop"
+          },
+          "note": "La fuente pide solución salina (20 g de sal en 80 g de agua) o una pizca de sal"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "large-cube"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de naranja exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "hop-toad-no-3",
+  "name": "Hop Toad No. 3",
+  "family": "Sour",
+  "source": "classic",
+  "validation": "verified",
+  "order": 604,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "liqueur",
+  "profile": [
+    "sour",
+    "fruity",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de The Savoy Cocktail Book, de Harry Craddock, 1930.",
+    "year": 1930
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2688/hop-toad-no-3"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "apricot-liqueur",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de limón, exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Con hielo muy frío y seco, suma 10 ml de agua fría."
+    }
+  ]
+}

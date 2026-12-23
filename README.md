@@ -53,6 +53,9 @@ Cada receta tiene una o más **specs**, una por fuente. La primera es la que se 
 | `method`, `ice`, `glass`, `glassId` | Método, hielo, vaso como lo dice la fuente y su equivalente de `catalogo/vasos.json` |
 | `garnish`, `garnishItems` | Texto y versión en datos |
 | `strain: false` | Se vierte sin colar |
+| `strain: true` en un licuado | Se cuela |
+| `ice.warmGlass: true` | Se precalienta el vaso (tragos calientes, con `hot-water`) |
+| `finalStir: true` | Se revuelve apenas después de completar el vaso |
 | `batch: "sour"` | Habilita la regla de juguera para 5 o más porciones |
 
 Los valores permitidos están en `catalogo/vocabularios.json`; las fuentes, en `catalogo/fuentes.json`.

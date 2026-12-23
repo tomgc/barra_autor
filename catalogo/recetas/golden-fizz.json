@@ -1,0 +1,105 @@
+{
+  "id": "golden-fizz",
+  "name": "Golden Fizz",
+  "parentId": "gin-fizz",
+  "family": "Fizz",
+  "source": "classic",
+  "validation": "verified",
+  "order": 565,
+  "collections": [
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "fizz",
+    "citrus",
+    "sparkling"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Clásico de mediados del siglo XIX: un Gin Fizz con yema de huevo."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/876/golden-fizz"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "egg-yolk",
+          "amount": 1,
+          "unit": "unit",
+          "role": "texture",
+          "published": {
+            "amount": 1,
+            "unit": "unit"
+          }
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "note": "De sifón. La fuente no da la cantidad: 60 ml es un volumen nominal."
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Highball",
+      "glassId": "highball",
+      "garnish": "Rodaja de limón y ramita de menta",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "wheel"
+        },
+        {
+          "item": "mint",
+          "form": "sprig"
+        }
+      ],
+      "specNote": "Se cuela fino al vaso frío. Conviene un vaso de 240 a 300 ml."
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "grapefruit-whisky-fizz",
+  "name": "Grapefruit Whisky Fizz",
+  "family": "Fizz",
+  "source": "author",
+  "validation": "verified",
+  "order": 570,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "fizz",
+    "citrus",
+    "fruity",
+    "sparkling"
+  ],
+  "difficulty": 3,
+  "origin": {
+    "text": "Adaptado de una receta de Sam Ross, bar Attaboy, Nueva York."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/11288/grapefruit-whisky-fizz"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "scotch",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "Blended"
+        },
+        {
+          "ingredientId": "grapefruit",
+          "amount": 45,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Pomelo rosado"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 20,
+          "unit": "ml",
+          "role": "texture",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "peychauds",
+          "amount": 3,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 3,
+            "unit": "dash"
+          }
+        },
+        {
+          "ingredientId": "grapefruit-soda",
+          "amount": 70,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 70,
+            "unit": "ml"
+          },
+          "top": true
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "dryShake": true,
+        "dryShakeLast": true,
+        "chilledGlass": true
+      },
+      "glass": "Vaso Highball",
+      "glassId": "highball",
+      "garnish": "Piel de pomelo, exprimida y descartada",
+      "garnishItems": [
+        {
+          "item": "grapefruit",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Se vierten desde altura dos tercios de la mezcla junto con la soda, se deja reposar al menos un minuto y se termina con el resto para que suba la espuma."
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": "mint-limeade",
+  "name": "Mint Limeade",
+  "family": "Highball",
+  "source": "author",
+  "validation": "verified",
+  "order": 505,
+  "collections": [
+    "highballs",
+    "low-abv",
+    "verano"
+  ],
+  "baseSpirit": "none",
+  "profile": [
+    "highball",
+    "citrus",
+    "herbal",
+    "sparkling",
+    "low-abv"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Simon Difford, Londres, 2006.",
+    "year": 2006
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1331/mint-limeade"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "mint",
+          "amount": 12,
+          "unit": "leaf",
+          "role": "texture",
+          "stage": "muddle",
+          "published": {
+            "amount": 12,
+            "unit": "leaf"
+          },
+          "note": "Machacado suave, solo para marcar las hojas"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 45,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "apple-juice",
+          "amount": 30,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "Turbio y sin azúcar"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 32.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "lemon-lime-soda",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "note": "La fuente no da la cantidad; 60 ml es un volumen nominal"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Ramillete de menta",
+      "garnishItems": [
+        {
+          "item": "mint",
+          "form": "sprig"
+        }
+      ],
+      "specNote": "Doble colado para retener la menta. Después de la gaseosa se revuelve un momento. Se sirve con pajita.",
+      "finalStir": true
+    }
+  ]
+}

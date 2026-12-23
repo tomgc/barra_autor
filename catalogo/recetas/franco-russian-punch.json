@@ -1,0 +1,110 @@
+{
+  "id": "franco-russian-punch",
+  "name": "Franco Russian Punch",
+  "parentId": "russian-spring-punch",
+  "family": "Punch",
+  "source": "author",
+  "validation": "verified",
+  "order": 415,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "vodka",
+  "profile": [
+    "sparkling",
+    "fruity",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Sean Ware, London Cocktail Club, Londres, enero de 2014. Variación del Russian Spring Punch de Dick Bradsell.",
+    "year": 2014
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3345/franco-russian-punch"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "raspberry-liqueur",
+          "amount": 20,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          },
+          "note": "De frambuesa negra"
+        },
+        {
+          "ingredientId": "raspberry",
+          "amount": 2,
+          "unit": "unit",
+          "role": "modifier",
+          "published": {
+            "amount": 2,
+            "unit": "unit"
+          },
+          "note": "Frescas: se rompen al agitar"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 120,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 120,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Cuña de limón, frambuesa y mora",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "wedge"
+        },
+        {
+          "item": "raspberry"
+        },
+        {
+          "item": "blackberry"
+        }
+      ]
+    }
+  ]
+}

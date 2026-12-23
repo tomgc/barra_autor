@@ -1,0 +1,77 @@
+{
+  "id": "pink-squirrel",
+  "name": "Pink Squirrel",
+  "family": "Digestivo",
+  "source": "classic",
+  "validation": "verified",
+  "order": 429,
+  "collections": [],
+  "baseSpirit": "liqueur",
+  "profile": [
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Creado en 1941 por Bryant Sharp en Bryant's Cocktail Lounge, Milwaukee.",
+    "year": 1941
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2736/pink-squirrel"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "creme-de-noyaux",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "creme-de-cacao-white",
+          "amount": 30,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cream",
+          "amount": 45,
+          "unit": "ml",
+          "role": "texture",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Nick & Nora",
+      "glassId": "nick-and-nora",
+      "garnish": "Nuez moscada recién rallada y una línea de amargo criollo sobre la superficie",
+      "garnishItems": [
+        {
+          "item": "nutmeg",
+          "form": "grated"
+        }
+      ]
+    }
+  ]
+}

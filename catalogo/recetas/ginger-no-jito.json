@@ -1,0 +1,99 @@
+{
+  "id": "ginger-no-jito",
+  "name": "Ginger No-jito",
+  "parentId": "mojito",
+  "family": "Highball",
+  "source": "riff",
+  "validation": "verified",
+  "order": 503,
+  "collections": [
+    "highballs",
+    "low-abv",
+    "verano"
+  ],
+  "baseSpirit": "none",
+  "profile": [
+    "highball",
+    "herbal",
+    "spiced",
+    "sparkling",
+    "low-abv"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de un trago popular en la carta de los restaurantes Jamie's Italian, hacia 2014."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3361/ginger-no-jito-temperance-ginger-mojito"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "lime",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "mint",
+          "amount": 12,
+          "unit": "leaf",
+          "role": "texture",
+          "published": {
+            "amount": 12,
+            "unit": "leaf"
+          },
+          "note": "Se revuelve con el hielo picado, sin machacar"
+        },
+        {
+          "ingredientId": "ginger-beer",
+          "amount": 105,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 105,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "crushed"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Ramillete de menta",
+      "garnishItems": [
+        {
+          "item": "mint",
+          "form": "sprig"
+        }
+      ],
+      "specNote": "El hielo picado va en dos tandas: la primera se revuelve con la menta y la segunda llena el vaso antes de la ginger beer. Al final se revuelve un momento para integrar.",
+      "finalStir": true
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "knickerbocker",
+  "name": "Knickerbocker",
+  "family": "Punch",
+  "source": "classic",
+  "validation": "verified",
+  "order": 416,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "fruity",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "La receta más antigua conocida está en la guía de Jerry Thomas de 1862. Se supone que nació en Nueva York, de autor desconocido, y es anterior al hotel del mismo nombre.",
+    "year": 1862
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3974/knickerbocker"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "rum",
+          "amount": 75,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 75,
+            "unit": "ml"
+          },
+          "note": "Ron dorado ligero, de 1 a 3 años"
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 5,
+            "unit": "ml"
+          },
+          "note": "La fuente pide curaçao seco"
+        },
+        {
+          "ingredientId": "raspberry-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Media lima ya exprimida y frutos rojos de temporada, con pajita",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "half"
+        },
+        {
+          "item": "berries"
+        },
+        {
+          "item": "straw"
+        }
+      ],
+      "specNote": "El vaso lleva cubos hasta dos tercios y se termina de llenar con hielo picado después de colar."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "hot-tommy",
+  "name": "Hot Tommy",
+  "parentId": "tommys-margarita",
+  "family": "Digestivo",
+  "source": "author",
+  "validation": "verified",
+  "order": 493,
+  "collections": [],
+  "baseSpirit": "tequila",
+  "profile": [
+    "citrus",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Creado por Alan Brown, Menzel's Bar, en diciembre de 2009, como guiño al Tommy's Margarita.",
+    "year": 2009
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2808/hot-tommy"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "Reposado"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "agave-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "hot-water",
+          "amount": 90,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "note": "La fuente no da la cantidad"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none"
+      },
+      "glass": "Copa Irish Coffee",
+      "glassId": "irish-coffee",
+      "garnish": "Piel de lima",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Se sirve caliente. Se revuelve hasta disolver el agave.",
+      "finalStir": true
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "lemon-lime-bitters",
+  "name": "Lemon Lime & Bitters",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 508,
+  "collections": [
+    "highballs",
+    "low-abv",
+    "verano"
+  ],
+  "baseSpirit": "none",
+  "profile": [
+    "highball",
+    "citrus",
+    "spiced",
+    "sparkling",
+    "low-abv"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Originario de Australia, donde es muy popular."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2466/lemon-lime-and-bitters"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon-lime-soda",
+          "amount": 150,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 150,
+            "unit": "ml"
+          },
+          "note": "La fuente pide limonada con gas de estilo inglés"
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 4,
+          "unit": "dash",
+          "role": "bitters",
+          "stage": "float",
+          "published": {
+            "amount": 4,
+            "unit": "dash"
+          },
+          "note": "Sobre la superficie, al final"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Gajo de lima",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wedge"
+        }
+      ],
+      "specNote": "La lima y la gaseosa se revuelven un momento antes de agregar el amargo. Se sirve con pajita, para que cada quien mezcle el amargo. El amargo aporta una traza de alcohol.",
+      "finalStir": true
+    }
+  ]
+}

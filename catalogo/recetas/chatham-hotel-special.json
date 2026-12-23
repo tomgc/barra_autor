@@ -1,0 +1,93 @@
+{
+  "id": "chatham-hotel-special",
+  "name": "Chatham Hotel Special",
+  "family": "Digestivo",
+  "source": "classic",
+  "validation": "verified",
+  "order": 436,
+  "collections": [],
+  "baseSpirit": "brandy",
+  "profile": [
+    "sweet",
+    "fruity"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Del hotel Chatham de Nueva York, a mediados del siglo XX. Figura en el libro de Ted Saucier de 1951 y Ted Haigh lo recuperó en 2004.",
+    "year": 1951
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/579/chatham-hotel-special"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "cognac",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "VSOP"
+        },
+        {
+          "ingredientId": "tawny-port",
+          "amount": 20,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          },
+          "note": "Frío"
+        },
+        {
+          "ingredientId": "creme-de-cacao-dark",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "Con vainilla"
+        },
+        {
+          "ingredientId": "cream",
+          "amount": 20,
+          "unit": "ml",
+          "role": "texture",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          },
+          "note": "Fría"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Nuez moscada recién rallada",
+      "garnishItems": [
+        {
+          "item": "nutmeg",
+          "form": "grated"
+        }
+      ]
+    }
+  ],
+  "parentId": "alexander"
+}

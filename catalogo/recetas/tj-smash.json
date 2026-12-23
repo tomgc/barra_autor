@@ -1,0 +1,115 @@
+{
+  "id": "tj-smash",
+  "name": "TJ Smash",
+  "family": "Smash",
+  "source": "author",
+  "validation": "verified",
+  "order": 453,
+  "collections": [
+    "whiskey",
+    "sours"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "sour",
+    "herbal",
+    "spiced"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de una receta de TJ Lynch, Mother's Ruin, Nueva York."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/18979/tj-smash"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "mint",
+          "amount": 12,
+          "unit": "leaf",
+          "role": "modifier",
+          "published": {
+            "amount": 12,
+            "unit": "leaf"
+          }
+        },
+        {
+          "ingredientId": "rye",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          },
+          "note": "De 50 % de alcohol"
+        },
+        {
+          "ingredientId": "bourbon",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 6,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 6,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Ramillete de menta",
+      "garnishItems": [
+        {
+          "item": "mint",
+          "form": "sprig"
+        }
+      ],
+      "specNote": "Se cuela fino."
+    }
+  ],
+  "parentId": "whiskey-smash"
+}

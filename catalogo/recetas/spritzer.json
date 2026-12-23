@@ -1,0 +1,70 @@
+{
+  "id": "spritzer",
+  "name": "Spritzer",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 594,
+  "collections": [
+    "low-abv",
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "wine",
+  "profile": [
+    "low-abv",
+    "sparkling",
+    "dry"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1862/spritzer"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "dry-white-wine",
+          "amount": 90,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 90,
+            "unit": "ml"
+          },
+          "note": "La fuente pide sauvignon blanc"
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "note": "La fuente pide completar y no da la cantidad"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa goblet",
+      "glassId": "goblet",
+      "garnish": "Piel de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Se sirve sin hielo, en copa fría. Al final se revuelve con suavidad.",
+      "finalStir": true
+    }
+  ]
+}

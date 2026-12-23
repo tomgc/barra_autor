@@ -1,0 +1,82 @@
+{
+  "id": "cape-codder",
+  "name": "Cape Codder",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 538,
+  "collections": [
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "vodka",
+  "profile": [
+    "highball",
+    "fruity",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Lleva el nombre de Cape Cod, en la costa de Massachusetts. Sin lima se llama Cape Cod y con jugo de naranja, Madras."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/368/cape-codder"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 50,
+            "unit": "ml"
+          },
+          "note": "Del congelador"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cranberry-juice",
+          "amount": 105,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 105,
+            "unit": "ml"
+          },
+          "note": "Endulzado y frío"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Gajo de lima",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wedge"
+        }
+      ]
+    }
+  ]
+}

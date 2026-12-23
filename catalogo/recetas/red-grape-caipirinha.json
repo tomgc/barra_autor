@@ -1,0 +1,91 @@
+{
+  "id": "red-grape-caipirinha",
+  "name": "Red Grape Caipirinha",
+  "parentId": "caipirinha",
+  "family": "Sour",
+  "source": "riff",
+  "validation": "verified",
+  "order": 588,
+  "collections": [
+    "sours",
+    "verano"
+  ],
+  "baseSpirit": "cachaca",
+  "profile": [
+    "sour",
+    "fruity",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/4138/red-grape-caipirinha"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "lime",
+          "amount": 0.5,
+          "unit": "unit",
+          "role": "acid",
+          "stage": "muddle",
+          "published": {
+            "amount": 0.5,
+            "unit": "unit"
+          },
+          "note": "Media lima cortada en ocho medias rodajas finas"
+        },
+        {
+          "ingredientId": "sugar",
+          "amount": 3,
+          "unit": "barspoon",
+          "role": "sweetener",
+          "stage": "muddle",
+          "published": {
+            "amount": 3,
+            "unit": "barspoon"
+          },
+          "note": "Azúcar blanca fina"
+        },
+        {
+          "ingredientId": "red-grape",
+          "amount": 8,
+          "unit": "unit",
+          "role": "modifier",
+          "stage": "muddle",
+          "published": {
+            "amount": 8,
+            "unit": "unit"
+          },
+          "note": "Sin semillas; se agregan después de machacar la lima con el azúcar"
+        },
+        {
+          "ingredientId": "cachaca",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "Sin añejar y sacada del congelador"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Highball",
+      "glassId": "highball",
+      "garnish": "Agitador",
+      "garnishItems": [],
+      "specNote": "La fuente machaca en un vaso corto y firme, pasa todo al vaso alto y enjuaga el primero con la cachaça para no perder nada. Se revuelve antes de poner el hielo y otra vez con el vaso lleno; al final se agrega más hielo."
+    }
+  ]
+}

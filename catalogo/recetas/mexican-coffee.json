@@ -1,0 +1,81 @@
+{
+  "id": "mexican-coffee",
+  "name": "Mexican Coffee",
+  "parentId": "irish-coffee",
+  "family": "Café",
+  "source": "riff",
+  "validation": "verified",
+  "order": 488,
+  "collections": [],
+  "baseSpirit": "tequila",
+  "profile": [
+    "sweet"
+  ],
+  "difficulty": 2,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1302/mexican-coffee-hot"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "Reposado"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "filter-coffee",
+          "amount": 120,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "note": "Caliente; la fuente no da la cantidad"
+        },
+        {
+          "ingredientId": "cream",
+          "amount": 30,
+          "unit": "ml",
+          "role": "texture",
+          "stage": "float",
+          "note": "Batida ligeramente; la fuente no da la cantidad"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none"
+      },
+      "glass": "Copa Irish Coffee",
+      "glassId": "irish-coffee",
+      "garnish": "Granos de café",
+      "garnishItems": [
+        {
+          "item": "coffee-beans"
+        }
+      ],
+      "specNote": "Se sirve caliente. El café se revuelve con el tequila y el jarabe antes de poner la crema."
+    }
+  ]
+}

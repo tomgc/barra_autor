@@ -1,0 +1,101 @@
+{
+  "id": "banana-daiquiri",
+  "name": "Banana Daiquiri",
+  "parentId": "daiquiri",
+  "family": "Sour",
+  "source": "riff",
+  "validation": "verified",
+  "order": 563,
+  "collections": [
+    "sours",
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "fruity",
+    "sweet",
+    "sour"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "A Harry K. Yee, del Hawaiian Village Hotel de Waikiki, se le atribuye ser el primero en sumar plátano a un daiquiri."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/162/banana-daiquiri"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "rum",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Ron dorado ligero, de 1 a 3 años"
+        },
+        {
+          "ingredientId": "banana-liqueur",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 10,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 10,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "banana",
+          "amount": 0.25,
+          "unit": "unit",
+          "role": "texture",
+          "published": {
+            "amount": 0.25,
+            "unit": "unit"
+          },
+          "note": "Fresco y muy maduro"
+        }
+      ],
+      "method": "blend",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Rodaja de plátano, seca o fresca, en el borde",
+      "garnishItems": [],
+      "specNote": "Se licúa primero sin hielo y después con una medida de unos 200 ml de hielo picado. La fuente suma, como opción, goma xantana para dar cuerpo."
+    }
+  ]
+}

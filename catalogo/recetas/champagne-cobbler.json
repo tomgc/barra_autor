@@ -1,0 +1,98 @@
+{
+  "id": "champagne-cobbler",
+  "name": "Champagne Cobbler",
+  "parentId": "sherry-cobbler",
+  "family": "Cobbler",
+  "source": "classic",
+  "validation": "verified",
+  "order": 450,
+  "collections": [
+    "low-abv",
+    "verano"
+  ],
+  "baseSpirit": "wine",
+  "profile": [
+    "low-abv",
+    "sparkling",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado del libro de Jerry Thomas de 1862. Cambia el jerez del Sherry Cobbler por champaña.",
+    "year": 1862
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/champagne-cobbler/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 120,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 4,
+            "unit": "oz"
+          },
+          "note": "Champaña"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "stage": "muddle",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 1,
+          "unit": "slice",
+          "role": "acid",
+          "stage": "muddle",
+          "published": {
+            "amount": 1,
+            "unit": "slice"
+          },
+          "note": "Rodaja entera, machacada con suavidad"
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 0.5,
+          "unit": "slice",
+          "role": "acid",
+          "stage": "muddle",
+          "published": {
+            "amount": 0.5,
+            "unit": "slice"
+          },
+          "note": "Media rodaja, machacada con suavidad"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "crushed"
+      },
+      "glass": "Vaso Highball",
+      "glassId": "highball",
+      "garnish": "Frutos rojos de la estación",
+      "garnishItems": [
+        {
+          "item": "berries"
+        }
+      ],
+      "specNote": "Después de machacar, llena el vaso con hielo picado y completa con la champaña."
+    }
+  ]
+}

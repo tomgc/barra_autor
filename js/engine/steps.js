@@ -17,7 +17,7 @@ export function lineStage(line) {
  */
 export function buildSteps(recipe) {
   const at = (stage) => recipe.ingredients.flatMap((l, i) => (lineStage(l) === stage ? [i] : []));
-  const { serve = "none", chilledGlass = false, dryShake = false, dryShakeLast = false } = recipe.ice ?? {};
+  const { serve = "none", chilledGlass = false, dryShake = false, dryShakeLast = false, warmGlass = false } = recipe.ice ?? {};
   const glass = recipe.glass || "el vaso";
   const garnish = recipe.garnish ?? "";
   const items = recipe.garnishItems ?? [];
@@ -27,6 +27,7 @@ export function buildSteps(recipe) {
   const add = (action, title, text = "", lines = []) => steps.push({ action, title, text, lines });
 
   if (chilledGlass) add("chill", "Enfría el vaso", glass);
+  if (warmGlass) add("warm", "Precalienta el vaso", `${glass}, con agua caliente que después se descarta.`);
   if (hasRim) add("rim", "Prepara el borde", garnish);
   if (at("rinse").length) add("rinse", "Enjuaga el vaso", "Cubre el interior y descarta el exceso.", at("rinse"));
   if (at("muddle").length) add("muddle", "Machaca", inGlass ? (recipe.strain === false ? "En la coctelera; después vuelca todo al vaso, sin colar." : `En el vaso (${glass}).`) : "En el recipiente donde vas a mezclar.", at("muddle"));
@@ -38,7 +39,9 @@ export function buildSteps(recipe) {
   } else if (recipe.method === "blend") {
     if (main.length) add("add", "Agrega a la licuadora", "", main);
     add("blend", "Licúa con hielo");
-    add("pour", "Sirve", [glass, ICE_ON[serve]].filter(Boolean).join(", "));
+    // Un licuado se vierte tal cual, salvo que la receta pida colarlo.
+    if (recipe.strain === true) add("strain", "Cuela", [glass, ICE_ON[serve] ?? "sin hielo"].join(", "));
+    else add("pour", "Sirve", [glass, ICE_ON[serve]].filter(Boolean).join(", "));
   } else {
     const stir = recipe.method === "stir";
     if (main.length) add("add", stir ? "Agrega al vaso mezclador" : "Agrega a la coctelera", "", main);
@@ -50,6 +53,7 @@ export function buildSteps(recipe) {
   }
 
   if (at("top").length) add("top", "Completa el vaso", "", at("top"));
+  if (recipe.finalStir) add("final-stir", "Revuelve apenas", "Lo justo para integrar.");
   if (at("float").length) add("float", "Termina encima", "Con cuidado, sin mezclar.", at("float"));
   if (garnish && !/^sin (garnish|decoración)( \(.*\))?$/i.test(garnish) && !(hasRim && items.every((g) => g.form === "rim"))) add("garnish", "Decora", garnish);
   if (at("side").length) add("side", "Sirve aparte", "", at("side"));

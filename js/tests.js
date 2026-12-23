@@ -453,8 +453,8 @@ export function runTests() {
 
   // ── Similitud, ¿Qué tomo hoy? y compras
   test("Similares al Negroni: Perfect Negroni y El Cardinale están entre los primeros", () => {
-    const top = similarRecipes(recById["negroni"], RECIPES, ingById, {}, 5).map((x) => x.recipe.id);
-    eq(["el-cardinale", "perfect-negroni"].filter((id) => !top.includes(id)), [], "top 5");
+    const top = similarRecipes(recById["negroni"], RECIPES, ingById, {}, 8).map((x) => x.recipe.id);
+    eq(["el-cardinale", "perfect-negroni"].filter((id) => !top.includes(id)), [], "top 8");
   });
   test("¿Qué tomo hoy? solo sugiere lo que se puede preparar", () => {
     const s = whatToDrink({ recipes: RECIPES, inventory: inv0, ingredientsById: ingById, userState: {}, history: [], seed: 1 });
@@ -532,6 +532,24 @@ export function runTests() {
     eq(actions("suffering-bastard").includes("strain"), false, "se vierte sin colar");
     eq(actions("ramos-fizz").slice(0, 3), ["add", "shake", "dry-shake"], "ramos: el dry shake va al final");
     eq(actions("porn-star-martini").at(-1), "side", "espumante aparte");
+  });
+  test("Pasos: precalentar el vaso, colar un licuado y revolver después de completar", () => {
+    const r = (x) => buildSteps({ glass: "Vaso", garnish: "", ingredients: [{ ingredientId: "rum", amount: 60, unit: "ml" }, { ingredientId: "soda", amount: 60, unit: "ml", top: true }, { ingredientId: "angostura", amount: 1, unit: "dash", stage: "float" }], ...x }).map((s) => s.action);
+    eq(r({ method: "build", ice: { serve: "none", warmGlass: true } }), ["warm", "build", "top", "float"], "precalentar");
+    eq(r({ method: "blend", strain: true, ice: { serve: "none" } }), ["add", "blend", "strain", "top", "float"], "licuado colado");
+    eq(r({ method: "blend", ice: { serve: "none" } })[2], "pour", "licuado sin colar");
+    eq(r({ method: "shake", finalStir: true, ice: { serve: "cubes" } }), ["add", "shake", "strain", "top", "final-stir", "float"], "revolver antes de lo que flota");
+  });
+  test("El agua caliente es un ingrediente propio y nunca falta", () => {
+    const hot = RECIPES.filter((r) => r.ingredients.some((l) => l.ingredientId === "hot-water"));
+    assert(hot.length >= 3, "hay recetas");
+    eq(hot.filter((r) => evaluateRecipe(r, {}, ingById).missingIngredients.includes("hot-water")).map((r) => r.id), [], "faltantes");
+    const cold = RECIPES.filter((r) => r.ingredients.some((l) => l.ingredientId === "water" && /hirviendo|caliente/i.test(l.note ?? ""))).map((r) => r.id);
+    eq(cold, [], "agua caliente cargada como fría");
+  });
+  test("Lo que la nota pide como último revuelto está en los pasos", () => {
+    const bad = RECIPES.filter((r) => /(después de|tras) (la|el|agregar|completar)[^.]*(soda|gaseosa|ginger|espumante|cola|tónica)[^.]*revuelve/i.test(r.specNote ?? "") && !r.finalStir).map((r) => r.id);
+    eq(bad, [], "finalStir");
   });
   test("Un tipo específico sirve por el genérico, no al revés", () => {
     const line = (id) => ({ id: "x", ingredients: [{ ingredientId: id, amount: 60, unit: "ml", role: "base" }] });

@@ -1,0 +1,127 @@
+{
+  "id": "hotel-nacional-special",
+  "name": "Hotel Nacional Special",
+  "parentId": "daiquiri",
+  "family": "Sour",
+  "source": "classic",
+  "validation": "verified",
+  "order": 546,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "sour",
+    "fruity"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Hotel Nacional de Cuba, La Habana, probablemente cerca de su apertura en 1930. La autoría se reparte entre Will P. Taylor, Eddie Woelke y Fred Kaufman."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1383/hotel-nacional-special"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "rum",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 50,
+            "unit": "ml"
+          },
+          "note": "Ron dorado ligero, de 1 a 3 años"
+        },
+        {
+          "ingredientId": "apricot-liqueur",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "pineapple",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "rhum-agricole",
+          "amount": 5,
+          "unit": "ml",
+          "role": "modifier",
+          "optional": true,
+          "published": {
+            "amount": 5,
+            "unit": "ml"
+          },
+          "note": "Blanco, sin añejar"
+        },
+        {
+          "ingredientId": "salt",
+          "amount": 1,
+          "unit": "pinch",
+          "role": "modifier",
+          "optional": true,
+          "published": {
+            "amount": 2,
+            "unit": "drop"
+          },
+          "note": "La fuente pide solución salina (20 g de sal en 80 g de agua) o una pizca de sal"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Cuña de piña o gajo de lima en el borde",
+      "garnishItems": [
+        {
+          "item": "pineapple",
+          "form": "wedge"
+        }
+      ],
+      "specNote": "La fuente suma, como opción, gotas de un amargo para daiquiri de su propia marca; aquí se deja fuera."
+    }
+  ]
+}

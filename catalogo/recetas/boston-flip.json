@@ -1,0 +1,97 @@
+{
+  "id": "boston-flip",
+  "name": "Boston Flip",
+  "family": "Flip",
+  "source": "classic",
+  "validation": "verified",
+  "order": 421,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "sweet",
+    "spiced"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Publicado por primera vez en el libro de Frank P. Newman de 1904. Libros de la década de 1930 lo preparan solo con la yema.",
+    "year": 1904
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/296/boston-flip"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "rye",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "De 50 % de alcohol"
+        },
+        {
+          "ingredientId": "madeira",
+          "amount": 45,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Rainwater o Verdelho"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "whole-egg",
+          "amount": 1,
+          "unit": "unit",
+          "role": "texture",
+          "published": {
+            "amount": 1,
+            "unit": "unit"
+          },
+          "note": "Clara y yema"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "dryShake": true,
+        "dryShakeLast": true,
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Nuez moscada recién rallada",
+      "garnishItems": [
+        {
+          "item": "nutmeg",
+          "form": "grated"
+        }
+      ],
+      "specNote": "Primero se agita con hielo y después en seco."
+    }
+  ]
+}

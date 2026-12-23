@@ -1,6 +1,6 @@
 # barra de autor: plan de proyecto
 
-Versión 28 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
+Versión 29 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
 
 ## 1. Decisiones tomadas
 
@@ -36,6 +36,7 @@ Versión 28 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ]
 | D29 | Correcciones contra la fuente en recetas anteriores: Greenpoint, Tom Collins, Vodka Martini, Canchánchara, Whiskey Sour, y la sal opcional en El Claridge, Rosita y Martinez | Tomás pidió resolver toda duda antes de cerrar (2026-12-22); detalle en `50_documentacion/encargos/202612/20261222_recetario_ola_1/anexos/50_auditoria_externa.md` |
 | D30 | El agua está siempre disponible: no falta, no se compra ni aparece en Mi barra (`ALWAYS_THERE` en `js/engine/matching.js`) | Duchess aparecía incompleta por "Agua fría" |
 | D31 | El Modo Barra paso a paso ofrece "Ver cómo se hace" en agitar, agitar sin hielo, revolver, colar y exprimir una piel: un dibujo animado que se abre a pedido y sigue abierto hasta ocultarlo (`js/techniques.js`). La piel se dibuja solo si la receta dice que se exprime | Aprobado por Tomás el 2026-12-22 con maqueta. A pedido, para que las cantidades sigan a la vista; "Piel de limón" a secas no pide exprimirla y no se agrega lo que la fuente no dice |
+| D32 | Lo que la preparación pide va como paso y no solo en la nota: vaso precalentado (`ice.warmGlass`), un revuelto después de completar (`finalStir`) y colar un licuado (`strain: true`). El agua caliente es un ingrediente propio (`hot-water`) y nunca falta, igual que el agua fría (D30) | La segunda ola trajo tragos calientes, y el Modo Barra decía "Agua fría" en tres que van con agua hirviendo |
 | D8 | `validation` en cada receta: owner / verified / approved (desde D20 el catálogo solo admite verified) | Trazabilidad de cada spec: entregada por Tomás, contrastada con la referencia, o propuesta y aprobada. |
 
 ## 2. Modelo de datos (corrección clave de la spec)
@@ -124,7 +125,8 @@ Ruta de la sesión 4 (2026-12-22). Tomás postergó para el final todas las revi
 
 - [x] P17: `R/31` distingue "a mano" de "ninguna" cuando la página trae una línea sin cifra, un rango, una mezcla o un jarabe convertido, y dice qué cantidad no calza. Con las lecturas de la primera ola, las cuatro recetas que daba por malas sin serlo pasan a "a mano" y Greenpoint sigue en "ninguna".
 - [x] P13, primera parte: técnicas animadas en el Modo Barra (D31, caché `mba-v17`). Siguen pendientes N6 a N8.
-- [~] P11: encargo de la segunda ola redactado y auditado, listo para lanzar (`50_documentacion/encargos/202612/20261222_recetario_ola_2/`): unas 200 recetas de punch, flip, cobbler, tiki, café, sin alcohol, vodka, ron, fizz, licor y cachaça, con tres lecturas por receta y sus pasos revisados. La carga y las ilustraciones las hace la sesión redactora después de evaluarlo. Fuera: vaso de shot y tragos en capas (la app no sabe armar sus pasos) y calafate (ninguna fuente admitida tiene recetas).
+- [x] P11, segunda ola: 210 recetas y 22 ingredientes cargados, 606 recetas en total (`50_documentacion/encargos/202612/20261222_recetario_ola_2/`, con su evaluación; caché `mba-v18`). Fuera: vaso de shot y tragos en capas (la app no sabe armar sus pasos) y calafate (ninguna fuente admitida tiene recetas). Nueve son casi iguales a otra; están listadas en el log, por si Tomás quiere quitar alguna.
+- [~] N7, árbol de familias: maqueta mostrada (de lo más cercano a lo más lejano de la receta madre). Falta el visto bueno de Tomás.
 
 Ruta aprobada el 2026-12-22 (sesión 3):
 
@@ -181,6 +183,7 @@ Ruta acordada el 2026-10-14 (después de D20):
 | 2026-10-07 | Se subió el README al documento `claude/PLAN.md` del proyecto en claude.ai (ruta de origen equivocada) | Se reescribió `claude/PLAN.md` con el contenido del plan |
 | 2026-10-07 | Repo local configurado con el correo personal como autor de los commits; GitHub rechazó el push (GH007, correo privado) | Correo de autor cambiado a la dirección noreply de GitHub (`10123542+tomgc@users.noreply.github.com`) y commits reescritos antes del primer push |
 | 2026-12-22 | La primera maqueta de técnicas animadas (P13) dibujó mal tres: colaba de lado, exprimía la piel lejos de la copa y revolvía por el centro. Se dibujaron sin contrastar la técnica | Tomás lo corrigió: se cuela desde arriba hacia abajo, la piel se exprime tocando el borde o muy cerca, y la cuchara recorre el borde del vaso mezclador |
+| 2026-12-22 | Se commiteó `f0528f3` en el mismo segundo en que partía el encargo de la segunda ola, que pedía que nadie más escribiera en el repositorio. No tuvo efecto, porque solo tocaba `CLAUDE.md` | Con un encargo ya entregado, no se escribe en el repositorio hasta que llegue su reporte |
 
 ## 10. Validación final (§49 de la spec), 2026-10-07
 

@@ -1,0 +1,101 @@
+{
+  "id": "floradora",
+  "name": "Floradora",
+  "family": "Buck",
+  "source": "classic",
+  "validation": "verified",
+  "order": 582,
+  "collections": [
+    "gin",
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "highball",
+    "fruity",
+    "citrus",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "De alrededor de 1900, con el nombre de una comedia musical estrenada en Londres en 1899. Figura en el manual de Jacques Straub de 1913.",
+    "year": 1913
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3482/floradora"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 52.5,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 52.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "raspberry-liqueur",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          },
+          "note": "Crema de frambuesa"
+        },
+        {
+          "ingredientId": "ginger-ale",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "top": true
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Frambuesa y gajo de lima",
+      "garnishItems": [
+        {
+          "item": "raspberry"
+        },
+        {
+          "item": "lime",
+          "form": "wedge"
+        }
+      ],
+      "specNote": "El ginger ale se vierte al mismo tiempo que se cuela la mezcla."
+    }
+  ],
+  "parentId": "gin-buck"
+}

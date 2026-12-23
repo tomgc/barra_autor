@@ -1,0 +1,78 @@
+{
+  "id": "the-coffee-house",
+  "name": "The Coffee House",
+  "family": "Old Fashioned",
+  "source": "classic",
+  "validation": "verified",
+  "order": 491,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "spirit-forward",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Figura en un manual satírico de cócteles de la década de 1930, de George S. Chappell y Ridgley Hunt. Esta versión es la adaptación de Richie Boccato, Fresh Kills, Brooklyn."
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/the-coffee-house/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "rye",
+          "amount": 52.5,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 1.75,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "coffee-liqueur",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "large-cube"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel larga de naranja",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

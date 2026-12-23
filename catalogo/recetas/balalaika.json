@@ -1,0 +1,83 @@
+{
+  "id": "balalaika",
+  "name": "Balalaika",
+  "family": "Daisy",
+  "source": "classic",
+  "validation": "verified",
+  "order": 528,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "vodka",
+  "profile": [
+    "sour",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de una receta del libro de Stanley M. Jones, Jones' Complete Barguide, de 1977.",
+    "year": 1977
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/149/balalaika"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "cointreau",
+          "amount": 35,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 35,
+            "unit": "ml"
+          },
+          "note": "Triple sec de 40 % de alcohol"
+        },
+        {
+          "ingredientId": "vodka",
+          "amount": 25,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 25,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Martini",
+      "glassId": "martini",
+      "garnish": "Twist de piel de naranja, exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ],
+      "specNote": "La fuente suma, como opción, 10 ml de agua fría antes de agitar."
+    }
+  ],
+  "parentId": "sidecar"
+}

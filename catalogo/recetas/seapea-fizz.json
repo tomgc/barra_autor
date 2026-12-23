@@ -1,0 +1,95 @@
+{
+  "id": "seapea-fizz",
+  "name": "Seapea Fizz",
+  "family": "Fizz",
+  "source": "classic",
+  "validation": "verified",
+  "order": 572,
+  "collections": [],
+  "baseSpirit": "liqueur",
+  "profile": [
+    "fizz",
+    "herbal",
+    "citrus",
+    "sparkling"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Del libro de Frank Meier de 1934, que lo hacía con un anisado dulce y sin clara. Se dice que el nombre alude a las iniciales del compositor Cole Porter.",
+    "year": 1934
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/seapea-fizz/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "absinthe",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 1,
+          "unit": "unit",
+          "role": "texture",
+          "published": {
+            "amount": 1,
+            "unit": "unit"
+          }
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "note": "La fuente no da la cantidad: 60 ml es un volumen nominal."
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "dryShake": true,
+        "chilledGlass": true
+      },
+      "glass": "Vaso Highball",
+      "glassId": "highball",
+      "garnish": "Sin garnish",
+      "garnishItems": [],
+      "specNote": "Primero se agita en seco y después con hielo. La fuente pide un vaso fizz o una copa coupé."
+    }
+  ]
+}

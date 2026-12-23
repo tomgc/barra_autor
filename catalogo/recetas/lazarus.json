@@ -1,0 +1,89 @@
+{
+  "id": "lazarus",
+  "name": "Lazarus",
+  "family": "Café",
+  "source": "author",
+  "validation": "verified",
+  "order": 485,
+  "collections": [],
+  "baseSpirit": "vodka",
+  "profile": [
+    "sweet"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Creado por David Whitehead en Atrium, Leeds, Inglaterra, en 2000.",
+    "year": 2000
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1134/lazarus"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cognac",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "VSOP"
+        },
+        {
+          "ingredientId": "coffee-liqueur",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "coffee",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "Recién hecho"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Tres granos de café sobre la espuma",
+      "garnishItems": [
+        {
+          "item": "coffee-beans"
+        }
+      ]
+    }
+  ],
+  "parentId": "espresso-martini"
+}

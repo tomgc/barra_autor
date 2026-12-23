@@ -1,0 +1,135 @@
+{
+  "id": "kamaniwanalaya",
+  "name": "Kamaniwanalaya",
+  "family": "Tiki",
+  "source": "classic",
+  "validation": "verified",
+  "order": 475,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "fruity",
+    "sweet",
+    "sparkling"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "De origen desconocido. Adaptado de la receta que Mark Torre publicó en The Bartender's Cherry, en 1987."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1088/kamaniwanalaya"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "rum",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Ron blanco ligero, filtrado, de 1 a 4 años"
+        },
+        {
+          "ingredientId": "amaretto",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "navy-rum",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "Idealmente de unos 55 % de alcohol"
+        },
+        {
+          "ingredientId": "rum-jamaican",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          },
+          "note": "Blanco, sin añejar y de alta graduación"
+        },
+        {
+          "ingredientId": "pineapple",
+          "amount": 90,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 90,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 30,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "Prosecco extra dry"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Cuña de piña, cereza marrasquino y ramillete de menta, con pajita",
+      "garnishItems": [
+        {
+          "item": "pineapple",
+          "form": "wedge"
+        },
+        {
+          "item": "cherry"
+        },
+        {
+          "item": "mint",
+          "form": "sprig"
+        },
+        {
+          "item": "straw"
+        }
+      ],
+      "specNote": "Después de colar sobre el hielo se agrega hielo picado, y el espumante va al final. También sirve una taza tiki."
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "honeysuckle-julep",
+  "name": "Honeysuckle Julep",
+  "family": "Julep",
+  "source": "author",
+  "validation": "verified",
+  "order": 444,
+  "collections": [
+    "gin",
+    "verano"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "spirit-forward",
+    "herbal",
+    "fruity"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Damon Boelte, Prime Meats, Brooklyn, Nueva York. Reemplaza el aguardiente de durazno de los juleps de Georgia por durazno fresco machacado."
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/honeysuckle-julep/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "old-tom-gin",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 2,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "yellow-chartreuse",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.25,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "honey-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "stage": "muddle",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          },
+          "note": "La fuente usa dos partes de miel por una de agua"
+        },
+        {
+          "ingredientId": "peach",
+          "amount": 2,
+          "unit": "slice",
+          "role": "modifier",
+          "stage": "muddle",
+          "published": {
+            "amount": 2,
+            "unit": "slice"
+          },
+          "note": "Durazno blanco"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "crushed"
+      },
+      "glass": "Vaso julep",
+      "glassId": "julep",
+      "garnish": "Flor de madreselva u otra flor comestible dulce y fragante, y una rodaja fina de limón",
+      "garnishItems": [
+        {
+          "item": "flower"
+        },
+        {
+          "item": "lemon",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "Se revuelve con hielo picado y después se agrega más hasta formar un montículo. También sirve un vaso Old Fashioned."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "horsefeather",
+  "name": "Horsefeather",
+  "family": "Buck",
+  "source": "classic",
+  "validation": "verified",
+  "order": 583,
+  "collections": [
+    "whiskey",
+    "highballs"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "highball",
+    "spiced",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Versión de Ryan Maybee, bar Manifesto, Kansas City. Él lo creía un clásico y descubrió que casi no se conocía fuera de esa ciudad."
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/horsefeather/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "bourbon",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 1.5,
+            "unit": "oz"
+          },
+          "note": "La fuente pide whiskey sin precisar el tipo, de preferencia uno de Kansas City."
+        },
+        {
+          "ingredientId": "ginger-beer",
+          "amount": 120,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 4,
+            "unit": "oz"
+          },
+          "top": true
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 4,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 4,
+            "unit": "dash"
+          },
+          "note": "La fuente da de 4 a 5 dashes"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "note": "La fuente pide exprimir un poco de limón, sin volumen: se carga como un chorro de 15 ml.",
+          "published": {
+            "amount": 1,
+            "unit": "splash"
+          }
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Sin garnish",
+      "garnishItems": [],
+      "specNote": "Se arma directamente en el vaso, sobre hielo."
+    }
+  ]
+}

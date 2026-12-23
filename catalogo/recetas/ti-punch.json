@@ -1,0 +1,76 @@
+{
+  "id": "ti-punch",
+  "name": "Ti Punch",
+  "family": "Punch",
+  "source": "classic",
+  "validation": "verified",
+  "order": 407,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "spirit-forward",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Trago nacional de Martinica y Guadalupe. El nombre viene de petit, «pequeño» en francés. La primera mención escrita conocida está en un libro de Lafcadio Hearn de 1890."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1952/ti-punch"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "rhum-agricole",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Blanco, sin añejar"
+        },
+        {
+          "ingredientId": "cane-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 1,
+          "unit": "slice",
+          "role": "acid",
+          "published": {
+            "amount": 1,
+            "unit": "slice"
+          },
+          "note": "Disco cortado del costado, con cáscara y algo de pulpa: se exprime con los dedos y se deja en el vaso"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "large-cube"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Sin garnish",
+      "garnishItems": [],
+      "specNote": "Se revuelve primero sin hielo y el hielo se agrega al final: uno o dos cubos grandes. También es común servirlo sin hielo."
+    }
+  ]
+}

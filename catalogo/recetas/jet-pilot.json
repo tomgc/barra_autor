@@ -1,0 +1,150 @@
+{
+  "id": "jet-pilot",
+  "name": "Jet Pilot",
+  "parentId": "test-pilot",
+  "family": "Tiki",
+  "source": "classic",
+  "validation": "verified",
+  "order": 460,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "spirit-forward",
+    "spiced",
+    "citrus"
+  ],
+  "difficulty": 3,
+  "origin": {
+    "text": "Creado hacia 1958 en el restaurante Luau de Steven Crane, en Hollywood. Variación del Test Pilot de Donn Beach, con jugo de pomelo y jarabe de canela.",
+    "year": 1958
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/4963/jet-pilot"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "rum-jamaican",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "De alambique, añejo de 4 a 6 años y de alta graduación"
+        },
+        {
+          "ingredientId": "rum",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          },
+          "note": "Ron añejo ligero de alta graduación, de 2 a 5 años"
+        },
+        {
+          "ingredientId": "rum",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          },
+          "note": "Ron dorado ligero, de 1 a 3 años"
+        },
+        {
+          "ingredientId": "falernum",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cinnamon-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "grapefruit",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "Pomelo rosado"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "absinthe",
+          "amount": 2,
+          "unit": "dash",
+          "role": "modifier",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          }
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 1,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "blend",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Old Fashioned doble",
+      "glassId": "old-fashioned-doble",
+      "garnish": "Cereza marrasquino en brocheta, con pajita",
+      "garnishItems": [
+        {
+          "item": "cherry",
+          "form": "skewer"
+        },
+        {
+          "item": "straw"
+        }
+      ],
+      "specNote": "Se licúa con una pala de 7 oz de hielo picado y se vierte sin colar. La goma xantana, que da textura, es opcional y aquí no se incluye."
+    }
+  ]
+}

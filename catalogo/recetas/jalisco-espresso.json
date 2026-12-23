@@ -1,0 +1,91 @@
+{
+  "id": "jalisco-espresso",
+  "name": "Jalisco Espresso",
+  "family": "Café",
+  "source": "author",
+  "validation": "verified",
+  "order": 484,
+  "collections": [],
+  "baseSpirit": "tequila",
+  "profile": [
+    "sweet"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Adaptado de una receta de Henry Besant y Andres Masso, Londres, 2005. El nombre remite a Jalisco, zona tequilera de México.",
+    "year": 2005
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1048/jalisco-espresso"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Blanco"
+        },
+        {
+          "ingredientId": "coffee",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "Recién hecho"
+        },
+        {
+          "ingredientId": "coffee-liqueur",
+          "amount": 20,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "salt",
+          "amount": 1,
+          "unit": "pinch",
+          "role": "modifier",
+          "optional": true,
+          "published": {
+            "amount": 2,
+            "unit": "drop"
+          },
+          "note": "La fuente pide dos gotas de solución salina al 20 % o una pizca de sal"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Tres granos de café sobre la espuma",
+      "garnishItems": [
+        {
+          "item": "coffee-beans"
+        }
+      ]
+    }
+  ],
+  "parentId": "espresso-martini"
+}

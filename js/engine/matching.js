@@ -7,7 +7,7 @@
 export const MATCH = { EXACT: "exact", SUBSTITUTE: "substitute", MISSING: "missing" };
 
 /** Lo que hay en cualquier casa: siempre disponible, y no se lleva en Mi barra. */
-export const ALWAYS_THERE = new Set(["water"]);
+export const ALWAYS_THERE = new Set(["water", "hot-water"]);
 
 export function isAvailable(inventory, ingredientId) {
   if (ALWAYS_THERE.has(ingredientId)) return true;

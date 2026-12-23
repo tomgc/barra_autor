@@ -70,6 +70,10 @@ validar_spec <- function(s, r, cat) {
     unlist(lapply(s$ingredients, validar_linea, cat = cat)),
     fuera_de(s$method %||% "(vacío)", cat$vocab$methods, "método"),
     fuera_de(s$ice$serve %||% "(vacío)", cat$vocab$iceServes, "hielo"),
+    fuera_de(names(s$ice), c("serve", "chilledGlass", "warmGlass", "dryShake", "dryShakeLast"), "campo de hielo"),
+    if (isTRUE(s$ice$chilledGlass) && isTRUE(s$ice$warmGlass)) "vaso frío y precalentado a la vez",
+    if (!is.null(s$finalStir) && !is.logical(s$finalStir)) "finalStir debe ser true o false",
+    if (isTRUE(s$finalStir) && !any(vapply(s$ingredients, \(l) isTRUE(l$top), logical(1)))) "finalStir sin nada que complete el vaso",
     fuera_de(s$glassId %||% "(vacío)", ids_de(cat$vasos), "vaso"),
     unlist(lapply(s$garnishItems, \(g) c(
       fuera_de(g$item, cat$vocab$garnishItems, "garnish"),

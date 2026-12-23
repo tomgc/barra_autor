@@ -1,0 +1,113 @@
+{
+  "id": "scorpion",
+  "name": "Scorpion",
+  "family": "Tiki",
+  "source": "classic",
+  "validation": "verified",
+  "order": 467,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "citrus",
+    "fruity"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Victor Bergeron, Trader Vic, hacia los años cincuenta. Adaptado de la edición de 1972 de su guía."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1756/scorpion"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "rum",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Ron dorado ligero, de 1 a 3 años"
+        },
+        {
+          "ingredientId": "cognac",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          },
+          "note": "V.S.O.P."
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 50,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 50,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "orgeat",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "La fuente pide orgeat 2:1"
+        }
+      ],
+      "method": "blend",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Old Fashioned doble",
+      "glassId": "old-fashioned-doble",
+      "garnish": "Rodaja de naranja, ramillete de menta y, si hay, una flor comestible blanca, con pajita",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "wheel"
+        },
+        {
+          "item": "mint",
+          "form": "sprig"
+        },
+        {
+          "item": "flower"
+        },
+        {
+          "item": "straw"
+        }
+      ],
+      "specNote": "Se licúa con media pala de 7 oz de hielo picado y se vierte sin colar. La goma xantana, que da textura, es opcional y aquí no se incluye."
+    }
+  ]
+}

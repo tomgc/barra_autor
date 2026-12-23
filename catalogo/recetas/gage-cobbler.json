@@ -1,0 +1,90 @@
+{
+  "id": "gage-cobbler",
+  "name": "Gage Cobbler",
+  "parentId": "sherry-cobbler",
+  "family": "Cobbler",
+  "source": "author",
+  "validation": "verified",
+  "order": 446,
+  "collections": [
+    "low-abv",
+    "verano"
+  ],
+  "baseSpirit": "wine",
+  "profile": [
+    "low-abv",
+    "fruity"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Creado en 2020 por Azrhiel Frost, jefe de barra de The Gage, Chicago. Variación del Sherry Cobbler.",
+    "year": 2020
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/11730/gage-cobbler"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "fino-sherry",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "raspberry-liqueur",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "De frambuesa negra"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "crushed",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Highball",
+      "glassId": "highball",
+      "garnish": "Mora, frambuesa y ramillete de menta",
+      "garnishItems": [
+        {
+          "item": "blackberry"
+        },
+        {
+          "item": "raspberry"
+        },
+        {
+          "item": "mint",
+          "form": "sprig"
+        }
+      ],
+      "specNote": "La fuente pide un vaso de hasta 300 ml."
+    }
+  ]
+}

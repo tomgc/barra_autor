@@ -1,0 +1,348 @@
+[
+  {
+    "id": "milk",
+    "name": "Leche entera",
+    "category": "other",
+    "abv": 0,
+    "aliases": [
+      "leche",
+      "whole milk"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "black-tea",
+    "name": "Té negro",
+    "category": "mixer",
+    "abv": 0,
+    "aliases": [
+      "black tea",
+      "té negro frío"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "vanilla-syrup",
+    "name": "Jarabe de vainilla",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": [
+      "vanilla syrup",
+      "almíbar de vainilla"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "strawberry-syrup",
+    "name": "Jarabe de frutilla",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": [
+      "strawberry syrup",
+      "jarabe de fresa"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "cane-syrup",
+    "name": "Jarabe de caña",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": [
+      "cane syrup",
+      "sirop de canne",
+      "jarabe de jugo de caña"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "madeira",
+    "name": "Vino de Madeira semiseco",
+    "category": "modifier",
+    "spiritFamily": "fortified-wine",
+    "abv": 19,
+    "abvNote": "Valor supuesto, verificar en la etiqueta",
+    "aliases": [
+      "madeira",
+      "rainwater",
+      "verdelho"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "creme-de-noyaux",
+    "name": "Licor de carozos de damasco (noyaux)",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 30,
+    "abvNote": "Valor supuesto, verificar en la etiqueta",
+    "balanceClass": "sweet-liqueur",
+    "aliases": [
+      "crème de noyaux",
+      "crema de noyaux"
+    ],
+    "brands": [
+      "Tempus Fugit"
+    ],
+    "substitutes": [
+      {
+        "id": "amaretto",
+        "note": "Sabor de almendra parecido; no da el color rosado"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "blackberry",
+    "name": "Mora",
+    "category": "fresh",
+    "abv": 0,
+    "aliases": [
+      "mora fresca",
+      "zarzamora",
+      "blackberry"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "strawberry",
+    "name": "Frutilla",
+    "category": "fresh",
+    "abv": 0,
+    "aliases": [
+      "fresa",
+      "strawberry"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "peach",
+    "name": "Durazno",
+    "category": "fresh",
+    "abv": 0,
+    "aliases": [
+      "durazno fresco",
+      "melocotón",
+      "peach"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "demerara-syrup",
+    "name": "Jarabe de azúcar demerara",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": [
+      "jarabe demerara",
+      "demerara syrup"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "blue-curacao",
+    "name": "Curaçao azul",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 21,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "balanceClass": "sweet-liqueur",
+    "aliases": [
+      "blue curaçao",
+      "blue curacao",
+      "licor de naranja azul"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "passion-fruit",
+    "name": "Maracuyá (fruta fresca)",
+    "category": "fresh",
+    "abv": 0,
+    "aliases": [
+      "maracuyá",
+      "parchita",
+      "fruta de la pasión"
+    ],
+    "brands": [],
+    "substitutes": [
+      {
+        "id": "passion-fruit-puree",
+        "note": "Es la misma fruta, ya en puré"
+      }
+    ],
+    "inInitialInventory": false
+  },
+  {
+    "id": "pear-eau-de-vie",
+    "name": "Aguardiente de pera",
+    "category": "spirit",
+    "spiritFamily": "brandy",
+    "abv": 40,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "aliases": [
+      "poire williams",
+      "eau-de-vie de pera",
+      "pear eau de vie"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "spiced-rum",
+    "name": "Ron especiado",
+    "category": "spirit",
+    "spiritFamily": "rum",
+    "abv": 35,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "aliases": [
+      "spiced rum",
+      "ron con especias"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "banana",
+    "name": "Plátano",
+    "category": "fresh",
+    "abv": 0,
+    "aliases": [
+      "banana",
+      "banano",
+      "plátano maduro"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "strawberry-liqueur",
+    "name": "Licor de frutilla",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 18,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "balanceClass": "sweet-liqueur",
+    "aliases": [
+      "licor de fresa",
+      "crème de fraise",
+      "fraise des bois",
+      "strawberry liqueur"
+    ],
+    "brands": [
+      "Giffard Fraise des Bois"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "anisette",
+    "name": "Licor de anís dulce (anisette)",
+    "category": "modifier",
+    "spiritFamily": "anise",
+    "abv": 25,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "balanceClass": "sweet-liqueur",
+    "aliases": [
+      "anisette",
+      "anís dulce"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "fruit-cup-liqueur",
+    "name": "Licor de frutas y hierbas (fruit cup)",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 25,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "balanceClass": "sweet-liqueur",
+    "aliases": [
+      "fruit cup",
+      "summer cup"
+    ],
+    "brands": [
+      "Pimm's No. 1 Cup"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "southern-whiskey-liqueur",
+    "name": "Licor de whiskey del sur de Estados Unidos",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 35,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "balanceClass": "sweet-liqueur",
+    "aliases": [
+      "licor de whiskey con frutas y especias",
+      "southern whiskey liqueur"
+    ],
+    "brands": [
+      "Southern Comfort"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "melon-liqueur",
+    "name": "Licor de melón",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 20,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "balanceClass": "sweet-liqueur",
+    "aliases": [
+      "melon liqueur"
+    ],
+    "brands": [
+      "Midori"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "hot-water",
+    "name": "Agua caliente",
+    "category": "mixer",
+    "abv": 0,
+    "aliases": [
+      "agua hirviendo",
+      "boiling water"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  }
+]

@@ -1,0 +1,110 @@
+{
+  "id": "antonella-basil-smash",
+  "name": "Antonella Basil Smash",
+  "parentId": "gin-basil-smash",
+  "family": "Smash",
+  "source": "author",
+  "validation": "verified",
+  "order": 454,
+  "collections": [
+    "sours",
+    "verano"
+  ],
+  "baseSpirit": "brandy",
+  "profile": [
+    "sour",
+    "herbal",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Adaptado de una receta que Joerg Meyer creó en 2024 en Bar Convent Berlin. Versión con grappa de su Gin Basil Smash.",
+    "year": 2024
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/36377/antonella-basil-smash"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "basil",
+          "amount": 12,
+          "unit": "leaf",
+          "role": "modifier",
+          "stage": "muddle",
+          "published": {
+            "amount": 12,
+            "unit": "leaf"
+          },
+          "note": "Con sus tallos"
+        },
+        {
+          "ingredientId": "grappa",
+          "amount": 70,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 70,
+            "unit": "ml"
+          },
+          "note": "De uva moscatel"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 30,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 20,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "salt",
+          "amount": 1,
+          "unit": "pinch",
+          "role": "modifier",
+          "optional": true,
+          "published": {
+            "amount": 3,
+            "unit": "drop"
+          },
+          "note": "La fuente pide 3 gotas de solución salina o una pizca de sal"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Ramita de albahaca",
+      "garnishItems": [
+        {
+          "item": "basil",
+          "form": "sprig"
+        }
+      ],
+      "specNote": "Se cuela fino. La fuente prepara una ramita de albahaca como garnish, pero en el último paso nombra menta."
+    }
+  ]
+}

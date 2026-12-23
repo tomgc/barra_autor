@@ -1,0 +1,105 @@
+{
+  "id": "tequila-alexander",
+  "name": "Tequila Alexander",
+  "parentId": "alexander",
+  "family": "Digestivo",
+  "source": "author",
+  "validation": "verified",
+  "order": 431,
+  "collections": [],
+  "baseSpirit": "tequila",
+  "profile": [
+    "sweet"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Creado por Simon Difford en The Cabinet Room, Londres, en febrero de 2017.",
+    "year": 2017
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/4074/tequila-alexander"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Añejo"
+        },
+        {
+          "ingredientId": "creme-de-cacao-dark",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "Con vainilla"
+        },
+        {
+          "ingredientId": "creme-de-cacao-white",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cream",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "texture",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 10,
+          "unit": "ml",
+          "role": "texture",
+          "optional": true,
+          "published": {
+            "amount": 10,
+            "unit": "ml"
+          },
+          "note": "La fuente admite en su lugar un reemplazo vegano o tres dashes de espumante para cócteles"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "dryShake": true,
+        "dryShakeLast": true,
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Nuez moscada recién rallada",
+      "garnishItems": [
+        {
+          "item": "nutmeg",
+          "form": "grated"
+        }
+      ],
+      "specNote": "Primero se agita con hielo y después en seco."
+    }
+  ]
+}

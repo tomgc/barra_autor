@@ -1,0 +1,102 @@
+{
+  "id": "good-hope-plantation-rum-punch",
+  "name": "Good Hope Plantation Rum Punch",
+  "family": "Punch",
+  "source": "classic",
+  "validation": "verified",
+  "order": 399,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "citrus",
+    "fruity",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Hotel Good Hope, en Falmouth, Jamaica: una casa de campo del siglo XVIII dentro de una plantación."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2427/good-hope-plantation-rum-punch"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "rum-jamaican",
+          "amount": 20,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          },
+          "note": "De alambique, añejo de 4 a 6 años y de alta graduación"
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 40,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 40,
+            "unit": "ml"
+          },
+          "note": "La fuente pide 20 ml de triple sec y 20 ml de curaçao seco"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 20,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 45,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Old Fashioned doble",
+      "glassId": "old-fashioned-doble",
+      "garnish": "Rodaja de lima y cereza marrasquino en brocheta, con ramillete de menta",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wheel"
+        },
+        {
+          "item": "cherry",
+          "form": "skewer"
+        },
+        {
+          "item": "mint",
+          "form": "sprig"
+        }
+      ],
+      "specNote": "Lleva dos licores de naranja, triple sec y curaçao seco, en partes iguales.",
+      "finalStir": true
+    }
+  ]
+}

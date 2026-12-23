@@ -1,0 +1,95 @@
+{
+  "id": "absinthe-frappe",
+  "name": "Absinthe Frappé",
+  "family": "Digestivo",
+  "source": "classic",
+  "validation": "verified",
+  "order": 600,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "liqueur",
+  "profile": [
+    "herbal",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Se atribuye a Cayetano Ferrer, Aleix's Coffee House, Nueva Orleans, hacia 1873 o 1874.",
+    "year": 1873
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/6/absinthe-frappe"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "absinthe",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "anisette",
+          "amount": 10,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 10,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "water",
+          "amount": 30,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "Fría; es parte del trago"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "crushed"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Ramillete de menta y pajita",
+      "garnishItems": [
+        {
+          "item": "mint",
+          "form": "sprig"
+        },
+        {
+          "item": "straw"
+        }
+      ],
+      "specNote": "Una vez colado sobre el hielo molido, se revuelve de abajo hacia arriba."
+    }
+  ]
+}

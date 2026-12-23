@@ -1,0 +1,119 @@
+{
+  "id": "albemarle-fizz",
+  "name": "Albemarle Fizz",
+  "parentId": "gin-fizz",
+  "family": "Fizz",
+  "source": "classic",
+  "validation": "verified",
+  "order": 568,
+  "collections": [
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "fizz",
+    "fruity",
+    "citrus",
+    "sparkling"
+  ],
+  "difficulty": 3,
+  "origin": {
+    "text": "Aparece en la guía Old Mr. Boston de 1934, con jarabe de frambuesa y sin clara; esta versión usa fruta fresca y clara de huevo.",
+    "year": 1934
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/17768/albemarle-fizz"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "raspberry",
+          "amount": 3,
+          "unit": "unit",
+          "role": "modifier",
+          "published": {
+            "amount": 3,
+            "unit": "unit"
+          },
+          "note": "Frescas. No hace falta machacarlas: se deshacen al agitar."
+        },
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 15,
+          "unit": "ml",
+          "role": "texture",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 80,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 80,
+            "unit": "ml"
+          },
+          "top": true
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "dryShake": true,
+        "dryShakeLast": true,
+        "chilledGlass": true
+      },
+      "glass": "Vaso Highball",
+      "glassId": "highball",
+      "garnish": "Frambuesas en brocheta",
+      "garnishItems": [
+        {
+          "item": "raspberry",
+          "form": "skewer"
+        }
+      ],
+      "specNote": "Se cuela fino la mitad, se agrega la mitad de la soda y luego el resto de la mezcla. Cuando la espuma se separa del líquido, el resto de la soda la levanta."
+    }
+  ]
+}

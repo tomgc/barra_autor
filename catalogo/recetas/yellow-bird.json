@@ -1,0 +1,130 @@
+{
+  "id": "yellow-bird",
+  "name": "Yellow Bird",
+  "family": "Tiki",
+  "source": "classic",
+  "validation": "verified",
+  "order": 476,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "fruity",
+    "sweet"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "De autor desconocido. El nombre vendría de su color o de la melodía haitiana Choucoune, conocida en inglés como Yellow Bird; algunos sitúan su origen en el Shell Bar del Hawaiian Village."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2113/yellow-bird"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "rum",
+          "amount": 20,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          },
+          "note": "Ron dorado ligero, de 1 a 3 años"
+        },
+        {
+          "ingredientId": "rum",
+          "amount": 20,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          },
+          "note": "Ron blanco ligero, filtrado, de 1 a 4 años"
+        },
+        {
+          "ingredientId": "banana-liqueur",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "vanilla-anise-liqueur",
+          "amount": 10,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 10,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 45,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "pineapple",
+          "amount": 25,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 25,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 5,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Cuña de piña en brocheta, cereza marrasquino y media rodaja de naranja",
+      "garnishItems": [
+        {
+          "item": "pineapple",
+          "form": "wedge"
+        },
+        {
+          "item": "cherry",
+          "form": "skewer"
+        },
+        {
+          "item": "orange",
+          "form": "half-wheel"
+        }
+      ],
+      "specNote": "La fuente cuela al vaso frío y no menciona hielo de servicio."
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "strawberry-daiquiri",
+  "name": "Strawberry Daiquiri",
+  "parentId": "daiquiri",
+  "family": "Sour",
+  "source": "riff",
+  "validation": "verified",
+  "order": 562,
+  "collections": [
+    "sours",
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "sour",
+    "fruity"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Trago popular en Cuba, donde se llama daiquiri de fresa."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1883/strawberry-daiquiri"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "strawberry",
+          "amount": 7,
+          "unit": "unit",
+          "role": "modifier",
+          "stage": "muddle",
+          "published": {
+            "amount": 7,
+            "unit": "unit"
+          },
+          "note": "Pequeñas, maduras y sin hojas; bastan 4 si son grandes"
+        },
+        {
+          "ingredientId": "rum",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "Ron dorado ligero, de 1 a 3 años"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "black-pepper",
+          "amount": 2,
+          "unit": "unit",
+          "role": "modifier",
+          "published": {
+            "amount": 2,
+            "unit": "unit"
+          },
+          "note": "Dos vueltas de molinillo"
+        },
+        {
+          "ingredientId": "salt",
+          "amount": 1,
+          "unit": "pinch",
+          "role": "modifier",
+          "optional": true,
+          "published": {
+            "amount": 3,
+            "unit": "drop"
+          },
+          "note": "La fuente pide solución salina (20 g de sal en 80 g de agua) o una pizca de sal"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Frutilla en el borde con hojas de menta",
+      "garnishItems": [
+        {
+          "item": "berries"
+        },
+        {
+          "item": "mint",
+          "form": "sprig"
+        }
+      ],
+      "specNote": "Conviene el doble colado, porque la pulpa tapa el colador."
+    }
+  ]
+}

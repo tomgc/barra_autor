@@ -1,0 +1,123 @@
+{
+  "id": "merry-widow-fizz",
+  "name": "Merry Widow Fizz",
+  "parentId": "sloe-gin-fizz",
+  "family": "Fizz",
+  "source": "classic",
+  "validation": "verified",
+  "order": 569,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "liqueur",
+  "profile": [
+    "fizz",
+    "fruity",
+    "citrus",
+    "sparkling"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Adaptado de una receta de la guía de bar de Stan Jones, publicada en 1977.",
+    "year": 1977
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/4265/merry-widow-fizz"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "sloe-gin",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 30,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "sugar",
+          "amount": 1,
+          "unit": "barspoon",
+          "role": "sweetener",
+          "published": {
+            "amount": 1,
+            "unit": "barspoon"
+          },
+          "note": "Azúcar blanca molida fina en mortero; la fuente admite 5 ml de jarabe 2:1 en su lugar."
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 0.5,
+          "unit": "unit",
+          "role": "texture",
+          "published": {
+            "amount": 0.5,
+            "unit": "unit"
+          },
+          "note": "Media clara"
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 90,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 90,
+            "unit": "ml"
+          },
+          "top": true
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "dryShake": true,
+        "dryShakeLast": true,
+        "chilledGlass": true
+      },
+      "glass": "Vaso Highball",
+      "glassId": "highball",
+      "garnish": "Rodajas de limón y de naranja",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "wheel"
+        },
+        {
+          "item": "orange",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "Primero se agita con hielo y después en seco. Conviene un vaso de hasta 300 ml."
+    }
+  ]
+}

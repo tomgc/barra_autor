@@ -1,0 +1,117 @@
+{
+  "id": "cable-car",
+  "name": "Cable Car",
+  "parentId": "sidecar",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 555,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "sour",
+    "spiced",
+    "citrus"
+  ],
+  "difficulty": 3,
+  "origin": {
+    "text": "Tony Abou-Ganim, Starlight Room, San Francisco, 1996. Toma el nombre de los tranvías de cable que pasan frente al hotel.",
+    "year": 1996
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/349/cable-car"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "spiced-rum",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          },
+          "note": "La fuente pide curaçao seco"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 10,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 10,
+          "unit": "ml",
+          "role": "texture",
+          "published": {
+            "amount": 10,
+            "unit": "ml"
+          },
+          "note": "Pasteurizada; la fuente admite un reemplazo vegano o un espumante para cócteles"
+        }
+      ],
+      "method": "shake",
+      "batch": "sour",
+      "ice": {
+        "serve": "none",
+        "dryShake": true,
+        "dryShakeLast": true,
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Borde de azúcar y canela; piel de naranja exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "sugar",
+          "form": "rim"
+        },
+        {
+          "item": "cinnamon",
+          "form": "rim"
+        },
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ],
+      "specNote": "El borde se humedece por fuera con jugo de lima y se pasa por una mezcla de 5 ml de canela molida en media taza de azúcar. Se agita primero con hielo y después sin hielo."
+    }
+  ]
+}

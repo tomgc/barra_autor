@@ -1,0 +1,111 @@
+{
+  "id": "maestro-smash",
+  "name": "Maestro Smash",
+  "family": "Smash",
+  "source": "author",
+  "validation": "verified",
+  "order": 452,
+  "collections": [
+    "sours",
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "sour",
+    "citrus",
+    "herbal"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Karim Bibars, Pergamin Bar, Cracovia, Polonia. Ganó la edición polaca de un concurso de cócteles de ron en 2015.",
+    "year": 2015
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3940/maestro-smash"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "lime",
+          "amount": 0.5,
+          "unit": "unit",
+          "role": "acid",
+          "stage": "muddle",
+          "published": {
+            "amount": 0.5,
+            "unit": "unit"
+          },
+          "note": "Media lima en trozos, machacada"
+        },
+        {
+          "ingredientId": "basil",
+          "amount": 7,
+          "unit": "leaf",
+          "role": "modifier",
+          "stage": "muddle",
+          "published": {
+            "amount": 7,
+            "unit": "leaf"
+          }
+        },
+        {
+          "ingredientId": "rum",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Dorado claro, de 1 a 3 años"
+        },
+        {
+          "ingredientId": "maraschino",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "demerara-syrup",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 10,
+            "unit": "ml"
+          },
+          "note": "Proporción 2:1; también sirve de azúcar mascabado"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Rodaja de lima deshidratada y hojas de albahaca",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wheel"
+        },
+        {
+          "item": "basil",
+          "form": "leaf"
+        }
+      ],
+      "specNote": "Se cuela fino."
+    }
+  ]
+}

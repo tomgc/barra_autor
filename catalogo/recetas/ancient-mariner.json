@@ -1,0 +1,118 @@
+{
+  "id": "ancient-mariner",
+  "name": "Ancient Mariner",
+  "family": "Tiki",
+  "source": "author",
+  "validation": "verified",
+  "order": 463,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "spiced",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Jeff Berry, Los Ángeles, 1994. Fue un intento temprano de recrear el sabor de un trago de Trader Vic's; se publicó en su libro Grog Log, de 1998.",
+    "year": 1994
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/4853/ancient-mariner"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "rum",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "Ron caribeño de mezcla, añejo de 6 a 10 años"
+        },
+        {
+          "ingredientId": "rum",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "Ron oscuro o negro"
+        },
+        {
+          "ingredientId": "allspice-dram",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "grapefruit",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "Pomelo rosado"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "crushed"
+      },
+      "glass": "Vaso Old Fashioned doble",
+      "glassId": "old-fashioned-doble",
+      "garnish": "Cuña de lima y ramillete de menta",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wedge"
+        },
+        {
+          "item": "mint",
+          "form": "sprig"
+        }
+      ],
+      "specNote": "La versión original de Berry lleva ron demerara, ron jamaicano oscuro y pomelo blanco."
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "jack-collins",
+  "name": "Jack Collins",
+  "parentId": "tom-collins",
+  "family": "Collins",
+  "source": "riff",
+  "validation": "verified",
+  "order": 574,
+  "collections": [
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "brandy",
+  "profile": [
+    "highball",
+    "citrus",
+    "fruity",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Versión del Collins que toma su nombre del applejack. David A. Embury la nombra en su libro de 1948.",
+    "year": 1948
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1034/jack-collins"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "apple-brandy",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "Calvados, brandy de manzana o applejack puro"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 25,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 25,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 50,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 50,
+            "unit": "ml"
+          },
+          "top": true
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Rodaja de naranja",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "Después de la soda se revuelve apenas.",
+      "finalStir": true
+    }
+  ]
+}

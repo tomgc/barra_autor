@@ -407,7 +407,7 @@ function viewRecipe(id) {
     </li>`;
   }).join("");
   const ice = recipe.ice ?? {};
-  const iceText = [ICE_LABELS[ice.serve] ?? ice.serve, ice.chilledGlass ? "copa helada" : "", ice.dryShake ? (ice.dryShakeLast ? "dry shake al final" : "dry shake previo") : ""].filter(Boolean).join(", ");
+  const iceText = [ICE_LABELS[ice.serve] ?? ice.serve, ice.chilledGlass ? "copa helada" : "", ice.warmGlass ? "vaso precalentado" : "", ice.dryShake ? (ice.dryShakeLast ? "dry shake al final" : "dry shake previo") : ""].filter(Boolean).join(", ");
   const parent = recipe.parentId ? recipesById()[recipe.parentId] : null;
 
   return `
@@ -524,7 +524,7 @@ function viewBar(id) {
   const scaled = scaleRecipe(adj.recipe, prefs.servings, prefs.unit);
   const isAdjusted = adj.changes.length > 0;
   const ice = recipe.ice ?? {};
-  const iceText = [ICE_LABELS[ice.serve] ?? ice.serve, ice.chilledGlass ? "copa helada" : "", ice.dryShake ? (ice.dryShakeLast ? "dry shake al final" : "dry shake previo") : ""].filter(Boolean).join(", ");
+  const iceText = [ICE_LABELS[ice.serve] ?? ice.serve, ice.chilledGlass ? "copa helada" : "", ice.warmGlass ? "vaso precalentado" : "", ice.dryShake ? (ice.dryShakeLast ? "dry shake al final" : "dry shake previo") : ""].filter(Boolean).join(", ");
   const lineView = (i) => {
     const l = scaled.lines[i];
     const m = ev.lines[i];

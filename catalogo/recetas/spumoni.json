@@ -1,0 +1,87 @@
+{
+  "id": "spumoni",
+  "name": "Spumoni",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 603,
+  "collections": [
+    "low-abv",
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "bitter",
+  "profile": [
+    "low-abv",
+    "highball",
+    "bitter",
+    "citrus",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Trago de baja graduación muy popular en Japón, sobre todo en Tokio."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/6857/spumoni"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "campari",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "grapefruit",
+          "amount": 45,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "La fuente pide pomelo rojo"
+        },
+        {
+          "ingredientId": "tonic",
+          "amount": 90,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 90,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Gajo de pomelo",
+      "garnishItems": [
+        {
+          "item": "grapefruit",
+          "form": "wedge"
+        }
+      ],
+      "specNote": "Después de completar con la tónica se revuelve un momento más.",
+      "finalStir": true
+    }
+  ]
+}

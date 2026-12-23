@@ -1,0 +1,124 @@
+{
+  "id": "mixed-berry-julep",
+  "name": "Mixed Berry Julep",
+  "parentId": "mint-julep",
+  "family": "Julep",
+  "source": "author",
+  "validation": "verified",
+  "order": 442,
+  "collections": [
+    "whiskey",
+    "verano"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "fruity",
+    "herbal",
+    "sweet"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Creado en 2009 por Dre Masso, Colombia.",
+    "year": 2009
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2990/mixed-berry-julep"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "mint",
+          "amount": 12,
+          "unit": "leaf",
+          "role": "modifier",
+          "published": {
+            "amount": 12,
+            "unit": "leaf"
+          }
+        },
+        {
+          "ingredientId": "blackberry",
+          "amount": 2,
+          "unit": "unit",
+          "role": "modifier",
+          "stage": "muddle",
+          "published": {
+            "amount": 2,
+            "unit": "unit"
+          }
+        },
+        {
+          "ingredientId": "raspberry",
+          "amount": 3,
+          "unit": "unit",
+          "role": "modifier",
+          "stage": "muddle",
+          "published": {
+            "amount": 3,
+            "unit": "unit"
+          }
+        },
+        {
+          "ingredientId": "bourbon",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cognac",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "V.S.O.P."
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 32.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "crushed",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Moras y ramillete de menta; con pajita",
+      "garnishItems": [
+        {
+          "item": "blackberry"
+        },
+        {
+          "item": "mint",
+          "form": "sprig"
+        },
+        {
+          "item": "straw"
+        }
+      ],
+      "specNote": "El hielo picado se agrega en tandas: dos tercios del vaso, se revuelve con cuchara de bar y se repite hasta llenarlo."
+    }
+  ]
+}
