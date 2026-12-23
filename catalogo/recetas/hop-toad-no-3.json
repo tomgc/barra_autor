@@ -59,7 +59,7 @@
       },
       "glass": "Copa coupé",
       "glassId": "coupe",
-      "garnish": "Piel de limón, exprimida sobre el trago",
+      "garnish": "Piel de limón exprimida sobre el trago",
       "garnishItems": [
         {
           "item": "lemon",

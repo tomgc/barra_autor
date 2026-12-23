@@ -52,7 +52,7 @@
       },
       "glass": "Copa cóctel",
       "glassId": "coctel",
-      "garnish": "Hoja de menta opcional",
+      "garnish": "Hoja de menta (opcional)",
       "garnishItems": [
         {
           "item": "mint",

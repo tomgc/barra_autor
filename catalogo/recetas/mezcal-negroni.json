@@ -53,7 +53,7 @@
       },
       "glass": "Old Fashioned",
       "glassId": "old-fashioned",
-      "garnish": "Piel de naranja; aceituna verde opcional",
+      "garnish": "Piel de naranja; aceituna verde (opcional)",
       "garnishItems": [
         {
           "item": "orange",

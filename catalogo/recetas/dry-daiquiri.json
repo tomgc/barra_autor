@@ -104,7 +104,7 @@
       },
       "glass": "Copa coupé",
       "glassId": "coupe",
-      "garnish": "Piel de naranja flameada y exprimida sobre el trago",
+      "garnish": "Piel de naranja flameada sobre el trago",
       "garnishItems": [
         {
           "item": "orange",

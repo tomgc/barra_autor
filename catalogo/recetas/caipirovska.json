@@ -72,7 +72,7 @@
       },
       "glass": "Vaso Old Fashioned",
       "glassId": "old-fashioned",
-      "garnish": "Con pajitas",
+      "garnish": "Pajita",
       "garnishItems": [
         {
           "item": "straw"

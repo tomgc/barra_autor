@@ -50,7 +50,7 @@
       },
       "glass": "Old Fashioned",
       "glassId": "old-fashioned",
-      "garnish": "Twist de piel de naranja",
+      "garnish": "Piel de naranja",
       "garnishItems": [
         {
           "item": "orange",

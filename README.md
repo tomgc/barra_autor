@@ -72,6 +72,10 @@ Las validadas se cargan con `R/34_cargar_candidatas.R`: recibe las candidatas, l
 
 Las de la casa viven en `catalogo/propias/<id>.json` y se ven en "Mis recetas". Tienen la misma forma, con `source: "personal"`, `validation: "owner"` y una spec con id `casa`, sin fuente. `versionOf` dice de qué clásico es la versión. Ni el id ni el nombre pueden repetir los del almanaque. Se compilan e ilustran con los mismos guiones.
 
+### Buscador
+
+Las equivalencias entre idiomas viven en `catalogo/sinonimos.json`: `terminos` (valen en todos los campos), `palabras` (solo en los nombres), `frases` (varias palabras que equivalen a una) y `apodos` (otros nombres de una receta, por `id`). Cada grupo lleva palabras sueltas, con el español primero. Después de editarlo se compila con `R/30`.
+
 ## 5. Agregar ingredientes
 
 Agrega el ingrediente en `catalogo/ingredientes.json` y compila igual que una receta. Se nombra por su tipo, nunca por la marca (la marca va en `brands`). `substitutes` lista sustituciones aceptables; con `"base": true` valen también cuando el ingrediente es el principal del trago (rye por bourbon). Sin esa marca, valen solo en las demás líneas: tequila por mezcal cambia el trago. `kindOf` indica que es un tipo de otro más general: un ron jamaicano sirve cuando la receta pide ron, pero no al revés. `abv` es una graduación de referencia y `balanceClass` indica si lo mueve el ajuste dulce/seco.

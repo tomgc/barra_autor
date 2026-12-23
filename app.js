@@ -5,8 +5,9 @@ import { INGREDIENTS, INGREDIENT_CATEGORIES } from "./data/ingredients.js";
 import { RECIPES } from "./data/recipes.js";
 import { RECETAS_PROPIAS } from "./data/recetas-propias.js";
 import { COLLECTIONS, PROFILE_TAGS } from "./data/collections.js";
+import { SYNONYMS } from "./data/synonyms.js";
 import { DEMO_USER_STATE } from "./data/demo-user-state.js";
-import { indexById, clone, normalizeText } from "./js/util.js";
+import { indexById, clone } from "./js/util.js";
 import { formatAmount } from "./js/units.js";
 import { evaluateAll, evaluateRecipe, filterByAvailability, initialInventory, MATCH, applyAlternatives, isAvailable, ALWAYS_THERE } from "./js/engine/matching.js";
 import { compareSpecs, defaultComparison, FACT_LABELS } from "./js/engine/compare.js";
@@ -14,7 +15,7 @@ import { estimateAbv, estimateCost, dilutionLevel, DILUTION_SOURCE } from "./js/
 import { similarRecipes, whatToDrink, shoppingSuggestions, ingredientReport, daySeed } from "./js/engine/discovery.js";
 import { newDraft, duplicateDraft, validateDraft, draftToRecipe, suggestVariantName, UNITS, ROLES, METHODS, ICE_SERVES } from "./js/lab.js";
 import { scaleRecipe, SERVING_OPTIONS } from "./js/engine/scaling.js";
-import { searchRecipes, filterByProfile } from "./js/engine/search.js";
+import { createSearch, filterByProfile } from "./js/engine/search.js";
 import { applySpec } from "./js/engine/specs.js";
 import { buildIdeaMessage, ideaToDraft, readIdeas, tastesOf, IDEA_DEFAULTS, IDEA_GOALS } from "./js/engine/ideas.js";
 import { familyList, familyRoot, familyTree, FAMILY_STAGES } from "./js/engine/families.js";
@@ -59,7 +60,7 @@ const collectionsById = indexById(COLLECTIONS);
 const app = {
   state: null,
   storageMode: "local",
-  ui: { query: "", pendingImport: null, confirmReset: false, bar: null, adjust: {}, confirmDelete: null, labErrors: [], todayProfile: [], todayOffset: 0, todaySeen: [], showPrices: false, recipeLimit: PAGE_SIZE, invQuery: "", night: null, family: null, ideas: null }
+  ui: { query: "", pendingImport: null, confirmReset: false, bar: null, adjust: {}, confirmDelete: null, labErrors: [], todayProfile: [], todayOffset: 0, todaySeen: [], showPrices: false, recipeLimit: PAGE_SIZE, invQuery: "", night: null, family: null, ideas: null, suggest: false }
 };
 
 // Ajustes de intensidad y dulce/seco por receta (efímeros: la spec original nunca cambia).
@@ -175,6 +176,11 @@ const recipesById = () => catalogIndex().recipesById;
 // D36: el almanaque (con fuente) y las recetas propias se listan aparte; las sugerencias, las familias y las noches usan todas.
 const almanacRecipes = () => catalogIndex().almanac;
 const ownRecipes = () => catalogIndex().own;
+// El buscador se arma la primera vez que se usa y se rehace solo si cambia el catálogo.
+const finder = () => {
+  const c = catalogIndex();
+  return (c.finder ??= createSearch({ recipes: c.recipes, ingredients: c.ingredients, collectionsById, tagNames: TAG_NAMES, baseNames: BASE_LABELS, synonyms: SYNONYMS }));
+};
 const isOwn = (recipe) => recipe.source === "personal";
 function userEntry(recipeId) {
   return app.state.userState[recipeId] ?? { favorite: false, rating: 0, status: "pending", notes: "" };
@@ -209,7 +215,7 @@ function toast(message) {
 // Cuánto queda, como una botella que se llena (N5). Lo fresco y las latas usan palabras: no hay media lima.
 const BOTTLE_FILL = { available: 13, half: 7, low: 2.6, empty: 0 };
 function bottleIcon(level) {
-  const h = BOTTLE_FILL[level];
+  const h = BOTTLE_FILL[level] ?? 0;
   return `<svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M8 ${21 - h}h8v${h}H8z"/><path class="line" d="M10 2.5h4V7l2.5 2.6V20a1.5 1.5 0 0 1-1.5 1.5H9A1.5 1.5 0 0 1 7.5 20V9.6L10 7z"/>${level === "empty" ? `<path class="line" d="M4 20.5 20 5"/>` : ""}</svg>`;
 }
 function levelControl(id) {
@@ -374,29 +380,52 @@ function viewOwn() {
   `;
 }
 
+// Sugerencias mientras se escribe: recetas (también las propias), ingredientes y avisos de lo que se entendió.
+const SUGGEST_FROM = 2;
+function suggestionsHtml() {
+  const q = app.ui.query.trim();
+  if (!app.ui.suggest || q.length < SUGGEST_FROM) return "";
+  const { hits, fixes, partial } = finder().search(q);
+  const ings = finder().searchIngredients(q).slice(0, 3);
+  const byName = hits.length && ["name", "nameOther", "nick"].includes(hits[0].field);
+  const recipeRow = ({ recipe, why }) => {
+    const ev = evaluateRecipe(recipe, app.state.inventory, ingredientsById());
+    const state = ev.canMake ? ev.usesSubstitutes ? ["st-sub", "Con sustitución"] : ["st-ok", "Sale con tu barra"] : ["muted", ev.missingCount === 1 ? "Te falta 1" : `Te faltan ${ev.missingCount}`];
+    return `<li><a href="#/receta/${esc(recipe.id)}">
+      <img src="${esc(imageOf(recipe).thumb)}" width="40" height="40" alt="" decoding="async" data-fallback="${GENERIC_IMAGE.thumb}">
+      <span><b>${esc(recipe.name)}</b><span class="muted small">${esc(why ?? [isOwn(recipe) ? SOURCE_LABELS.personal : "", recipe.family, baseLabel(recipe.baseSpirit)].filter(Boolean).join(", "))}</span></span>
+      <span class="small ${state[0]}">${state[1]}</span></a></li>`;
+  };
+  const ingredientRow = (i) => {
+    const n = allRecipes().filter((r) => r.ingredients.some((l) => l.ingredientId === i.id)).length;
+    return `<li><a href="#/ingrediente/${esc(i.id)}"><span class="sug-icon" aria-hidden="true">${bottleIcon(app.state.inventory[i.id]?.status)}</span>
+      <span><b>${esc(i.name)}</b><span class="muted small">Ingrediente, ${n} ${n === 1 ? "receta" : "recetas"}</span></span></a></li>`;
+  };
+  const recipeRows = hits.slice(0, 5).map(recipeRow);
+  const ingredientRows = ings.map(ingredientRow);
+  // El teclado tapa media pantalla: el ingrediente más cercano va tercero, no al final.
+  const rows = byName ? [...recipeRows.slice(0, 2), ...ingredientRows.slice(0, 1), ...recipeRows.slice(2), ...ingredientRows.slice(1)] : [...ingredientRows, ...recipeRows];
+  if (!hits.length && !ings.length) return `<p class="muted small sug-note">Nada parecido a “${esc(q)}”. Prueba con un ingrediente, una familia o el nombre en otro idioma.</p>`;
+  return `
+    ${fixes.length ? `<p class="small sug-note">Buscando ${fixes.map((f) => `“${esc(f.to)}”`).join(" y ")}</p>` : ""}
+    ${partial && hits.length ? `<p class="small sug-note">Nada calza con todo. Esto es lo más cercano:</p>` : ""}
+    <ul>${rows.join("")}</ul>
+    ${hits.length > 5 ? `<button class="btn plain-btn" data-action="sug-close">Ver las ${hits.length} recetas</button>` : ""}`;
+}
+
 function viewRecipes(params) {
   const prefs = app.state.preferences;
   if (params.get("f")) prefs.availabilityFilter = params.get("f");
-  const ingById = ingredientsById();
-  const ctx = { ingredientsById: ingById, collectionsById, tagNames: TAG_NAMES };
-  let list = searchRecipes(almanacRecipes(), app.ui.query, ctx);
-  const ownHits = app.ui.query.trim() ? searchRecipes(ownRecipes(), app.ui.query, ctx) : [];
-  list = filterByProfile(list, prefs.profileFilter);
-  const evs = evaluateAll(list, app.state.inventory, ingById);
-  const evById = Object.fromEntries(evs.map((e) => [e.recipeId, e]));
-  const shown = filterByAvailability(evs, prefs.availabilityFilter)
-    .map((e) => recipesById()[e.recipeId])
-    .sort((a, b) => evById[a.id].missingCount - evById[b.id].missingCount || a.name.localeCompare(b.name, "es"));
   const allTags = [...PROFILE_TAGS.structure, { id: "stirred", name: "Stirred" }, { id: "shaken", name: "Shaken" }, ...PROFILE_TAGS.flavor];
   const activeTags = prefs.profileFilter.length;
-  const visible = shown.slice(0, app.ui.recipeLimit);
   return `
     ${storageBanner()}
     <h2>Recetas</h2>
     ${sourceTabs("almanac")}
     <div class="toolbar">
       <label class="visually-hidden" for="q">Buscar recetas</label>
-      <input id="q" class="search" type="search" placeholder="Buscar por nombre, ingrediente, colección…" value="${esc(app.ui.query)}" autocomplete="off" data-action="search">
+      <input id="q" class="search" type="search" placeholder="Nombre, ingrediente, familia, idioma que quieras…" value="${esc(app.ui.query)}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search" data-action="search">
+      <div id="suggestions" class="suggestions" aria-live="polite">${suggestionsHtml()}</div>
       <div class="chips" role="group" aria-label="Disponibilidad">
         ${AVAIL_FILTERS.map((f) => `<button class="chip" data-action="avail" data-value="${f.id}" aria-pressed="${prefs.availabilityFilter === f.id}">${f.label}</button>`).join("")}
       </div>
@@ -408,11 +437,33 @@ function viewRecipes(params) {
       </details>
     </div>
     <p><a href="#/familias">Explorar por familias</a></p>
-    <p class="muted small" aria-live="polite">${shown.length} de ${almanacRecipes().length} recetas</p>
+    <div id="recipe-results">${recipeResults()}</div>
+  `;
+}
+
+// Se redibuja solo al escribir, sin tocar el campo de búsqueda: rehacerlo en cada tecla corta los acentos y esconde el teclado.
+function recipeResults() {
+  const prefs = app.state.preferences;
+  const { hits, partial, active } = finder().search(app.ui.query);
+  const rank = Object.fromEntries(hits.map((h, k) => [h.recipe.id, k]));
+  const found = hits.map((h) => h.recipe);
+  const ownHits = active ? found.filter(isOwn) : [];
+  const list = filterByProfile(found.filter((r) => !isOwn(r)), prefs.profileFilter);
+  const evs = evaluateAll(list, app.state.inventory, ingredientsById());
+  const evById = Object.fromEntries(evs.map((e) => [e.recipeId, e]));
+  // Con una búsqueda manda el parecido; sin ella, lo que está más cerca de salir con la barra.
+  const shown = filterByAvailability(evs, prefs.availabilityFilter)
+    .map((e) => recipesById()[e.recipeId])
+    .sort((a, b) => (active ? rank[a.id] - rank[b.id] : evById[a.id].missingCount - evById[b.id].missingCount || a.name.localeCompare(b.name, "es")));
+  const visible = shown.slice(0, app.ui.recipeLimit);
+  const hidden = active ? found.filter((r) => !isOwn(r)).length - shown.length : 0;
+  return `
+    <p class="muted small">${shown.length} de ${almanacRecipes().length} recetas${partial && shown.length ? ". Nada calza con todo; esto es lo más cercano" : ""}</p>
     ${ownHits.length ? `<p class="small">También en Mis recetas: ${ownHits.slice(0, 4).map((r) => `<a href="#/receta/${esc(r.id)}">${esc(r.name)}</a>`).join(", ")}${ownHits.length > 4 ? ` y <a href="#/mias">${ownHits.length - 4} más</a>` : ""}.</p>` : ""}
     <div class="recipe-grid">
       ${shown.length ? visible.map((r) => recipeCard(r, evById[r.id])).join("") : `<p class="empty">Sin resultados con estos filtros.</p>`}
     </div>
+    ${hidden > 0 && shown.length < 5 ? `<p><button class="btn wide" data-action="show-hidden">Ver ${hidden} más que tus filtros esconden</button></p>` : ""}
     ${shown.length > visible.length ? `<p><button class="btn" data-action="more-recipes" style="width:100%">Mostrar más (quedan ${shown.length - visible.length})</button></p>` : ""}
   `;
 }
@@ -496,7 +547,7 @@ function viewRecipe(id) {
         <dt>Método</dt><dd>${esc(methodText(recipe))}</dd>
         <dt>Hielo</dt><dd>${esc(iceText || "–")}</dd>
         <dt>Cristalería</dt><dd>${esc(recipe.glass ?? "–")}</dd>
-        <dt>Garnish</dt><dd>${esc(recipe.garnish ?? "–")}</dd>
+        <dt>Decoración</dt><dd>${esc(recipe.garnish ?? "–")}</dd>
         ${abvEst ? `<dt>ABV estimado</dt><dd>≈ ${String(abvEst.abv).replace(".", ",")} %${abvEst.missingAbv.length ? ` <span class="muted small">(sin graduación: ${esc(abvEst.missingAbv.map(ingredientName).join(", "))})</span>` : ""}</dd>
         <dt>Dilución</dt><dd>${DILUTION_LABELS[dilutionLevel(abvEst.dilution.rate)]}, ≈ ${Math.round(abvEst.dilution.rate * 100)} % de agua${abvEst.dilution.assumed ? " (supuesto)" : ""} · ≈ ${abvEst.volumeMl} ml servido</dd>` : ""}
         ${cost.total != null ? `<dt>Costo</dt><dd>≈ $${cost.total.toLocaleString("es-CL")}${cost.complete ? "" : ` <span class="muted small">(parcial: falta precio de ${esc(cost.missingPrices.map(ingredientName).join(", "))})</span>`}</dd>` : ""}
@@ -703,8 +754,9 @@ function viewIngredient(id) {
 
 function viewInventory() {
   const inv = app.state.inventory;
-  const q = normalizeText(app.ui.invQuery);
-  const found = (i) => !q || normalizeText([i.name, ...(i.brands ?? []), ...(i.aliases ?? [])].join(" ")).includes(q);
+  const q = app.ui.invQuery.trim();
+  const matches = q ? new Set(finder().searchIngredients(q).map((i) => i.id)) : null;
+  const found = (i) => !matches || matches.has(i.id);
   const label = (i) => `<a class="plain" href="#/ingrediente/${esc(i.id)}">${esc(i.name)}</a>${i.brands?.length ? ` <span class="muted small">Ej.: ${esc(i.brands.join(", "))}</span>` : ""}`;
   const row = (i) => {
     const it = inv[i.id] ?? {};
@@ -900,7 +952,7 @@ function viewLabEditor(id) {
       <label class="lab-label" for="f-ice">Hielo al servir</label>
       <select id="f-ice" data-action="lab-field" data-field="ice">${ICE_SERVES.map((x) => `<option value="${x}"${x === d.ice?.serve ? " selected" : ""}>${esc(ICE_LABELS[x])}</option>`).join("")}</select>
       ${field("glass", "Cristalería", d.glass, "Coupe, Old Fashioned…")}
-      ${field("garnish", "Garnish", d.garnish, "Piel de naranja…")}
+      ${field("garnish", "Decoración", d.garnish, "Piel de naranja…")}
     </div>
 
     <h3>Ingredientes</h3>
@@ -1602,6 +1654,16 @@ function onClick(e) {
   const { action, id, value } = el.dataset;
   const prefs = app.state.preferences;
   switch (action) {
+    case "sug-close":
+      closeSuggestions();
+      document.getElementById("recipe-results").scrollIntoView({ block: "start" });
+      break;
+    case "show-hidden":
+      app.state.preferences.availabilityFilter = "all";
+      app.state.preferences.profileFilter = [];
+      persist();
+      render();
+      break;
     case "more-recipes":
       app.ui.recipeLimit += PAGE_SIZE;
       render();
@@ -2021,12 +2083,35 @@ function onClick(e) {
   }
 }
 
+function closeSuggestions() {
+  app.ui.suggest = false;
+  const box = document.getElementById("suggestions");
+  if (box) box.innerHTML = "";
+}
+
+function onKeydown(e) {
+  if (e.key === "Enter" && e.target.id === "shop-text") addShoppingText();
+  // Sugerencias: flechas para recorrerlas, Enter para quedarse con la lista, Escape para cerrarlas.
+  if (!document.getElementById("suggestions")?.childElementCount) return;
+  const input = document.getElementById("q");
+  if (e.key === "Escape") { closeSuggestions(); input.focus(); e.preventDefault(); return; }
+  if (e.key === "Enter" && e.target === input) { closeSuggestions(); input.blur(); return; }
+  if (e.key !== "ArrowDown" && e.key !== "ArrowUp") return;
+  const stops = [input, ...document.querySelectorAll("#suggestions a, #suggestions button")];
+  const at = stops.indexOf(e.target);
+  if (at < 0) return;
+  stops[Math.min(stops.length - 1, Math.max(0, at + (e.key === "ArrowDown" ? 1 : -1)))].focus();
+  e.preventDefault();
+}
+
 function onInput(e) {
   const el = e.target;
   if (el.dataset.action === "search") {
     app.ui.query = el.value;
     app.ui.recipeLimit = PAGE_SIZE;
-    rerenderKeepingSearch();
+    app.ui.suggest = true;
+    document.getElementById("suggestions").innerHTML = suggestionsHtml();
+    document.getElementById("recipe-results").innerHTML = recipeResults();
   } else if (el.dataset.action === "inv-search") {
     app.ui.invQuery = el.value;
     rerenderKeepingSearch();
@@ -2182,13 +2267,13 @@ function init() {
   document.addEventListener("click", onClick);
   document.addEventListener("input", onInput);
   document.addEventListener("change", onChange);
-  document.addEventListener("keydown", (e) => { if (e.key === "Enter" && e.target.id === "shop-text") addShoppingText(); });
+  document.addEventListener("keydown", onKeydown);
   // Si una ilustración no carga, se cae a la genérica. Los eventos error no burbujean: se captura.
   document.addEventListener("error", (e) => {
     const el = e.target;
     if (el instanceof HTMLImageElement && el.dataset.fallback && !el.src.endsWith(el.dataset.fallback)) el.src = el.dataset.fallback;
   }, true);
-  window.addEventListener("hashchange", () => { app.ui.confirmReset = false; app.ui.confirmDelete = null; app.ui.labErrors = []; render({ focus: true }); });
+  window.addEventListener("hashchange", () => { app.ui.suggest = false; app.ui.confirmReset = false; app.ui.confirmDelete = null; app.ui.labErrors = []; render({ focus: true }); });
   render();
   settleFamily(true);
   registerServiceWorker();

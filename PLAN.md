@@ -1,6 +1,6 @@
 # barra de autor: plan de proyecto
 
-Versión 35 (2026-12-23). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
+Versión 36 (2026-12-23). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
 
 ## 1. Decisiones tomadas
 
@@ -41,6 +41,7 @@ Versión 35 (2026-12-23). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ]
 | D34 | Pedir ideas (N8): la app arma un mensaje de texto con la barra, los gustos y lo que se busca, y lee la respuesta pegada entre RECETA y FIN. No se conecta a ningún servicio ni guarda claves. Un ingrediente que no conoce se pregunta, nunca se adivina, y lo que no entiende queda en las notas del borrador | Maqueta aprobada por Tomás (2026-12-22). El repositorio es público y la app no tiene servidor: copiar y pegar no expone nada |
 | D35 | Shots y tragos en capas: vaso `shot`, momento `layer` (un solo paso, en el orden de la receta, sin mezclar) y una franja de color por capa en la ilustración. En capas y sin hielo no se cuenta dilución, y un shot no se propone solo para una noche en casa | Quedaron fuera de la segunda ola porque la app no sabía armar sus pasos |
 | D36 | Las 26 recetas propias vuelven a la app en su sección, "Mis recetas" (`#/mias`), separadas del almanaque: no necesitan fuente y no suman a sus conteos. Las sugerencias, las familias y las noches en casa sí las usan. Su fuente pasa a `catalogo/propias/` y `R/30` genera `data/recetas-propias.js`. Cinco que se llamaban igual que un clásico llevan "de la casa" | Tomás aprobó retomarlas (2026-12-23); completa D20, que las había dejado para otra etapa |
+| D37 | El buscador sugiere mientras se escribe y entiende español, inglés y el idioma original: nombre, apodos, ingredientes, marcas, familia, perfil, vaso, decoración y origen, en ese orden de peso. Corrige erratas y dice qué entendió, "sin huevo" excluye, y si nada calza con todo muestra lo más cercano. Las equivalencias viven en `catalogo/sinonimos.json` | Pedido de Tomás (2026-12-23): "con tres letras ya te debería sugerir cosas" y valer "cualquier término del nombre" en cualquier idioma |
 | D8 | `validation` en cada receta: owner / verified / approved (desde D20 el catálogo solo admite verified) | Trazabilidad de cada spec: entregada por Tomás, contrastada con la referencia, o propuesta y aprobada. |
 
 ## 2. Modelo de datos (corrección clave de la spec)
@@ -135,6 +136,8 @@ Ruta de la sesión 4 (2026-12-22). Tomás postergó para el final todas las revi
 - [x] Revuelto final: las 113 recetas que se completan y no traían el paso se contrastaron con su página; 37 lo piden, y Bellini sigue ahora a la IBA (`50_documentacion/activa/50_revision_revuelto_final.md`).
 - [x] Shots y capas (D35): 14 recetas de Difford's y 2 ingredientes; 620 recetas y 199 ingredientes en total; caché `mba-v22`. Cada página la leyó la sesión y después un lector que no conocía las cantidades cargadas: cantidades y orden coinciden en las 14. Las dos lecturas salieron de copias guardadas de las páginas.
 - [x] P9, recetas propias (D36): cantidades, métodos y notas sin cambios respecto del archivo de octubre (comparado con un guion). Cambió el vaso normalizado, el garnish como dato y el momento del amargo del Pisco Sour Clásico, que ahora va sobre la espuma, como dice su nota. 17 ilustraciones nuevas y 6 rehechas, porque el dibujo mostraba otro vaso, otro hielo u otra decoración. 141 pruebas; caché `mba-v23`.
+- [x] P16, limpieza de textos: 150 versiones con la decoración escrita de una sola manera, "Amargo de naranja" en vez de "Orange Bitters" y "Decoración" en vez de "Garnish". "Ramillete" se conserva: en los tragos tiki la menta abundante es parte del trago. Quedan el tope de Low ABV y las recetas casi iguales.
+- [x] Buscador inteligente (D37). Al cargar una ola se agregan a `catalogo/sinonimos.json` las palabras nuevas de los nombres.
 - [ ] Calafate: sigue abierto. Hay recetas con cantidades, pero en sitios que no son fuente admitida (The Modern Butlers' Journal, liquidos.cl y varios recetarios chilenos; búsqueda del 2026-12-23). Tomás decide si se admite alguno.
 
 Ruta aprobada el 2026-12-22 (sesión 3):

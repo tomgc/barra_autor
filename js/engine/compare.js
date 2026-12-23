@@ -99,7 +99,7 @@ export function compareSpecs(recipes, ingredientsById) {
   return { rows, facts, summary };
 }
 
-export const FACT_LABELS = { method: "Método", glass: "Cristalería", ice: "Hielo", garnish: "Garnish" };
+export const FACT_LABELS = { method: "Método", glass: "Cristalería", ice: "Hielo", garnish: "Decoración" };
 
 /** Selección inicial para comparar desde una receta: original, la receta y otra variante de la misma familia. */
 export function defaultComparison(recipe, allRecipes) {

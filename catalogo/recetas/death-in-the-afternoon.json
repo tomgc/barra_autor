@@ -69,7 +69,7 @@
       },
       "glass": "Copa flauta",
       "glassId": "flauta",
-      "garnish": "Piel de limón, exprimida y descartada, y un pétalo de rosa",
+      "garnish": "Piel de limón exprimida y descartada, y un pétalo de rosa",
       "garnishItems": [
         {
           "item": "lemon",

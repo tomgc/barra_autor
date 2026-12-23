@@ -72,7 +72,7 @@
       },
       "glass": "Highball",
       "glassId": "highball",
-      "garnish": "Moras; rodaja de limón opcional",
+      "garnish": "Moras; rodaja de limón (opcional)",
       "garnishItems": [
         {
           "item": "blackberry"

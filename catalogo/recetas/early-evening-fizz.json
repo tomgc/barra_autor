@@ -124,7 +124,7 @@
       },
       "glass": "Vaso Highball",
       "glassId": "highball",
-      "garnish": "Piel de limón, exprimida y descartada; gajo de limón y cereza marrasquino",
+      "garnish": "Piel de limón exprimida y descartada; gajo de limón y cereza marrasquino",
       "garnishItems": [
         {
           "item": "lemon",

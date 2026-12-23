@@ -79,7 +79,7 @@
       },
       "glass": "Vaso Old Fashioned",
       "glassId": "old-fashioned",
-      "garnish": "Ramillete de menta y pajita",
+      "garnish": "Ramillete de menta, con pajita",
       "garnishItems": [
         {
           "item": "mint",

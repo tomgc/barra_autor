@@ -21,6 +21,7 @@ const PRECACHE = [
   "./data/ingredients.js",
   "./data/recetas-propias.js",
   "./data/recipes.js",
+  "./data/synonyms.js",
   "./index.html",
   "./js/backup.js",
   "./js/engine/adjust.js",

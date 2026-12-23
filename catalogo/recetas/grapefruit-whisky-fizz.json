@@ -115,7 +115,7 @@
       },
       "glass": "Vaso Highball",
       "glassId": "highball",
-      "garnish": "Piel de pomelo, exprimida y descartada",
+      "garnish": "Piel de pomelo exprimida y descartada",
       "garnishItems": [
         {
           "item": "grapefruit",

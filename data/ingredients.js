@@ -46,7 +46,7 @@ export const INGREDIENTS = [
   {"id":"cynar","name":"Amaro de alcachofa","category":"modifier","spiritFamily":"amaro","abv":16.5,"aliases":["cynar","amaro"],"brands":["Cynar"],"substitutes":[],"inInitialInventory":false},
   {"id":"averna","name":"Amaro siciliano","category":"modifier","spiritFamily":"amaro","abv":29,"aliases":["averna","amaro"],"brands":["Averna"],"substitutes":[],"inInitialInventory":false},
   {"id":"angostura","name":"Amargo aromático","category":"bitters","spiritFamily":"bitters","abv":44.7,"aliases":["amargo de angostura","angostura"],"brands":["Angostura"],"substitutes":[],"inInitialInventory":true},
-  {"id":"orange-bitters","name":"Orange Bitters","category":"bitters","spiritFamily":"bitters","abv":40,"abvNote":"Varía por marca","aliases":["bitter de naranja"],"substitutes":[],"inInitialInventory":true},
+  {"id":"orange-bitters","name":"Amargo de naranja","category":"bitters","spiritFamily":"bitters","abv":40,"abvNote":"Varía por marca","aliases":["orange bitters","bitter de naranja"],"substitutes":[],"inInitialInventory":true},
   {"id":"tonic","name":"Tónica","category":"mixer","abv":0,"aliases":["agua tonica"],"substitutes":[],"inInitialInventory":true},
   {"id":"ginger-beer","name":"Ginger Beer","category":"mixer","abv":0,"aliases":[],"substitutes":[{"id":"ginger-ale","note":"Menos picante"}],"inInitialInventory":true},
   {"id":"ginger-ale","name":"Ginger Ale","category":"mixer","abv":0,"aliases":[],"substitutes":[{"id":"ginger-beer","note":"Más picante"}],"inInitialInventory":true},

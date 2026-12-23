@@ -3,12 +3,13 @@ import { INGREDIENTS } from "../data/ingredients.js";
 import { RECIPES } from "../data/recipes.js";
 import { RECETAS_PROPIAS } from "../data/recetas-propias.js";
 import { COLLECTIONS, GLASSES, PROFILE_TAGS } from "../data/collections.js";
+import { SYNONYMS } from "../data/synonyms.js";
 import { DEMO_USER_STATE } from "../data/demo-user-state.js";
 import { indexById, normalizeText } from "./util.js";
 import { toMl, practicalAmount, formatAmount, nominalMl, UNIT_LABELS } from "./units.js";
 import { evaluateRecipe, evaluateAll, filterByAvailability, initialInventory, MATCH, applyAlternatives } from "./engine/matching.js";
 import { scaleRecipe } from "./engine/scaling.js";
-import { searchRecipes, filterByProfile } from "./engine/search.js";
+import { createSearch, editDistance, filterByProfile } from "./engine/search.js";
 import { emptyState, migrateState, SCHEMA_VERSION } from "./storage.js";
 import { exportBackup, validateBackup, applyImport } from "./backup.js";
 import { createHistoryEntry, historyForRecipe, sessionRatingAverage } from "./history.js";
@@ -203,10 +204,48 @@ export function runTests() {
   });
 
   // ── Búsqueda
-  const ctx = { ingredientsById: ingById, collectionsById: indexById(COLLECTIONS), tagNames: Object.fromEntries([...PROFILE_TAGS.structure, ...PROFILE_TAGS.flavor].map((t) => [t.id, t.name])) };
-  test("Búsqueda sin acentos: \"vieux carre\" encuentra Vieux Carré", () => assert(searchRecipes(RECIPES, "vieux carre", ctx).some((r) => r.id === "vieux-carre"), "no encontró"));
-  test("Búsqueda por ingrediente (alias): \"triple sec\"", () => assert(searchRecipes(RECIPES, "TRIPLE SEC", ctx).some((r) => r.id === "white-lady"), "no encontró"));
-  test("Búsqueda por colección: \"martini specs\"", () => assert(searchRecipes(RECIPES, "martini specs", ctx).length >= 5, "pocas"));
+  const finder = createSearch({
+    recipes: [...RECIPES, ...RECETAS_PROPIAS], ingredients: INGREDIENTS, collectionsById: indexById(COLLECTIONS), synonyms: SYNONYMS, baseNames: { none: "Sin alcohol", rum: "Ron", gin: "Gin" },
+    tagNames: Object.fromEntries([...PROFILE_TAGS.structure, ...PROFILE_TAGS.flavor].map((t) => [t.id, t.name]))
+  });
+  const ids = (q) => finder.search(q).hits.map((h) => h.recipe.id);
+  const first = (pairs) => eq(pairs.map(([q]) => ids(q)[0]), pairs.map(([, id]) => id), "primera de la lista");
+  test("Buscador: con tres letras ya sugiere", () => first([["neg", "negroni"], ["moj", "mojito"], ["dai", "daiquiri"], ["boul", "boulevardier"]]));
+  test("Buscador: sin acentos, sin espacios y con ñ", () => first([["vieux carre", "vieux-carre"], ["pinacolada", "pina-colada"], ["PIÑA COLADA", "pina-colada"], ["gintonic", "gin-tonic"]]));
+  test("Buscador: el nombre en otro idioma encuentra la receta", () => {
+    first([["cuello de caballo", "horses-neck"], ["dama blanca", "white-lady"], ["clavo oxidado", "rusty-nail"], ["roncola", "cuba-libre"], ["last word", "last-word"]]);
+    assert(ids("palabra").includes("last-word") && ids("saltamontes")[0] === "grasshopper", "por palabra suelta");
+  });
+  test("Buscador: el ingrediente vale en español, en inglés y por su marca", () => {
+    const has = (q, ing) => ids(q).some((id) => [...RECIPES, ...RECETAS_PROPIAS].find((r) => r.id === id).ingredients.some((l) => l.ingredientId === ing));
+    assert(has("strawberry", "strawberry") && has("fresa", "strawberry") && has("kahlua", "coffee-liqueur") && has("toronja", "grapefruit"), "equivalencias");
+    eq(finder.searchIngredients("lemon")[0].id, "lemon", "lemon es limón");
+    eq(finder.searchIngredients("campari")[0].id, "campari", "marca");
+    assert(ids("TRIPLE SEC").includes("white-lady") && ids("martini specs").length >= 5, "alias y colección");
+  });
+  test("Buscador: corrige erratas y dice qué entendió", () => {
+    first([["negrni", "negroni"], ["daikiri", "daiquiri"], ["mojto", "mojito"]].map(([q, id]) => [q, id]));
+    eq(finder.search("mojto").fixes, [{ from: "mojto", to: "Mojito" }], "aviso");
+    eq(finder.search("mojito").fixes, [], "sin errata no hay aviso");
+  });
+  test("Buscador: \"sin\" excluye un ingrediente y \"sin alcohol\" es una categoría", () => {
+    const all = indexById([...RECIPES, ...RECETAS_PROPIAS]);
+    const r = ids("pisco sin huevo");
+    assert(r.length > 5 && r.every((id) => !all[id].ingredients.some((l) => /egg/.test(l.ingredientId))), "huevo");
+    assert(ids("sin alcohol").length > 10 && ids("sin alcohol").every((id) => all[id].baseSpirit === "none"), "sin alcohol");
+    assert(ids("sin").some((id) => id === "singapore-sling"), "\"sin\" solo es el comienzo de una palabra");
+  });
+  test("Buscador: una palabra terminada no arrastra las que empiezan igual", () => {
+    const all = indexById([...RECIPES, ...RECETAS_PROPIAS]);
+    assert(ids("gin limon").every((id) => all[id].ingredients.some((l) => /gin/.test(l.ingredientId) && !/^ginger/.test(l.ingredientId)) || all[id].baseSpirit === "gin"), "gin no es ginger");
+  });
+  test("Buscador: si nada calza con todo, da lo más cercano; si nada se parece, vacío", () => {
+    const p = finder.search("negroni unicornio");
+    eq([p.partial, p.hits[0].recipe.id], [true, "negroni"], "parcial");
+    eq(finder.search("xyzxyz").hits, [], "vacío");
+    eq([finder.search("  ").active, finder.search("").hits.length], [false, RECIPES.length + RECETAS_PROPIAS.length], "consulta vacía devuelve todo");
+  });
+  test("Distancia de edición", () => eq([editDistance("mojto", "mojito"), editDistance("ngeroni", "negroni"), editDistance("gin", "vodka")], [1, 1, 3], "distancias"));
   test("Filtro de perfil combinado (amargo + seco)", () => {
     const r = filterByProfile(RECIPES, ["bitter", "dry"]);
     assert(r.length > 0 && r.every((x) => x.profile.includes("bitter") && x.profile.includes("dry")), "filtro");
@@ -387,9 +426,9 @@ export function runTests() {
     eq(row("dry-vermouth"), ["absent", "added", "absent"], "dry");
     eq(row("gin-london-dry"), ["same", "same", "removed"], "gin");
     // Negroni IBA: build, cubos, media rodaja. Perfect Negroni: stir, cubo grande, piel de naranja.
-    eq(c.summary[1], ["Menos Vermut Rosso (-50 %)", "Agrega Vermut Dry", "Cambia método", "Cambia hielo", "Cambia garnish"], "resumen");
+    eq(c.summary[1], ["Menos Vermut Rosso (-50 %)", "Agrega Vermut Dry", "Cambia método", "Cambia hielo", "Cambia decoración"], "resumen");
     // Sbagliato (IBA): espumante en lugar de gin; mismo método y hielo que el Negroni.
-    eq(c.summary[2], ["Sin Gin London Dry", "Agrega Espumante brut", "Cambia garnish"], "Sbagliato");
+    eq(c.summary[2], ["Sin Gin London Dry", "Agrega Espumante brut", "Cambia decoración"], "Sbagliato");
   });
   test("Compara oz contra ml normalizando (1,5 oz > 30 ml)", () => {
     eq(cellDiff({ amount: 30, unit: "ml" }, { amount: 1.5, unit: "oz" }), "more", "gin");

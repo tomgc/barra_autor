@@ -56,7 +56,7 @@
       },
       "glass": "Vaso Old Fashioned",
       "glassId": "old-fashioned",
-      "garnish": "Twist de piel de naranja, exprimida sobre el trago",
+      "garnish": "Piel de naranja exprimida sobre el trago",
       "garnishItems": [
         {
           "item": "orange",

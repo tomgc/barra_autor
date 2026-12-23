@@ -90,7 +90,7 @@
       },
       "glass": "Copa coupé",
       "glassId": "coupe",
-      "garnish": "Gajo de mandarina en brocheta; borde de sal opcional",
+      "garnish": "Gajo de mandarina en brocheta; borde de sal (opcional)",
       "garnishItems": [
         {
           "item": "salt",

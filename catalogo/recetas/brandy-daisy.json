@@ -91,7 +91,7 @@
       },
       "glass": "Copa de vino",
       "glassId": "vino",
-      "garnish": "Bayas de temporada y ramita de menta",
+      "garnish": "Frutos rojos de temporada y ramita de menta",
       "garnishItems": [
         {
           "item": "berries"

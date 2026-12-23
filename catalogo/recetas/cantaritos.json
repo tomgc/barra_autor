@@ -102,7 +102,7 @@
       },
       "glass": "Vasija de barro o vaso Collins",
       "glassId": "collins",
-      "garnish": "Gajo de lima y pajita",
+      "garnish": "Gajo de lima, con pajita",
       "garnishItems": [
         {
           "item": "lime",

@@ -69,7 +69,7 @@
       },
       "glass": "Copa Martini",
       "glassId": "martini",
-      "garnish": "Twist de piel de naranja, exprimida sobre el trago",
+      "garnish": "Piel de naranja exprimida sobre el trago",
       "garnishItems": [
         {
           "item": "orange",

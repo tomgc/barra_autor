@@ -267,7 +267,7 @@ export function prepList({ ready, ingredients, iceKg, ingredientsById }) {
   const juices = ingredients.filter((x) => isPiece(x.ingredientId) && x.need.ml > 0);
   if (juices.length) out.push({ id: "jugos", when: "sameDay", title: `Exprimir ${juices.map((j) => `${Math.ceil(j.need.ml / 5) * 5} ml de ${name(j.ingredientId).toLowerCase()}`).join(", ")}`, detail: "El mismo día, unas horas antes, y a la nevera." });
   const garnish = [...new Set(ready.map(({ recipe, servings }) => recipe.garnish && !/^sin garnish/i.test(recipe.garnish) ? `${recipe.name}: ${recipe.garnish.toLowerCase()} (${servings})` : null).filter(Boolean))];
-  if (garnish.length) out.push({ id: "garnish", when: "sameDay", title: "Cortar los garnish", detail: `${garnish.join("; ")}.` });
+  if (garnish.length) out.push({ id: "garnish", when: "sameDay", title: "Cortar las decoraciones", detail: `${garnish.join("; ")}.` });
   const chilled = ready.filter(({ recipe }) => recipe.ice?.serve === "none").map(({ recipe }) => recipe.name);
   if (chilled.length) out.push({ id: "copas", when: "sameDay", title: "Enfriar las copas", detail: `Para ${chilled.join(", ")}.` });
   out.push({ id: "agua", when: "sameDay", title: "Agua y algo para comer a mano", detail: "Un vaso de agua por trago hace la noche más larga y mejor." });

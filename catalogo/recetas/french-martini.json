@@ -59,7 +59,7 @@
       },
       "glass": "Copa cóctel",
       "glassId": "coctel",
-      "garnish": "Aceite de piel de limón exprimido sobre la bebida",
+      "garnish": "Piel de limón exprimida sobre el trago",
       "garnishItems": [
         {
           "item": "lemon",

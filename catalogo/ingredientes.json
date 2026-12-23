@@ -573,12 +573,13 @@
   },
   {
     "id": "orange-bitters",
-    "name": "Orange Bitters",
+    "name": "Amargo de naranja",
     "category": "bitters",
     "spiritFamily": "bitters",
     "abv": 40,
     "abvNote": "Varía por marca",
     "aliases": [
+      "orange bitters",
       "bitter de naranja"
     ],
     "substitutes": [],

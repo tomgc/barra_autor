@@ -80,7 +80,7 @@
       },
       "glass": "Vaso Collins",
       "glassId": "collins",
-      "garnish": "Piel de naranja exprimida sobre el trago; se sirve con pajita",
+      "garnish": "Piel de naranja exprimida sobre el trago, con pajita",
       "garnishItems": [
         {
           "item": "orange",

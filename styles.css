@@ -138,6 +138,18 @@ h3 { font-size: 0.95rem; color: var(--muted); margin: 24px 0 8px; font-weight: 5
   background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
 }
 .search::placeholder { color: var(--muted); }
+.suggestions:empty { display: none; }
+.suggestions { background: var(--surface); border: 1px solid var(--accent-strong); border-radius: var(--radius); overflow: hidden; }
+.suggestions ul { list-style: none; margin: 0; padding: 0; }
+.suggestions li + li { border-top: 1px solid var(--border); }
+.suggestions a { display: grid; grid-template-columns: 40px 1fr auto; align-items: center; gap: 10px; min-height: var(--tap); padding: 6px 12px 6px 8px; color: var(--text); text-decoration: none; }
+.suggestions a:hover, .suggestions a:focus-visible { background: var(--bg); }
+.suggestions img { border-radius: 8px; }
+.suggestions b { display: block; font-weight: 500; }
+.suggestions .sug-icon { display: grid; place-items: center; color: var(--muted); }
+.suggestions .sug-icon svg { width: 26px; height: 26px; }
+.suggestions .btn { width: 100%; border-top: 1px solid var(--border); border-radius: 0; color: var(--accent-text); }
+.sug-note { margin: 0; padding: 8px 12px; }
 
 .segmented { display: inline-flex; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
 .segmented button {
@@ -365,8 +377,8 @@ a.plain:hover { text-decoration-color: var(--accent-strong); }
 .levels { display: inline-flex; gap: 2px; }
 .levels button { width: var(--tap); height: var(--tap); padding: 6px; background: none; border: 1px solid transparent; border-radius: var(--radius); cursor: pointer; color: #7A7A7A; }
 .levels svg { width: 100%; height: 100%; display: block; }
-.levels .line { fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; }
-.levels .fill { fill: currentColor; opacity: 0.55; }
+.levels .line, .sug-icon .line { fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; }
+.levels .fill, .sug-icon .fill { fill: currentColor; opacity: 0.55; }
 .levels button[aria-pressed="true"] { color: var(--accent-text); background: var(--surface-2); border-color: var(--accent-strong); }
 .levels button[data-status="low"][aria-pressed="true"] { color: var(--warn); border-color: var(--warn); }
 .levels button[data-status="empty"][aria-pressed="true"] { color: var(--miss); border-color: var(--miss); }

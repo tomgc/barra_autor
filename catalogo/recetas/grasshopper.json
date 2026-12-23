@@ -57,7 +57,7 @@
       },
       "glass": "Copa cóctel",
       "glassId": "coctel",
-      "garnish": "Sin garnish; hoja de menta opcional",
+      "garnish": "Sin decoración; hoja de menta (opcional)",
       "garnishItems": [
         {
           "item": "mint",

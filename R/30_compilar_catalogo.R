@@ -3,7 +3,8 @@
 # Entrada : catalogo/recetas/<id>.json   una receta por archivo, con una o más specs
 #           catalogo/propias/<id>.json   las recetas de la casa, sin fuente (D36)
 #           catalogo/ingredientes.json, vasos.json, fuentes.json, vocabularios.json
-# Salida  : data/recipes.js, data/recetas-propias.js, data/ingredients.js, data/collections.js (no se editan a mano)
+#           catalogo/sinonimos.json      equivalencias del buscador entre idiomas (D37)
+# Salida  : data/recipes.js, data/recetas-propias.js, data/ingredients.js, data/collections.js, data/synonyms.js (no se editan a mano)
 #
 # Si algo no valida, lista todos los errores y no escribe nada. Con la misma entrada, la salida es
 # idéntica byte a byte.
@@ -35,6 +36,7 @@ propias <- catalogo$propias
 ingredientes <- catalogo$ingredientes
 vasos <- catalogo$vasos
 vocab <- catalogo$vocab
+sinonimos <- leer_json(here("catalogo", "sinonimos.json"))
 
 revisar_archivo <- function(archivo, r, propia = FALSE) {
   imagenes <- file.path(ruta$imagenes, paste0(archivo, c(".webp", "-256.webp")))
@@ -46,7 +48,18 @@ revisar_archivo <- function(archivo, r, propia = FALSE) {
   ))
 }
 
+revisar_sinonimos <- function(s, ids) {
+  corto <- \(grupo) length(unique(unlist(grupo))) < 2
+  c(
+    fuera_de(names(s), c("terminos", "palabras", "frases", "apodos"), "sección"),
+    if (any(vapply(c(s$terminos, s$palabras), corto, logical(1)))) "hay un grupo con menos de dos palabras distintas",
+    if (any(grepl("[[:space:]]", unlist(c(s$terminos, s$palabras))))) "un grupo lleva palabras sueltas; una frase va en frases",
+    fuera_de(names(s$apodos), ids, "receta de apodos")
+  )
+}
+
 errores <- c(
+  con_nombre("sinonimos.json", revisar_sinonimos(sinonimos, c(names(recetas), names(propias)))),
   if (length(recetas) == 0) "catalogo/recetas: no hay recetas",
   con_nombre("ingredientes.json", repetidos(ids_de(ingredientes))),
   con_nombre("vasos.json", repetidos(ids_de(vasos))),
@@ -132,6 +145,8 @@ escribir(
   paste0("export const PROFILE_TAGS = ", a_json(vocab$profileTags), ";"), "",
   paste0("export const GLASSES = ", lista_js(lapply(vasos, \(v) v[c("id", "name")])), ";")
 )
+
+escribir("synonyms.js", "", paste0("export const SYNONYMS = ", a_json(sinonimos), ";"))
 
 n_specs <- vapply(recetas, \(r) length(r$specs), integer(1))
 inferidas <- vapply(recetas, \(r) isTRUE(r$specs[[1]]$sourceInferred), logical(1))
