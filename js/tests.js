@@ -250,6 +250,12 @@ export function runTests() {
     eq(finder.search("xyzxyz").hits, [], "vacío");
     eq([finder.search("  ").active, finder.search("").hits.length], [false, RECIPES.length + RECETAS_PROPIAS.length], "consulta vacía devuelve todo");
   });
+  test("Buscador: corrige aunque la errata exista en una historia, y entiende un pedido escrito como se habla", () => {
+    const names = indexById([...RECIPES, ...RECETAS_PROPIAS]);
+    assert(ids("colins").slice(0, 5).every((id) => /Collins/.test(names[id].name)), "colins");
+    assert(ids("quiero algo amargo").length > 20 && ids("tragos con ron").every((id) => ids("ron").includes(id)), "pedido");
+    eq(RECIPES.filter((r) => ids(r.name)[0] !== r.id).map((r) => r.id), [], "el nombre completo va primero");
+  });
   test("Distancia de edición", () => eq([editDistance("mojto", "mojito"), editDistance("ngeroni", "negroni"), editDistance("gin", "vodka")], [1, 1, 3], "distancias"));
   test("Filtro de perfil combinado (amargo + seco)", () => {
     const r = filterByProfile(RECIPES, ["bitter", "dry"]);

@@ -25,6 +25,8 @@ export function filterByProfile(recipes, tags) {
 
 const WEIGHT = { name: 100, nick: 92, nameOther: 84, base: 46, ingredient: 40, alias: 37, family: 32, spirit: 30, tag: 22, glass: 16, garnish: 11, origin: 7 };
 const STOP = new Set(["de", "del", "la", "el", "los", "las", "un", "una", "con", "y", "o", "en", "the", "a", "an", "and", "of", "with", "in", "on", "for", "para", "al"]);
+// Palabras con que se pide, no lo que se busca: "quiero algo amargo" es "amargo". Solas, se buscan como cualquiera.
+const FILLER = new Set(["algo", "quiero", "busco", "dame", "trago", "tragos", "coctel", "cocteles", "cocktail", "cocktails", "drink", "drinks", "bebida", "bebidas", "receta", "recetas", "que", "sea", "lleve", "tenga", "muy", "mas", "me", "hacer", "preparar", "noche", "hoy"]);
 const WITHOUT = new Set(["sin", "without"]);
 const IN_HISTORY = "En su historia";
 const NO_ALCOHOL = "Sin alcohol, mocktail";
@@ -78,34 +80,44 @@ function buildIndex() {
 
 const singular = (w) => (w.length > 5 && w.endsWith("es") ? [w.slice(0, -2), w.slice(0, -1)] : w.length > 3 && w.endsWith("s") ? [w.slice(0, -1)] : []);
 
-/** Palabras del índice que calzan con lo escrito: [{ word, quality }]. Con `fix`, la palabra que se entendió. */
-function resolve(term, vocabulary, finished = false) {
-  const startsWith = (t) => vocabulary.filter((w) => w.startsWith(t)).map((word) => ({ word, quality: word === t ? 1 : 0.7 + 0.2 * (t.length / word.length) }));
-  const direct = startsWith(term);
+/** Palabras a uno o dos errores de lo escrito, contra la palabra entera y contra su comienzo (puede estar a medio escribir). */
+function closest(term, words, max) {
+  let best = max + 1;
+  let close = [];
+  for (const w of words) {
+    if (w.length < 4) continue;
+    const whole = editDistance(term, w, max);
+    const start = w.length > term.length ? Math.min(editDistance(term, w.slice(0, term.length), max), editDistance(term, w.slice(0, term.length + 1), max)) + 0.25 : max + 1;
+    const d = Math.min(whole, start) + (w[0] === term[0] ? 0 : 0.5);
+    if (d < best) { best = d; close = [w]; } else if (d === best) close.push(w);
+  }
+  return best <= max + 0.5 ? { hits: close.map((word) => ({ word, quality: 0.6 - 0.1 * best })), fix: close } : null;
+}
+
+/**
+ * Palabras del índice que calzan con lo escrito: [{ word, quality }]. Con `fix`, las que se entendieron tras una errata.
+ * strong: palabras de nombres, ingredientes y categorías. weak: las que solo están en la decoración o en la historia,
+ * que valen si calzan, pero no impiden corregir una errata ("colins" es Collins aunque un Colin salga en una historia).
+ */
+function resolve(term, strong, weak = [], finished = false) {
+  const startsWith = (t, words) => words.filter((w) => w.startsWith(t)).map((word) => ({ word, quality: word === t ? 1 : 0.7 + 0.2 * (t.length / word.length) }));
+  const direct = startsWith(term, strong);
+  const faint = startsWith(term, weak);
+  const all = [...direct, ...faint];
   // Si la palabra existe tal cual ("gin"), las que solo empiezan igual ("ginger") pesan menos; y si ya se escribió otra después, no cuentan.
-  if (direct.some((h) => h.quality === 1)) return { hits: finished ? direct.filter((h) => h.quality === 1 || singular(h.word).includes(term)) : direct.map((h) => (h.quality === 1 ? h : { ...h, quality: 0.55 })) };
-  if (direct.length) return { hits: direct };
+  if (all.some((h) => h.quality === 1)) return { hits: finished ? all.filter((h) => h.quality === 1 || singular(h.word).includes(term)) : all.map((h) => (h.quality === 1 ? h : { ...h, quality: 0.55 })) };
+  if (direct.length) return { hits: all };
   for (const s of singular(term)) {
-    const hits = startsWith(s).filter((h) => h.word.length <= s.length + 2);
+    const hits = startsWith(s, strong).filter((h) => h.word.length <= s.length + 2);
     if (hits.length) return { hits };
   }
-  if (term.length >= 4) {
-    const inside = vocabulary.filter((w) => w.includes(term));
-    if (inside.length) return { hits: inside.map((word) => ({ word, quality: 0.35 })) };
-    // Errata: contra la palabra entera y contra su comienzo, porque puede estar a medio escribir.
-    const max = term.length >= 7 ? 2 : 1;
-    let best = max + 1;
-    let close = [];
-    for (const w of vocabulary) {
-      if (w.length < 4) continue;
-      const whole = editDistance(term, w, max);
-      const start = w.length > term.length ? Math.min(editDistance(term, w.slice(0, term.length), max), editDistance(term, w.slice(0, term.length + 1), max)) + 0.25 : max + 1;
-      const d = Math.min(whole, start) + (w[0] === term[0] ? 0 : 0.5);
-      if (d < best) { best = d; close = [w]; } else if (d === best) close.push(w);
-    }
-    if (best <= max + 0.5) return { hits: close.map((word) => ({ word, quality: 0.6 - 0.1 * best })), fix: close };
-  }
-  return { hits: [] };
+  const typo = term.length >= 4 && !/\d/.test(term);
+  const near = typo ? closest(term, strong, 1) : null;
+  if (near) return { hits: [...near.hits, ...faint], fix: near.fix };
+  if (faint.length) return { hits: faint };
+  const inside = term.length >= 4 ? [...strong, ...weak].filter((w) => w.includes(term)) : [];
+  if (inside.length) return { hits: inside.map((word) => ({ word, quality: 0.35 })) };
+  return (typo && term.length >= 7 && closest(term, strong, 2)) || { hits: [] };
 }
 
 /**
@@ -171,7 +183,9 @@ export function createSearch({ recipes, ingredients = [], collectionsById = {}, 
       for (const e of terms.get(w) ?? []) index.add(doc, e.word, WEIGHT.origin, "origin", IN_HISTORY, e.label);
     }
   });
-  const vocabulary = [...index.postings.keys()];
+  const strong = [];
+  const weak = [];
+  for (const [word, list] of index.postings) (list.some((p) => p.weight >= WEIGHT.glass) ? strong : weak).push(word);
   const names = recipes.map((r) => wordsOf(r.name).join(" "));
   // Entre parecidas, primero los clásicos y las que tienen descendencia: con "neg" se busca Negroni antes que Negus.
   const children = {};
@@ -189,7 +203,8 @@ export function createSearch({ recipes, ingredients = [], collectionsById = {}, 
       if (WITHOUT.has(raw[k - 1]) && w.length >= 3) unwanted.push(w);
       else if (!STOP.has(w) || raw.length === 1) wanted.push(w);
     });
-    return { text: text.trim(), wanted, unwanted };
+    const said = wanted.filter((w) => !FILLER.has(w));
+    return { text: text.trim(), wanted: said.length || unwanted.length ? said : wanted, unwanted };
   }
 
   /**
@@ -202,7 +217,7 @@ export function createSearch({ recipes, ingredients = [], collectionsById = {}, 
     if (!wanted.length && !unwanted.length) return { hits: recipes.map((recipe) => ({ recipe, score: 0, field: null, why: null })), fixes, partial: false, active: false };
     const found = new Map();
     for (const [k, term] of wanted.entries()) {
-      const { hits, fix } = resolve(term, vocabulary, k < wanted.length - 1);
+      const { hits, fix } = resolve(term, strong, weak, k < wanted.length - 1);
       if (fix) fixes.push({ from: term, to: index.shown.get(fix.reduce((a, b) => (index.postings.get(b).length > index.postings.get(a).length ? b : a))) });
       const best = new Map();
       for (const { word, quality } of hits) {
@@ -221,7 +236,7 @@ export function createSearch({ recipes, ingredients = [], collectionsById = {}, 
     }
     if (!wanted.length) recipes.forEach((_, doc) => found.set(doc, { matched: 0, score: 0, parts: [] }));
     for (const term of unwanted) {
-      const { hits } = resolve(term, vocabulary);
+      const { hits } = resolve(term, strong);
       for (const { word, quality } of hits) if (quality >= 0.5) for (const p of index.postings.get(word)) if (p.inside) found.delete(p.doc);
     }
     const most = Math.max(0, ...[...found.values()].map((f) => f.matched));
