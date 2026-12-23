@@ -472,7 +472,8 @@ body.menu-mode main { max-width: 900px; padding: calc(24px + env(safe-area-inset
 .fam-detail .fam-spec .amt { text-align: right; }
 .fam-spec .new span:last-child { color: var(--accent-text); }
 .fam-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-.fam-actions .btn { background: var(--surface); padding: 0 8px; }
+.fam-actions .btn { padding: 0 8px; }
+.fam-detail .btn { background: var(--surface); }
 .fam-sub { position: relative; margin: -2px 0 8px 66px; padding-top: 2px; }
 .fam-sub::before { content: ""; position: absolute; left: -1px; top: -6px; bottom: 0; width: 2px; background: var(--trunk); }
 /* El tronco termina en la última receta: lo que sobra se tapa con el fondo. */

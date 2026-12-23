@@ -53,7 +53,7 @@ El detalle y las fuentes están en `50_documentacion/activa/50_aprovechar_opus_5
 
 ## Últimos cambios
 
-- 2026-12-22: pedir ideas (N8, D34) en `#/ideas`, con su motor `js/engine/ideas.js`; 136 pruebas; caché `mba-v20`.
+- 2026-12-22: pedir ideas (N8, D34) en `#/ideas`, con su motor `js/engine/ideas.js`; 136 pruebas; caché `mba-v21`.
 - 2026-12-22: árbol de familias (N7, D33) en `#/familias`, con su motor `js/engine/families.js`; 130 pruebas; caché `mba-v19`.
 - 2026-12-22: segunda ola cargada (606 recetas y 197 ingredientes), con tres lecturas por receta; agua caliente como ingrediente y pasos para precalentar, revolver después de completar y colar un licuado (D32); 125 pruebas; caché `mba-v18`.
 - 2026-12-22: técnicas animadas en el Modo Barra, a pedido (D31); `R/31` marca "a mano" lo que una cifra no puede juzgar (P17); 122 pruebas; caché `mba-v17`.

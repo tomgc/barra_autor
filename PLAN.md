@@ -1,6 +1,6 @@
 # barra de autor: plan de proyecto
 
-Versión 31 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
+Versión 32 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
 
 ## 1. Decisiones tomadas
 
@@ -129,7 +129,7 @@ Ruta de la sesión 4 (2026-12-22). Tomás postergó para el final todas las revi
 - [x] P13, primera parte: técnicas animadas en el Modo Barra (D31, caché `mba-v17`). Siguen pendientes N6 a N8.
 - [x] P11, segunda ola: 210 recetas y 22 ingredientes cargados, 606 recetas en total (`50_documentacion/encargos/202612/20261222_recetario_ola_2/`, con su evaluación; caché `mba-v18`). Fuera: vaso de shot y tragos en capas (la app no sabe armar sus pasos) y calafate (ninguna fuente admitida tiene recetas). Nueve son casi iguales a otra; están listadas en el log, por si Tomás quiere quitar alguna.
 - [x] N7, árbol de familias: `js/engine/families.js` y la vista `#/familias`, con entrada desde Recetas y desde cada receta con parientes (D33; caché `mba-v19`).
-- [x] N8, pedir ideas: `js/engine/ideas.js` y la vista `#/ideas`, con entrada desde el Laboratorio (D34; caché `mba-v20`).
+- [x] N8, pedir ideas: `js/engine/ideas.js` y la vista `#/ideas`, con entrada desde el Laboratorio (D34; caché `mba-v21`).
 
 Ruta aprobada el 2026-12-22 (sesión 3):
 
@@ -188,6 +188,7 @@ Ruta acordada el 2026-10-14 (después de D20):
 | 2026-12-22 | La primera maqueta de técnicas animadas (P13) dibujó mal tres: colaba de lado, exprimía la piel lejos de la copa y revolvía por el centro. Se dibujaron sin contrastar la técnica | Tomás lo corrigió: se cuela desde arriba hacia abajo, la piel se exprime tocando el borde o muy cerca, y la cuchara recorre el borde del vaso mezclador |
 | 2026-12-22 | Se commiteó `f0528f3` en el mismo segundo en que partía el encargo de la segunda ola, que pedía que nadie más escribiera en el repositorio. No tuvo efecto, porque solo tocaba `CLAUDE.md` | Con un encargo ya entregado, no se escribe en el repositorio hasta que llegue su reporte |
 | 2026-12-22 | `finalStir` se publicó en `mba-v18` sin agregarlo a los campos que cambian al elegir otra spec (`SPEC_FIELDS`): el paso se habría arrastrado a una spec que no lo pide. Ninguna receta con dos specs lo usa todavía | Agregado, con una prueba. Un campo nuevo de la spec se agrega en `R/30_compilar_catalogo.R` y también en `js/engine/specs.js` |
+| 2026-12-22 | "Copiar mensaje" (N8) se publicó en `mba-v20` con letra oscura sobre fondo oscuro: heredó el fondo de los botones del árbol de familias, y las capturas revisadas no incluían ese tramo de la pantalla | Corregido en `mba-v21`. Antes de entregar una vista nueva se mira la captura completa y se mide el contraste de sus botones |
 
 ## 10. Validación final (§49 de la spec), 2026-10-07
 
