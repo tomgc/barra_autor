@@ -1,0 +1,105 @@
+{
+  "id": "alabazam",
+  "name": "Alabazam",
+  "family": "Daisy",
+  "source": "classic",
+  "validation": "verified",
+  "order": 731,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "brandy",
+  "profile": [
+    "spirit-forward",
+    "spiced",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Leo Engel lo publicó en 1878. Esta versión corta se adapta de la que Louis Fouquet incluyó en Bariana, de 1896.",
+    "year": 1878
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/32529/alabazam-short"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "cognac",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "VSOP"
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 10,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 10,
+            "unit": "ml"
+          },
+          "note": "La fuente pide curaçao seco"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 2.5,
+          "unit": "ml",
+          "role": "bitters",
+          "published": {
+            "amount": 2.5,
+            "unit": "ml"
+          },
+          "note": "Es una medida de amargo, no unos dashes"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Nick & Nora",
+      "glassId": "nick-and-nora",
+      "garnish": "Piel de limón exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

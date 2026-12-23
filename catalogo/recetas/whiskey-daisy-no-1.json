@@ -1,0 +1,99 @@
+{
+  "id": "whiskey-daisy-no-1",
+  "name": "Whiskey Daisy No.1",
+  "family": "Daisy",
+  "source": "classic",
+  "validation": "verified",
+  "order": 675,
+  "collections": [
+    "whiskey",
+    "sours"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "sour",
+    "citrus",
+    "fruity"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2081/whiskey-daisy-no1"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "bourbon",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "grenadine",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 10,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 10,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

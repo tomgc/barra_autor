@@ -197,5 +197,19 @@
   "melon-liqueur": {"color": "#7FBF3A", "fuerza": 1.7},
   "hot-water": "#F6F8F6",
   "irish-cream": {"color": "#C99F70", "turbio": 0.35},
-  "sambuca": "#F4F5F0"
+  "sambuca": "#F4F5F0",
+  "green-grape": {"color": "#D3DE9A", "fuerza": 2},
+  "orange-marmalade": {"color": "#F29A2E", "turbio": 0.4},
+  "pastis": {"color": "#EFEAB8", "turbio": 0.4},
+  "pedro-ximenez-sherry": "#3A1A10",
+  "ginger-wine": "#D9A441",
+  "kummel": "#F7F7F2",
+  "pear-liqueur": "#EFE6B0",
+  "maraschino-cherry": "#B3213A",
+  "butter": {"color": "#F7DE8B", "turbio": 0.6},
+  "nutmeg": "#A9784F",
+  "ground-cinnamon": "#A8643A",
+  "hard-cider": "#E9BE55",
+  "lager": "#EDBE3F",
+  "peach-bitters": "#E79A5B"
 }

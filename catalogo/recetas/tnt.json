@@ -1,0 +1,83 @@
+{
+  "id": "tnt",
+  "name": "TNT",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 713,
+  "collections": [
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "tequila",
+  "profile": [
+    "highball",
+    "citrus",
+    "bitter",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de la edición revisada de 1972 de la guía de bar de Trader Vic, de Victor Bergeron. El nombre abrevia tequila y tónica en inglés.",
+    "year": 1972
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2205/tnt-tequila-n-tonic"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Reposado"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "tonic",
+          "amount": 120,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "note": "La fuente no da la cantidad: se completa el vaso"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Gajo de lima",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wedge"
+        }
+      ],
+      "finalStir": true
+    }
+  ]
+}

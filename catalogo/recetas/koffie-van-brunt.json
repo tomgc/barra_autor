@@ -1,0 +1,120 @@
+{
+  "id": "koffie-van-brunt",
+  "name": "Koffie Van Brunt",
+  "parentId": "irish-coffee",
+  "family": "Café",
+  "source": "author",
+  "validation": "verified",
+  "order": 787,
+  "collections": [],
+  "baseSpirit": "rum",
+  "profile": [
+    "sweet",
+    "fruity",
+    "spiced"
+  ],
+  "difficulty": 3,
+  "origin": {
+    "text": "St. John Frizell, Fort Defiance, Brooklyn. Variación del Irish Coffee para el primer menú de invierno del bar."
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/koffie-van-brunt/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "rum",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 1,
+            "unit": "oz"
+          },
+          "note": "Añejo"
+        },
+        {
+          "ingredientId": "cherry-liqueur",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "hot-water",
+          "amount": 150,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "coffee",
+          "amount": 30,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 1,
+            "unit": "oz"
+          },
+          "note": "Recién hecho"
+        },
+        {
+          "ingredientId": "cream",
+          "amount": 60,
+          "unit": "ml",
+          "role": "texture",
+          "stage": "float",
+          "published": {
+            "amount": 2,
+            "unit": "oz"
+          },
+          "note": "Agitada hasta que espese y todavía se pueda verter"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none",
+        "warmGlass": true
+      },
+      "glass": "Copa Irish Coffee",
+      "glassId": "irish-coffee",
+      "garnish": "Ralladura de naranja y canela rallada",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "grated"
+        },
+        {
+          "item": "cinnamon",
+          "form": "grated"
+        }
+      ],
+      "specNote": "El ron, el licor de cereza y el jarabe se entibian antes a baño maría, en un recipiente metálico. Suma más de 300 ml."
+    }
+  ]
+}

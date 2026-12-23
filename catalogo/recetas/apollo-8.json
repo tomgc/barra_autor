@@ -1,0 +1,86 @@
+{
+  "id": "apollo-8",
+  "name": "Apollo 8",
+  "family": "Shot",
+  "source": "classic",
+  "validation": "verified",
+  "order": 624,
+  "collections": [],
+  "baseSpirit": "tequila",
+  "profile": [
+    "sweet",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Adaptado de una receta que Al Domanski creó en la década de 1970 en Traverse City, Michigan, publicada en un folleto de una marca italiana de licor."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/36822/apollo-8"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "Blanco"
+        },
+        {
+          "ingredientId": "vanilla-citrus-liqueur",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "blue-curacao",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cream",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "texture",
+          "stage": "float",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          },
+          "note": "Fría y apenas batida"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Vaso de shot",
+      "glassId": "shot",
+      "garnish": "Sin decoración",
+      "garnishItems": [],
+      "specNote": "La crema se bate apenas antes de verterla, para que flote."
+    }
+  ]
+}

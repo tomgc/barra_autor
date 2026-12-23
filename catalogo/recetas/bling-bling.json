@@ -1,0 +1,99 @@
+{
+  "id": "bling-bling",
+  "name": "Bling! Bling!",
+  "family": "Shot",
+  "source": "author",
+  "validation": "verified",
+  "order": 640,
+  "collections": [],
+  "baseSpirit": "vodka",
+  "profile": [
+    "fruity",
+    "sour",
+    "sparkling"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Phillip Jeffrey, GE Club, Londres, 2001.",
+    "year": 2001
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/242/bling-bling"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "raspberry",
+          "amount": 7,
+          "unit": "unit",
+          "role": "modifier",
+          "stage": "muddle",
+          "published": {
+            "amount": 7,
+            "unit": "unit"
+          },
+          "note": "Frescas"
+        },
+        {
+          "ingredientId": "vodka",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 10,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 10,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 15,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Vaso de shot",
+      "glassId": "shot",
+      "garnish": "Sin decoración",
+      "garnishItems": [],
+      "specNote": "Se cuela fino, para retener las semillas de frambuesa."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "brandy-cocktail",
+  "name": "Brandy Cocktail",
+  "family": "Old Fashioned",
+  "source": "classic",
+  "validation": "verified",
+  "order": 726,
+  "collections": [],
+  "baseSpirit": "brandy",
+  "profile": [
+    "spirit-forward",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Aparece en la guía de bar de Jerry Thomas de 1862, la publicación más antigua que cita la fuente.",
+    "year": 1862
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2146/brandy-cocktail"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "cognac",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "VSOP"
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          },
+          "note": "La fuente pide curaçao seco"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 2.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 2.5,
+            "unit": "ml"
+          },
+          "note": "La fuente pide jarabe con goma arábiga"
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          },
+          "note": "La fuente pide un amargo de estilo Boker's"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Nick & Nora",
+      "glassId": "nick-and-nora",
+      "garnish": "Piel de limón exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "dandy-cocktail",
+  "name": "Dandy Cocktail",
+  "family": "Manhattan",
+  "source": "classic",
+  "validation": "verified",
+  "order": 683,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "spirit-forward",
+    "fruity",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de The Savoy Cocktail Book, de Harry Craddock, de 1930, que pedía whiskey de centeno o canadiense.",
+    "year": 1930
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/617/dandy-cocktail"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "canadian-whisky",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 50,
+            "unit": "ml"
+          },
+          "note": "Blended"
+        },
+        {
+          "ingredientId": "dubonnet",
+          "amount": 40,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 40,
+            "unit": "ml"
+          },
+          "note": "Frío"
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 1,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Pieles de limón y de naranja exprimidas sobre el trago",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        },
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

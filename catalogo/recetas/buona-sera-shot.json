@@ -1,0 +1,72 @@
+{
+  "id": "buona-sera-shot",
+  "name": "Buona Sera Shot",
+  "family": "Shot",
+  "source": "classic",
+  "validation": "verified",
+  "order": 625,
+  "collections": [],
+  "baseSpirit": "rum",
+  "profile": [
+    "sweet",
+    "spirit-forward"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/339/buona-sera-shot"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "amaretto",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "rum",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "Blanco y ligero"
+        },
+        {
+          "ingredientId": "coffee-liqueur",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "De estilo espresso, poco dulce"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Vaso de shot",
+      "glassId": "shot",
+      "garnish": "Sin decoración",
+      "garnishItems": [],
+      "specNote": "El equilibrio depende de un licor de café seco; con uno muy dulce queda empalagoso."
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "rattlesnake",
+  "name": "Rattlesnake",
+  "family": "Sour",
+  "source": "classic",
+  "validation": "verified",
+  "order": 668,
+  "collections": [
+    "whiskey",
+    "sours"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "sour",
+    "citrus",
+    "herbal"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Apareció en The Savoy Cocktail Book, de Harry Craddock, en 1930, como receta para seis personas. Esta versión toma elementos de la de Will Elliott en Maison Premiere, Brooklyn.",
+    "year": 1930
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1643/rattlesnake"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "rye",
+          "amount": 52.5,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 52.5,
+            "unit": "ml"
+          },
+          "note": "De 50% de alcohol"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "absinthe",
+          "amount": 3,
+          "unit": "dash",
+          "role": "modifier",
+          "published": {
+            "amount": 3,
+            "unit": "dash"
+          }
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 15,
+          "unit": "ml",
+          "role": "texture",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "batch": "sour",
+      "ice": {
+        "serve": "none",
+        "dryShake": true,
+        "dryShakeLast": true,
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de limón exprimida y descartada, y amargo aromático sobre la espuma, arrastrado en forma de serpiente",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        },
+        {
+          "item": "angostura"
+        }
+      ],
+      "specNote": "Se agita primero con hielo y después sin hielo, para levantar la espuma."
+    }
+  ]
+}

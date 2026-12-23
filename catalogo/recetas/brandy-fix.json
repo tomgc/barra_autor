@@ -1,0 +1,100 @@
+{
+  "id": "brandy-fix",
+  "name": "Brandy Fix",
+  "family": "Sour",
+  "source": "classic",
+  "validation": "verified",
+  "order": 734,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "brandy",
+  "profile": [
+    "sour",
+    "citrus",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/311/brandy-fix"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "cognac",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "VSOP"
+        },
+        {
+          "ingredientId": "pineapple",
+          "amount": 15,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "yellow-chartreuse",
+          "amount": 5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 5,
+            "unit": "ml"
+          },
+          "note": "La fuente también admite génépy"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "crushed",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de limón exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

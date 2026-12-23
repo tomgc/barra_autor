@@ -76,7 +76,8 @@
           "item": "lemon",
           "form": "peel"
         }
-      ]
+      ],
+      "integrate": false
     }
   ]
 }

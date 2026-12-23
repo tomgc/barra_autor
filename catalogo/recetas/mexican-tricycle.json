@@ -1,0 +1,78 @@
+{
+  "id": "mexican-tricycle",
+  "name": "Mexican Tricycle",
+  "parentId": "bicicletta",
+  "family": "Highball",
+  "source": "author",
+  "validation": "verified",
+  "order": 809,
+  "collections": [
+    "highballs"
+  ],
+  "baseSpirit": "mezcal",
+  "profile": [
+    "highball",
+    "bitter",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Andrew Volk, Portland Hunt + Alpine Club, Portland, Maine. Está emparentado con el Broken Bike de Jeff Morgenthaler, que a su vez parte del Bicicletta."
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/mexican-tricycle/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "mezcal",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 1,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "cynar",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 1,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "hard-cider",
+          "amount": 120,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "note": "La fuente no da la cantidad: pide completar un vaso de 10 oz (300 ml) con hielo"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Rodaja de lima",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wheel"
+        }
+      ]
+    }
+  ]
+}

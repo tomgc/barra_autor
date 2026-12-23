@@ -1,0 +1,93 @@
+{
+  "id": "flying-scotsman",
+  "name": "Flying Scotsman",
+  "family": "Manhattan",
+  "source": "classic",
+  "validation": "verified",
+  "order": 694,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "spirit-forward",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de The Savoy Cocktail Book, de Harry Craddock, 1930. Lleva el nombre del tren expreso entre Londres y Edimburgo, donde se dice que se servía en primera clase.",
+    "year": 1930
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/776/flying-scotsman"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "scotch",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 50,
+            "unit": "ml"
+          },
+          "note": "Blended"
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 45,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "large-cube",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de naranja exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ]
+    }
+  ],
+  "parentId": "rob-roy"
+}

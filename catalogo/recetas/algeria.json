@@ -1,0 +1,101 @@
+{
+  "id": "algeria",
+  "name": "Algeria",
+  "family": "Daisy",
+  "source": "classic",
+  "validation": "verified",
+  "order": 747,
+  "collections": [
+    "pisco",
+    "sours"
+  ],
+  "baseSpirit": "pisco",
+  "profile": [
+    "fruity",
+    "citrus",
+    "spirit-forward"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Se servía en los años sesenta en La Fonda del Sol, el restaurante de Joseph Baum en Nueva York, y es posible que se haya creado ahí."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/516/algeria"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "pisco",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 50,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "apricot-liqueur",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 30,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 1,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de naranja exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

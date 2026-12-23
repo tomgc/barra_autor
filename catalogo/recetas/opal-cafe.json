@@ -1,0 +1,69 @@
+{
+  "id": "opal-cafe",
+  "name": "Opal Café",
+  "family": "Shot",
+  "source": "classic",
+  "validation": "verified",
+  "order": 623,
+  "collections": [],
+  "baseSpirit": "liqueur",
+  "profile": [
+    "sweet",
+    "herbal"
+  ],
+  "difficulty": 2,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1435/opal-cafe"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "sambuca",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "La fuente pide sambuca negra"
+        },
+        {
+          "ingredientId": "coffee",
+          "amount": 15,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "Espresso recién hecho"
+        },
+        {
+          "ingredientId": "cream",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "texture",
+          "stage": "float",
+          "note": "La fuente no da la cantidad: pide una capa delgada"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Vaso de shot",
+      "glassId": "shot",
+      "garnish": "Sin decoración",
+      "garnishItems": []
+    }
+  ]
+}

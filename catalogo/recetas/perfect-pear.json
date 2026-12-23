@@ -1,0 +1,104 @@
+{
+  "id": "perfect-pear",
+  "name": "Perfect Pear",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 743,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "brandy",
+  "profile": [
+    "sour",
+    "fruity",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de una receta que Marco Dionysos creó en 1995 en Saucebox, Portland, Oregón.",
+    "year": 1995
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/26653/perfect-pear"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "pear-eau-de-vie",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 50,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "orange",
+          "amount": 15,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "salt",
+          "amount": 1,
+          "unit": "pinch",
+          "role": "modifier",
+          "optional": true,
+          "published": {
+            "amount": 3,
+            "unit": "drop"
+          },
+          "note": "La fuente pide 3 gotas de solución salina (20 g de sal en 80 g de agua) o una pizca de sal"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Medio borde con azúcar, humedecido con jugo de naranja",
+      "garnishItems": [
+        {
+          "item": "sugar",
+          "form": "rim"
+        }
+      ]
+    }
+  ]
+}

@@ -3507,5 +3507,212 @@
       }
     ],
     "inInitialInventory": false
+  },
+  {
+    "id": "green-grape",
+    "name": "Uva verde",
+    "category": "fresh",
+    "abv": 0,
+    "aliases": [
+      "uva blanca",
+      "green grape"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "orange-marmalade",
+    "name": "Mermelada de naranja",
+    "category": "sweetener",
+    "abv": 0,
+    "balanceClass": "syrup",
+    "aliases": [
+      "mermelada de naranja amarga",
+      "orange marmalade"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "pastis",
+    "name": "Pastis",
+    "category": "modifier",
+    "spiritFamily": "anise",
+    "abv": 45,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "aliases": [
+      "Licor de anís francés"
+    ],
+    "brands": [
+      "Ricard",
+      "Pernod"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "pedro-ximenez-sherry",
+    "name": "Jerez Pedro Ximénez",
+    "category": "modifier",
+    "spiritFamily": "sherry",
+    "abv": 17,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "aliases": [
+      "PX",
+      "Pedro Ximénez"
+    ],
+    "brands": [
+      "Lustau San Emilio"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "ginger-wine",
+    "name": "Vino de jengibre",
+    "category": "modifier",
+    "spiritFamily": "fortified-wine",
+    "abv": 13.5,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "aliases": [
+      "Ginger wine",
+      "Green ginger wine"
+    ],
+    "brands": [
+      "Stone's",
+      "Lyme Bay"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "kummel",
+    "name": "Licor de alcaravea (kümmel)",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 38,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "balanceClass": "sweet-liqueur",
+    "aliases": [
+      "kümmel",
+      "kummel"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "pear-liqueur",
+    "name": "Licor de pera",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 20,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "balanceClass": "sweet-liqueur",
+    "aliases": [],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "maraschino-cherry",
+    "name": "Cereza al marrasquino",
+    "category": "other",
+    "abv": 0,
+    "aliases": [
+      "Cereza en almíbar",
+      "Maraschino cherry"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "butter",
+    "name": "Mantequilla",
+    "category": "other",
+    "abv": 0,
+    "aliases": [
+      "butter"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "nutmeg",
+    "name": "Nuez moscada",
+    "category": "other",
+    "abv": 0,
+    "aliases": [
+      "nutmeg"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "ground-cinnamon",
+    "name": "Canela en polvo",
+    "category": "other",
+    "abv": 0,
+    "aliases": [
+      "ground cinnamon",
+      "canela molida"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "hard-cider",
+    "name": "Sidra de manzana con alcohol",
+    "category": "mixer",
+    "spiritFamily": "beer",
+    "abv": 5,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "aliases": [
+      "sidra",
+      "hard cider",
+      "sidra de manzana"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "lager",
+    "name": "Cerveza rubia",
+    "category": "mixer",
+    "spiritFamily": "beer",
+    "abv": 5,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "aliases": [
+      "lager",
+      "cerveza lager",
+      "pilsner"
+    ],
+    "brands": [],
+    "substitutes": [],
+    "inInitialInventory": false
+  },
+  {
+    "id": "peach-bitters",
+    "name": "Amargo de durazno",
+    "category": "bitters",
+    "spiritFamily": "bitters",
+    "abv": 2,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "aliases": [
+      "peach bitters",
+      "bitter de durazno"
+    ],
+    "brands": [
+      "Fee Brothers Peach"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false
   }
 ]

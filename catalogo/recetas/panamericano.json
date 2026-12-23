@@ -1,0 +1,84 @@
+{
+  "id": "panamericano",
+  "name": "Panamericano",
+  "parentId": "white-negroni",
+  "family": "Negroni",
+  "source": "author",
+  "validation": "verified",
+  "order": 754,
+  "collections": [
+    "pisco",
+    "negroni-variations"
+  ],
+  "baseSpirit": "pisco",
+  "profile": [
+    "bitter",
+    "herbal",
+    "spirit-forward"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de una receta de Leo Robitschek para el bar NoMad de Manhattan, hacia 2013. Variación del White Negroni con pisco."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/36754/panamericano"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "pisco",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lillet-blanc",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "La fuente pide un americano bianco"
+        },
+        {
+          "ingredientId": "blanc-vermouth",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "large-cube",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de naranja exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ],
+      "specNote": "El vino aperitivo y el vermut van fríos, de refrigerador."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "astral-plane",
+  "name": "Astral Plane",
+  "family": "Collins",
+  "source": "author",
+  "validation": "verified",
+  "order": 825,
+  "collections": [
+    "highballs",
+    "low-abv",
+    "verano"
+  ],
+  "baseSpirit": "wine",
+  "profile": [
+    "highball",
+    "low-abv",
+    "bitter",
+    "citrus",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de una receta de Tyson Buhler, Death & Company, Nueva York."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/5444/astral-plane"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "white-port",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "gentian-liqueur",
+          "amount": 20,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 25,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 25,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 17.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 12.5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "peychauds",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          }
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Rodaja de pomelo",
+      "garnishItems": [
+        {
+          "item": "grapefruit",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "La fuente vierte la soda al mismo tiempo que cuela la mezcla."
+    }
+  ]
+}

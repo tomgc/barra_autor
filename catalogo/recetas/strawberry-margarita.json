@@ -1,0 +1,107 @@
+{
+  "id": "strawberry-margarita",
+  "name": "Strawberry Margarita",
+  "parentId": "margarita",
+  "family": "Sour",
+  "source": "riff",
+  "validation": "verified",
+  "order": 715,
+  "collections": [
+    "sours",
+    "verano"
+  ],
+  "baseSpirit": "tequila",
+  "profile": [
+    "sour",
+    "fruity",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Receta de Simon Difford; la fuente no da el año."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1886/strawberry-margarita"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "strawberry",
+          "amount": 5,
+          "unit": "unit",
+          "role": "modifier",
+          "stage": "muddle",
+          "published": {
+            "amount": 5,
+            "unit": "unit"
+          },
+          "note": "Pequeñas, maduras y sin hojas"
+        },
+        {
+          "ingredientId": "tequila",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Blanco"
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Media frutilla en el borde",
+      "garnishItems": [
+        {
+          "item": "berries",
+          "form": "half"
+        }
+      ],
+      "specNote": "La pulpa puede tapar el colador fino: se despeja la malla con una cuchara."
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "id": "oaxacanite",
+  "name": "Oaxacanite",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 724,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "mezcal",
+  "profile": [
+    "sour",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de una receta de Ben Long, John Dory Oyster Bar, Nueva York, creada entre 2012 y 2014 según la fuente."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/28623/oaxacanite"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "mezcal",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "tequila",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "Blanco"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "honey-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          },
+          "note": "Tres partes de miel por una de agua, en peso"
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 3,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 3,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Gajo de lima en el borde",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "wedge"
+        }
+      ],
+      "specNote": "Una piel de pomelo se agita con el hielo y los demás ingredientes, y queda en el colador."
+    }
+  ]
+}

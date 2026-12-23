@@ -26,7 +26,7 @@ ruta <- list(
 )
 
 # Campos de la spec que la app espera en el primer nivel de la receta.
-campos_spec <- c("ingredients", "method", "ice", "glass", "glassId", "garnish", "garnishItems", "batch", "strain", "finalStir", "specNote")
+campos_spec <- c("ingredients", "method", "ice", "glass", "glassId", "garnish", "garnishItems", "batch", "strain", "integrate", "finalStir", "specNote")
 
 # ---- Lectura y validación ----------------------------------------------------
 

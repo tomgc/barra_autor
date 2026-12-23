@@ -1,0 +1,106 @@
+{
+  "id": "pearl-button",
+  "name": "Pearl Button",
+  "family": "Collins",
+  "source": "author",
+  "validation": "verified",
+  "order": 765,
+  "collections": [
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "cachaca",
+  "profile": [
+    "highball",
+    "citrus",
+    "fruity",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "year": 2013,
+    "text": "Adaptado de una receta de John Deragon, PDT, Nueva York, 2013. La original se completa con una gaseosa italiana de limón."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3615/pearl-button"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "cachaca",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 50,
+            "unit": "ml"
+          },
+          "note": "Sin envejecer"
+        },
+        {
+          "ingredientId": "lillet-blanc",
+          "amount": 20,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "lemon-lime-soda",
+          "amount": 50,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "note": "La fuente pide limonada con gas al estilo inglés",
+          "published": {
+            "amount": 50,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Media rodaja de pomelo",
+      "garnishItems": [
+        {
+          "item": "grapefruit",
+          "form": "half-wheel"
+        }
+      ]
+    }
+  ]
+}

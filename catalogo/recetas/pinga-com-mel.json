@@ -1,0 +1,75 @@
+{
+  "id": "pinga-com-mel",
+  "name": "Pinga com Mel",
+  "family": "Shot",
+  "source": "classic",
+  "validation": "verified",
+  "order": 621,
+  "collections": [],
+  "baseSpirit": "cachaca",
+  "profile": [
+    "sour",
+    "citrus",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Trago popular en los bares de barrio de Brasil, sobre todo en días fríos. La fuente lo menciona como uno de los posibles orígenes de la Caipirinha."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/6228/pinga-com-mel"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "cachaca",
+          "amount": 25,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 25,
+            "unit": "ml"
+          },
+          "note": "Sin envejecer"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 12.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 12.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "honey-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          },
+          "note": "Tres partes de miel por una de agua, en peso"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Vaso de shot",
+      "glassId": "shot",
+      "garnish": "Sin decoración",
+      "garnishItems": []
+    }
+  ]
+}

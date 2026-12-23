@@ -1,0 +1,77 @@
+{
+  "id": "golden-shot",
+  "name": "Golden Shot",
+  "family": "Shot",
+  "source": "classic",
+  "validation": "verified",
+  "order": 636,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "sweet",
+    "herbal",
+    "spirit-forward"
+  ],
+  "difficulty": 2,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/883/golden-shot"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "drambuie",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "stage": "layer",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "irish-cream",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "stage": "layer",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "scotch",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base",
+          "stage": "layer",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "Blended"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Vaso de shot",
+      "glassId": "shot",
+      "garnish": "Sin decoración",
+      "garnishItems": [],
+      "specNote": "Los ingredientes van fríos, de refrigerador."
+    }
+  ]
+}

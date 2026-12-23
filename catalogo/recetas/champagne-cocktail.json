@@ -70,7 +70,8 @@
           "amount": 90,
           "unit": "ml",
           "role": "base",
-          "note": "champaña bien fría, vertida despacio"
+          "note": "champaña bien fría, vertida despacio",
+          "top": true
         }
       ],
       "method": "build",
@@ -88,7 +89,8 @@
         {
           "item": "cherry"
         }
-      ]
+      ],
+      "integrate": false
     }
   ]
 }

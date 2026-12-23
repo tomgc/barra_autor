@@ -1,0 +1,101 @@
+{
+  "id": "suppressor-1766",
+  "name": "Suppressor #1766",
+  "family": "Highball",
+  "source": "author",
+  "validation": "verified",
+  "order": 828,
+  "collections": [
+    "highballs",
+    "low-abv"
+  ],
+  "baseSpirit": "vermouth",
+  "profile": [
+    "highball",
+    "low-abv",
+    "bitter",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Greg Best y Paul Calvert, Ticonderoga Club, Atlanta."
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/suppressor-1766/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 1.5,
+            "unit": "oz"
+          },
+          "note": "La fuente prefiere un vermut rojo español"
+        },
+        {
+          "ingredientId": "amontillado-sherry",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "coffee-liqueur",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          }
+        },
+        {
+          "ingredientId": "tonic",
+          "amount": 90,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "note": "La fuente no da la cantidad: completar el vaso"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Piel de limón y hoja fresca de cardamomo",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "finalStir": true
+    }
+  ]
+}

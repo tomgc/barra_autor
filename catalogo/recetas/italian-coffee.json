@@ -1,0 +1,86 @@
+{
+  "id": "italian-coffee",
+  "name": "Italian Coffee",
+  "family": "Café",
+  "source": "classic",
+  "validation": "verified",
+  "order": 775,
+  "collections": [
+    "low-abv"
+  ],
+  "baseSpirit": "liqueur",
+  "profile": [
+    "sweet",
+    "low-abv"
+  ],
+  "difficulty": 2,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/11940/italian-coffee"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "coffee-liqueur",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "filter-coffee",
+          "amount": 80,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 80,
+            "unit": "ml"
+          },
+          "note": "Caliente"
+        },
+        {
+          "ingredientId": "cream",
+          "amount": 15,
+          "unit": "ml",
+          "role": "texture",
+          "stage": "float",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "Tibia y batida o agitada"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none",
+        "warmGlass": true
+      },
+      "glass": "Copa Irish Coffee",
+      "glassId": "irish-coffee",
+      "garnish": "Piel de naranja exprimida y descartada, y nuez moscada recién rallada",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        },
+        {
+          "item": "nutmeg",
+          "form": "grated"
+        }
+      ],
+      "specNote": "Se sirve caliente."
+    }
+  ],
+  "parentId": "irish-coffee"
+}

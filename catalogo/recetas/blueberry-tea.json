@@ -1,0 +1,81 @@
+{
+  "id": "blueberry-tea",
+  "name": "Blueberry Tea",
+  "family": "Digestivo",
+  "source": "classic",
+  "validation": "verified",
+  "order": 769,
+  "collections": [],
+  "baseSpirit": "liqueur",
+  "profile": [
+    "sweet",
+    "fruity",
+    "spiced"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/277/blueberry-tea"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "orange-cognac-liqueur",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "amaretto",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "black-tea",
+          "amount": 90,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 90,
+            "unit": "ml"
+          },
+          "note": "Té de desayuno, caliente"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none",
+        "warmGlass": true
+      },
+      "glass": "Copa Irish Coffee",
+      "glassId": "irish-coffee",
+      "garnish": "Piel de limón exprimida y descartada, y rama de canela dentro del vaso",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        },
+        {
+          "item": "cinnamon"
+        }
+      ],
+      "specNote": "No lleva arándanos. Se sirve caliente."
+    }
+  ]
+}

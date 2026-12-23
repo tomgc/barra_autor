@@ -1,0 +1,127 @@
+{
+  "id": "doheny-pisco-punch",
+  "name": "Doheny Pisco Punch",
+  "parentId": "pisco-punch",
+  "family": "Punch",
+  "source": "author",
+  "validation": "verified",
+  "order": 758,
+  "collections": [
+    "pisco",
+    "verano"
+  ],
+  "baseSpirit": "pisco",
+  "profile": [
+    "fruity",
+    "citrus",
+    "spiced",
+    "sparkling"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "year": 2007,
+    "text": "Adaptado de una receta de Vincenzo Marianello, Doheny, Los Ángeles, 2007. Variación del Pisco Punch de San Francisco."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2380/doheny-pisco-punch"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "mint",
+          "amount": 12,
+          "unit": "leaf",
+          "role": "modifier",
+          "stage": "muddle",
+          "published": {
+            "amount": 12,
+            "unit": "leaf"
+          },
+          "note": "Se presionan apenas, sin romperlas"
+        },
+        {
+          "ingredientId": "pineapple",
+          "amount": 45,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "pisco",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "vanilla-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 1,
+            "unit": "dash"
+          }
+        },
+        {
+          "ingredientId": "ginger-beer",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "note": "La fuente no da la cantidad: completa el vaso"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Ramita de menta y rodaja de piña",
+      "garnishItems": [
+        {
+          "item": "mint",
+          "form": "sprig"
+        },
+        {
+          "item": "pineapple",
+          "form": "wheel"
+        }
+      ]
+    }
+  ]
+}

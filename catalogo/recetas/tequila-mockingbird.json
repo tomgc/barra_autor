@@ -1,0 +1,92 @@
+{
+  "id": "tequila-mockingbird",
+  "name": "Tequila Mockingbird",
+  "family": "Daisy",
+  "source": "classic",
+  "validation": "verified",
+  "order": 725,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "tequila",
+  "profile": [
+    "sour",
+    "herbal",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "La fuente cree que nació en los años sesenta, sin autor conocido. El nombre juega con el título en inglés de la novela Matar a un ruiseñor, de Harper Lee, de 1960."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1931/tequila-mockingbird"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "Reposado"
+        },
+        {
+          "ingredientId": "creme-de-menthe-green",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 10,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Hoja de menta flotando",
+      "garnishItems": [
+        {
+          "item": "mint",
+          "form": "leaf"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "tia-mia",
+  "name": "Tia Mia",
+  "parentId": "mai-tai",
+  "family": "Tiki",
+  "source": "author",
+  "validation": "verified",
+  "order": 716,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "mezcal",
+  "profile": [
+    "sour",
+    "fruity",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Adaptado de una receta de Ivy Mix, Nueva York, hacia 2010. Mai Tai con mezcal y ron por partes iguales.",
+    "year": 2010
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/9786/tia-mia"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "mezcal",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "rum",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "Mezcla caribeña añejada de 6 a 10 años"
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "Curaçao seco"
+        },
+        {
+          "ingredientId": "orgeat",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "La fuente usa orgeat 2:1"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "crushed",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Old Fashioned doble",
+      "glassId": "old-fashioned-doble",
+      "garnish": "Media lima exprimida, ramitas de menta, y piña y cereza marrasquino en brocheta",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "half"
+        },
+        {
+          "item": "mint",
+          "form": "sprig"
+        },
+        {
+          "item": "pineapple",
+          "form": "skewer"
+        },
+        {
+          "item": "cherry",
+          "form": "skewer"
+        }
+      ]
+    }
+  ]
+}

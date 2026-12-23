@@ -1,0 +1,133 @@
+{
+  "id": "frisco-sour",
+  "name": "Frisco Sour",
+  "family": "Sour",
+  "source": "classic",
+  "validation": "verified",
+  "order": 667,
+  "collections": [
+    "whiskey",
+    "sours"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "sour",
+    "herbal",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Versión con cítricos del Frisco, que aparece en el libro de William Boothby de 1934. Según la fuente, la clara se habría sumado en los años noventa, cuando el trago era popular en los bares de Londres."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2417/frisco-sour"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "bourbon",
+          "amount": 37.5,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 37.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "benedictine",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 15,
+          "unit": "ml",
+          "role": "texture",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "optional": true
+        },
+        {
+          "ingredientId": "salt",
+          "amount": 1,
+          "unit": "pinch",
+          "role": "modifier",
+          "published": {
+            "amount": 2,
+            "unit": "drop"
+          },
+          "optional": true,
+          "note": "La fuente usa 2 gotas de solución salina o una pizca de sal"
+        }
+      ],
+      "method": "shake",
+      "batch": "sour",
+      "ice": {
+        "serve": "none",
+        "dryShake": true,
+        "dryShakeLast": true,
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de limón exprimida y descartada, y cereza marrasquino en brocheta",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        },
+        {
+          "item": "cherry",
+          "form": "skewer"
+        }
+      ],
+      "specNote": "Se agita primero con hielo y después sin hielo, para levantar la espuma."
+    }
+  ]
+}

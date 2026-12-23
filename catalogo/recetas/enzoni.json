@@ -1,0 +1,112 @@
+{
+  "id": "enzoni",
+  "name": "Enzoni",
+  "parentId": "negroni",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 647,
+  "collections": [
+    "gin",
+    "sours",
+    "negroni-variations"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "bitter",
+    "citrus",
+    "fruity"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Adaptado de una receta de Vincenzo Errico, creada en Match Bar, Londres, en 2001.",
+    "year": 2001
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/5591/enzoni"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "green-grape",
+          "amount": 5,
+          "unit": "unit",
+          "role": "modifier",
+          "stage": "muddle",
+          "published": {
+            "amount": 5,
+            "unit": "unit"
+          },
+          "note": "Sin semillas"
+        },
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "campari",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 20,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Rodaja de naranja, uva verde o las dos, en brocheta",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "wheel"
+        },
+        {
+          "item": "grapes",
+          "form": "skewer"
+        }
+      ],
+      "specNote": "Se cuela fino, para retener la piel de las uvas machacadas."
+    }
+  ]
+}

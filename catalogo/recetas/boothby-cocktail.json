@@ -1,0 +1,103 @@
+{
+  "id": "boothby-cocktail",
+  "name": "Boothby Cocktail",
+  "parentId": "manhattan",
+  "family": "Manhattan",
+  "source": "classic",
+  "validation": "verified",
+  "order": 799,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "spirit-forward",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Lleva el nombre de William T. Boothby. Se cree que lo creó hacia 1900 en el hotel Palace de San Francisco. Un diario lo describió en 1930 como un Manhattan con champaña encima, y la receta se publicó en 1934."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/13912/boothby-cocktail"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "rye",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 50,
+            "unit": "ml"
+          },
+          "note": "De 50% de alcohol"
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 25,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 25,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 1,
+            "unit": "dash"
+          }
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 2,
+          "unit": "drop",
+          "role": "bitters",
+          "published": {
+            "amount": 2,
+            "unit": "drop"
+          }
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 25,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 25,
+            "unit": "ml"
+          },
+          "note": "Frío"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Cereza marrasquino en brocheta",
+      "garnishItems": [
+        {
+          "item": "cherry",
+          "form": "skewer"
+        }
+      ]
+    }
+  ]
+}

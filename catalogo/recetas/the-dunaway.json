@@ -1,0 +1,93 @@
+{
+  "id": "the-dunaway",
+  "name": "The Dunaway",
+  "family": "Martini",
+  "source": "author",
+  "validation": "verified",
+  "order": 810,
+  "collections": [
+    "martini-specs",
+    "low-abv"
+  ],
+  "baseSpirit": "wine",
+  "profile": [
+    "low-abv",
+    "dry",
+    "bitter",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Misty Kalkofen, Drink, Boston, 2010.",
+    "year": 2010
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2956/the-dunaway"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "fino-sherry",
+          "amount": 67.5,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 67.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cynar",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "maraschino",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de limón exprimida y descartada",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

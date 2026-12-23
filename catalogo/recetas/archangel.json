@@ -1,0 +1,85 @@
+{
+  "id": "archangel",
+  "name": "Archangel",
+  "parentId": "pink-gin",
+  "family": "Martini",
+  "source": "author",
+  "validation": "verified",
+  "order": 662,
+  "collections": [
+    "martini-specs",
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "spirit-forward",
+    "bitter",
+    "herbal"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "De Richard Boccato y Michael McIlroy. Es una variación del Pink Gin, con aperitivo de naranja y pepino en lugar del amargo aromático."
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/archangel/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 67.5,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 2.25,
+            "unit": "oz"
+          },
+          "note": "La fuente pide gin, sin decir el tipo"
+        },
+        {
+          "ingredientId": "aperol",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.75,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "cucumber",
+          "amount": 2,
+          "unit": "slice",
+          "role": "texture",
+          "stage": "muddle",
+          "published": {
+            "amount": 2,
+            "unit": "slice"
+          },
+          "note": "Apenas machacado, en el vaso mezclador"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "kirsch-cosmo",
+  "name": "Kirsch Cosmo",
+  "parentId": "cosmopolitan",
+  "family": "Daisy",
+  "source": "author",
+  "validation": "verified",
+  "order": 738,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "brandy",
+  "profile": [
+    "sour",
+    "fruity",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de un trago que Hannah Lanfear creó en 2013 en Boisdale, Canary Wharf, Londres. Cosmopolitan con kirsch en lugar de vodka.",
+    "year": 2013
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3251/kirsch-cosmo"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "kirsch",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "De 40 % de alcohol"
+        },
+        {
+          "ingredientId": "cranberry-juice",
+          "amount": 45,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Endulzado"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Martini",
+      "glassId": "martini",
+      "garnish": "Piel de naranja exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "camerons-kick",
+  "name": "Cameron's Kick",
+  "family": "Sour",
+  "source": "classic",
+  "validation": "verified",
+  "order": 685,
+  "collections": [
+    "whiskey",
+    "sours"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "sour",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Aparece por primera vez en ABC of Mixing Cocktails, de Harry MacElhone, en 1922. Harry Craddock lo repitió en The Savoy Cocktail Book, en 1930.",
+    "year": 1922
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/362/camerons-kick"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "scotch",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "Blended"
+        },
+        {
+          "ingredientId": "irish-whiskey",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "orgeat",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 10,
+            "unit": "ml"
+          },
+          "note": "En proporción 2:1"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 15,
+          "unit": "ml",
+          "role": "texture",
+          "optional": true,
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "salt",
+          "amount": 1,
+          "unit": "pinch",
+          "role": "modifier",
+          "optional": true,
+          "published": {
+            "amount": 3,
+            "unit": "drop"
+          },
+          "note": "La fuente pide 3 gotas de solución salina (20 g de sal en 80 g de agua) o una pizca de sal"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de limón exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

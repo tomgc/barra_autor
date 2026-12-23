@@ -1,0 +1,93 @@
+{
+  "id": "roman-highball",
+  "name": "Roman Highball",
+  "family": "Highball",
+  "source": "author",
+  "validation": "verified",
+  "order": 821,
+  "collections": [
+    "highballs"
+  ],
+  "baseSpirit": "bitter",
+  "profile": [
+    "highball",
+    "bitter",
+    "spiced",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de una receta de Danny Gil, Weather Up, Nueva York."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3536/roman-highball"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "averna",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "ginger-liqueur",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 50,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 50,
+            "unit": "ml"
+          },
+          "note": "Fría"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Highball",
+      "glassId": "highball",
+      "garnish": "Jengibre confitado en brocheta",
+      "garnishItems": [
+        {
+          "item": "candied-ginger",
+          "form": "skewer"
+        }
+      ]
+    }
+  ]
+}

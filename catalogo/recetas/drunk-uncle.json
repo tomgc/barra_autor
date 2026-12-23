@@ -1,0 +1,92 @@
+{
+  "id": "drunk-uncle",
+  "name": "Drunk Uncle",
+  "family": "Manhattan",
+  "source": "author",
+  "validation": "verified",
+  "order": 702,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "spirit-forward",
+    "bitter",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de una receta de Shawn Soole, Victoria, Columbia Británica, Canadá."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/6015/drunk-uncle"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "scotch",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "Blended"
+        },
+        {
+          "ingredientId": "islay-scotch",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "Single malt ahumado"
+        },
+        {
+          "ingredientId": "blanc-vermouth",
+          "amount": 25,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 25,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cynar",
+          "amount": 10,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 10,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de pomelo exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "grapefruit",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "hard-start",
+  "name": "Hard Start",
+  "family": "Shot",
+  "source": "author",
+  "validation": "verified",
+  "order": 639,
+  "collections": [],
+  "baseSpirit": "bitter",
+  "profile": [
+    "bitter",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Damon Boelte, Prime Meats, Brooklyn, Nueva York, 2009. Nació durante un turno difícil de brunch; el gerente Bill Mann sugirió el nombre, por la moto sin batería que se hace arrancar cuesta abajo.",
+    "year": 2009
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/25427/hard-start"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "fernet",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "mint-fernet",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Vaso de shot",
+      "glassId": "shot",
+      "garnish": "Sin decoración",
+      "garnishItems": [],
+      "specNote": "Los ingredientes van fríos, de refrigerador."
+    }
+  ]
+}

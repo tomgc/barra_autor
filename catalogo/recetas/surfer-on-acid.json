@@ -1,0 +1,75 @@
+{
+  "id": "surfer-on-acid",
+  "name": "Surfer On Acid",
+  "family": "Shot",
+  "source": "author",
+  "validation": "verified",
+  "order": 628,
+  "collections": [],
+  "baseSpirit": "rum",
+  "profile": [
+    "fruity",
+    "herbal",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Eric Tecosky, Jones Hollywood Café, West Hollywood, California."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1906/surfer-on-acid-shot"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "coconut-rum",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "De 35 a 40 % de alcohol"
+        },
+        {
+          "ingredientId": "pineapple",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "german-amaro",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "stage": "float",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Vaso de shot",
+      "glassId": "shot",
+      "garnish": "Sin decoración",
+      "garnishItems": []
+    }
+  ]
+}

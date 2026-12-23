@@ -1,0 +1,118 @@
+{
+  "id": "j-tonys-hot-negroni",
+  "name": "J & Tony's Hot Negroni",
+  "parentId": "negroni",
+  "family": "Negroni",
+  "source": "author",
+  "validation": "verified",
+  "order": 777,
+  "collections": [
+    "negroni-variations",
+    "gin",
+    "low-abv"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "bitter",
+    "herbal",
+    "low-abv"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de una receta de Ewan Bennie, J & Tony's Discount Cured Meats And Negroni Warehouse, San Diego, 2021.",
+    "year": 2021
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/21824/j-and-tonys-hot-negroni"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "campari",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "hot-water",
+          "amount": 80,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 80,
+            "unit": "ml"
+          },
+          "note": "Hirviendo"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none",
+        "warmGlass": true
+      },
+      "glass": "Copa Irish Coffee",
+      "glassId": "irish-coffee",
+      "garnish": "Piel de naranja exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Se sirve caliente."
+    }
+  ]
+}

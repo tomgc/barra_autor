@@ -1,0 +1,95 @@
+{
+  "id": "sherry-white-negroni",
+  "name": "Sherry White Negroni",
+  "parentId": "white-negroni",
+  "family": "Negroni",
+  "source": "author",
+  "validation": "verified",
+  "order": 813,
+  "collections": [
+    "negroni-variations",
+    "low-abv"
+  ],
+  "baseSpirit": "bitter",
+  "profile": [
+    "bitter",
+    "herbal",
+    "low-abv"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de una receta de Steven Dragun de 2025.",
+    "year": 2025
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/37179/sherry-white-negroni"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "gentian-liqueur",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "blanc-vermouth",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "Frío"
+        },
+        {
+          "ingredientId": "fino-sherry",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "Frío"
+        },
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de limón exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

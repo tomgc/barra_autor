@@ -1,0 +1,105 @@
+{
+  "id": "metropole",
+  "name": "Metropole",
+  "family": "Manhattan",
+  "source": "classic",
+  "validation": "verified",
+  "order": 732,
+  "collections": [],
+  "baseSpirit": "brandy",
+  "profile": [
+    "spirit-forward",
+    "dry",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Trago de la casa del Hotel Metropole, cerca de Times Square, en Nueva York. George J. Kappeler lo publicó en 1895.",
+    "year": 1895
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2496/metropole"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "cognac",
+          "amount": 40,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 40,
+            "unit": "ml"
+          },
+          "note": "VSOP"
+        },
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 2.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 2.5,
+            "unit": "ml"
+          },
+          "note": "La fuente pide jarabe con goma arábiga"
+        },
+        {
+          "ingredientId": "peychauds",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          }
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 1,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Nick & Nora",
+      "glassId": "nick-and-nora",
+      "garnish": "Piel de naranja exprimida y descartada, y cereza marrasquino en brocheta",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        },
+        {
+          "item": "cherry",
+          "form": "skewer"
+        }
+      ]
+    }
+  ]
+}

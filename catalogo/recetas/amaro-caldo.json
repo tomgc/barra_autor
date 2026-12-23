@@ -1,0 +1,74 @@
+{
+  "id": "amaro-caldo",
+  "name": "Amaro Caldo",
+  "family": "Digestivo",
+  "source": "classic",
+  "validation": "verified",
+  "order": 778,
+  "collections": [
+    "low-abv"
+  ],
+  "baseSpirit": "bitter",
+  "profile": [
+    "bitter",
+    "herbal",
+    "low-abv"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Forma tradicional italiana de servir el amaro, con agua caliente. El nombre quiere decir amargo caliente."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/21368/amaro-caldo"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "averna",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Sirve cualquier amaro; la fuente da como ejemplo uno alpino"
+        },
+        {
+          "ingredientId": "hot-water",
+          "amount": 90,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 90,
+            "unit": "ml"
+          },
+          "note": "Hirviendo"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none",
+        "warmGlass": true
+      },
+      "glass": "Copa Irish Coffee",
+      "glassId": "irish-coffee",
+      "garnish": "Piel de limón exprimida sobre el trago y dentro del vaso",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Se sirve caliente."
+    }
+  ]
+}

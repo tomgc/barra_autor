@@ -1,0 +1,84 @@
+{
+  "id": "sin-cyn",
+  "name": "Sin Cyn",
+  "parentId": "boulevardier",
+  "family": "Negroni",
+  "source": "author",
+  "validation": "verified",
+  "order": 697,
+  "collections": [
+    "whiskey",
+    "negroni-variations"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "bitter",
+    "herbal",
+    "spirit-forward"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Paul Dellevigne, Red Owl Tavern, Filadelfia. Variación del Boulevardier con amaro de alcachofa en lugar del bitter rojo."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3517/sin-cyn"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "scotch",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "Single malt de Speyside"
+        },
+        {
+          "ingredientId": "cynar",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de naranja exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Se revuelve poco, en el mismo vaso con hielo."
+    }
+  ]
+}

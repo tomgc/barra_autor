@@ -1,0 +1,81 @@
+{
+  "id": "apple-blossom-cocktail",
+  "name": "Apple Blossom Cocktail",
+  "family": "Manhattan",
+  "source": "classic",
+  "validation": "verified",
+  "order": 727,
+  "collections": [],
+  "baseSpirit": "brandy",
+  "profile": [
+    "spirit-forward",
+    "fruity",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de la guía de bar de Trader Vic, en su edición revisada de 1972, que lo pedía agitado y en partes iguales.",
+    "year": 1972
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/526/apple-blossom-cocktail"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "apple-brandy",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 45,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters",
+          "optional": true,
+          "published": {
+            "amount": 1,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Gajo de manzana en el borde, o una rodaja de manzana deshidratada encima",
+      "garnishItems": [
+        {
+          "item": "apple",
+          "form": "wedge"
+        }
+      ]
+    }
+  ],
+  "parentId": "manhattan"
+}

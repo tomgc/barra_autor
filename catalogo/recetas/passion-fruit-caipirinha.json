@@ -1,0 +1,94 @@
+{
+  "id": "passion-fruit-caipirinha",
+  "name": "Passion Fruit Caipirinha",
+  "parentId": "caipirinha",
+  "family": "Sour",
+  "source": "riff",
+  "validation": "verified",
+  "order": 766,
+  "collections": [
+    "sours",
+    "verano"
+  ],
+  "baseSpirit": "cachaca",
+  "profile": [
+    "sour",
+    "fruity",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1478/passion-fruit-caipirinha"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "lime",
+          "amount": 0.5,
+          "unit": "unit",
+          "role": "acid",
+          "stage": "muddle",
+          "published": {
+            "amount": 0.5,
+            "unit": "unit"
+          },
+          "note": "En medias rodajas delgadas"
+        },
+        {
+          "ingredientId": "sugar",
+          "amount": 3,
+          "unit": "barspoon",
+          "role": "sweetener",
+          "stage": "muddle",
+          "published": {
+            "amount": 3,
+            "unit": "barspoon"
+          },
+          "note": "Azúcar fina"
+        },
+        {
+          "ingredientId": "passion-fruit",
+          "amount": 1,
+          "unit": "unit",
+          "role": "modifier",
+          "stage": "muddle",
+          "published": {
+            "amount": 1,
+            "unit": "unit"
+          },
+          "note": "Solo la pulpa"
+        },
+        {
+          "ingredientId": "cachaca",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "Sin envejecer, fría de congelador"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Highball",
+      "glassId": "highball",
+      "garnish": "Sin decoración",
+      "garnishItems": [],
+      "specNote": "Primero se machacan la lima y el azúcar; después se suma el maracuyá. Con la cachaça se revuelve bien; después se agrega el hielo, en cubos pequeños o quebrados, se revuelve apenas y se completa con más hielo. Se sirve con un revolvedor, sin pajita.",
+      "strain": false,
+      "finalStir": true
+    }
+  ]
+}

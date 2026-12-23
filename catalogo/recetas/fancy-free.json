@@ -1,0 +1,91 @@
+{
+  "id": "fancy-free",
+  "name": "Fancy Free",
+  "parentId": "old-fashioned",
+  "family": "Old Fashioned",
+  "source": "classic",
+  "validation": "verified",
+  "order": 672,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "spirit-forward",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "La referencia más antigua que cita la fuente es Cocktail Guide and Ladies' Companion, de Crosby Gaige, de 1940, donde se agitaba y se servía en copa con borde de azúcar. La versión actual es un Old Fashioned endulzado con marrasquino.",
+    "year": 1940
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/738/fancy-free"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "bourbon",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "maraschino",
+          "amount": 12.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 12.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 3,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 3,
+            "unit": "dash"
+          }
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "large-cube",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de naranja exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

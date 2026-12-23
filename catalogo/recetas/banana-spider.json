@@ -1,0 +1,107 @@
+{
+  "id": "banana-spider",
+  "name": "Banana Spider",
+  "parentId": "pisco-sour",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 750,
+  "collections": [
+    "pisco",
+    "sours"
+  ],
+  "baseSpirit": "pisco",
+  "profile": [
+    "sour",
+    "fruity",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "year": 2019,
+    "text": "Adaptado de una receta de Kirk Estopinal, Cane & Table, Nueva Orleans, 2019."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/36705/banana-spider"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "pisco",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 50,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "banana-liqueur",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 20,
+          "unit": "ml",
+          "role": "texture",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "batch": "sour",
+      "ice": {
+        "serve": "none",
+        "dryShake": true,
+        "dryShakeLast": true,
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Gotas de amargo aromático sobre la espuma, arrastradas con un palillo",
+      "garnishItems": [
+        {
+          "item": "angostura"
+        }
+      ],
+      "specNote": "Se agita primero con hielo y después sin hielo, para levantar la espuma."
+    }
+  ]
+}

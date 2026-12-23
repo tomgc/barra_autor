@@ -1,0 +1,110 @@
+{
+  "id": "jayne-mansfield",
+  "name": "Jayne Mansfield",
+  "family": "Champagne Cocktail",
+  "source": "classic",
+  "validation": "verified",
+  "order": 797,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "fruity",
+    "sweet",
+    "sparkling"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Lleva el nombre de la actriz de Hollywood Jayne Mansfield (1933 a 1967)."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1059/jayne-mansfield"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "strawberry",
+          "amount": 4,
+          "unit": "unit",
+          "role": "modifier",
+          "stage": "muddle",
+          "published": {
+            "amount": 4,
+            "unit": "unit"
+          },
+          "note": "Pequeñas, maduras y sin hojas"
+        },
+        {
+          "ingredientId": "rum",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "Blanco ligero"
+        },
+        {
+          "ingredientId": "strawberry-liqueur",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "De frutilla silvestre"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 50,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 50,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa flauta",
+      "glassId": "flauta",
+      "garnish": "Frutilla en el borde, con una punta de menta en lugar de sus hojas",
+      "garnishItems": [
+        {
+          "item": "berries"
+        },
+        {
+          "item": "mint",
+          "form": "sprig"
+        }
+      ],
+      "finalStir": true
+    }
+  ]
+}

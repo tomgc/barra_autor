@@ -1,0 +1,95 @@
+{
+  "id": "dramble",
+  "name": "Dramble",
+  "parentId": "bramble",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 704,
+  "collections": [
+    "whiskey",
+    "sours"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "sour",
+    "fruity"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Jacob Briars, destilería Aberfeldy, Escocia, 2013. Variación del Bramble de Dick Bradsell con whisky escocés.",
+    "year": 2013
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/4130/dramble"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "scotch",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "Blended"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "blackberry-liqueur",
+          "amount": 10,
+          "unit": "ml",
+          "role": "modifier",
+          "stage": "float",
+          "published": {
+            "amount": 10,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "crushed",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Mora",
+      "garnishItems": [
+        {
+          "item": "blackberry"
+        }
+      ],
+      "specNote": "Se revuelve con el hielo picado antes de agregar el licor de mora, que se vierte en hilo por la superficie."
+    }
+  ]
+}

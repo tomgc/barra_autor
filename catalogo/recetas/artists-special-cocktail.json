@@ -1,0 +1,90 @@
+{
+  "id": "artists-special-cocktail",
+  "name": "Artist's Special Cocktail",
+  "family": "Sour",
+  "source": "classic",
+  "validation": "verified",
+  "order": 690,
+  "collections": [
+    "whiskey",
+    "sours"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "sour",
+    "fruity"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Se publicó en Barflies and Cocktails, de Harry MacElhone, en 1927, atribuido al Artists' Club de la Rue Pigalle, en París. The Savoy Cocktail Book lo vincula en 1930 con el salón Bal Bullier, también en París.",
+    "year": 1927
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3452/artists-special-cocktail"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "irish-whiskey",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "oloroso-sherry",
+          "amount": 45,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "redcurrant-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Racimo de grosellas rojas sobre el borde",
+      "garnishItems": [
+        {
+          "item": "berries"
+        }
+      ]
+    }
+  ]
+}

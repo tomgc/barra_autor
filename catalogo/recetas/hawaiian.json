@@ -1,0 +1,116 @@
+{
+  "id": "hawaiian",
+  "name": "Hawaiian",
+  "family": "Daisy",
+  "source": "author",
+  "validation": "verified",
+  "order": 746,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "brandy",
+  "profile": [
+    "sour",
+    "fruity",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de una receta de Thad Vogler, Trou Normand, San Francisco, 2014. La original usa un jarabe casero de piña con goma arábiga en lugar del jarabe y el jugo.",
+    "year": 2014
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/30689/hawaiian-by-tad-vogler"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "apple-brandy",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "yellow-chartreuse",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "La fuente también admite génépy"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "pineapple-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          },
+          "note": "Jarabe 2:1; con uno casero 1:1, la fuente pide 15 ml"
+        },
+        {
+          "ingredientId": "pineapple",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          },
+          "note": "Frío"
+        },
+        {
+          "ingredientId": "salt",
+          "amount": 1,
+          "unit": "pinch",
+          "role": "modifier",
+          "optional": true,
+          "published": {
+            "amount": 2,
+            "unit": "drop"
+          },
+          "note": "La fuente pide 2 gotas de solución salina (20 g de sal en 80 g de agua) o una pizca de sal"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Cuña de piña en el borde",
+      "garnishItems": [
+        {
+          "item": "pineapple",
+          "form": "wedge"
+        }
+      ]
+    }
+  ]
+}

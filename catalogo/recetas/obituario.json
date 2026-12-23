@@ -1,0 +1,109 @@
+{
+  "id": "obituario",
+  "name": "Obituario",
+  "family": "Martini",
+  "source": "author",
+  "validation": "verified",
+  "order": 707,
+  "collections": [
+    "martini-specs"
+  ],
+  "baseSpirit": "tequila",
+  "profile": [
+    "spirit-forward",
+    "dry",
+    "herbal"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Simon Difford, The Clocktower, Rye, Inglaterra, Día de Muertos de 2023. Variación con tequila y mezcal del Obituary, que lleva gin.",
+    "year": 2023
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/22809/obituario"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Blanco"
+        },
+        {
+          "ingredientId": "mezcal",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "blanc-vermouth",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "absinthe",
+          "amount": 2.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 2.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "salt",
+          "amount": 1,
+          "unit": "pinch",
+          "role": "modifier",
+          "optional": true,
+          "published": {
+            "amount": 2,
+            "unit": "drop"
+          },
+          "note": "La fuente usa 2 gotas de solución salina (20 g de sal en 80 g de agua) o una pizca de sal"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Martini",
+      "glassId": "martini",
+      "garnish": "Piel de lima exprimida y descartada, y aceituna verde en brocheta",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "peel"
+        },
+        {
+          "item": "olive",
+          "form": "skewer"
+        }
+      ]
+    }
+  ],
+  "parentId": "obituary"
+}

@@ -108,8 +108,7 @@ function resolve(term, strong, weak = [], finished = false) {
   if (all.some((h) => h.quality === 1)) return { hits: finished ? all.filter((h) => h.quality === 1 || singular(h.word).includes(term)) : all.map((h) => (h.quality === 1 ? h : { ...h, quality: 0.55 })) };
   if (direct.length) return { hits: all };
   for (const s of singular(term)) {
-    const hits = startsWith(s, strong).filter((h) => h.word.length <= s.length + 2);
-    if (hits.length) return { hits };
+    if (strong.includes(s)) return { hits: [{ word: s, quality: 1 }] };
   }
   const typo = term.length >= 4 && !/\d/.test(term);
   const near = typo ? closest(term, strong, 1) : null;
@@ -154,7 +153,7 @@ export function createSearch({ recipes, ingredients = [], collectionsById = {}, 
         const w = compact(raw);
         if (!w || STOP.has(w)) return;
         index.add(doc, w, WEIGHT[field], field, why, raw);
-        for (const e of extra?.get(w) ?? []) {
+        for (const e of extra?.get(w) ?? singular(w).flatMap((x) => extra?.get(x) ?? [])) {
           if (field === "name") index.add(doc, e.word, WEIGHT.nameOther, "nameOther", editDistance(w, e.word) <= 2 ? null : `“${raw}” es “${e.label}”`, e.label);
           else index.add(doc, e.word, WEIGHT[field], field, why, e.label);
         }
@@ -198,9 +197,11 @@ export function createSearch({ recipes, ingredients = [], collectionsById = {}, 
     const raw = text.trim().split(" ").filter(Boolean);
     const wanted = [];
     const unwanted = [];
+    // "Sin Cyn" es un nombre, no un pedido sin algo.
+    const isName = names.some((n) => n.startsWith(text.trim()));
     raw.forEach((w, k) => {
-      if (WITHOUT.has(w) && raw[k + 1]?.length >= 3) return;
-      if (WITHOUT.has(raw[k - 1]) && w.length >= 3) unwanted.push(w);
+      if (!isName && WITHOUT.has(w) && raw[k + 1]?.length >= 3) return;
+      if (!isName && WITHOUT.has(raw[k - 1]) && w.length >= 3) unwanted.push(w);
       else if (!STOP.has(w) || raw.length === 1) wanted.push(w);
     });
     const said = wanted.filter((w) => !FILLER.has(w));

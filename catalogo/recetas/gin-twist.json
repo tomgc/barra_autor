@@ -1,0 +1,91 @@
+{
+  "id": "gin-twist",
+  "name": "Gin Twist",
+  "family": "Digestivo",
+  "source": "classic",
+  "validation": "verified",
+  "order": 779,
+  "collections": [
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "citrus",
+    "sour",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Clásico inglés de comienzos del siglo XIX, por lo menos. Walter Scott lo menciona en una novela de 1823 y Thackeray, en The Book of Snobs."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2934/gin-twist"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "hot-water",
+          "amount": 90,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "note": "Hirviendo, hasta completar. La fuente no da la cantidad"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none",
+        "warmGlass": true
+      },
+      "glass": "Copa Irish Coffee",
+      "glassId": "irish-coffee",
+      "garnish": "Piel de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "finalStir": true,
+      "specNote": "Se sirve caliente."
+    }
+  ]
+}

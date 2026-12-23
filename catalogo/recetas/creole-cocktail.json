@@ -1,0 +1,94 @@
+{
+  "id": "creole-cocktail",
+  "name": "Creole Cocktail",
+  "family": "Manhattan",
+  "source": "classic",
+  "validation": "verified",
+  "order": 669,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "spirit-forward",
+    "herbal",
+    "bitter"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "La fuente lo remonta al Manual of Mixed Drinks, de Jacques Straub, de 1913, que llevaba absenta. The Savoy Cocktail Book, de 1930, ya lo trae con licor de hierbas con miel y amer francés.",
+    "year": 1913
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/24540/creole-cocktail"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "rye",
+          "amount": 37.5,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 37.5,
+            "unit": "ml"
+          },
+          "note": "De 50% de alcohol"
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 37.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 37.5,
+            "unit": "ml"
+          },
+          "note": "Frío"
+        },
+        {
+          "ingredientId": "french-amer",
+          "amount": 10,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 10,
+            "unit": "ml"
+          },
+          "note": "Frío"
+        },
+        {
+          "ingredientId": "benedictine",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de limón exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "french-125",
+  "name": "French 125",
+  "parentId": "french-75",
+  "family": "Champagne Cocktail",
+  "source": "riff",
+  "validation": "verified",
+  "order": 798,
+  "collections": [],
+  "baseSpirit": "brandy",
+  "profile": [
+    "citrus",
+    "sparkling"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "French 75 con coñac. La primera receta con este nombre que cita la fuente está en Jones' Complete Barguide, de Stanley M. Jones, de 1977, donde se servía con hielo en vaso Collins."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3642/french-125-french-75-with-cognac"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "lemon",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "sugar",
+          "amount": 1.5,
+          "unit": "barspoon",
+          "role": "sweetener",
+          "published": {
+            "amount": 1.5,
+            "unit": "barspoon"
+          },
+          "note": "Blanca, molida en mortero"
+        },
+        {
+          "ingredientId": "cognac",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "VSOP"
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 75,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 75,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa flauta",
+      "glassId": "flauta",
+      "garnish": "Piel de limón exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ],
+      "finalStir": true,
+      "specNote": "El azúcar se disuelve en el jugo de limón antes de agregar el coñac y el hielo."
+    }
+  ]
+}

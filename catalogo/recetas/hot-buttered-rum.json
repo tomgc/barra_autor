@@ -1,0 +1,105 @@
+{
+  "id": "hot-buttered-rum",
+  "name": "Hot Buttered Rum",
+  "family": "Digestivo",
+  "source": "classic",
+  "validation": "verified",
+  "order": 770,
+  "collections": [],
+  "baseSpirit": "rum",
+  "profile": [
+    "sweet",
+    "spiced",
+    "spirit-forward"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Probablemente de la América colonial, en Nueva Inglaterra. Jerry Thomas publicó en 1862 recetas de ron caliente con mantequilla, y una novela de Kenneth Roberts de 1937 lo hizo popular."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/981/hot-buttered-rum"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "honey-syrup",
+          "amount": 2,
+          "unit": "barspoon",
+          "role": "sweetener",
+          "published": {
+            "amount": 2,
+            "unit": "barspoon"
+          },
+          "note": "La fuente pide miel sin diluir"
+        },
+        {
+          "ingredientId": "butter",
+          "amount": 1,
+          "unit": "unit",
+          "role": "texture",
+          "published": {
+            "amount": 1,
+            "unit": "unit"
+          },
+          "note": "Una nuez de mantequilla sin sal"
+        },
+        {
+          "ingredientId": "rum",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "Añejo del Caribe, de 6 a 10 años"
+        },
+        {
+          "ingredientId": "nutmeg",
+          "amount": 2,
+          "unit": "pinch",
+          "role": "modifier",
+          "published": {
+            "amount": 2,
+            "unit": "pinch"
+          },
+          "note": "Recién rallada"
+        },
+        {
+          "ingredientId": "hot-water",
+          "amount": 120,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "note": "Hirviendo, hasta completar. La fuente no da la cantidad"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none",
+        "warmGlass": true
+      },
+      "glass": "Copa Irish Coffee",
+      "glassId": "irish-coffee",
+      "garnish": "Rama de canela y rodaja de limón con clavos de olor",
+      "garnishItems": [
+        {
+          "item": "cinnamon"
+        },
+        {
+          "item": "lemon",
+          "form": "wheel"
+        }
+      ],
+      "finalStir": true,
+      "specNote": "Se revuelve hasta que la miel y la mantequilla se disuelvan."
+    }
+  ]
+}

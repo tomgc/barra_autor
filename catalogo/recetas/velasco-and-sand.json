@@ -1,7 +1,8 @@
 {
   "id": "velasco-and-sand",
   "name": "Velasco & Sand",
-  "family": "Daisy",
+  "parentId": "blood-and-sand",
+  "family": "Manhattan",
   "source": "author",
   "validation": "verified",
   "order": 324,

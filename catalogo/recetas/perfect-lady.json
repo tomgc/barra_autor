@@ -1,0 +1,112 @@
+{
+  "id": "perfect-lady",
+  "name": "Perfect Lady",
+  "parentId": "white-lady",
+  "family": "Sour",
+  "source": "classic",
+  "validation": "verified",
+  "order": 658,
+  "collections": [
+    "gin",
+    "sours"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "sour",
+    "citrus",
+    "fruity"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Creado en 1936 por Sidney Cox, bartender de Grosvenor House, en Londres. Ganó el primer premio de la British Empire Cocktail Competition.",
+    "year": 1936
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2541/perfect-lady"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "peach-liqueur",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 15,
+          "unit": "ml",
+          "role": "texture",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "batch": "sour",
+      "ice": {
+        "serve": "none",
+        "dryShake": true,
+        "dryShakeLast": true,
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de limón exprimida y descartada, y un gajo de durazno en el borde",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        },
+        {
+          "item": "fruit",
+          "form": "wedge"
+        }
+      ],
+      "specNote": "Se agita primero con hielo y después sin hielo, para levantar la espuma. La fuente nombra durazno en un paso y pera en otro para el gajo."
+    }
+  ]
+}

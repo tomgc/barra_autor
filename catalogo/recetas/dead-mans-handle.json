@@ -1,0 +1,90 @@
+{
+  "id": "dead-mans-handle",
+  "name": "Dead Man's Handle",
+  "family": "Daisy",
+  "source": "author",
+  "validation": "verified",
+  "order": 723,
+  "collections": [
+    "sours",
+    "verano"
+  ],
+  "baseSpirit": "tequila",
+  "profile": [
+    "sour",
+    "citrus",
+    "bitter"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de una receta de Tiffany Kirk, Miss Carousel, Houston, 2019. El nombre alude al dispositivo de seguridad de trenes y máquinas.",
+    "year": 2019
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/10380/dead-mans-handle"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Blanco"
+        },
+        {
+          "ingredientId": "aperol",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "orgeat",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "La fuente usa orgeat 2:1"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "crushed",
+        "chilledGlass": true
+      },
+      "glass": "Copa Hurricane",
+      "glassId": "hurricane",
+      "garnish": "Sazonador de chile, lima y sal espolvoreado encima",
+      "garnishItems": [],
+      "specNote": "La fuente nombra una copa poco grande, de forma parecida a la Hurricane."
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "lynchburg-lemonade",
+  "name": "Lynchburg Lemonade",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 678,
+  "collections": [
+    "whiskey",
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "highball",
+    "citrus",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de una receta creada para una destilería de whiskey de Lynchburg, Tennessee."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1211/lynchburg-lemonade"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "jack-daniels",
+          "amount": 40,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 40,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 25,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 25,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 25,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 25,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon-lime-soda",
+          "amount": 50,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 50,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Rodaja de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "La fuente vierte todos los líquidos en el vaso frío y agrega el hielo al final."
+    }
+  ]
+}

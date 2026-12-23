@@ -1,0 +1,110 @@
+{
+  "id": "pisco-bell-ringer",
+  "name": "Pisco Bell Ringer",
+  "family": "Sour",
+  "source": "classic",
+  "validation": "verified",
+  "order": 749,
+  "collections": [
+    "pisco",
+    "sours"
+  ],
+  "baseSpirit": "pisco",
+  "profile": [
+    "sour",
+    "citrus",
+    "spirit-forward"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "year": 1903,
+    "text": "Del bartender Jim Maloney, que lo publicó en 1903 en How to Mix Drinks. Llamaba Bell Ringers a los tragos servidos en una copa enjuagada con licor de damasco."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3009/pisco-bell-ringer"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "pisco",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "apricot-liqueur",
+          "amount": 5,
+          "unit": "ml",
+          "role": "modifier",
+          "stage": "rinse",
+          "published": {
+            "amount": 5,
+            "unit": "ml"
+          },
+          "note": "Enjuaga la copa; el exceso se descarta"
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 1,
+            "unit": "dash"
+          }
+        },
+        {
+          "ingredientId": "peychauds",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Sin decoración",
+      "garnishItems": []
+    }
+  ]
+}

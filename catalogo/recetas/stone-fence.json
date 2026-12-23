@@ -1,0 +1,68 @@
+{
+  "id": "stone-fence",
+  "name": "Stone Fence",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 802,
+  "collections": [
+    "whiskey",
+    "highballs"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "highball",
+    "dry",
+    "fruity",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Surgió en Nueva Inglaterra a mediados del siglo XVIII, entonces con ron y sidra. En el siglo XIX el whiskey reemplazó en gran parte al ron, y Jerry Thomas publicó en 1862 una versión con bourbon."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2587/stone-fence"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "rye",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "De 50% de alcohol"
+        },
+        {
+          "ingredientId": "hard-cider",
+          "amount": 180,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "note": "Semiseca. La fuente no da la cantidad: pide completar el vaso"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Highball",
+      "glassId": "highball",
+      "garnish": "Sin decoración",
+      "garnishItems": [],
+      "finalStir": true,
+      "specNote": "La fuente lo sirve en un vaso de pinta."
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "left-hand",
+  "name": "Left Hand",
+  "family": "Negroni",
+  "source": "author",
+  "validation": "verified",
+  "order": 671,
+  "collections": [
+    "whiskey",
+    "negroni-variations"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "spirit-forward",
+    "bitter",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de una receta de Sam Ross, Milk & Honey, Nueva York, 2006. La original usaba amargo de mole.",
+    "year": 2006
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/16297/left-hand"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "bourbon",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "campari",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          },
+          "note": "La fuente pide un vermut rosso con vainilla"
+        },
+        {
+          "ingredientId": "cocoa-bitters",
+          "amount": 4,
+          "unit": "drop",
+          "role": "bitters",
+          "published": {
+            "amount": 4,
+            "unit": "drop"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Cereza marrasquino en brocheta",
+      "garnishItems": [
+        {
+          "item": "cherry",
+          "form": "skewer"
+        }
+      ]
+    }
+  ],
+  "parentId": "boulevardier"
+}

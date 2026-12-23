@@ -1,0 +1,104 @@
+{
+  "id": "royal-mojito",
+  "name": "Royal Mojito",
+  "parentId": "mojito",
+  "family": "Highball",
+  "source": "riff",
+  "validation": "verified",
+  "order": 795,
+  "collections": [
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "rum",
+  "profile": [
+    "highball",
+    "herbal",
+    "citrus",
+    "sparkling"
+  ],
+  "difficulty": 2,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1703/royal-mojito"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "mint",
+          "amount": 14,
+          "unit": "leaf",
+          "role": "texture",
+          "published": {
+            "amount": 14,
+            "unit": "leaf"
+          }
+        },
+        {
+          "ingredientId": "rum",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "Dorado ligero, de 1 a 3 años"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 10,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 30,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "crushed",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Ramillete de menta",
+      "garnishItems": [
+        {
+          "item": "mint",
+          "form": "sprig"
+        }
+      ],
+      "specNote": "La menta no se machaca: todo menos el espumante se revuelve con hielo picado hasta dos tercios del vaso, se llena con más hielo y recién entonces se completa."
+    }
+  ]
+}

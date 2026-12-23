@@ -1,0 +1,96 @@
+{
+  "id": "hot-gin-toddy",
+  "name": "Hot Gin Toddy",
+  "parentId": "hot-toddy",
+  "family": "Digestivo",
+  "source": "riff",
+  "validation": "verified",
+  "order": 773,
+  "collections": [
+    "gin"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "spirit-forward",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Toddy con gin Old Tom. La primera referencia publicada a un toddy que cita la fuente es de Inglaterra, en 1741."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3380/hot-gin-toddy"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "old-tom-gin",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 10,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "water",
+          "amount": 30,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "Mineral sin gas"
+        },
+        {
+          "ingredientId": "hot-water",
+          "amount": 90,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 90,
+            "unit": "ml"
+          },
+          "note": "Hirviendo"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none",
+        "warmGlass": true
+      },
+      "glass": "Copa Irish Coffee",
+      "glassId": "irish-coffee",
+      "garnish": "Tira larga de piel de naranja",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ],
+      "finalStir": true,
+      "specNote": "Lleva agua fría y agua hirviendo. Se sirve caliente."
+    }
+  ]
+}

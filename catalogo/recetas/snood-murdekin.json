@@ -1,0 +1,86 @@
+{
+  "id": "snood-murdekin",
+  "name": "Snood Murdekin",
+  "family": "Shot",
+  "source": "author",
+  "validation": "verified",
+  "order": 641,
+  "collections": [],
+  "baseSpirit": "vodka",
+  "profile": [
+    "sweet",
+    "fruity"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Dick Bradsell, bar Detroit, Covent Garden, Londres, a fines de la década de 1990, para Karin Wiklund. El nombre viene de un personaje de los libros de los Moomin, de Tove Jansson."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1837/snood-murdekin"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "raspberry-liqueur",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "De frambuesa negra"
+        },
+        {
+          "ingredientId": "coffee-liqueur",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cream",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "texture",
+          "stage": "float",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          },
+          "note": "Apenas batida"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Vaso de shot",
+      "glassId": "shot",
+      "garnish": "Sin decoración",
+      "garnishItems": [],
+      "specNote": "La crema se bate apenas, o se agita en su envase cerrado, antes de verterla, para que flote."
+    }
+  ]
+}

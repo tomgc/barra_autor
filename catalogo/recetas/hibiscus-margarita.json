@@ -1,0 +1,79 @@
+{
+  "id": "hibiscus-margarita",
+  "name": "Hibiscus Margarita",
+  "parentId": "margarita",
+  "family": "Sour",
+  "source": "riff",
+  "validation": "verified",
+  "order": 717,
+  "collections": [
+    "sours",
+    "verano"
+  ],
+  "baseSpirit": "tequila",
+  "profile": [
+    "sour",
+    "fruity",
+    "citrus"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2442/hibiscus-margarita"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "Reposado"
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 30,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "hibiscus-syrup",
+          "amount": 30,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Martini",
+      "glassId": "martini",
+      "garnish": "Flor de hibisco",
+      "garnishItems": [
+        {
+          "item": "flower"
+        }
+      ]
+    }
+  ]
+}

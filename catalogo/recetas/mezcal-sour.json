@@ -1,0 +1,111 @@
+{
+  "id": "mezcal-sour",
+  "name": "Mezcal Sour",
+  "family": "Sour",
+  "source": "author",
+  "validation": "verified",
+  "order": 708,
+  "collections": [
+    "sours"
+  ],
+  "baseSpirit": "mezcal",
+  "profile": [
+    "sour",
+    "citrus"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Simon Difford, marzo de 2025.",
+    "year": 2025
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/33255/mezcal-sour"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "mezcal",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 50,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "agave-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 15,
+          "unit": "ml",
+          "role": "texture",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "Pasteurizada"
+        },
+        {
+          "ingredientId": "salt",
+          "amount": 1,
+          "unit": "pinch",
+          "role": "modifier",
+          "optional": true,
+          "published": {
+            "amount": 4,
+            "unit": "drop"
+          },
+          "note": "La fuente usa 4 gotas de solución salina (20 g de sal en 80 g de agua) o una pizca de sal"
+        }
+      ],
+      "method": "shake",
+      "batch": "sour",
+      "ice": {
+        "serve": "none",
+        "dryShake": true,
+        "dryShakeLast": true,
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de lima exprimida y descartada, y gajo de lima en el borde",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "peel"
+        },
+        {
+          "item": "lime",
+          "form": "wedge"
+        }
+      ],
+      "specNote": "Una piel de lima va en la coctelera durante el agitado con hielo. Después se agita sin hielo para levantar la espuma."
+    }
+  ]
+}

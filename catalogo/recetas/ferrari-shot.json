@@ -1,0 +1,66 @@
+{
+  "id": "ferrari-shot",
+  "name": "Ferrari Shot",
+  "family": "Shot",
+  "source": "classic",
+  "validation": "verified",
+  "order": 629,
+  "collections": [],
+  "baseSpirit": "bitter",
+  "profile": [
+    "bitter",
+    "herbal",
+    "spirit-forward"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/35010/ferrari-shot"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "fernet",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "campari",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Vaso de shot",
+      "glassId": "shot",
+      "garnish": "Piel de naranja exprimida y descartada",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ],
+      "specNote": "También es común servirlo sin agitar, con los dos ingredientes fríos directo en el vaso; la fuente prefiere agitarlo."
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 // SPECS POR FUENTE (N2). Una receta puede traer varias specs publicadas (IBA, Difford's, Punch…).
 // La primera es la de siempre; elegir otra cambia ingredientes, método y servicio, nunca la identidad de la receta.
 
-const SPEC_FIELDS = ["ingredients", "method", "ice", "glass", "glassId", "garnish", "garnishItems", "batch", "strain", "finalStir", "specNote"];
+const SPEC_FIELDS = ["ingredients", "method", "ice", "glass", "glassId", "garnish", "garnishItems", "batch", "strain", "integrate", "finalStir", "specNote"];
 
 /** Receta con la spec elegida aplicada. Un id desconocido o ausente devuelve la receta tal cual. */
 export function applySpec(recipe, specId) {

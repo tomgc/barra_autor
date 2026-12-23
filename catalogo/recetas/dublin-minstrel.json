@@ -1,0 +1,92 @@
+{
+  "id": "dublin-minstrel",
+  "name": "Dublin Minstrel",
+  "parentId": "last-word",
+  "family": "Daisy",
+  "source": "author",
+  "validation": "verified",
+  "order": 692,
+  "collections": [
+    "whiskey",
+    "sours"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "sour",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Simon Difford, febrero de 2015. Variación del Last Word con whiskey irlandés. El nombre recuerda a Frank Fogarty, artista de vodevil apodado The Dublin Minstrel, a quien se atribuye haber llevado el Last Word al Detroit Athletic Club.",
+    "year": 2015
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3440/dublin-minstrel"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "irish-whiskey",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "green-chartreuse",
+          "amount": 20,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "maraschino",
+          "amount": 20,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 20,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de lima exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "lime",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

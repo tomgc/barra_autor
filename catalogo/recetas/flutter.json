@@ -1,0 +1,80 @@
+{
+  "id": "flutter",
+  "name": "Flutter",
+  "family": "Martini",
+  "source": "author",
+  "validation": "verified",
+  "order": 719,
+  "collections": [],
+  "baseSpirit": "tequila",
+  "profile": [
+    "fruity",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de una receta de Tony Conigliaro, Lonsdale House, Londres, 2003.",
+    "year": 2003
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/772/flutter"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 50,
+            "unit": "ml"
+          },
+          "note": "Reposado"
+        },
+        {
+          "ingredientId": "coffee-liqueur",
+          "amount": 25,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 25,
+            "unit": "ml"
+          },
+          "note": "De café espresso"
+        },
+        {
+          "ingredientId": "pineapple",
+          "amount": 35,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 35,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de naranja exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

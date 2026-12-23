@@ -1,0 +1,131 @@
+{
+  "id": "prince-of-wales",
+  "name": "Prince of Wales",
+  "family": "Champagne Cocktail",
+  "source": "classic",
+  "validation": "verified",
+  "order": 801,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "spirit-forward",
+    "fruity",
+    "sparkling"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Se atribuye al príncipe de Gales que después fue el rey Eduardo VII, y se cree que surgió de su viaje a Norteamérica en 1860. La receta figura en una biografía anónima suya de 1901."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3111/prince-of-wales"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "pineapple-chunks",
+          "amount": 1,
+          "unit": "unit",
+          "role": "modifier",
+          "stage": "muddle",
+          "published": {
+            "amount": 1,
+            "unit": "unit"
+          },
+          "note": "Un cubo de piña fresca"
+        },
+        {
+          "ingredientId": "rye",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "De 50% de alcohol"
+        },
+        {
+          "ingredientId": "pineapple",
+          "amount": 5,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "maraschino",
+          "amount": 2.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 2.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 1,
+            "unit": "dash"
+          }
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 30,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "Frío"
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Cubo de piña y cereza marrasquino en brocheta",
+      "garnishItems": [
+        {
+          "item": "pineapple",
+          "form": "skewer"
+        },
+        {
+          "item": "cherry",
+          "form": "skewer"
+        }
+      ],
+      "specNote": "Se cuela fino, para retener la pulpa de la piña machacada."
+    }
+  ]
+}

@@ -53,6 +53,7 @@ El detalle y las fuentes están en `50_documentacion/activa/50_aprovechar_opus_5
 
 ## Últimos cambios
 
+- 2026-12-23: tercera ola cargada (830 recetas y 213 ingredientes); `integrate: false` y revuelto final sin completar (D40); 154 pruebas; caché `mba-v23`.
 - 2026-12-23: Mi paladar (N6, D38): `js/engine/palate.js`, `#/paladar`; tope de Low ABV (D39); 153 pruebas; caché `mba-v23`.
 - 2026-12-23: buscador inteligente (D37): sugerencias desde la segunda letra, equivalencias entre idiomas en `catalogo/sinonimos.json`, erratas y exclusiones; limpieza de textos (P16); 147 pruebas; caché `mba-v23`.
 - 2026-12-23: Mis recetas (P9, D36): las 26 recetas propias en su sección, separadas del almanaque, con fuente en `catalogo/propias/`; 141 pruebas; caché `mba-v23`.

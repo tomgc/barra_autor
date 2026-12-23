@@ -79,7 +79,9 @@ validar_spec <- function(s, r, cat) {
     fuera_de(names(s$ice), c("serve", "chilledGlass", "warmGlass", "dryShake", "dryShakeLast"), "campo de hielo"),
     if (isTRUE(s$ice$chilledGlass) && isTRUE(s$ice$warmGlass)) "vaso frío y precalentado a la vez",
     if (!is.null(s$finalStir) && !is.logical(s$finalStir)) "finalStir debe ser true o false",
-    if (isTRUE(s$finalStir) && !any(vapply(s$ingredients, \(l) isTRUE(l$top), logical(1)))) "finalStir sin nada que complete el vaso",
+    # Armado en el vaso, el revuelto final vale también sin nada que complete: es el que integra el trago.
+    if (isTRUE(s$finalStir) && !identical(s$method, "build") && !any(vapply(s$ingredients, \(l) isTRUE(l$top), logical(1)))) "finalStir sin nada que complete el vaso",
+    if (!is.null(s$integrate) && !(identical(s$integrate, FALSE) && identical(s$method, "build"))) "integrate solo admite false, y en un trago armado en el vaso",
     if (sum(vapply(s$ingredients, \(l) identical(l$stage, "layer"), logical(1))) == 1) "una sola línea en capas",
     if (any(vapply(s$ingredients, \(l) identical(l$stage, "layer"), logical(1))) && !identical(s$method, "build")) "las capas se arman en el vaso (method build)",
     fuera_de(s$glassId %||% "(vacío)", ids_de(cat$vasos), "vaso"),

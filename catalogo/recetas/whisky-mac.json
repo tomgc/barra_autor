@@ -1,0 +1,71 @@
+{
+  "id": "whisky-mac",
+  "name": "Whisky Mac",
+  "family": "Old Fashioned",
+  "source": "classic",
+  "validation": "verified",
+  "order": 699,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "spiced",
+    "sweet",
+    "spirit-forward"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "También llamado Whisky Macdonald. La leyenda lo atribuye al general Hector MacDonald, en la India, en 1899, pero la fuente duda de esa historia."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2086/whisky-mac"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "scotch",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Blended"
+        },
+        {
+          "ingredientId": "ginger-wine",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "large-cube",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Jengibre confitado en brocheta",
+      "garnishItems": [
+        {
+          "item": "candied-ginger",
+          "form": "skewer"
+        }
+      ]
+    }
+  ]
+}

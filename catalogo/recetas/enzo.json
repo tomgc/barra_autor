@@ -1,0 +1,95 @@
+{
+  "id": "enzo",
+  "name": "Enzo",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 822,
+  "collections": [
+    "highballs",
+    "low-abv"
+  ],
+  "baseSpirit": "vermouth",
+  "profile": [
+    "highball",
+    "bitter",
+    "herbal",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Sin creador conocido. Parte del shot Ferrari y lleva el nombre de Enzo Ferrari."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/35012/enzo"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "fernet",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "campari",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 90,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 90,
+            "unit": "ml"
+          },
+          "note": "Fría"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Rodaja de naranja",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "La fuente vierte todo en el vaso frío y agrega el hielo al final."
+    }
+  ]
+}

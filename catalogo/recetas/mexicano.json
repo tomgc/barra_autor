@@ -1,0 +1,87 @@
+{
+  "id": "mexicano",
+  "name": "Mexicano",
+  "family": "Café",
+  "source": "classic",
+  "validation": "verified",
+  "order": 774,
+  "collections": [],
+  "baseSpirit": "tequila",
+  "profile": [
+    "sweet",
+    "spiced"
+  ],
+  "difficulty": 2,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1310/mexicano-hot"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 30,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "Reposado"
+        },
+        {
+          "ingredientId": "orange-cognac-liqueur",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "filter-coffee",
+          "amount": 90,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "note": "Caliente, hasta completar. La fuente no da la cantidad"
+        },
+        {
+          "ingredientId": "cream",
+          "amount": 20,
+          "unit": "ml",
+          "role": "texture",
+          "stage": "float",
+          "note": "Apenas batida. La fuente no da la cantidad"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none",
+        "warmGlass": true
+      },
+      "glass": "Copa Irish Coffee",
+      "glassId": "irish-coffee",
+      "garnish": "Nuez moscada y canela ralladas",
+      "garnishItems": [
+        {
+          "item": "nutmeg",
+          "form": "grated"
+        },
+        {
+          "item": "cinnamon",
+          "form": "grated"
+        }
+      ],
+      "specNote": "La crema flota mejor si se entibia un poco y se vierte sobre el dorso de una cuchara."
+    }
+  ],
+  "parentId": "irish-coffee"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "cia",
+  "name": "CIA",
+  "family": "Shot",
+  "source": "author",
+  "validation": "verified",
+  "order": 622,
+  "collections": [],
+  "baseSpirit": "bitter",
+  "profile": [
+    "bitter",
+    "herbal",
+    "spirit-forward"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de una receta de Tonia Guffey, del bar Dram, en Nueva York, hacia 2012. Primero se llamó Triple A; Sother Teague propuso las siglas de Cynar In Applejack."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/15604/cia"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "cynar",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "apple-brandy",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "Applejack de 50 % de alcohol"
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 1,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Vaso de shot",
+      "glassId": "shot",
+      "garnish": "Sin decoración",
+      "garnishItems": [],
+      "specNote": "Conviene que los ingredientes estén fríos, de refrigerador, porque no se usa hielo."
+    }
+  ]
+}

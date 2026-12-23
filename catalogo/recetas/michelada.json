@@ -1,0 +1,101 @@
+{
+  "id": "michelada",
+  "name": "Michelada",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 803,
+  "collections": [
+    "highballs",
+    "low-abv",
+    "verano"
+  ],
+  "baseSpirit": "wine",
+  "profile": [
+    "highball",
+    "low-abv",
+    "citrus",
+    "spiced"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Es popular en México, donde se cree que surgió en los años cuarenta."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1313/michelada"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "lime",
+          "amount": 12.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 12.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "hot-sauce",
+          "amount": 2,
+          "unit": "dash",
+          "role": "modifier",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          },
+          "note": "Roja, a base de vinagre"
+        },
+        {
+          "ingredientId": "worcestershire",
+          "amount": 5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lager",
+          "amount": 150,
+          "unit": "ml",
+          "role": "base",
+          "top": true,
+          "published": {
+            "amount": 150,
+            "unit": "ml"
+          },
+          "note": "La fuente pide una lager oscura (dunkel o negra)"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Borde de sal gruesa y gajo de lima",
+      "garnishItems": [
+        {
+          "item": "salt",
+          "form": "rim"
+        },
+        {
+          "item": "lime",
+          "form": "wedge"
+        }
+      ],
+      "specNote": "El borde se humedece con el mismo gajo de lima que al final se exprime sobre el trago y se deja dentro."
+    }
+  ]
+}

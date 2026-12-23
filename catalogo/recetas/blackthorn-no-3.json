@@ -1,0 +1,92 @@
+{
+  "id": "blackthorn-no-3",
+  "name": "Blackthorn No. 3",
+  "family": "Manhattan",
+  "source": "classic",
+  "validation": "verified",
+  "order": 689,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "dry",
+    "herbal",
+    "spirit-forward"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "El Black Thorn de whiskey irlandés aparece en el manual de Harry Johnson de 1900. El número 3 viene de la edición de 1930 del libro de William Boothby, que numera cuatro versiones.",
+    "year": 1900
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/240/blackthorn-no-3"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "irish-whiskey",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 45,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "absinthe",
+          "amount": 2,
+          "unit": "dash",
+          "role": "modifier",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          }
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          },
+          "note": "La fuente pide un amargo aromático de estilo Boker"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de limón exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

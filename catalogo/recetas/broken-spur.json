@@ -1,0 +1,97 @@
+{
+  "id": "broken-spur",
+  "name": "Broken Spur",
+  "family": "Flip",
+  "source": "classic",
+  "validation": "verified",
+  "order": 820,
+  "collections": [],
+  "baseSpirit": "wine",
+  "profile": [
+    "sweet",
+    "spiced"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Trago antiguo de origen desconocido."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2321/broken-spur"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "white-port",
+          "amount": 90,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 90,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "anisette",
+          "amount": 5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "egg-yolk",
+          "amount": 1,
+          "unit": "unit",
+          "role": "texture",
+          "published": {
+            "amount": 1,
+            "unit": "unit"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Martini",
+      "glassId": "martini",
+      "garnish": "Nuez moscada recién rallada",
+      "garnishItems": [
+        {
+          "item": "nutmeg",
+          "form": "grated"
+        }
+      ]
+    }
+  ]
+}

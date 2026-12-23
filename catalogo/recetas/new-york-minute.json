@@ -1,0 +1,108 @@
+{
+  "id": "new-york-minute",
+  "name": "New York Minute",
+  "family": "Manhattan",
+  "source": "author",
+  "validation": "verified",
+  "order": 721,
+  "collections": [],
+  "baseSpirit": "tequila",
+  "profile": [
+    "spirit-forward",
+    "herbal",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Creado por Luke Whearty en Der Raum, Melbourne. La fuente adapta la versión que encontró en 2014 en Duck & Cover, Copenhague."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3465/new-york-minute"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 52.5,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 52.5,
+            "unit": "ml"
+          },
+          "note": "Reposado"
+        },
+        {
+          "ingredientId": "sweet-vermouth",
+          "amount": 20,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "maraschino",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 1,
+            "unit": "dash"
+          },
+          "note": "La fuente usa uno añejado en barrica de whiskey"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Pieles de limón y de naranja exprimidas y descartadas, y tres granos de café flotando",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        },
+        {
+          "item": "orange",
+          "form": "peel"
+        },
+        {
+          "item": "coffee-beans"
+        }
+      ]
+    }
+  ]
+}

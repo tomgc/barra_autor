@@ -30,12 +30,13 @@ export function buildSteps(recipe) {
   if (warmGlass) add("warm", "Precalienta el vaso", `${glass}, con agua caliente que después se descarta.`);
   if (hasRim) add("rim", "Prepara el borde", garnish);
   if (at("rinse").length) add("rinse", "Enjuaga el vaso", "Cubre el interior y descarta el exceso.", at("rinse"));
-  if (at("muddle").length) add("muddle", "Machaca", inGlass ? (recipe.strain === false ? "En la coctelera; después vuelca todo al vaso, sin colar." : `En el vaso (${glass}).`) : "En el recipiente donde vas a mezclar.", at("muddle"));
+  if (at("muddle").length) add("muddle", "Machaca", inGlass ? (recipe.strain === false ? "En la coctelera o en otro vaso; después vuelca todo al de servir, sin colar." : `En el vaso (${glass}).`) : "En el recipiente donde vas a mezclar.", at("muddle"));
 
   const main = at("main");
   if (inGlass) {
+    // integrate: false cuando la receta no se revuelve nunca, como un terrón que queda entero en el fondo.
     if (main.length) add("build", "Arma en el vaso", [glass, ICE_IN[serve]].filter(Boolean).join(", "), main);
-    if (main.length > 1) add("integrate", "Integra con suavidad");
+    if (main.length > 1 && recipe.integrate !== false) add("integrate", "Integra con suavidad");
     // En capas: lo más denso primero, cada línea sobre la anterior.
     if (at("layer").length) add("layer", "Vierte en capas", `${glass}, de a una y en este orden, lento sobre el dorso de una cuchara para que no se mezclen.`, at("layer"));
   } else if (recipe.method === "blend") {

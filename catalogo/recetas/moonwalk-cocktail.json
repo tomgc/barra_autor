@@ -1,0 +1,108 @@
+{
+  "id": "moonwalk-cocktail",
+  "name": "Moonwalk Cocktail",
+  "family": "Champagne Cocktail",
+  "source": "classic",
+  "validation": "verified",
+  "order": 794,
+  "collections": [],
+  "baseSpirit": "wine",
+  "profile": [
+    "citrus",
+    "sweet",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "year": 1969,
+    "text": "Joe Gilmore lo creó en 1969 en el American Bar del hotel Savoy, en Londres, para conmemorar la llegada del Apolo 11 a la Luna."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3293/moonwalk-cocktail"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "sugar",
+          "amount": 1,
+          "unit": "cube",
+          "role": "sweetener",
+          "published": {
+            "amount": 1,
+            "unit": "cube"
+          }
+        },
+        {
+          "ingredientId": "grapefruit-bitters",
+          "amount": 3,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 3,
+            "unit": "dash"
+          },
+          "note": "Sobre el terrón"
+        },
+        {
+          "ingredientId": "orange-flower-water",
+          "amount": 2,
+          "unit": "dash",
+          "role": "modifier",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          },
+          "note": "Sobre el terrón"
+        },
+        {
+          "ingredientId": "orange-cognac-liqueur",
+          "amount": 25,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 25,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 90,
+          "unit": "ml",
+          "role": "base",
+          "top": true,
+          "published": {
+            "amount": 90,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa flauta",
+      "glassId": "flauta",
+      "garnish": "Piel de naranja exprimida y descartada, y cuarto de rodaja de naranja en el borde",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        },
+        {
+          "item": "orange",
+          "form": "quarter-wheel"
+        }
+      ],
+      "specNote": "El terrón de azúcar queda entero en el fondo, empapado con el amargo y el agua de azahar.",
+      "integrate": false
+    }
+  ]
+}

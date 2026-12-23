@@ -1,6 +1,6 @@
 # barra de autor: plan de proyecto
 
-Versión 38 (2026-12-23). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
+Versión 39 (2026-12-23). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
 
 ## 1. Decisiones tomadas
 
@@ -44,6 +44,7 @@ Versión 38 (2026-12-23). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ]
 | D37 | El buscador sugiere mientras se escribe y entiende español, inglés y el idioma original: nombre, apodos, ingredientes, marcas, familia, perfil, vaso, decoración y origen, en ese orden de peso. Corrige erratas y dice qué entendió, "sin huevo" excluye, y si nada calza con todo muestra lo más cercano. Las equivalencias viven en `catalogo/sinonimos.json` | Pedido de Tomás (2026-12-23): "con tres letras ya te debería sugerir cosas" y valer "cualquier término del nombre" en cualquier idioma |
 | D38 | Mi paladar (N6, `#/paladar`) aprende de calificaciones, favoritos e historial y, para partir sin ellos, de respuestas rápidas sobre 14 clásicos. Con cuatro opiniones sugiere lo que no se ha probado y dice por qué. Las respuestas rápidas viven en las preferencias y no son una calificación. "¿Qué tomo hoy?" también lo usa | N6 esperaba calificaciones que todavía no existen (aprobado por Tomás, 2026-12-23) |
 | D39 | "Low ABV" se reserva para recetas con 18 ml de alcohol puro o menos (graduaciones estimadas). Diez la perdieron. Una prueba lo vigila | Quien filtra por bajo alcohol espera un trago liviano (aprobado por Tomás, 2026-12-23) |
+| D40 | `integrate: false` quita el paso "Integra con suavidad" en un trago armado en el vaso que no se revuelve nunca, como los que llevan un terrón entero en el fondo; y un trago armado admite `finalStir` sin que nada lo complete | La app integraba siempre, y las páginas de Moonwalk, Champagne Cocktail y Alfonso no revuelven |
 | D8 | `validation` en cada receta: owner / verified / approved (desde D20 el catálogo solo admite verified) | Trazabilidad de cada spec: entregada por Tomás, contrastada con la referencia, o propuesta y aprobada. |
 
 ## 2. Modelo de datos (corrección clave de la spec)
@@ -151,10 +152,10 @@ Ruta aprobada el 2026-12-22 (sesión 3):
 
 Pedidos de Tomás del 2026-12-22, desarrollados en `50_documentacion/activa/50_propuesta_arquitectura.md`:
 
-- [ ] P11, tercera ola: encargo redactado y revisado, por ejecutar (`50_documentacion/encargos/202612/20261223_recetario_ola_3/`): shots y capas, gin, whiskey, tequila y mezcal, brandy, pisco y cachaça, calientes, espumantes, y vermut, jerez, oporto y amargos. `R/31` comprueba ahora el revuelto final, el agua caliente, el vaso precalentado y las capas.
+- [x] P11, tercera ola: 210 recetas y 14 ingredientes cargados, 830 recetas y 213 ingredientes en total (`50_documentacion/encargos/202612/20261223_recetario_ola_3/`, con su evaluación; caché `mba-v23`). Nueve son casi iguales a otra; están listadas en el log.
 - [~] P11: revisión web de recetas nuevas para un recetario muchísimo más amplio (etapa 3 de la propuesta). Primera ola cargada: 200 recetas, 396 en total (`50_documentacion/encargos/202612/20261222_recetario_ola_1/`). Tomás decidió cargarlas todas y quitar después la que no le guste; antes pasaron una auditoría externa (`anexos/50_auditoria_externa.md`, con lo que queda a su criterio). Para la próxima ola: vaso de shot, Caneflower, Esmeralda y calafate en otras fuentes; sin Imbibe, Liquor.com ni Saveur, que no se dejan leer.
 - [x] P12: arquitectura de datos auditada y mejorada (etapas 1 y 2 de la propuesta; caché `mba-v10`).
-- [x] P13: funcionalidades nuevas. Hechas: N1 Modo Barra paso a paso, N2 spec por fuente, N3 página de ingrediente, N4 Noche en casa y N5 estado de las botellas (D24). También N7 (D33) y N8 (D34). Y N6, Mi paladar (D38): 153 pruebas, caché `mba-v23`.
+- [x] P13: funcionalidades nuevas. Hechas: N1 Modo Barra paso a paso, N2 spec por fuente, N3 página de ingrediente, N4 Noche en casa y N5 estado de las botellas (D24). También N7 (D33) y N8 (D34). Y N6, Mi paladar (D38): 154 pruebas, caché `mba-v23`.
 - [x] P15: ilustraciones compuestas desde los datos (etapa 4, D23). Los colores de los ingredientes nuevos y los garnish que faltaban para la primera ola ya están.
 - [x] P14: ninguna spec queda con la fuente por confirmar. Además se releyeron las 126 specs anteriores que nadie había contrastado en la sesión 3; con Greenpoint, 8 se corrigieron (D29).
 - [x] P4: los tres archivos de datos de octubre quedaron autorizados, y `index.html` y `tests.html` salen de la regla `/*.html` en el bloque local del `.gitignore`.

@@ -1,0 +1,94 @@
+{
+  "id": "breakfast-martini",
+  "name": "Breakfast Martini",
+  "family": "Daisy",
+  "source": "author",
+  "validation": "verified",
+  "order": 657,
+  "collections": [
+    "gin",
+    "sours"
+  ],
+  "baseSpirit": "gin",
+  "profile": [
+    "sour",
+    "citrus",
+    "fruity"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Creado por Salvatore Calabrese en 1996 en el Library Bar del hotel Lanesborough, en Londres, a partir de un desayuno de tostadas con mermelada. En 1930 ya existía un Marmalade Cocktail parecido.",
+    "year": 1996
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/322/breakfast-martini"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "orange-marmalade",
+          "amount": 1,
+          "unit": "barspoon",
+          "role": "sweetener",
+          "published": {
+            "amount": 1,
+            "unit": "barspoon"
+          },
+          "note": "Mejor de corte fino o sin trozos de cáscara"
+        },
+        {
+          "ingredientId": "gin-london-dry",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 50,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Martini",
+      "glassId": "martini",
+      "garnish": "Piel de naranja exprimida y descartada, y una tostada en el borde",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        }
+      ],
+      "specNote": "Antes de agregar el hielo y lo demás, revuelve la mermelada con el gin en la coctelera hasta que se disuelva. Se cuela fino."
+    }
+  ]
+}

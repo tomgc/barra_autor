@@ -1,0 +1,104 @@
+{
+  "id": "hot-oaxacan-penicillin",
+  "name": "Hot Oaxacan Penicillin",
+  "parentId": "penicillin",
+  "family": "Digestivo",
+  "source": "author",
+  "validation": "verified",
+  "order": 788,
+  "collections": [],
+  "baseSpirit": "tequila",
+  "profile": [
+    "spiced",
+    "sweet",
+    "spirit-forward"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Receta del bar R&D, en Filadelfia."
+  },
+  "references": [
+    {
+      "source": "vinepair",
+      "url": "https://vinepair.com/articles/modern-hot-cocktails-recipes/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "vinepair",
+      "source": "vinepair",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 1.5,
+            "unit": "oz"
+          },
+          "note": "Reposado"
+        },
+        {
+          "ingredientId": "mezcal",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "ginger-syrup",
+          "amount": 15,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          },
+          "note": "Dos partes de azúcar por una de jugo de jengibre"
+        },
+        {
+          "ingredientId": "honey-syrup",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 0.25,
+            "unit": "oz"
+          },
+          "note": "Dos partes de miel por una de agua"
+        },
+        {
+          "ingredientId": "hot-water",
+          "amount": 120,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 4,
+            "unit": "oz"
+          },
+          "note": "Cantidad aproximada según la fuente"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none"
+      },
+      "glass": "Copa Irish Coffee",
+      "glassId": "irish-coffee",
+      "garnish": "Rodaja de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "La fuente no lleva jugo de limón, solo la rodaja. Se sirve caliente."
+    }
+  ]
+}

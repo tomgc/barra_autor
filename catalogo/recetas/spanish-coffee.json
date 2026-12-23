@@ -1,0 +1,82 @@
+{
+  "id": "spanish-coffee",
+  "name": "Spanish Coffee",
+  "family": "Café",
+  "source": "classic",
+  "validation": "verified",
+  "order": 776,
+  "collections": [
+    "low-abv"
+  ],
+  "baseSpirit": "liqueur",
+  "profile": [
+    "sweet",
+    "spiced",
+    "low-abv"
+  ],
+  "difficulty": 2,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/4850/spanish-coffee"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "vanilla-citrus-liqueur",
+          "amount": 50,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 50,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "filter-coffee",
+          "amount": 200,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 200,
+            "unit": "ml"
+          },
+          "note": "Caliente"
+        },
+        {
+          "ingredientId": "cream",
+          "amount": 30,
+          "unit": "ml",
+          "role": "texture",
+          "stage": "float",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "note": "Tibia y batida"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none",
+        "warmGlass": true
+      },
+      "glass": "Copa Irish Coffee",
+      "glassId": "irish-coffee",
+      "garnish": "Cacao o canela en polvo",
+      "garnishItems": [
+        {
+          "item": "cocoa"
+        }
+      ],
+      "specNote": "Suma 280 ml: necesita una copa grande."
+    }
+  ],
+  "parentId": "irish-coffee"
+}

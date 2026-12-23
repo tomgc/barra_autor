@@ -1,0 +1,100 @@
+{
+  "id": "rapscallion",
+  "name": "Rapscallion",
+  "parentId": "manhattan",
+  "family": "Manhattan",
+  "source": "author",
+  "validation": "verified",
+  "order": 686,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "spirit-forward",
+    "herbal",
+    "sweet"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Adaptado de un trago de Adeline Shepard y Craig Harper, bar Ruby, Copenhague, 2007. Versión escocesa y ahumada del Manhattan.",
+    "year": 2007
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3249/rapscallion"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "pastis",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "stage": "rinse",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "scotch",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Single malt de Speyside"
+        },
+        {
+          "ingredientId": "islay-scotch",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "Single malt ahumado"
+        },
+        {
+          "ingredientId": "pedro-ximenez-sherry",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa Nick & Nora",
+      "glassId": "nick-and-nora",
+      "garnish": "Piel de limón exprimida sobre el trago y aceituna verde en brocheta",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        },
+        {
+          "item": "olive",
+          "form": "skewer"
+        }
+      ],
+      "specNote": "El pastis reposa en la copa con hielo mientras se revuelve el resto, y se descarta antes de colar. Con hielo muy frío y seco, el pastis lleva además 7.5 ml de agua fría."
+    }
+  ]
+}

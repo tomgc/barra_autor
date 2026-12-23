@@ -1,0 +1,94 @@
+{
+  "id": "cafe-gates",
+  "name": "Café Gates",
+  "family": "Café",
+  "source": "classic",
+  "validation": "verified",
+  "order": 782,
+  "collections": [],
+  "baseSpirit": "liqueur",
+  "profile": [
+    "sweet",
+    "fruity"
+  ],
+  "difficulty": 2,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/353/cafe-gates"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "orange-cognac-liqueur",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "coffee-liqueur",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "creme-de-cacao-dark",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "filter-coffee",
+          "amount": 90,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "note": "Caliente, hasta completar. La fuente no da la cantidad"
+        },
+        {
+          "ingredientId": "cream",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "texture",
+          "stage": "float",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          },
+          "note": "Se vierte sobre el dorso de una cuchara"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none"
+      },
+      "glass": "Copa Irish Coffee",
+      "glassId": "irish-coffee",
+      "garnish": "Granos de café",
+      "garnishItems": [
+        {
+          "item": "coffee-beans"
+        }
+      ],
+      "specNote": "Se sirve caliente."
+    }
+  ],
+  "parentId": "irish-coffee"
+}

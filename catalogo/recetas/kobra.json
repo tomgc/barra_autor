@@ -1,0 +1,112 @@
+{
+  "id": "kobra",
+  "name": "Kobra",
+  "parentId": "bamboo",
+  "family": "Martini",
+  "source": "author",
+  "validation": "verified",
+  "order": 830,
+  "collections": [
+    "martini-specs"
+  ],
+  "baseSpirit": "wine",
+  "profile": [
+    "spiced",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Morgan Schick, Trick Dog, San Francisco. Parte del Bamboo, con oporto blanco junto a la manzanilla."
+  },
+  "references": [
+    {
+      "source": "punch",
+      "url": "https://punchdrink.com/recipes/kobra/"
+    }
+  ],
+  "specs": [
+    {
+      "id": "punch",
+      "source": "punch",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "white-port",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 1.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "fino-sherry",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 1.5,
+            "unit": "oz"
+          },
+          "note": "La fuente pide manzanilla"
+        },
+        {
+          "ingredientId": "lillet-blanc",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          },
+          "note": "La fuente pide una quinquina de amargor marcado"
+        },
+        {
+          "ingredientId": "falernum",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 0.5,
+            "unit": "oz"
+          }
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 1,
+            "unit": "dash"
+          }
+        },
+        {
+          "ingredientId": "peychauds",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 1,
+            "unit": "dash"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de pomelo exprimida y descartada",
+      "garnishItems": [
+        {
+          "item": "grapefruit",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

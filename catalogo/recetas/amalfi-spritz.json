@@ -1,0 +1,107 @@
+{
+  "id": "amalfi-spritz",
+  "name": "Amalfi Spritz",
+  "family": "Highball",
+  "source": "author",
+  "validation": "verified",
+  "order": 805,
+  "collections": [
+    "highballs",
+    "low-abv",
+    "verano"
+  ],
+  "baseSpirit": "wine",
+  "profile": [
+    "citrus",
+    "sweet",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "year": 2023,
+    "text": "Adaptado de una receta creada en 2023 por Damiano Coren en Nueva York."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/36755/amalfi-spritz"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "limoncello",
+          "amount": 45,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "campari",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "orange-bitters",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          }
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 90,
+          "unit": "ml",
+          "role": "base",
+          "top": true,
+          "published": {
+            "amount": 90,
+            "unit": "ml"
+          },
+          "note": "Prosecco extra dry, frío"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Copa de vino",
+      "glassId": "vino",
+      "garnish": "Dos rodajas de limón",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "La fuente agrega el hielo al final, con todo ya servido."
+    }
+  ],
+  "parentId": "spritz"
+}

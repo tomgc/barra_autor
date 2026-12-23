@@ -1,0 +1,95 @@
+{
+  "id": "shamrock",
+  "name": "Shamrock",
+  "family": "Manhattan",
+  "source": "classic",
+  "validation": "verified",
+  "order": 693,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "herbal",
+    "spirit-forward"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de la segunda edición de Recipes for Mixed Drinks, de Hugo R. Ensslin, 1917. También está en The Savoy Cocktail Book, de 1930.",
+    "year": 1917
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1814/shamrock"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "irish-whiskey",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 45,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "green-chartreuse",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "creme-de-menthe-green",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          },
+          "note": "La receta no dice el color; la versión de 1930 que cita la fuente usa la verde"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Aceituna verde dentro de la copa o una hoja de menta",
+      "garnishItems": [
+        {
+          "item": "olive"
+        },
+        {
+          "item": "mint",
+          "form": "leaf"
+        }
+      ],
+      "specNote": "Con hielo muy frío y seco, suma 7.5 ml de agua fría."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "cherry-bomb-no-1",
+  "name": "Cherry Bomb No. 1",
+  "family": "Collins",
+  "source": "author",
+  "validation": "verified",
+  "order": 764,
+  "collections": [
+    "highballs",
+    "verano"
+  ],
+  "baseSpirit": "cachaca",
+  "profile": [
+    "highball",
+    "fruity",
+    "citrus",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Adaptado de una receta de la bartender Aisha Sharpe, de Nueva York."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/16861/cherry-bomb-no-1"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "cachaca",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Sin envejecer"
+        },
+        {
+          "ingredientId": "cherry-liqueur",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 15,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Cereza marrasquino y rodaja de lima en brocheta, sobre el borde",
+      "garnishItems": [
+        {
+          "item": "cherry",
+          "form": "skewer"
+        },
+        {
+          "item": "lime",
+          "form": "wheel"
+        }
+      ]
+    }
+  ]
+}

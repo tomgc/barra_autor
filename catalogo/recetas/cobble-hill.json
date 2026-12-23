@@ -1,0 +1,100 @@
+{
+  "id": "cobble-hill",
+  "name": "Cobble Hill",
+  "parentId": "manhattan",
+  "family": "Manhattan",
+  "source": "author",
+  "validation": "verified",
+  "order": 681,
+  "collections": [
+    "whiskey",
+    "verano"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "spirit-forward",
+    "herbal",
+    "dry"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Sam Ross, Milk & Honey, Nueva York, 2009. Su autor lo describe como un Manhattan de verano, más ligero y floral.",
+    "year": 2009
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2792/cobble-hill"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "cucumber",
+          "amount": 3,
+          "unit": "slice",
+          "role": "texture",
+          "stage": "muddle",
+          "published": {
+            "amount": 3,
+            "unit": "slice"
+          }
+        },
+        {
+          "ingredientId": "rye",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "De 50% de alcohol"
+        },
+        {
+          "ingredientId": "dry-vermouth",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "montenegro",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de limón y rodaja de pepino",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        },
+        {
+          "item": "cucumber",
+          "form": "wheel"
+        }
+      ],
+      "specNote": "El pepino se machaca en el vaso mezclador y el trago se cuela fino."
+    }
+  ]
+}

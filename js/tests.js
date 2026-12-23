@@ -238,6 +238,7 @@ export function runTests() {
     const r = ids("pisco sin huevo");
     assert(r.length > 5 && r.every((id) => !all[id].ingredients.some((l) => /egg/.test(l.ingredientId))), "huevo");
     assert(ids("sin alcohol").length > 10 && ids("sin alcohol").every((id) => all[id].baseSpirit === "none"), "sin alcohol");
+    eq(ids("sin cyn")[0], "sin-cyn", "un nombre que empieza con Sin no es un pedido");
     assert(ids("sin").some((id) => id === "singapore-sling"), "\"sin\" solo es el comienzo de una palabra");
   });
   test("Buscador: una palabra terminada no arrastra las que empiezan igual", () => {
@@ -255,6 +256,11 @@ export function runTests() {
     assert(ids("colins").slice(0, 5).every((id) => /Collins/.test(names[id].name)), "colins");
     assert(ids("quiero algo amargo").length > 20 && ids("tragos con ron").every((id) => ids("ron").includes(id)), "pedido");
     eq(RECIPES.filter((r) => ids(r.name)[0] !== r.id).map((r) => r.id), [], "el nombre completo va primero");
+  });
+  test("Pasos: un terrón que queda entero no se integra, y un trago armado puede revolverse sin completar", () => {
+    const actions = (id) => buildSteps(recById[id]).map((s) => s.action);
+    assert(["champagne-cocktail", "el-alfonso", "moonwalk-cocktail"].every((id) => !actions(id).includes("integrate") && actions(id).includes("top")), "terrón");
+    eq(actions("passion-fruit-caipirinha"), ["chill", "muddle", "build", "final-stir"], "caipirinha de maracuyá");
   });
   test("Distancia de edición", () => eq([editDistance("mojto", "mojito"), editDistance("ngeroni", "negroni"), editDistance("gin", "vodka")], [1, 1, 3], "distancias"));
   test("Filtro de perfil combinado (amargo + seco)", () => {

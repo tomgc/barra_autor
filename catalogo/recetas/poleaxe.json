@@ -1,0 +1,68 @@
+{
+  "id": "poleaxe",
+  "name": "Poleaxe",
+  "family": "Shot",
+  "source": "author",
+  "validation": "verified",
+  "order": 635,
+  "collections": [
+    "whiskey"
+  ],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "bitter",
+    "herbal",
+    "spirit-forward"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Simon Difford, abril de 2023, a partir del Peaty Monte de Asher Günther. Es un M & M con whisky ahumado en lugar de mezcal.",
+    "year": 2023
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/19170/poleaxe"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "islay-scotch",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          },
+          "note": "Single malt ahumado; la fuente no exige que sea de Islay"
+        },
+        {
+          "ingredientId": "montenegro",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Vaso de shot",
+      "glassId": "shot",
+      "garnish": "Rocío de whisky ahumado, con atomizador",
+      "garnishItems": [],
+      "specNote": "Los ingredientes van fríos, de refrigerador."
+    }
+  ]
+}

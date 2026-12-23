@@ -1,0 +1,77 @@
+{
+  "id": "russian-lude-shot",
+  "name": "Russian Lude Shot",
+  "family": "Shot",
+  "source": "classic",
+  "validation": "verified",
+  "order": 638,
+  "collections": [],
+  "baseSpirit": "vodka",
+  "profile": [
+    "herbal",
+    "sweet",
+    "spirit-forward"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Shot popular en la década de 1980, cuando estaba en la carta de los restaurantes T.G.I. Friday's."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1719/russian-lude-shot"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "vanilla-anise-liqueur",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "stage": "layer",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "green-chartreuse",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "stage": "layer",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "vodka",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base",
+          "stage": "layer",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Vaso de shot",
+      "glassId": "shot",
+      "garnish": "Sin decoración",
+      "garnishItems": [],
+      "specNote": "Los ingredientes van fríos, de refrigerador."
+    }
+  ]
+}

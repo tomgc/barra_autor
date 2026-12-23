@@ -1,0 +1,94 @@
+{
+  "id": "mulled-white-wine",
+  "name": "Mulled White Wine",
+  "family": "Digestivo",
+  "source": "classic",
+  "validation": "verified",
+  "order": 785,
+  "collections": [],
+  "baseSpirit": "wine",
+  "profile": [
+    "spiced",
+    "fruity"
+  ],
+  "difficulty": 2,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3428/mulled-white-wine"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "dry-white-wine",
+          "amount": 100,
+          "unit": "ml",
+          "role": "base",
+          "top": true,
+          "published": {
+            "amount": 100,
+            "unit": "ml"
+          },
+          "note": "Chardonnay, caliente"
+        },
+        {
+          "ingredientId": "apple-juice",
+          "amount": 25,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 25,
+            "unit": "ml"
+          },
+          "note": "Turbio y sin azúcar, caliente"
+        },
+        {
+          "ingredientId": "lemon",
+          "amount": 5,
+          "unit": "ml",
+          "role": "acid",
+          "top": true,
+          "published": {
+            "amount": 5,
+            "unit": "ml"
+          },
+          "note": "Caliente, junto con el vino"
+        },
+        {
+          "ingredientId": "drambuie",
+          "amount": 25,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 25,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none",
+        "warmGlass": true
+      },
+      "glass": "Copa Irish Coffee",
+      "glassId": "irish-coffee",
+      "garnish": "Rodaja de limón con clavos de olor y rama de canela",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "wheel"
+        },
+        {
+          "item": "cinnamon"
+        }
+      ],
+      "specNote": "El vino, el jugo de manzana y el limón se calientan antes, juntos y a fuego suave, en una olla."
+    }
+  ]
+}

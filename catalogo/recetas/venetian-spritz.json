@@ -1,0 +1,89 @@
+{
+  "id": "venetian-spritz",
+  "name": "Venetian Spritz",
+  "family": "Highball",
+  "source": "classic",
+  "validation": "verified",
+  "order": 804,
+  "collections": [
+    "highballs",
+    "low-abv",
+    "verano"
+  ],
+  "baseSpirit": "bitter",
+  "profile": [
+    "bitter",
+    "dry",
+    "low-abv",
+    "sparkling"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1861/spritz-al-bitter-spritz-veneziano"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "top": true,
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "Prosecco extra dry"
+        },
+        {
+          "ingredientId": "campari",
+          "amount": 40,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 40,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "soda",
+          "amount": 20,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Piel de naranja exprimida y descartada, y aceituna verde en brocheta",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "peel"
+        },
+        {
+          "item": "olive",
+          "form": "skewer"
+        }
+      ],
+      "finalStir": true
+    }
+  ],
+  "parentId": "spritz"
+}

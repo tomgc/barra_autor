@@ -1,0 +1,81 @@
+{
+  "id": "batida-de-banana",
+  "name": "Batida de Banana",
+  "family": "Tiki",
+  "source": "classic",
+  "validation": "verified",
+  "order": 762,
+  "collections": [
+    "verano"
+  ],
+  "baseSpirit": "cachaca",
+  "profile": [
+    "sweet",
+    "fruity"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "La batida es un trago tradicional de Brasil; su nombre alude a que se bate."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2280/batida-de-banana"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "cachaca",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "Sin envejecer"
+        },
+        {
+          "ingredientId": "banana",
+          "amount": 1,
+          "unit": "unit",
+          "role": "texture",
+          "published": {
+            "amount": 1,
+            "unit": "unit"
+          },
+          "note": "Pelado y bien maduro"
+        },
+        {
+          "ingredientId": "condensed-milk",
+          "amount": 30,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "blend",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Collins",
+      "glassId": "collins",
+      "garnish": "Trozo de plátano en el borde",
+      "garnishItems": [
+        {
+          "item": "fruit"
+        }
+      ],
+      "specNote": "Se licúa con una medida de 6 oz (unos 180 ml) de hielo triturado y se sirve con pajita."
+    }
+  ]
+}

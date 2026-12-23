@@ -1,0 +1,81 @@
+{
+  "id": "la-perla",
+  "name": "La Perla",
+  "family": "Manhattan",
+  "source": "author",
+  "validation": "verified",
+  "order": 709,
+  "collections": [],
+  "baseSpirit": "tequila",
+  "profile": [
+    "spirit-forward",
+    "dry",
+    "fruity"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Jacques Bezuidenhout, Tres Agaves, San Francisco, 2005.",
+    "year": 2005
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/3006/la-perla"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 45,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "Reposado"
+        },
+        {
+          "ingredientId": "fino-sherry",
+          "amount": 45,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 45,
+            "unit": "ml"
+          },
+          "note": "La fuente usa manzanilla"
+        },
+        {
+          "ingredientId": "pear-liqueur",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa coupé",
+      "glassId": "coupe",
+      "garnish": "Piel de limón exprimida sobre el trago",
+      "garnishItems": [
+        {
+          "item": "lemon",
+          "form": "peel"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "extradition",
+  "name": "Extradition",
+  "family": "Smash",
+  "source": "author",
+  "validation": "verified",
+  "order": 756,
+  "collections": [
+    "pisco",
+    "verano"
+  ],
+  "baseSpirit": "pisco",
+  "profile": [
+    "fruity",
+    "sweet"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "year": 2001,
+    "text": "Francis Timmons, bar Detroit, Londres, 2001."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/734/extradition"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "strawberry",
+          "amount": 3,
+          "unit": "unit",
+          "role": "modifier",
+          "stage": "muddle",
+          "published": {
+            "amount": 3,
+            "unit": "unit"
+          },
+          "note": "Pequeñas, maduras y sin hojas"
+        },
+        {
+          "ingredientId": "pisco",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "apple-juice",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "Turbio y sin azúcar añadida"
+        },
+        {
+          "ingredientId": "passion-fruit-syrup",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes"
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Frutilla",
+      "garnishItems": [
+        {
+          "item": "berries"
+        }
+      ],
+      "specNote": "Se cuela con colador fino, para retener la pulpa de la frutilla."
+    }
+  ]
+}

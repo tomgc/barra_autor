@@ -1,0 +1,103 @@
+{
+  "id": "chicago",
+  "name": "Chicago",
+  "family": "Champagne Cocktail",
+  "source": "classic",
+  "validation": "verified",
+  "order": 793,
+  "collections": [],
+  "baseSpirit": "brandy",
+  "profile": [
+    "dry",
+    "sparkling"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "text": "Figura en el libro de Robert Vermeire de 1922, en The Savoy Cocktail Book de 1930 y en la primera edición de la guía Old Mr. Boston, de 1935. También se conoce como Fancy Brandy Cocktail."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/16019/chicago"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "cognac",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          },
+          "note": "VSOP"
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 5,
+            "unit": "ml"
+          },
+          "note": "La fuente pide curaçao seco"
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 2.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 2.5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 1,
+          "unit": "dash",
+          "role": "bitters",
+          "published": {
+            "amount": 1,
+            "unit": "dash"
+          }
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 150,
+          "unit": "ml",
+          "role": "mixer",
+          "top": true,
+          "published": {
+            "amount": 150,
+            "unit": "ml"
+          },
+          "note": "Frío"
+        }
+      ],
+      "method": "stir",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Copa flauta",
+      "glassId": "flauta",
+      "garnish": "Borde de azúcar",
+      "garnishItems": [
+        {
+          "item": "sugar",
+          "form": "rim"
+        }
+      ],
+      "specNote": "El borde se humedece por fuera con jugo de naranja antes de pasarlo por azúcar."
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "pyramid-punch",
+  "name": "Pyramid Punch",
+  "parentId": "pisco-punch",
+  "family": "Punch",
+  "source": "author",
+  "validation": "verified",
+  "order": 757,
+  "collections": [
+    "pisco",
+    "verano"
+  ],
+  "baseSpirit": "pisco",
+  "profile": [
+    "fruity",
+    "spiced",
+    "herbal"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "year": 2006,
+    "text": "Simon Difford, 2006. Variación del Pisco Punch del bar Bank Exchange; el nombre alude a la pirámide Transamerica, construida en su antiguo terreno en San Francisco."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/2553/pyramid-punch"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "pisco",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "st-germain",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "pineapple",
+          "amount": 60,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "grapefruit",
+          "amount": 15,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "Pomelo rosado"
+        },
+        {
+          "ingredientId": "allspice-dram",
+          "amount": 1.25,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 1.25,
+            "unit": "ml"
+          }
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "cubes",
+        "chilledGlass": true
+      },
+      "glass": "Copa sling",
+      "glassId": "sling",
+      "garnish": "Trozo de piña en el borde",
+      "garnishItems": [
+        {
+          "item": "pineapple",
+          "form": "wedge"
+        }
+      ],
+      "specNote": "Sin licor de pimienta de Jamaica, la fuente propone machacar dos clavos de olor en la coctelera antes de agregar lo demás."
+    }
+  ]
+}

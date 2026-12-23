@@ -1,0 +1,112 @@
+{
+  "id": "brandy-old-fashioned",
+  "name": "Brandy Old Fashioned",
+  "parentId": "old-fashioned",
+  "family": "Old Fashioned",
+  "source": "riff",
+  "validation": "verified",
+  "order": 740,
+  "collections": [],
+  "baseSpirit": "brandy",
+  "profile": [
+    "spirit-forward",
+    "fruity",
+    "sweet"
+  ],
+  "difficulty": 1,
+  "origin": {
+    "text": "Versión del Old Fashioned popular en Wisconsin, Estados Unidos, donde es el trago del estado y suele completarse con una gaseosa."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/5101/brandy-old-fashioned-wisconsin-style"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-23",
+      "ingredients": [
+        {
+          "ingredientId": "orange",
+          "amount": 1,
+          "unit": "wedge",
+          "role": "modifier",
+          "stage": "muddle",
+          "published": {
+            "amount": 1,
+            "unit": "wedge"
+          },
+          "note": "Fruta fresca, no jugo"
+        },
+        {
+          "ingredientId": "maraschino-cherry",
+          "amount": 1,
+          "unit": "unit",
+          "role": "modifier",
+          "stage": "muddle",
+          "published": {
+            "amount": 1,
+            "unit": "unit"
+          },
+          "note": "De frasco, en almíbar"
+        },
+        {
+          "ingredientId": "demerara-syrup",
+          "amount": 5,
+          "unit": "ml",
+          "role": "sweetener",
+          "stage": "muddle",
+          "published": {
+            "amount": 5,
+            "unit": "ml"
+          },
+          "note": "Dos partes de azúcar demerara, mascabado o morena por una de agua"
+        },
+        {
+          "ingredientId": "angostura",
+          "amount": 2,
+          "unit": "dash",
+          "role": "bitters",
+          "stage": "muddle",
+          "published": {
+            "amount": 2,
+            "unit": "dash"
+          }
+        },
+        {
+          "ingredientId": "cognac",
+          "amount": 60,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 60,
+            "unit": "ml"
+          },
+          "note": "VSOP; en Wisconsin se usa brandy estadounidense"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "crushed",
+        "chilledGlass": true
+      },
+      "glass": "Vaso Old Fashioned",
+      "glassId": "old-fashioned",
+      "garnish": "Rodaja de naranja y cereza marrasquino en brocheta",
+      "garnishItems": [
+        {
+          "item": "orange",
+          "form": "wheel"
+        },
+        {
+          "item": "cherry",
+          "form": "skewer"
+        }
+      ],
+      "specNote": "La naranja, la cereza, el jarabe y el amargo se machacan en el vaso; después van el brandy y el hielo picado."
+    }
+  ]
+}
