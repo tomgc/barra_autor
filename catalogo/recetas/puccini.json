@@ -7,12 +7,10 @@
   "validation": "verified",
   "order": 593,
   "collections": [
-    "low-abv",
     "verano"
   ],
   "baseSpirit": "wine",
   "profile": [
-    "low-abv",
     "sparkling",
     "citrus"
   ],

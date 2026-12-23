@@ -7,12 +7,10 @@
   "parentId": "negroni",
   "order": 39,
   "collections": [
-    "negroni-variations",
-    "low-abv"
+    "negroni-variations"
   ],
   "baseSpirit": "bitter",
   "profile": [
-    "low-abv",
     "bitter",
     "sparkling"
   ],

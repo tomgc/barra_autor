@@ -7,13 +7,11 @@
   "parentId": "spritz",
   "order": 107,
   "collections": [
-    "low-abv",
     "verano",
     "highballs"
   ],
   "baseSpirit": "bitter",
   "profile": [
-    "low-abv",
     "bitter",
     "sparkling",
     "highball"

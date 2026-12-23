@@ -120,6 +120,10 @@ export function runTests() {
     const bad = INGREDIENTS.filter((i) => (i.brands ?? []).some((b) => normalizeText(i.name).includes(normalizeText(b)))).map((i) => i.id);
     eq(bad, [], "nombres con marca");
   });
+  test("Low ABV: ninguna receta con esa etiqueta pasa de 18 ml de alcohol puro (D39)", () => {
+    const pure = (r) => r.ingredients.reduce((sum, l) => sum + (toMl(l.amount, l.unit) ?? 0) * (ingById[l.ingredientId].abv ?? 0) / 100, 0);
+    eq([...RECIPES, ...RECETAS_PROPIAS].filter((r) => r.profile.includes("low-abv") && pure(r) > 18).map((r) => r.id), [], "con más alcohol");
+  });
   test("Hojas y ramitas de menta no suman volumen", () => {
     eq([toMl(6, "leaf"), formatAmount({ amount: 6, unit: "leaf" }), formatAmount({ amount: 1, unit: "sprig" })], [null, "6 hojas", "1 ramita"], "menta");
   });

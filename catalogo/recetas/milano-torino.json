@@ -6,12 +6,10 @@
   "validation": "verified",
   "order": 33,
   "collections": [
-    "negroni-variations",
-    "low-abv"
+    "negroni-variations"
   ],
   "baseSpirit": "bitter",
   "profile": [
-    "low-abv",
     "bitter",
     "sweet"
   ],

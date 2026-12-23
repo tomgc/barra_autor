@@ -6,12 +6,10 @@
   "validation": "verified",
   "order": 226,
   "collections": [
-    "low-abv",
     "verano"
   ],
   "baseSpirit": "vermouth",
   "profile": [
-    "low-abv",
     "sparkling",
     "herbal",
     "fruity"

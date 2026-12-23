@@ -7,13 +7,11 @@
   "order": 135,
   "collections": [
     "martini-specs",
-    "gin",
-    "low-abv"
+    "gin"
   ],
   "baseSpirit": "gin",
   "profile": [
     "dry",
-    "low-abv",
     "herbal"
   ],
   "difficulty": 1,

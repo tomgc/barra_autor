@@ -5,12 +5,9 @@
   "source": "author",
   "validation": "verified",
   "order": 266,
-  "collections": [
-    "low-abv"
-  ],
+  "collections": [],
   "baseSpirit": "wine",
   "profile": [
-    "low-abv",
     "sweet",
     "bitter"
   ],
