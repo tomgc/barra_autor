@@ -1,6 +1,6 @@
 # barra de autor: plan de proyecto
 
-Versión 39 (2026-12-23). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
+Versión 40 (2026-12-23). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
 
 ## 1. Decisiones tomadas
 
@@ -129,6 +129,17 @@ Clasificación hipotética, verificar con la investigación de F1. Desde D20, la
 
 ## 7. Próximo paso
 
+### Para la sesión 5 (2026-12-23)
+
+Tomás decidió seguir con los mismos pendientes y sumar uno:
+
+- [ ] Revisiones en el teléfono, al final: Mi barra desde fotos (N9, con P5), márgenes e ícono (P3) e ilustraciones (P8). Parten por exportar un respaldo.
+- [ ] P18: nutrir más la lista de recetas (pedido de Tomás, 2026-12-23). Una cuarta ola por encargo, con los mensajes de lectura al día: decoración (P16), tope de Low ABV (D39), lo que no se revuelve nunca (D40) y palabras nuevas en `catalogo/sinonimos.json`. Las tres primeras olas y los shots suman 634 recetas, casi todas de Difford's: conviene buscar en otras fuentes o temas.
+
+Ideas propuestas y sin decidir; no se abordan hasta que Tomás elija: aviso y respaldo de un toque; "Hecho en casa" (jarabes, cordiales y purés con fuente); carta para invitados con enlace o QR; libro en PDF de las recetas propias; ruta para aprender con clásicos esenciales.
+
+### Ruta de la sesión 4
+
 Ruta de la sesión 4 (2026-12-22). Tomás postergó para el final todas las revisiones en el teléfono: Mi barra desde fotos (N9, con P5), márgenes e ícono (P3) e ilustraciones (P8). Antes de reinstalar la app para revisar el ícono se exporta un respaldo, y N9 parte de ese respaldo: "Combinar" no toca el inventario y "Reemplazar todo" borra favoritas e historial si el archivo no los trae.
 
 - [x] P17: `R/31` distingue "a mano" de "ninguna" cuando la página trae una línea sin cifra, un rango, una mezcla o un jarabe convertido, y dice qué cantidad no calza. Con las lecturas de la primera ola, las cuatro recetas que daba por malas sin serlo pasan a "a mano" y Greenpoint sigue en "ninguna".
@@ -203,6 +214,7 @@ Ruta acordada el 2026-10-14 (después de D20):
 | 2026-12-22 | `finalStir` se publicó en `mba-v18` sin agregarlo a los campos que cambian al elegir otra spec (`SPEC_FIELDS`): el paso se habría arrastrado a una spec que no lo pide. Ninguna receta con dos specs lo usa todavía | Agregado, con una prueba. Un campo nuevo de la spec se agrega en `R/30_compilar_catalogo.R` y también en `js/engine/specs.js` |
 | 2026-12-22 | "Copiar mensaje" (N8) se publicó en `mba-v20` con letra oscura sobre fondo oscuro: heredó el fondo de los botones del árbol de familias, y las capturas revisadas no incluían ese tramo de la pantalla | Corregido en `mba-v21`. Antes de entregar una vista nueva se mira la captura completa y se mide el contraste de sus botones |
 | 2026-12-23 | Al preparar los shots se escribieron como hechos cosas sin respaldo: el total de pruebas antes de correrlas, "leídas dos veces" sin una lectura independiente, la graduación de Baileys de memoria, el origen del nombre del Green Tea Shot y el calafate como cerrado con una sola búsqueda. Nada llegó a versionarse | Se releyeron las 14 páginas con un lector independiente y se verificó o quitó cada afirmación; la relectura corrigió además el color de la menta del Pousse-Café. Las cifras se escriben después de medirlas, y un "no existe" necesita más de una búsqueda |
+| 2026-12-23 | El encargo de la tercera ola no autorizó sus JSON en `50_datos_versionados_autorizados.md`, como sí se había hecho con las dos anteriores, y se publicaron así. Se detectó al correr la compuerta de cierre | Autorizados, con el patrón de RUT y de correos en 0. Un encargo que versiona datos agrega su línea en el mismo commit que lo entrega |
 | 2026-12-23 | Al pedir la aprobación de D39 se nombró a Midori Sour y se omitió a Milano-Torino: la lista se escribió a mano desde cifras redondeadas (las dos decían 18) | Se aplicó el criterio exacto y se le avisó a Tomás. Una lista que se pide aprobar sale del mismo cálculo que después la aplica |
 
 ## 10. Validación final (§49 de la spec), 2026-10-07
