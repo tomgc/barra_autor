@@ -1,0 +1,110 @@
+{
+  "id": "pousse-cafe",
+  "name": "Pousse-Café",
+  "family": "Shot",
+  "source": "classic",
+  "validation": "verified",
+  "order": 610,
+  "collections": [],
+  "baseSpirit": "liqueur",
+  "profile": [
+    "sweet",
+    "spirit-forward"
+  ],
+  "difficulty": 3,
+  "origin": {
+    "text": "Muy probablemente, Francia."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1595/pousse-cafe"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "grenadine",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          },
+          "stage": "layer"
+        },
+        {
+          "ingredientId": "coffee-liqueur",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          },
+          "stage": "layer"
+        },
+        {
+          "ingredientId": "creme-de-menthe-white",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          },
+          "stage": "layer"
+        },
+        {
+          "ingredientId": "cointreau",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          },
+          "stage": "layer"
+        },
+        {
+          "ingredientId": "bourbon",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          },
+          "stage": "layer"
+        },
+        {
+          "ingredientId": "rum-jamaican",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          },
+          "note": "Blanco, sin añejar y de alta graduación",
+          "stage": "layer"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Vaso de shot",
+      "glassId": "shot",
+      "garnish": "Sin garnish",
+      "garnishItems": [],
+      "specNote": "Los ingredientes van fríos, de refrigerador."
+    }
+  ]
+}

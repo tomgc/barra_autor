@@ -10,6 +10,8 @@ export const DILUTION_SOURCE = "Cocktails & Bars (2018): stir 40-45 %, shake ~30
 
 export function dilutionFor(recipe) {
   const hasTop = recipe.ingredients.some((l) => l.top || l.role === "mixer");
+  // En capas y sin hielo no entra agua.
+  if (recipe.ingredients.some((l) => l.stage === "layer") && (recipe.ice?.serve ?? "none") === "none") return { rate: 0, assumed: false, label: "layer" };
   if (recipe.method === "stir") return { rate: 0.425, assumed: false, label: "stir" };
   if (recipe.method === "shake") return { rate: 0.3, assumed: false, label: "shake" };
   // Licuado (blend): sin fuente en Cocktails & Bars; se usa el mismo 20 % supuesto del build, marcado como supuesto.

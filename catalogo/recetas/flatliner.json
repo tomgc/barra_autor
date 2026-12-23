@@ -1,0 +1,76 @@
+{
+  "id": "flatliner",
+  "name": "Flatliner",
+  "family": "Shot",
+  "source": "classic",
+  "validation": "verified",
+  "order": 615,
+  "collections": [],
+  "baseSpirit": "tequila",
+  "profile": [
+    "sweet",
+    "spirit-forward",
+    "spiced"
+  ],
+  "difficulty": 2,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/760/flatliner"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "sambuca",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          },
+          "stage": "layer"
+        },
+        {
+          "ingredientId": "tequila",
+          "amount": 22.5,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 22.5,
+            "unit": "ml"
+          },
+          "note": "Reposado",
+          "stage": "layer"
+        },
+        {
+          "ingredientId": "hot-sauce",
+          "amount": 8,
+          "unit": "drop",
+          "role": "modifier",
+          "published": {
+            "amount": 8,
+            "unit": "drop"
+          },
+          "note": "A gotas",
+          "stage": "float"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Vaso de shot",
+      "glassId": "shot",
+      "garnish": "Sin garnish",
+      "garnishItems": [],
+      "specNote": "La salsa picante baja por el tequila y dibuja una línea sobre la sambuca."
+    }
+  ]
+}

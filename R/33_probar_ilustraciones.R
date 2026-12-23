@@ -67,6 +67,13 @@ probar("los mismos datos dan el mismo dibujo", identical(svg, componer(base)$svg
 probar("lleva su marca y su descripción", grepl('data-origen="compuesta"', svg, fixed = TRUE) && grepl('aria-label="Ilustración de Daiquiri', svg, fixed = TRUE))
 probar("no quedan marcadores sin reemplazar", !any(vapply(catalogadas, \(x) grepl("{{", x$svg, fixed = TRUE), logical(1))))
 probar("un nombre con comillas y signos no rompe el archivo", !is.null(pixeles(componer(receta(name = 'Gin & "Tónico" <x>'))$svg)))
+probar("un trago en capas lleva una franja por capa, la primera abajo", {
+  capa <- \(id, ml) list(ingredientId = id, amount = ml, unit = "ml", role = "modifier", stage = "layer")
+  svg <- componer(receta(spec = list(method = "build", glassId = "shot", ice = list(serve = "none"), ingredients = list(capa("grenadine", 10), capa("cream", 30)))))$svg
+  liquido <- regmatches(svg, regexpr('id="liq"[^§]*?</linearGradient>', svg, perl = TRUE))
+  paradas <- regmatches(liquido, gregexpr('(?<=<stop offset=")[^"]+', liquido, perl = TRUE))[[1]]
+  identical(paradas, c("0", "0.75", "0.75", "1"))
+})
 probar("un vaso desconocido avisa y no escribe", { x <- componer(receta(spec = list(glassId = "no-existe"))); is.null(x$svg) && grepl("vaso sin pieza", x$avisos) })
 probar("un garnish desconocido avisa y se dibuja lo demás", { x <- componer(receta(spec = list(garnishItems = list(list(item = "no-existe"))))); !is.null(x$svg) && any(grepl("garnish sin pieza", x$avisos)) })
 

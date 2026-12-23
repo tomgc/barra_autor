@@ -1,0 +1,92 @@
+{
+  "id": "green-tea-shot",
+  "name": "Green Tea Shot",
+  "family": "Shot",
+  "source": "classic",
+  "validation": "verified",
+  "order": 620,
+  "collections": [],
+  "baseSpirit": "whiskey",
+  "profile": [
+    "sour",
+    "fruity"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/15752/green-tea-shot"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "irish-whiskey",
+          "amount": 15,
+          "unit": "ml",
+          "role": "base",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "peach-liqueur",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 10,
+          "unit": "ml",
+          "role": "acid",
+          "published": {
+            "amount": 10,
+            "unit": "ml"
+          }
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 2.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 2.5,
+            "unit": "ml",
+            "as": "jarabe 2:1"
+          }
+        },
+        {
+          "ingredientId": "lemon-lime-soda",
+          "amount": 15,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "top": true
+        }
+      ],
+      "method": "shake",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Vaso de shot",
+      "glassId": "shot",
+      "garnish": "Sin garnish",
+      "garnishItems": [],
+      "specNote": "No lleva té."
+    }
+  ]
+}

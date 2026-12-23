@@ -1,0 +1,70 @@
+{
+  "id": "slippery-nipple",
+  "name": "Slippery Nipple",
+  "family": "Shot",
+  "source": "classic",
+  "validation": "verified",
+  "order": 609,
+  "collections": [],
+  "baseSpirit": "liqueur",
+  "profile": [
+    "sweet"
+  ],
+  "difficulty": 2,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/1779/slippery-nipple"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "grenadine",
+          "amount": 7.5,
+          "unit": "ml",
+          "role": "sweetener",
+          "published": {
+            "amount": 7.5,
+            "unit": "ml"
+          },
+          "stage": "layer"
+        },
+        {
+          "ingredientId": "sambuca",
+          "amount": 20,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          },
+          "stage": "layer"
+        },
+        {
+          "ingredientId": "irish-cream",
+          "amount": 20,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 20,
+            "unit": "ml"
+          },
+          "stage": "layer"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none"
+      },
+      "glass": "Vaso de shot",
+      "glassId": "shot",
+      "garnish": "Sin garnish",
+      "garnishItems": []
+    }
+  ]
+}

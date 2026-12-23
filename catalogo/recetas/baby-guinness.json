@@ -1,0 +1,61 @@
+{
+  "id": "baby-guinness",
+  "name": "Baby Guinness",
+  "family": "Shot",
+  "source": "classic",
+  "validation": "verified",
+  "order": 608,
+  "collections": [],
+  "baseSpirit": "liqueur",
+  "profile": [
+    "sweet"
+  ],
+  "difficulty": 1,
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/141/baby-guinness"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "coffee-liqueur",
+          "amount": 30,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 30,
+            "unit": "ml"
+          },
+          "stage": "layer"
+        },
+        {
+          "ingredientId": "irish-cream",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "stage": "layer"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none",
+        "chilledGlass": true
+      },
+      "glass": "Vaso de shot",
+      "glassId": "shot",
+      "garnish": "Sin garnish",
+      "garnishItems": [],
+      "specNote": "Los ingredientes van fríos, de refrigerador. Parece una pinta de stout en miniatura, pero no lleva cerveza."
+    }
+  ]
+}

@@ -99,5 +99,12 @@
   {
     "id": "irish-coffee",
     "name": "Copa Irish Coffee"
+  },
+  {
+    "id": "shot",
+    "name": "Vaso de shot",
+    "aliases": [
+      "Shot"
+    ]
   }
 ]

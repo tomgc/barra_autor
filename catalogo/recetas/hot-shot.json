@@ -1,0 +1,77 @@
+{
+  "id": "hot-shot",
+  "name": "Hot Shot",
+  "family": "Shot",
+  "source": "author",
+  "validation": "verified",
+  "order": 616,
+  "collections": [],
+  "baseSpirit": "liqueur",
+  "profile": [
+    "sweet"
+  ],
+  "difficulty": 2,
+  "origin": {
+    "year": 1987,
+    "text": "Creado en 1987 por el bartender sueco Bosse Bergström para un concurso de tragos con café en Estocolmo."
+  },
+  "references": [
+    {
+      "source": "diffords",
+      "url": "https://www.diffordsguide.com/cocktails/recipe/986/hot-shot"
+    }
+  ],
+  "specs": [
+    {
+      "id": "diffords",
+      "source": "diffords",
+      "accessed": "2026-12-22",
+      "ingredients": [
+        {
+          "ingredientId": "vanilla-anise-liqueur",
+          "amount": 15,
+          "unit": "ml",
+          "role": "modifier",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "stage": "layer"
+        },
+        {
+          "ingredientId": "filter-coffee",
+          "amount": 15,
+          "unit": "ml",
+          "role": "mixer",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "Caliente",
+          "stage": "layer"
+        },
+        {
+          "ingredientId": "cream",
+          "amount": 15,
+          "unit": "ml",
+          "role": "texture",
+          "published": {
+            "amount": 15,
+            "unit": "ml"
+          },
+          "note": "Apenas batida",
+          "stage": "layer"
+        }
+      ],
+      "method": "build",
+      "ice": {
+        "serve": "none",
+        "warmGlass": true
+      },
+      "glass": "Vaso de shot",
+      "glassId": "shot",
+      "garnish": "Sin garnish",
+      "garnishItems": []
+    }
+  ]
+}

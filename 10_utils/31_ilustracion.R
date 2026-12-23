@@ -223,10 +223,20 @@ con_espuma <- c("egg-white", "aquafaba")
 
 semilla_de <- function(id) sum(utf8ToInt(id) * seq_len(nchar(id))) %% 9973 + 1
 
+# Con franjas (tragos en capas), cada color ocupa su alto y no se mezcla con el vecino.
+paradas_en_capas <- function(franjas) {
+  alto <- rev(franjas$parte)
+  hasta <- cumsum(alto) / sum(alto)
+  desde <- c(0, hasta[-length(hasta)])
+  color <- rev(franjas$hex)
+  paste(sprintf('<stop offset="%s" stop-color="%s"></stop>\n<stop offset="%s" stop-color="%s"></stop>', round(desde, 3), color, round(hasta, 3), color), collapse = "\n")
+}
 # Un jarabe servido al final se hunde (la granadina del Tequila Sunrise); lo demás flota.
-defs_de <- function(semilla, tonos, flotador, se_hunde, propias, espuma) {
+defs_de <- function(semilla, tonos, flotador, se_hunde, propias, espuma, franjas = NULL) {
   s <- semilla %% 90 + 8
-  paradas <- if (is.null(flotador)) {
+  paradas <- if (!is.null(franjas)) {
+    paradas_en_capas(franjas)
+  } else if (is.null(flotador)) {
     sprintf('<stop offset="0" stop-color="%s"></stop>\n<stop offset="1" stop-color="%s"></stop>', tonos$arriba, tonos$abajo)
   } else {
     capa <- c(flotador, flotador, tonos$arriba, tonos$abajo)
@@ -283,6 +293,13 @@ componer_ilustracion <- function(r, catalogo, piezas, colores) {
   mezcla <- color_de_mezcla(capas$mezcla, colores, ingredientes)
   flota <- if (length(capas$flotador) > 0) color_de_mezcla(capas$flotador, colores, ingredientes)
   se_hunde <- length(capas$flotador) > 0 && all(vapply(capas$flotador, \(l) identical(ingredientes[[l$ingredientId]]$balanceClass, "syrup"), logical(1)))
+  # De abajo hacia arriba, en el orden en que se vierten.
+  en_capas <- Filter(\(l) identical(l$stage, "layer"), s$ingredients)
+  franjas <- if (length(en_capas) > 1) list(
+    hex = vapply(en_capas, \(l) color_de_mezcla(list(l), colores, ingredientes)$hex, ""),
+    parte = volumenes(en_capas)
+  )
+  if (!is.null(franjas)) { mezcla$hex <- franjas$hex[[1]]; flota <- list(hex = franjas$hex[[length(franjas$hex)]]) }
   tonos <- tonos_de(mezcla$hex)
   ids <- vapply(s$ingredients, \(l) l$ingredientId, "")
   espuma <- any(ids %in% con_espuma) || identical(s$batch, "sour")
@@ -343,7 +360,7 @@ componer_ilustracion <- function(r, catalogo, piezas, colores) {
   svg <- c(
     '<?xml version="1.0" encoding="UTF-8"?>',
     paste0('<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" data-origen="compuesta" aria-label="', escapar(paste0("Ilustración de ", r$name, ": ", s$glass, if (nzchar(s$garnish %||% "")) paste0(", ", s$garnish))), '">'),
-    defs_de(semilla, tonos, if (!crema) flota$hex, se_hunde, pieza$defs, tinta_espuma),
+    defs_de(semilla, tonos, if (!crema) flota$hex, se_hunde, pieza$defs, tinta_espuma, franjas),
     '<rect width="512" height="512" fill="#F3EBDD" filter="url(#paper)"></rect>',
     '<g filter="url(#pencil)">', pieza$capa("fondo"), "</g>",
     '<g filter="url(#pencil)">', liquido, extra, "</g>",

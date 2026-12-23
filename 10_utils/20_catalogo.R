@@ -74,6 +74,8 @@ validar_spec <- function(s, r, cat) {
     if (isTRUE(s$ice$chilledGlass) && isTRUE(s$ice$warmGlass)) "vaso frío y precalentado a la vez",
     if (!is.null(s$finalStir) && !is.logical(s$finalStir)) "finalStir debe ser true o false",
     if (isTRUE(s$finalStir) && !any(vapply(s$ingredients, \(l) isTRUE(l$top), logical(1)))) "finalStir sin nada que complete el vaso",
+    if (sum(vapply(s$ingredients, \(l) identical(l$stage, "layer"), logical(1))) == 1) "una sola línea en capas",
+    if (any(vapply(s$ingredients, \(l) identical(l$stage, "layer"), logical(1))) && !identical(s$method, "build")) "las capas se arman en el vaso (method build)",
     fuera_de(s$glassId %||% "(vacío)", ids_de(cat$vasos), "vaso"),
     unlist(lapply(s$garnishItems, \(g) c(
       fuera_de(g$item, cat$vocab$garnishItems, "garnish"),

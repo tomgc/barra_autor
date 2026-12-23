@@ -805,5 +805,30 @@ Dime si la quieres más seca.`;
     eq(t, { liked: ["Negroni (5 de 5, favorito)", "Manhattan (favorito)"], disliked: ["Daiquiri (2 de 5)"] }, "gustos");
   });
 
+  // ── Shots y tragos en capas ──
+  test("En capas: un solo paso, en el orden de la receta y sin revolver", () => {
+    const layered = RECIPES.filter((r) => r.ingredients.some((l) => l.stage === "layer"));
+    assert(layered.length > 0, "hay recetas en capas");
+    for (const r of layered) {
+      const steps = buildSteps(r);
+      const s = steps.filter((x) => x.action === "layer");
+      eq(s.length, 1, `${r.id}: un paso`);
+      eq(s[0].lines, r.ingredients.flatMap((l, i) => (l.stage === "layer" ? [i] : [])), `${r.id}: orden`);
+      assert(!steps.some((x) => ["integrate", "stir", "shake", "final-stir"].includes(x.action)), `${r.id}: no se mezcla`);
+    }
+  });
+  test("En capas y sin hielo no entra agua", () => {
+    const { dilution, volumeMl } = estimateAbv(recById["b-52"], ingById);
+    eq([dilution.rate, volumeMl], [0, 45], "B-52");
+  });
+  test("Noche: un shot no se propone solo", () => {
+    const all = Object.fromEntries(INGREDIENTS.map((i) => [i.id, { status: "available" }]));
+    for (let seed = 1; seed <= 6; seed += 1) {
+      const menu = planMenu({ recipes: RECIPES, inventory: all, ingredientsById: ingById, options: { size: 5 }, seed });
+      assert(menu.length > 0, "hay carta");
+      eq(menu.filter((m) => recById[m.recipeId].glassId === "shot").map((m) => m.recipeId), [], `semilla ${seed}`);
+    }
+  });
+
   return results;
 }

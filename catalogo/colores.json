@@ -195,5 +195,7 @@
   "fruit-cup-liqueur": {"color": "#8E3A1C", "fuerza": 1.4},
   "southern-whiskey-liqueur": "#C98A3E",
   "melon-liqueur": {"color": "#7FBF3A", "fuerza": 1.7},
-  "hot-water": "#F6F8F6"
+  "hot-water": "#F6F8F6",
+  "irish-cream": {"color": "#C99F70", "turbio": 0.35},
+  "sambuca": "#F4F5F0"
 }

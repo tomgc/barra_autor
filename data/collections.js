@@ -34,5 +34,6 @@ export const GLASSES = [
   {"id":"julep","name":"Vaso julep"},
   {"id":"mule","name":"Taza Mule"},
   {"id":"tiki","name":"Vaso tiki"},
-  {"id":"irish-coffee","name":"Copa Irish Coffee"}
+  {"id":"irish-coffee","name":"Copa Irish Coffee"},
+  {"id":"shot","name":"Vaso de shot"}
 ];

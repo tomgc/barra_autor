@@ -170,6 +170,7 @@
     "texture"
   ],
   "stages": [
+    "layer",
     "muddle",
     "rinse",
     "float",
@@ -253,6 +254,7 @@
     "Negroni",
     "Old Fashioned",
     "Punch",
+    "Shot",
     "Smash",
     "Sour",
     "Tiki"

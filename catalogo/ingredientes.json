@@ -3466,5 +3466,45 @@
     "brands": [],
     "substitutes": [],
     "inInitialInventory": false
+  },
+  {
+    "id": "irish-cream",
+    "name": "Crema irlandesa",
+    "category": "modifier",
+    "spiritFamily": "liqueur",
+    "abv": 17,
+    "balanceClass": "sweet-liqueur",
+    "aliases": [
+      "irish cream",
+      "licor de crema irlandesa"
+    ],
+    "brands": [
+      "Baileys"
+    ],
+    "substitutes": [],
+    "inInitialInventory": false,
+    "abvNote": "Baileys Original declara 17 % en su sitio"
+  },
+  {
+    "id": "sambuca",
+    "name": "Sambuca",
+    "category": "modifier",
+    "spiritFamily": "anise",
+    "abv": 38,
+    "abvNote": "Supuesto: la graduación varía según la marca",
+    "balanceClass": "sweet-liqueur",
+    "aliases": [
+      "licor de anís italiano"
+    ],
+    "brands": [
+      "Luxardo"
+    ],
+    "substitutes": [
+      {
+        "id": "anisette",
+        "note": "Sabor cercano"
+      }
+    ],
+    "inInitialInventory": false
   }
 ]

@@ -48,7 +48,7 @@ Cada receta tiene una o más **specs**, una por fuente. La primera es la que se 
 | `source` | Fuente de la que sale; debe estar en `references`. `sourceInferred: true` marca las que falta confirmar |
 | `ingredients` | Líneas con `ingredientId`, `amount`, `unit` y `role` |
 | `published` (en una línea) | Cifra tal como la publica la fuente, si se convirtió |
-| `stage` (en una línea) | Momento especial: `rinse` enjuagar el vaso, `muddle` machacar, `float` al final y encima, `side` aparte |
+| `stage` (en una línea) | Momento especial: `rinse` enjuagar el vaso, `muddle` machacar, `float` al final y encima, `layer` en capas y en el orden de la receta (solo con `build`), `side` aparte |
 | `top`, `optional`, `alternatives` (en una línea) | Completa el vaso; no se exige; reemplazos con cantidad propia (terrón por jarabe) |
 | `method`, `ice`, `glass`, `glassId` | Método, hielo, vaso como lo dice la fuente y su equivalente de `catalogo/vasos.json` |
 | `garnish`, `garnishItems` | Texto y versión en datos |

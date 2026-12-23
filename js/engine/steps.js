@@ -2,7 +2,7 @@
 // garnish y el momento de cada línea). No reproduce el texto de ninguna fuente ni propone tiempos.
 //
 // Momento de una línea (stage): rinse (enjuagar el vaso), muddle (machacar), float (al final, encima),
-// side (se sirve aparte). Sin stage: las líneas top completan el vaso y el resto entra en la mezcla.
+// layer (en capas, en el orden de la receta), side (se sirve aparte). Sin stage: las líneas top completan el vaso y el resto entra en la mezcla.
 
 const ICE_ON = { cubes: "sobre cubos", "large-cube": "sobre un cubo grande", crushed: "sobre hielo picado" };
 const ICE_IN = { cubes: "con cubos", "large-cube": "con un cubo grande", crushed: "con hielo picado" };
@@ -36,6 +36,8 @@ export function buildSteps(recipe) {
   if (inGlass) {
     if (main.length) add("build", "Arma en el vaso", [glass, ICE_IN[serve]].filter(Boolean).join(", "), main);
     if (main.length > 1) add("integrate", "Integra con suavidad");
+    // En capas: lo más denso primero, cada línea sobre la anterior.
+    if (at("layer").length) add("layer", "Vierte en capas", `${glass}, de a una y en este orden, lento sobre el dorso de una cuchara para que no se mezclen.`, at("layer"));
   } else if (recipe.method === "blend") {
     if (main.length) add("add", "Agrega a la licuadora", "", main);
     add("blend", "Licúa con hielo");

@@ -28,7 +28,7 @@ const totalServings = (menu) => menu.reduce((n, m) => n + m.servings, 0);
 export function nightMoment(recipe, ingredientsById) {
   const profile = effectiveProfile(recipe);
   const ids = recipe.ingredients.map((l) => l.ingredientId);
-  if (profile.some((t) => ["dessert", "creamy", "coffee"].includes(t)) || ids.some((id) => ["cream", "coffee", "filter-coffee", "coffee-liqueur", "coconut-cream"].includes(id))) return "end";
+  if (profile.some((t) => ["dessert", "creamy", "coffee"].includes(t)) || ids.some((id) => ["cream", "coffee", "filter-coffee", "coffee-liqueur", "irish-cream", "coconut-cream"].includes(id))) return "end";
   const abv = estimateAbv(recipe, ingredientsById)?.abv ?? 0;
   if (abv < 14) return "start";
   return "middle";
@@ -92,7 +92,8 @@ export function planMenu({ recipes, inventory, ingredientsById, userState = {}, 
   const sessions = {};
   for (const h of history) if (h.rating > 0) (sessions[h.recipeId] ??= []).push(h.rating);
 
-  const scored = recipes.map((recipe) => {
+  // Un shot no se propone solo para la carta; se puede agregar a mano.
+  const scored = recipes.filter((r) => r.glassId !== "shot").map((recipe) => {
     const chance = rand();
     const ev = evaluateRecipe(recipe, inventory, ingredientsById);
     const u = userState[recipe.id] ?? {};

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Pieza: Vaso de shot">
+<g id="fondo">
+<g transform="translate(0 62)"><path d="M150 250 C140 150 230 104 300 120 C380 138 400 230 372 300 C346 366 262 392 196 360 C150 338 156 300 150 250 Z" fill="url(#hatch)"></path>
+<path d="M170 240 C176 170 250 136 312 156 C360 172 372 250 344 304 C318 352 244 362 206 334 C178 312 168 276 170 240 Z" fill="url(#hatch2)"></path></g>
+<ellipse cx="256" cy="412" rx="48" ry="8" fill="url(#shadow)"></ellipse>
+</g>
+<g id="liquido">
+<path d="M225.2 376 Q256 376 286.8 376 L284.9 402 Q256 402 227.1 402 L225.2 376 Z" fill="#FFFFFF" fill-opacity="0.4"></path>
+<path d="M218.3 278 Q256 278 293.7 278 L286.8 376 Q256 376 225.2 376 L218.3 278 Z" fill="url(#liq)"></path>
+<ellipse cx="256" cy="278" rx="37.7" ry="5" fill="{{superficie}}"></ellipse>
+</g>
+<g id="contorno" fill="none" stroke="#3B332C" stroke-linecap="round" stroke-linejoin="round">
+<path d="M216 262 L226 404 Q256 411 286 404 L296 262" stroke-width="2.4"></path>
+<ellipse cx="256" cy="262" rx="40" ry="6" stroke-width="2.2"></ellipse>
+<path d="M225.2 376 Q256 382 286.8 376" stroke-width="1.6" stroke-opacity="0.7"></path>
+<path d="M218.3 278 Q256 284 293.7 278" stroke="{{borde}}" stroke-width="1.6" stroke-opacity="0.8"></path>
+</g>
+<g id="brillo" fill="none" stroke-linecap="round">
+<path d="M223.7 272L230.2 364" stroke="#FFFFFF" stroke-width="2.8" stroke-opacity="0.9"></path>
+<path d="M288.4 270L283.8 336" stroke="#FFFFFF" stroke-width="2.2" stroke-opacity="0.8"></path>
+</g>
+</svg>

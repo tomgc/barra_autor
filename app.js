@@ -449,7 +449,7 @@ function viewRecipe(id) {
     <h3>Preparación</h3>
     <div class="card">
       <dl class="facts">
-        <dt>Método</dt><dd>${esc(METHOD_LABELS[recipe.method] ?? recipe.method)}</dd>
+        <dt>Método</dt><dd>${esc(methodText(recipe))}</dd>
         <dt>Hielo</dt><dd>${esc(iceText || "–")}</dd>
         <dt>Cristalería</dt><dd>${esc(recipe.glass ?? "–")}</dd>
         <dt>Garnish</dt><dd>${esc(recipe.garnish ?? "–")}</dd>
@@ -560,7 +560,7 @@ function viewBar(id) {
     ${prefs.barView === "guided" ? guidedSteps(recipe, session, lineView) : `<ul class="bar-steps">${rows}</ul>`}
     ${scaled.preparation.text ? `<p class="banner">${esc(scaled.preparation.text)}</p>` : ""}
     <dl class="bar-facts">
-      <div><dt>Método</dt><dd>${esc(METHOD_LABELS[recipe.method] ?? recipe.method)}</dd></div>
+      <div><dt>Método</dt><dd>${esc(methodText(recipe))}</dd></div>
       <div><dt>Hielo</dt><dd>${esc(iceText || "–")}</dd></div>
       <div><dt>Vaso</dt><dd>${esc(recipe.glass ?? "–")}</dd></div>
       <div><dt>Garnish</dt><dd>${esc(recipe.garnish ?? "–")}</dd></div>
@@ -966,6 +966,12 @@ function ideaCard(idea, k) {
 }
 
 const ideaParent = () => { const p = ideaPrefs(); return p.goal === "variant" ? recipesById()[p.parent] : null; };
+
+// Las capas dependen del orden, y la lista no lo dice por sí sola.
+function methodText(recipe) {
+  const label = METHOD_LABELS[recipe.method] ?? recipe.method;
+  return recipe.ingredients.some((l) => l.stage === "layer") ? `${label}, en capas y en el orden de la lista` : label;
+}
 
 function viewIdeas() {
   const p = ideaPrefs();

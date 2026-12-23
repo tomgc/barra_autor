@@ -1,6 +1,6 @@
 # barra de autor: plan de proyecto
 
-Versión 32 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
+Versión 33 (2026-12-23). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ] pendiente. Fuente: `mi-barra-de-autor-especificacion.md` (50 secciones).
 
 ## 1. Decisiones tomadas
 
@@ -39,6 +39,7 @@ Versión 32 (2026-12-22). Leyenda: [x] hecho · [~] motor listo, falta UI · [ ]
 | D32 | Lo que la preparación pide va como paso y no solo en la nota: vaso precalentado (`ice.warmGlass`), un revuelto después de completar (`finalStir`) y colar un licuado (`strain: true`). El agua caliente es un ingrediente propio (`hot-water`) y nunca falta, igual que el agua fría (D30) | La segunda ola trajo tragos calientes, y el Modo Barra decía "Agua fría" en tres que van con agua hirviendo |
 | D33 | Árbol de familias (N7): sale de `parentId` y de los ingredientes, sin datos nuevos. Un ingrediente que entra en el lugar de otro cuenta como un solo cambio, siempre respecto de la madre inmediata, y las líneas opcionales no cuentan. Las 12 familias más grandes van en la tira y las demás en una lista | Maqueta aprobada por Tomás (2026-12-22); las recetas nuevas y las variantes propias entran solas |
 | D34 | Pedir ideas (N8): la app arma un mensaje de texto con la barra, los gustos y lo que se busca, y lee la respuesta pegada entre RECETA y FIN. No se conecta a ningún servicio ni guarda claves. Un ingrediente que no conoce se pregunta, nunca se adivina, y lo que no entiende queda en las notas del borrador | Maqueta aprobada por Tomás (2026-12-22). El repositorio es público y la app no tiene servidor: copiar y pegar no expone nada |
+| D35 | Shots y tragos en capas: vaso `shot`, momento `layer` (un solo paso, en el orden de la receta, sin mezclar) y una franja de color por capa en la ilustración. En capas y sin hielo no se cuenta dilución, y un shot no se propone solo para una noche en casa | Quedaron fuera de la segunda ola porque la app no sabía armar sus pasos |
 | D8 | `validation` en cada receta: owner / verified / approved (desde D20 el catálogo solo admite verified) | Trazabilidad de cada spec: entregada por Tomás, contrastada con la referencia, o propuesta y aprobada. |
 
 ## 2. Modelo de datos (corrección clave de la spec)
@@ -130,13 +131,16 @@ Ruta de la sesión 4 (2026-12-22). Tomás postergó para el final todas las revi
 - [x] P11, segunda ola: 210 recetas y 22 ingredientes cargados, 606 recetas en total (`50_documentacion/encargos/202612/20261222_recetario_ola_2/`, con su evaluación; caché `mba-v18`). Fuera: vaso de shot y tragos en capas (la app no sabe armar sus pasos) y calafate (ninguna fuente admitida tiene recetas). Nueve son casi iguales a otra; están listadas en el log, por si Tomás quiere quitar alguna.
 - [x] N7, árbol de familias: `js/engine/families.js` y la vista `#/familias`, con entrada desde Recetas y desde cada receta con parientes (D33; caché `mba-v19`).
 - [x] N8, pedir ideas: `js/engine/ideas.js` y la vista `#/ideas`, con entrada desde el Laboratorio (D34; caché `mba-v21`).
+- [x] Revuelto final: las 113 recetas que se completan y no traían el paso se contrastaron con su página; 37 lo piden, y Bellini sigue ahora a la IBA (`50_documentacion/activa/50_revision_revuelto_final.md`).
+- [x] Shots y capas (D35): 14 recetas de Difford's y 2 ingredientes; 620 recetas y 199 ingredientes en total; caché `mba-v22`. Cada página la leyó la sesión y después un lector que no conocía las cantidades cargadas: cantidades y orden coinciden en las 14. Las dos lecturas salieron de copias guardadas de las páginas.
+- [ ] Calafate: sigue abierto. Hay recetas con cantidades, pero en sitios que no son fuente admitida (The Modern Butlers' Journal, liquidos.cl y varios recetarios chilenos; búsqueda del 2026-12-23). Tomás decide si se admite alguno.
 
 Ruta aprobada el 2026-12-22 (sesión 3):
 
 1. [x] Coautoría: el historial ya se había reescrito y publicado; equivalencias en `50_documentacion/activa/50_equivalencia_hashes.md`.
 2. [x] P7: Saturn redibujado como copa sling, con sus dos WebP. La hoja de contacto se regenera con la próxima tanda de ilustraciones; P10 (última fila en blanco) queda resuelto en el script.
 3. [ ] P8: revisión visual de El Cardinale, Gin Tonic, Scotch Highball y el ícono, uno por turno.
-4. [ ] Backlog: modelo de la sesión 2 y nota metodológica, con una entrada nueva.
+4. [x] Backlog: modelo de la sesión 2 y nota metodológica, con una entrada nueva. Aclarado en la entrada 43 del backlog.
 
 Pedidos de Tomás del 2026-12-22, desarrollados en `50_documentacion/activa/50_propuesta_arquitectura.md`:
 
@@ -145,7 +149,7 @@ Pedidos de Tomás del 2026-12-22, desarrollados en `50_documentacion/activa/50_p
 - [~] P13: funcionalidades nuevas. Hechas: N1 Modo Barra paso a paso, N2 spec por fuente, N3 página de ingrediente, N4 Noche en casa y N5 estado de las botellas (D24). También N7 (D33) y N8 (D34). Sigue N6, cuando haya calificaciones.
 - [x] P15: ilustraciones compuestas desde los datos (etapa 4, D23). Los colores de los ingredientes nuevos y los garnish que faltaban para la primera ola ya están.
 - [x] P14: ninguna spec queda con la fuente por confirmar. Además se releyeron las 126 specs anteriores que nadie había contrastado en la sesión 3; con Greenpoint, 8 se corrigieron (D29).
-- [ ] P4 suma los desvíos del eco de `/apertura`: 3 archivos de datos de encargos sin autorización registrada, y `index.html` y `tests.html` alcanzados por `/*.html` del `.gitignore`.
+- [x] P4: los tres archivos de datos de octubre quedaron autorizados, y `index.html` y `tests.html` salen de la regla `/*.html` en el bloque local del `.gitignore`.
 
 ### Ruta anterior
 
@@ -189,6 +193,7 @@ Ruta acordada el 2026-10-14 (después de D20):
 | 2026-12-22 | Se commiteó `f0528f3` en el mismo segundo en que partía el encargo de la segunda ola, que pedía que nadie más escribiera en el repositorio. No tuvo efecto, porque solo tocaba `CLAUDE.md` | Con un encargo ya entregado, no se escribe en el repositorio hasta que llegue su reporte |
 | 2026-12-22 | `finalStir` se publicó en `mba-v18` sin agregarlo a los campos que cambian al elegir otra spec (`SPEC_FIELDS`): el paso se habría arrastrado a una spec que no lo pide. Ninguna receta con dos specs lo usa todavía | Agregado, con una prueba. Un campo nuevo de la spec se agrega en `R/30_compilar_catalogo.R` y también en `js/engine/specs.js` |
 | 2026-12-22 | "Copiar mensaje" (N8) se publicó en `mba-v20` con letra oscura sobre fondo oscuro: heredó el fondo de los botones del árbol de familias, y las capturas revisadas no incluían ese tramo de la pantalla | Corregido en `mba-v21`. Antes de entregar una vista nueva se mira la captura completa y se mide el contraste de sus botones |
+| 2026-12-23 | Al preparar los shots se escribieron como hechos cosas sin respaldo: el total de pruebas antes de correrlas, "leídas dos veces" sin una lectura independiente, la graduación de Baileys de memoria, el origen del nombre del Green Tea Shot y el calafate como cerrado con una sola búsqueda. Nada llegó a versionarse | Se releyeron las 14 páginas con un lector independiente y se verificó o quitó cada afirmación; la relectura corrigió además el color de la menta del Pousse-Café. Las cifras se escriben después de medirlas, y un "no existe" necesita más de una búsqueda |
 
 ## 10. Validación final (§49 de la spec), 2026-10-07
 
